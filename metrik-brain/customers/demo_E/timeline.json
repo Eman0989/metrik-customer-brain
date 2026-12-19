@@ -1,0 +1,28 @@
+[
+  {
+    "event_id": "event_64f6bc35b5b86cb584f41349ee9bb78905b20c963394044f49a9c400de7c6df8",
+    "customer_id": "demo_E",
+    "event_type": "record_created",
+    "timestamp": "2026-02-01T00:00:00Z",
+    "summary": "Customer record created",
+    "related_entity_ids": [
+      "demo_E"
+    ],
+    "evidence_ids": [],
+    "claim_status": "observed",
+    "data_origin": "synthetic"
+  },
+  {
+    "event_id": "event_e115fbc8ed3b792bee2158da2ba0aaa5971525fb8b4ced97286495b3205f9ffa",
+    "customer_id": "demo_E",
+    "event_type": "commercial",
+    "timestamp": "2026-03-01T00:00:00Z",
+    "summary": "Financial period closed",
+    "related_entity_ids": [
+      "costs_E"
+    ],
+    "evidence_ids": [],
+    "claim_status": "observed",
+    "data_origin": "synthetic"
+  }
+]

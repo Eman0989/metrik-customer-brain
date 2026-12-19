@@ -1,0 +1,16 @@
+{
+  "company_id": "co_3",
+  "name": "Synthetic Team 3",
+  "domain": null,
+  "industry": null,
+  "company_size": null,
+  "country": null,
+  "business_model": null,
+  "products": null,
+  "integrations": null,
+  "pricing_model": null,
+  "evidence_ids": [
+    "ev_3"
+  ],
+  "data_origin": "synthetic"
+}

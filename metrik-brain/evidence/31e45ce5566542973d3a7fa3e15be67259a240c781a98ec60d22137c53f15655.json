@@ -1,0 +1,28 @@
+{
+  "evidence_id": "VKT-E007",
+  "source_id": "VKT-S002",
+  "customer_id": null,
+  "claim": "Tool/API rate multipliers relative to entry are 0.5x free, 1x entry below 80k monthly credits, 2x at 80k–<300k, 4x at ≥300k, 8x enterprise.",
+  "supporting_excerpt": null,
+  "claim_status": "reported",
+  "sentiment": "neutral",
+  "topic_tags": [
+    "limitations"
+  ],
+  "evidence_quality": null,
+  "observed_at": null,
+  "extracted_at": null,
+  "research": {
+    "source_url": "https://viktor.com/docs/plans-and-credits",
+    "publication_date": null,
+    "retrieval_date": "2026-12-19",
+    "evidence_type": "vendor_documented",
+    "source_locator": "Rate limits",
+    "conflict_group": null,
+    "review_reference": null,
+    "confirmed_churn": null,
+    "synthetic": false
+  },
+  "contradicting_evidence_ids": [],
+  "data_origin": "public_research"
+}

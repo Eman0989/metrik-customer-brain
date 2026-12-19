@@ -1,0 +1,14 @@
+{
+  "name": "metrik-demo-e2e",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "list": "playwright test --list --reporter=list",
+    "preflight": "node preflight.mjs",
+    "inspect": "node inspect.mjs",
+    "report": "playwright show-report report"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.62.0"
+  }
+}

@@ -1,0 +1,330 @@
+{
+  "success": true,
+  "data": {
+    "prospect": {
+      "prospect_id": "P2",
+      "company_id": "org_P2",
+      "display_name": "Ira Vale",
+      "job_title": "Operations lead",
+      "industry": "Agency",
+      "company_size": "51–200",
+      "professional_profile_url": null,
+      "relevant_use_cases": [
+        "reporting"
+      ],
+      "external_signal_ids": [
+        "buy_P2_0",
+        "buy_P2_1"
+      ],
+      "matched_segment_ids": [
+        "cohort_8098b6e35e2b5e9f"
+      ],
+      "contact_status": "uncontacted",
+      "evidence_ids": [
+        "profile_P2"
+      ],
+      "data_origin": "synthetic",
+      "company_name": "Juniper Brief",
+      "identity_verified": true,
+      "permission": true,
+      "owner_id": null,
+      "customer_conflict": false,
+      "workflow": "Recurring client reporting",
+      "need": "Draft recurring client reports",
+      "team": "Marketing",
+      "integrations": [
+        "Reporting dashboard"
+      ],
+      "potential": 100,
+      "risks": []
+    },
+    "opportunity": {
+      "prospect_id": "P2",
+      "company_name": "Juniper Brief",
+      "recipient": "Ira Vale",
+      "data_origin": "synthetic",
+      "score": 91,
+      "confidence": 0.86,
+      "components": {
+        "fit": 100,
+        "relationship": 67,
+        "signal": 100,
+        "commercial": 100,
+        "timing": 91
+      },
+      "matched": [
+        "industry",
+        "workflow",
+        "need",
+        "team",
+        "integration",
+        "use_case"
+      ],
+      "missing": [
+        "size"
+      ],
+      "contradictions": [],
+      "segment_id": "cohort_8098b6e35e2b5e9f",
+      "comparable_customer_ids": [
+        "C1",
+        "C6"
+      ],
+      "pattern_ids": [
+        "success_reliable"
+      ],
+      "use_case_id": "reporting",
+      "use_case_title": "Recurring client reporting",
+      "precedent_ids": [
+        "VKT-E040"
+      ],
+      "risk_adjustment": 0,
+      "risks": [],
+      "risk_diagnosis": "INSUFFICIENT_EVIDENCE",
+      "ranked_employees": [
+        {
+          "employee_id": "E3",
+          "name": "Lina",
+          "relationship_id": "link_P2_0",
+          "relationship_context": "A mutual contact offered an introduction.",
+          "score": 67,
+          "eligible": true,
+          "explanation": [
+            "type 12",
+            "collaboration 0",
+            "recency 20",
+            "relevance 15",
+            "introduction 10",
+            "availability 10"
+          ],
+          "missing": [],
+          "blocks": [],
+          "evidence_ids": [
+            "rel_link_P2_0"
+          ]
+        },
+        {
+          "employee_id": "E5",
+          "name": "Nora",
+          "relationship_id": "link_P2_1",
+          "relationship_context": "Professional network connection only.",
+          "score": 35,
+          "eligible": true,
+          "explanation": [
+            "type 5",
+            "collaboration 0",
+            "recency 20",
+            "relevance 0",
+            "introduction 0",
+            "availability 10"
+          ],
+          "missing": [],
+          "blocks": [],
+          "evidence_ids": [
+            "rel_link_P2_1"
+          ]
+        }
+      ],
+      "excluded_employees": [],
+      "recommended_sender": {
+        "employee_id": "E3",
+        "name": "Lina",
+        "relationship_id": "link_P2_0",
+        "relationship_context": "A mutual contact offered an introduction.",
+        "score": 67,
+        "eligible": true,
+        "explanation": [
+          "type 12",
+          "collaboration 0",
+          "recency 20",
+          "relevance 15",
+          "introduction 10",
+          "availability 10"
+        ],
+        "missing": [],
+        "blocks": [],
+        "evidence_ids": [
+          "rel_link_P2_0"
+        ]
+      },
+      "current_signal_ids": [
+        "buy_P2_0",
+        "buy_P2_1"
+      ],
+      "ignored_signal_ids": [],
+      "why_now": "Your team flagged manual reporting as a bottleneck.",
+      "decision": "CONTACT",
+      "reasons": [
+        "Matched industry, workflow, need, team, integration, use_case. Your team flagged manual reporting as a bottleneck. Lina — A mutual contact offered an introduction."
+      ],
+      "evidence_ids": [
+        "profile_P2",
+        "event_buy_P2_0",
+        "event_buy_P2_1",
+        "rel_link_P2_0"
+      ],
+      "recommendation": {
+        "data_origin": "synthetic",
+        "recommendation_id": "out_P2",
+        "customer_id": null,
+        "prospect_id": "P2",
+        "assigned_employee_id": "E3",
+        "action": "CONTACT",
+        "priority": "high",
+        "reasoning": "Matched industry, workflow, need, team, integration, use_case. Your team flagged manual reporting as a bottleneck. Lina — A mutual contact offered an introduction.",
+        "supporting_signal_ids": [
+          "buy_P2_0",
+          "buy_P2_1"
+        ],
+        "evidence_ids": [
+          "profile_P2",
+          "event_buy_P2_0",
+          "event_buy_P2_1",
+          "rel_link_P2_0"
+        ],
+        "confidence": 0.86,
+        "expected_outcome": null,
+        "limitations": [
+          "Synthetic heuristic. Public workflow matches are suggestions. Small cohorts do not establish likelihood."
+        ],
+        "approval_required": true,
+        "approval_status": "pending",
+        "created_at": "2026-12-19T12:00:00.000Z"
+      }
+    },
+    "relationships": [
+      {
+        "relationship_id": "link_P2_0",
+        "employee_id": "E3",
+        "prospect_id": "P2",
+        "relationship_type": "mutual_connection",
+        "relationship_context": "A mutual contact offered an introduction.",
+        "last_interaction": "2026-12-16T12:00:00.000Z",
+        "relationship_strength": null,
+        "evidence_ids": [
+          "rel_link_P2_0"
+        ],
+        "data_origin": "synthetic",
+        "collaborated": false,
+        "relevant": true,
+        "introduction": true,
+        "permitted": true
+      },
+      {
+        "relationship_id": "link_P2_1",
+        "employee_id": "E5",
+        "prospect_id": "P2",
+        "relationship_type": "existing_connection",
+        "relationship_context": "Professional network connection only.",
+        "last_interaction": "2026-12-16T12:00:00.000Z",
+        "relationship_strength": null,
+        "evidence_ids": [
+          "rel_link_P2_1"
+        ],
+        "data_origin": "synthetic",
+        "collaborated": false,
+        "relevant": false,
+        "introduction": false,
+        "permitted": true
+      }
+    ],
+    "buying_signals": [
+      {
+        "signal_id": "buy_P2_0",
+        "customer_id": null,
+        "prospect_id": "P2",
+        "signal_type": "workflow_problem",
+        "signal_category": "buying_intent",
+        "description": "Your team flagged manual reporting as a bottleneck.",
+        "severity": null,
+        "confidence": null,
+        "claim_status": "reported",
+        "detected_at": "2026-12-15T12:00:00.000Z",
+        "expires_at": "2027-01-29T12:00:00.000Z",
+        "evidence_ids": [
+          "event_buy_P2_0"
+        ],
+        "data_origin": "synthetic",
+        "source": "Synthetic event register",
+        "observed_at": "2026-12-15T12:00:00.000Z",
+        "relevance": 100,
+        "evidence_quality": "high",
+        "conflicting": false
+      },
+      {
+        "signal_id": "buy_P2_1",
+        "customer_id": null,
+        "prospect_id": "P2",
+        "signal_type": "hiring",
+        "signal_category": "buying_intent",
+        "description": "Your team is hiring for operations.",
+        "severity": null,
+        "confidence": null,
+        "claim_status": "reported",
+        "detected_at": "2026-12-14T12:00:00.000Z",
+        "expires_at": "2027-01-28T12:00:00.000Z",
+        "evidence_ids": [
+          "event_buy_P2_1"
+        ],
+        "data_origin": "synthetic",
+        "source": "Synthetic event register",
+        "observed_at": "2026-12-14T12:00:00.000Z",
+        "relevance": 100,
+        "evidence_quality": "high",
+        "conflicting": false
+      }
+    ],
+    "evidence": [
+      {
+        "evidence_id": "profile_P2",
+        "prospect_id": "P2",
+        "source": "Synthetic scenario P2",
+        "claim": "Juniper Brief. Agency. 51–200. Recurring client reporting. Draft recurring client reports. Marketing. Reporting dashboard. Potential rubric 100. Permission true. Owner none. Account conflict false",
+        "observed_at": "2026-12-07T12:00:00.000Z",
+        "data_origin": "synthetic"
+      },
+      {
+        "evidence_id": "event_buy_P2_0",
+        "prospect_id": "P2",
+        "source": "Synthetic scenario P2",
+        "claim": "Your team flagged manual reporting as a bottleneck.",
+        "observed_at": "2026-12-15T12:00:00.000Z",
+        "data_origin": "synthetic"
+      },
+      {
+        "evidence_id": "event_buy_P2_1",
+        "prospect_id": "P2",
+        "source": "Synthetic scenario P2",
+        "claim": "Your team is hiring for operations.",
+        "observed_at": "2026-12-14T12:00:00.000Z",
+        "data_origin": "synthetic"
+      },
+      {
+        "evidence_id": "rel_link_P2_0",
+        "prospect_id": "P2",
+        "source": "Synthetic scenario P2",
+        "claim": "E3 A mutual contact offered an introduction.",
+        "observed_at": "2026-12-16T12:00:00.000Z",
+        "data_origin": "synthetic"
+      },
+      {
+        "evidence_id": "rel_link_P2_1",
+        "prospect_id": "P2",
+        "source": "Synthetic scenario P2",
+        "claim": "E5 Professional network connection only.",
+        "observed_at": "2026-12-16T12:00:00.000Z",
+        "data_origin": "synthetic"
+      }
+    ],
+    "outreach": []
+  },
+  "error": null,
+  "meta": {
+    "dataset_scope": "preview_v2",
+    "schema_version": "1.0.0",
+    "data_origins": [
+      "synthetic"
+    ],
+    "source_ids": [],
+    "pagination": null
+  }
+}

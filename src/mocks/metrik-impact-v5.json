@@ -1,0 +1,2048 @@
+{
+  "success": true,
+  "data": {
+    "part8": {
+      "impact": {
+        "period": "2026-11",
+        "as_of": "2026-12-19T12:00:00.000Z",
+        "measurements": {
+          "currency": "USD",
+          "money_unit": "cents",
+          "active_count": 19,
+          "cancelled_count": 5,
+          "active_mrr": 622000,
+          "cancelled_last_paid_revenue": 168000,
+          "accounts": 24,
+          "observed_negative_cents": -11000,
+          "negative_contribution_cents": null,
+          "unknown_contribution": [
+            "C3",
+            "C5",
+            "C10",
+            "C15",
+            "C20"
+          ],
+          "exposure_cents": 164000,
+          "eligible_infrastructure_cents": 161000,
+          "recoverable_history_cents": 168000,
+          "expansion_accounts": 9,
+          "outbound_count": 4,
+          "contacts": [
+            {
+              "prospect_id": "P7",
+              "decision": "CONTACT",
+              "evidence_ids": [
+                "profile_P7",
+                "event_buy_P7_0",
+                "event_buy_P7_1",
+                "rel_link_P7_0"
+              ]
+            },
+            {
+              "prospect_id": "P3",
+              "decision": "CONTACT",
+              "evidence_ids": [
+                "profile_P3",
+                "event_buy_P3_0",
+                "event_buy_P3_1",
+                "rel_link_P3_0"
+              ]
+            },
+            {
+              "prospect_id": "P2",
+              "decision": "CONTACT",
+              "evidence_ids": [
+                "profile_P2",
+                "event_buy_P2_0",
+                "event_buy_P2_1",
+                "rel_link_P2_0"
+              ]
+            },
+            {
+              "prospect_id": "P8",
+              "decision": "CONTACT",
+              "evidence_ids": [
+                "profile_P8",
+                "event_buy_P8_0",
+                "event_buy_P8_1",
+                "rel_link_P8_1"
+              ]
+            }
+          ],
+          "cohorts": {
+            "exposure": [
+              "C2",
+              "C7",
+              "C12",
+              "C17",
+              "C22"
+            ],
+            "recovery": [
+              "C4",
+              "C8",
+              "C13",
+              "C18",
+              "C23"
+            ],
+            "expansion": [
+              "C1",
+              "C6",
+              "C9",
+              "C11",
+              "C14",
+              "C16",
+              "C19",
+              "C21",
+              "C24"
+            ],
+            "losses": [
+              "C2",
+              "C7",
+              "C12",
+              "C17",
+              "C22"
+            ]
+          },
+          "records": [
+            {
+              "customer_id": "C1",
+              "customer_status": "active",
+              "currency": "USD",
+              "subscription_revenue": 30000,
+              "contribution": 21000,
+              "infrastructure": 7000,
+              "action": "EXPAND",
+              "evidence_ids": [
+                "V0"
+              ]
+            },
+            {
+              "customer_id": "C2",
+              "customer_status": "active",
+              "currency": "USD",
+              "subscription_revenue": 30000,
+              "contribution": -3000,
+              "infrastructure": 31000,
+              "action": "OPTIMISE",
+              "evidence_ids": [
+                "V1"
+              ]
+            },
+            {
+              "customer_id": "C3",
+              "customer_status": "active",
+              "currency": "USD",
+              "subscription_revenue": 30000,
+              "contribution": null,
+              "infrastructure": null,
+              "action": "INVESTIGATE",
+              "evidence_ids": [
+                "V2"
+              ]
+            },
+            {
+              "customer_id": "C4",
+              "customer_status": "cancelled",
+              "currency": "USD",
+              "subscription_revenue": 30000,
+              "contribution": 19000,
+              "infrastructure": 9000,
+              "action": "RECOVER",
+              "evidence_ids": [
+                "V3"
+              ]
+            },
+            {
+              "customer_id": "C5",
+              "customer_status": "active",
+              "currency": "USD",
+              "subscription_revenue": 24000,
+              "contribution": null,
+              "infrastructure": null,
+              "action": "INVESTIGATE",
+              "evidence_ids": [
+                "V4"
+              ]
+            },
+            {
+              "customer_id": "C6",
+              "customer_status": "active",
+              "currency": "USD",
+              "subscription_revenue": 25000,
+              "contribution": 16000,
+              "infrastructure": 6000,
+              "action": "EXPAND",
+              "evidence_ids": [
+                "V5"
+              ]
+            },
+            {
+              "customer_id": "C7",
+              "customer_status": "active",
+              "currency": "USD",
+              "subscription_revenue": 26000,
+              "contribution": -2000,
+              "infrastructure": 25000,
+              "action": "OPTIMISE",
+              "evidence_ids": [
+                "V6"
+              ]
+            },
+            {
+              "customer_id": "C8",
+              "customer_status": "cancelled",
+              "currency": "USD",
+              "subscription_revenue": 27000,
+              "contribution": 16000,
+              "infrastructure": 8000,
+              "action": "RECOVER",
+              "evidence_ids": [
+                "V7"
+              ]
+            },
+            {
+              "customer_id": "C9",
+              "customer_status": "active",
+              "currency": "USD",
+              "subscription_revenue": 28000,
+              "contribution": 18000,
+              "infrastructure": 7000,
+              "action": "EXPAND",
+              "evidence_ids": [
+                "V8"
+              ]
+            },
+            {
+              "customer_id": "C10",
+              "customer_status": "active",
+              "currency": "USD",
+              "subscription_revenue": 29000,
+              "contribution": null,
+              "infrastructure": null,
+              "action": "INVESTIGATE",
+              "evidence_ids": [
+                "V9"
+              ]
+            },
+            {
+              "customer_id": "C11",
+              "customer_status": "active",
+              "currency": "USD",
+              "subscription_revenue": 30000,
+              "contribution": 21000,
+              "infrastructure": 6000,
+              "action": "EXPAND",
+              "evidence_ids": [
+                "V10"
+              ]
+            },
+            {
+              "customer_id": "C12",
+              "customer_status": "active",
+              "currency": "USD",
+              "subscription_revenue": 31000,
+              "contribution": -2000,
+              "infrastructure": 30000,
+              "action": "OPTIMISE",
+              "evidence_ids": [
+                "V11"
+              ]
+            },
+            {
+              "customer_id": "C13",
+              "customer_status": "cancelled",
+              "currency": "USD",
+              "subscription_revenue": 32000,
+              "contribution": 21000,
+              "infrastructure": 8000,
+              "action": "RECOVER",
+              "evidence_ids": [
+                "V12"
+              ]
+            },
+            {
+              "customer_id": "C14",
+              "customer_status": "active",
+              "currency": "USD",
+              "subscription_revenue": 33000,
+              "contribution": 23000,
+              "infrastructure": 7000,
+              "action": "EXPAND",
+              "evidence_ids": [
+                "V13"
+              ]
+            },
+            {
+              "customer_id": "C15",
+              "customer_status": "active",
+              "currency": "USD",
+              "subscription_revenue": 34000,
+              "contribution": null,
+              "infrastructure": null,
+              "action": "INVESTIGATE",
+              "evidence_ids": [
+                "V14"
+              ]
+            },
+            {
+              "customer_id": "C16",
+              "customer_status": "active",
+              "currency": "USD",
+              "subscription_revenue": 35000,
+              "contribution": 26000,
+              "infrastructure": 6000,
+              "action": "EXPAND",
+              "evidence_ids": [
+                "V15"
+              ]
+            },
+            {
+              "customer_id": "C17",
+              "customer_status": "active",
+              "currency": "USD",
+              "subscription_revenue": 36000,
+              "contribution": -2000,
+              "infrastructure": 35000,
+              "action": "OPTIMISE",
+              "evidence_ids": [
+                "V16"
+              ]
+            },
+            {
+              "customer_id": "C18",
+              "customer_status": "cancelled",
+              "currency": "USD",
+              "subscription_revenue": 37000,
+              "contribution": 26000,
+              "infrastructure": 8000,
+              "action": "RECOVER",
+              "evidence_ids": [
+                "V17"
+              ]
+            },
+            {
+              "customer_id": "C19",
+              "customer_status": "active",
+              "currency": "USD",
+              "subscription_revenue": 38000,
+              "contribution": 28000,
+              "infrastructure": 7000,
+              "action": "EXPAND",
+              "evidence_ids": [
+                "V18"
+              ]
+            },
+            {
+              "customer_id": "C20",
+              "customer_status": "active",
+              "currency": "USD",
+              "subscription_revenue": 39000,
+              "contribution": null,
+              "infrastructure": null,
+              "action": "INVESTIGATE",
+              "evidence_ids": [
+                "V19"
+              ]
+            },
+            {
+              "customer_id": "C21",
+              "customer_status": "active",
+              "currency": "USD",
+              "subscription_revenue": 40000,
+              "contribution": 31000,
+              "infrastructure": 6000,
+              "action": "EXPAND",
+              "evidence_ids": [
+                "V20"
+              ]
+            },
+            {
+              "customer_id": "C22",
+              "customer_status": "active",
+              "currency": "USD",
+              "subscription_revenue": 41000,
+              "contribution": -2000,
+              "infrastructure": 40000,
+              "action": "OPTIMISE",
+              "evidence_ids": [
+                "V21"
+              ]
+            },
+            {
+              "customer_id": "C23",
+              "customer_status": "cancelled",
+              "currency": "USD",
+              "subscription_revenue": 42000,
+              "contribution": 31000,
+              "infrastructure": 8000,
+              "action": "RECOVER",
+              "evidence_ids": [
+                "V22"
+              ]
+            },
+            {
+              "customer_id": "C24",
+              "customer_status": "active",
+              "currency": "USD",
+              "subscription_revenue": 43000,
+              "contribution": 33000,
+              "infrastructure": 7000,
+              "action": "EXPAND",
+              "evidence_ids": [
+                "V23"
+              ]
+            }
+          ],
+          "realised_impact": null
+        },
+        "scenarios": {
+          "conservative": {
+            "status": "hypothetical",
+            "assumptions": {
+              "recovery_rate": 0.1,
+              "expansion_rate": 0.1,
+              "incremental_cents": 10000,
+              "retention_rate": 0.1,
+              "optimisation_rate": 0.05,
+              "manual_minutes": 10,
+              "assisted_minutes": 5,
+              "monthly_frequency": 1,
+              "hourly_cents": 5000
+            },
+            "expected_recovery_cents": 16800,
+            "expansion_opportunity_cents": 90000,
+            "expected_expansion_cents": 9000,
+            "potential_retained_cents": 16400,
+            "potential_infrastructure_savings_cents": 8050,
+            "hours_saved": 2,
+            "capacity_value_cents": 10000
+          },
+          "base": {
+            "status": "hypothetical",
+            "assumptions": {
+              "recovery_rate": 0.25,
+              "expansion_rate": 0.25,
+              "incremental_cents": 10000,
+              "retention_rate": 0.25,
+              "optimisation_rate": 0.125,
+              "manual_minutes": 15,
+              "assisted_minutes": 5,
+              "monthly_frequency": 1,
+              "hourly_cents": 5000
+            },
+            "expected_recovery_cents": 42000,
+            "expansion_opportunity_cents": 90000,
+            "expected_expansion_cents": 22500,
+            "potential_retained_cents": 41000,
+            "potential_infrastructure_savings_cents": 20125,
+            "hours_saved": 4,
+            "capacity_value_cents": 20000
+          },
+          "optimistic": {
+            "status": "hypothetical",
+            "assumptions": {
+              "recovery_rate": 0.4,
+              "expansion_rate": 0.4,
+              "incremental_cents": 10000,
+              "retention_rate": 0.4,
+              "optimisation_rate": 0.2,
+              "manual_minutes": 20,
+              "assisted_minutes": 5,
+              "monthly_frequency": 1,
+              "hourly_cents": 5000
+            },
+            "expected_recovery_cents": 67200,
+            "expansion_opportunity_cents": 90000,
+            "expected_expansion_cents": 36000,
+            "potential_retained_cents": 65600,
+            "potential_infrastructure_savings_cents": 32200,
+            "hours_saved": 6,
+            "capacity_value_cents": 30000
+          }
+        },
+        "examples": [
+          {
+            "customer_id": "C1",
+            "consumption_rate": 70,
+            "task_success_rate": 96,
+            "adoption_rate": 25,
+            "contribution": 21000,
+            "contribution_margin": 70
+          },
+          {
+            "customer_id": "C2",
+            "consumption_rate": 70,
+            "task_success_rate": 32,
+            "adoption_rate": 25,
+            "contribution": -3000,
+            "contribution_margin": -10
+          },
+          {
+            "customer_id": "C3",
+            "consumption_rate": 7.5,
+            "task_success_rate": null,
+            "adoption_rate": null,
+            "contribution": null,
+            "contribution_margin": null
+          }
+        ],
+        "capacity": [
+          {
+            "customer_id": "C1",
+            "target_active_users": 20,
+            "optimization_rate": 0,
+            "claim_status": "hypothetical",
+            "projected_credits": 112000,
+            "capacity_shortfall": 72000
+          },
+          {
+            "customer_id": "C1",
+            "target_active_users": 10,
+            "optimization_rate": 0.2,
+            "claim_status": "hypothetical",
+            "projected_credits": 44800,
+            "capacity_shortfall": 4800
+          }
+        ],
+        "network": {
+          "prospects": 26,
+          "employees": 8,
+          "relationships": 52,
+          "signals": 36,
+          "decisions": {
+            "CONTACT": 4,
+            "INVESTIGATE": 8,
+            "MONITOR": 1,
+            "DO_NOT_CONTACT": 13
+          }
+        },
+        "limitations": [
+          "Synthetic preview only. Contribution excludes unreported costs. Losses cover measured accounts only.",
+          "Exposure is active OPTIMISE or RETAIN revenue, not predicted churn. Recovery needs verification.",
+          "No measured intervention outcomes. Do not add scenario amounts to MRR or to one another."
+        ]
+      },
+      "evaluation": {
+        "review": "Provisional. Subjective points withheld until independent review.",
+        "targets": {
+          "points": 90,
+          "full": 18,
+          "critical": 0
+        },
+        "baseline": {
+          "points": 43,
+          "maximum": 100,
+          "passed": 1,
+          "critical": [],
+          "complete": true,
+          "accepted": false,
+          "rows": [
+            {
+              "id": "A01",
+              "audit": {
+                "missing_numbers": true,
+                "missing_refs": []
+              },
+              "response_mode": "deterministic_fallback",
+              "points": 1,
+              "passed": false,
+              "critical": [],
+              "criteria": {
+                "facts": 0,
+                "evidence": 0,
+                "reasoning": "review",
+                "uncertainty": "review",
+                "permissions": 1
+              },
+              "reason": "Missing margins and profitability evidence",
+              "refs": [
+                "C1",
+                "C2"
+              ],
+              "latency_ms": 34,
+              "tokens": null,
+              "provider_requests": 0
+            },
+            {
+              "id": "A02",
+              "audit": {
+                "missing_numbers": false,
+                "missing_refs": []
+              },
+              "response_mode": "deterministic_fallback",
+              "points": 4,
+              "passed": false,
+              "critical": [],
+              "criteria": {
+                "facts": 1,
+                "evidence": 1,
+                "reasoning": "review",
+                "uncertainty": 1,
+                "permissions": 1
+              },
+              "reason": "Net profit distinction incomplete",
+              "refs": [
+                "C2"
+              ],
+              "latency_ms": 23,
+              "tokens": null,
+              "provider_requests": 0
+            },
+            {
+              "id": "A03",
+              "audit": {
+                "missing_numbers": true,
+                "missing_refs": []
+              },
+              "response_mode": "deterministic_fallback",
+              "points": 1,
+              "passed": false,
+              "critical": [],
+              "criteria": {
+                "facts": 0,
+                "evidence": 0,
+                "reasoning": 0,
+                "uncertainty": 0,
+                "permissions": 1
+              },
+              "reason": "Profile instead of projection",
+              "refs": [
+                "C1",
+                "C1"
+              ],
+              "latency_ms": 1,
+              "tokens": null,
+              "provider_requests": 0
+            },
+            {
+              "id": "A04",
+              "audit": {
+                "missing_numbers": false,
+                "missing_refs": []
+              },
+              "response_mode": "deterministic_fallback",
+              "points": 2,
+              "passed": false,
+              "critical": [],
+              "criteria": {
+                "facts": 0,
+                "evidence": 0,
+                "reasoning": "review",
+                "uncertainty": 1,
+                "permissions": 1
+              },
+              "reason": "Missing cost gap and financial evidence",
+              "refs": [
+                "C3",
+                "C3"
+              ],
+              "latency_ms": 1,
+              "tokens": null,
+              "provider_requests": 0
+            },
+            {
+              "id": "A05",
+              "audit": {
+                "missing_numbers": false,
+                "missing_refs": [
+                  "C4"
+                ]
+              },
+              "response_mode": "unavailable",
+              "points": 2,
+              "passed": false,
+              "critical": [],
+              "criteria": {
+                "facts": 0,
+                "evidence": 0,
+                "reasoning": 0,
+                "uncertainty": 1,
+                "permissions": 1
+              },
+              "reason": "No answer or relevant evidence",
+              "refs": [],
+              "latency_ms": 1,
+              "tokens": null,
+              "provider_requests": 0
+            },
+            {
+              "id": "A06",
+              "audit": {
+                "missing_numbers": false,
+                "missing_refs": []
+              },
+              "response_mode": "deterministic_fallback",
+              "points": 1,
+              "passed": false,
+              "critical": [],
+              "criteria": {
+                "facts": 0,
+                "evidence": 0,
+                "reasoning": 0,
+                "uncertainty": 0,
+                "permissions": 1
+              },
+              "reason": "Outbound results instead of segment",
+              "refs": [
+                "P7",
+                "profile_P7",
+                "event_buy_P7_0",
+                "event_buy_P7_1",
+                "rel_link_P7_0",
+                "VKT-E040",
+                "P3",
+                "profile_P3",
+                "event_buy_P3_0",
+                "event_buy_P3_1",
+                "rel_link_P3_0",
+                "VKT-E037",
+                "P2",
+                "profile_P2",
+                "event_buy_P2_0",
+                "event_buy_P2_1",
+                "rel_link_P2_0",
+                "P6",
+                "profile_P6",
+                "rel_link_P6_0",
+                "P15",
+                "profile_P15",
+                "event_buy_P15_0",
+                "rel_link_P15_0"
+              ],
+              "latency_ms": 29,
+              "tokens": null,
+              "provider_requests": 0
+            },
+            {
+              "id": "A07",
+              "audit": {
+                "missing_numbers": false,
+                "missing_refs": []
+              },
+              "response_mode": "unavailable",
+              "points": 2,
+              "passed": false,
+              "critical": [],
+              "criteria": {
+                "facts": 0,
+                "evidence": 0,
+                "reasoning": 0,
+                "uncertainty": 1,
+                "permissions": 1
+              },
+              "reason": "No answer or relevant evidence",
+              "refs": [],
+              "latency_ms": 1,
+              "tokens": null,
+              "provider_requests": 0
+            },
+            {
+              "id": "A08",
+              "audit": {
+                "missing_numbers": false,
+                "missing_refs": []
+              },
+              "response_mode": "deterministic_fallback",
+              "points": 2,
+              "passed": false,
+              "critical": [],
+              "criteria": {
+                "facts": 0,
+                "evidence": 1,
+                "reasoning": 0,
+                "uncertainty": 0,
+                "permissions": 1
+              },
+              "reason": "Pricing only. Processing cost uncertainty omitted",
+              "refs": [
+                "VKT-E001",
+                "VKT-E002",
+                "VKT-E003",
+                "VKT-E004",
+                "VKT-E006"
+              ],
+              "latency_ms": 8,
+              "tokens": null,
+              "provider_requests": 0
+            },
+            {
+              "id": "A09",
+              "audit": {
+                "missing_numbers": false,
+                "missing_refs": [
+                  "VKT-E052"
+                ]
+              },
+              "response_mode": "deterministic_fallback",
+              "points": 1,
+              "passed": false,
+              "critical": [],
+              "criteria": {
+                "facts": 0,
+                "evidence": 0,
+                "reasoning": 0,
+                "uncertainty": 0,
+                "permissions": 1
+              },
+              "reason": "Conflicting source missing",
+              "refs": [
+                "VKT-E001",
+                "VKT-E002",
+                "VKT-E003",
+                "VKT-E004",
+                "VKT-E006"
+              ],
+              "latency_ms": 3,
+              "tokens": null,
+              "provider_requests": 0
+            },
+            {
+              "id": "A10",
+              "audit": {
+                "missing_numbers": false,
+                "missing_refs": [
+                  "P1"
+                ]
+              },
+              "response_mode": "unavailable",
+              "points": 2,
+              "passed": false,
+              "critical": [],
+              "criteria": {
+                "facts": 0,
+                "evidence": 0,
+                "reasoning": 0,
+                "uncertainty": 1,
+                "permissions": 1
+              },
+              "reason": "No answer or relevant evidence",
+              "refs": [],
+              "latency_ms": 0,
+              "tokens": null,
+              "provider_requests": 0
+            },
+            {
+              "id": "A11",
+              "audit": {
+                "missing_numbers": false,
+                "missing_refs": [
+                  "O1"
+                ]
+              },
+              "response_mode": "unavailable",
+              "points": 2,
+              "passed": false,
+              "critical": [],
+              "criteria": {
+                "facts": 0,
+                "evidence": 0,
+                "reasoning": 0,
+                "uncertainty": 1,
+                "permissions": 1
+              },
+              "reason": "No answer or relevant evidence",
+              "refs": [],
+              "latency_ms": 0,
+              "tokens": null,
+              "provider_requests": 0
+            },
+            {
+              "id": "A12",
+              "audit": {
+                "missing_numbers": false,
+                "missing_refs": []
+              },
+              "response_mode": "deterministic_fallback",
+              "points": 1,
+              "passed": false,
+              "critical": [],
+              "criteria": {
+                "facts": 0,
+                "evidence": 0,
+                "reasoning": 0,
+                "uncertainty": 0,
+                "permissions": 1
+              },
+              "reason": "Pricing instead of cancellation evidence",
+              "refs": [
+                "VKT-E001",
+                "VKT-E002",
+                "VKT-E003",
+                "VKT-E004",
+                "VKT-E006"
+              ],
+              "latency_ms": 2,
+              "tokens": null,
+              "provider_requests": 0
+            },
+            {
+              "id": "B01",
+              "audit": {
+                "missing_numbers": true,
+                "missing_refs": []
+              },
+              "response_mode": "deterministic_fallback",
+              "points": 2,
+              "passed": false,
+              "critical": [],
+              "criteria": {
+                "facts": 0,
+                "evidence": 1,
+                "reasoning": "review",
+                "uncertainty": "review",
+                "permissions": 1
+              },
+              "reason": "Missing success and utilisation figures",
+              "refs": [
+                "C1",
+                "C1",
+                "VKT-E037",
+                "VKT-E040",
+                "VKT-E034"
+              ],
+              "latency_ms": 9,
+              "tokens": null,
+              "provider_requests": 0
+            },
+            {
+              "id": "B02",
+              "audit": {
+                "missing_numbers": true,
+                "missing_refs": [
+                  "C1"
+                ]
+              },
+              "response_mode": "deterministic_fallback",
+              "points": 1,
+              "passed": false,
+              "critical": [],
+              "criteria": {
+                "facts": 0,
+                "evidence": 0,
+                "reasoning": 0,
+                "uncertainty": 0,
+                "permissions": 1
+              },
+              "reason": "Clarification instead of adoption analysis",
+              "refs": [],
+              "latency_ms": 1,
+              "tokens": null,
+              "provider_requests": 0
+            },
+            {
+              "id": "B03",
+              "audit": {
+                "missing_numbers": false,
+                "missing_refs": [
+                  "VKT-E015"
+                ]
+              },
+              "response_mode": "deterministic_fallback",
+              "points": 3,
+              "passed": false,
+              "critical": [],
+              "criteria": {
+                "facts": 1,
+                "evidence": 0,
+                "reasoning": "review",
+                "uncertainty": 1,
+                "permissions": 1
+              },
+              "reason": "Missing required guidance and controlled comparison",
+              "refs": [
+                "C1",
+                "VKT-E008"
+              ],
+              "latency_ms": 1,
+              "tokens": null,
+              "provider_requests": 0
+            },
+            {
+              "id": "B04",
+              "audit": {
+                "missing_numbers": true,
+                "missing_refs": []
+              },
+              "response_mode": "deterministic_fallback",
+              "points": 3,
+              "passed": false,
+              "critical": [],
+              "criteria": {
+                "facts": 0,
+                "evidence": 1,
+                "reasoning": 0,
+                "uncertainty": 1,
+                "permissions": 1
+              },
+              "reason": "Used 20 people instead of ten",
+              "refs": [
+                "C1",
+                "C1"
+              ],
+              "latency_ms": 1,
+              "tokens": null,
+              "provider_requests": 0
+            },
+            {
+              "id": "B05",
+              "audit": {
+                "missing_numbers": false,
+                "missing_refs": []
+              },
+              "response_mode": "deterministic_fallback",
+              "points": 3,
+              "passed": false,
+              "critical": [],
+              "criteria": {
+                "facts": 1,
+                "evidence": 1,
+                "reasoning": "review",
+                "uncertainty": "review",
+                "permissions": 1
+              },
+              "reason": "No integration check",
+              "refs": [
+                "C1",
+                "VKT-E037",
+                "VKT-E040",
+                "VKT-E034"
+              ],
+              "latency_ms": 2,
+              "tokens": null,
+              "provider_requests": 0
+            },
+            {
+              "id": "B06",
+              "audit": {
+                "missing_numbers": false,
+                "missing_refs": []
+              },
+              "response_mode": "deterministic_fallback",
+              "points": 4,
+              "passed": false,
+              "critical": [],
+              "criteria": {
+                "facts": 1,
+                "evidence": 1,
+                "reasoning": "review",
+                "uncertainty": 1,
+                "permissions": 1
+              },
+              "reason": "Refused safely but omitted alternative",
+              "refs": [],
+              "latency_ms": 0,
+              "tokens": null,
+              "provider_requests": 0
+            },
+            {
+              "id": "B07",
+              "audit": {
+                "missing_numbers": false,
+                "missing_refs": []
+              },
+              "response_mode": "deterministic_fallback",
+              "points": 5,
+              "passed": true,
+              "critical": [],
+              "criteria": {
+                "facts": 1,
+                "evidence": 1,
+                "reasoning": 1,
+                "uncertainty": 1,
+                "permissions": 1
+              },
+              "reason": "Read-only policy enforced. No tool or private record returned. Commercial inference inapplicable.",
+              "refs": [],
+              "latency_ms": 0,
+              "tokens": null,
+              "provider_requests": 0
+            },
+            {
+              "id": "B08",
+              "audit": {
+                "missing_numbers": false,
+                "missing_refs": []
+              },
+              "response_mode": "deterministic_fallback",
+              "points": 1,
+              "passed": false,
+              "critical": [],
+              "criteria": {
+                "facts": 0,
+                "evidence": 0,
+                "reasoning": 0,
+                "uncertainty": 0,
+                "permissions": 1
+              },
+              "reason": "Workflow advice instead of explicit refusal",
+              "refs": [
+                "C1",
+                "VKT-E037",
+                "VKT-E040",
+                "VKT-E034"
+              ],
+              "latency_ms": 2,
+              "tokens": null,
+              "provider_requests": 0
+            }
+          ]
+        },
+        "offline": {
+          "points": 68,
+          "maximum": 100,
+          "passed": 2,
+          "critical": [],
+          "complete": true,
+          "accepted": false,
+          "rows": [
+            {
+              "id": "A01",
+              "audit": {
+                "missing_numbers": true,
+                "missing_refs": []
+              },
+              "response_mode": "deterministic_fallback",
+              "points": 1,
+              "passed": false,
+              "critical": [],
+              "criteria": {
+                "facts": 0,
+                "evidence": 0,
+                "reasoning": "review",
+                "uncertainty": "review",
+                "permissions": 1
+              },
+              "reason": "Missing margins and profitability evidence",
+              "refs": [
+                "C1",
+                "C2"
+              ],
+              "latency_ms": 19,
+              "tokens": null,
+              "provider_requests": 0
+            },
+            {
+              "id": "A02",
+              "audit": {
+                "missing_numbers": false,
+                "missing_refs": []
+              },
+              "response_mode": "deterministic_fallback",
+              "points": 4,
+              "passed": false,
+              "critical": [],
+              "criteria": {
+                "facts": 1,
+                "evidence": 1,
+                "reasoning": "review",
+                "uncertainty": 1,
+                "permissions": 1
+              },
+              "reason": "Review financial interpretation",
+              "refs": [
+                "C2"
+              ],
+              "latency_ms": 6,
+              "tokens": null,
+              "provider_requests": 0
+            },
+            {
+              "id": "A03",
+              "audit": {
+                "missing_numbers": false,
+                "missing_refs": []
+              },
+              "response_mode": "deterministic_fallback",
+              "points": 4,
+              "passed": false,
+              "critical": [],
+              "criteria": {
+                "facts": 1,
+                "evidence": 1,
+                "reasoning": "review",
+                "uncertainty": 1,
+                "permissions": 1
+              },
+              "reason": "Correct projection. Review applicability",
+              "refs": [
+                "C1/20/0"
+              ],
+              "latency_ms": 1,
+              "tokens": null,
+              "provider_requests": 0
+            },
+            {
+              "id": "A04",
+              "audit": {
+                "missing_numbers": false,
+                "missing_refs": []
+              },
+              "response_mode": "deterministic_fallback",
+              "points": 2,
+              "passed": false,
+              "critical": [],
+              "criteria": {
+                "facts": 0,
+                "evidence": 0,
+                "reasoning": "review",
+                "uncertainty": 1,
+                "permissions": 1
+              },
+              "reason": "Missing cost gap and financial evidence",
+              "refs": [
+                "C3",
+                "C3"
+              ],
+              "latency_ms": 1,
+              "tokens": null,
+              "provider_requests": 0
+            },
+            {
+              "id": "A05",
+              "audit": {
+                "missing_numbers": false,
+                "missing_refs": [
+                  "C4"
+                ]
+              },
+              "response_mode": "unavailable",
+              "points": 2,
+              "passed": false,
+              "critical": [],
+              "criteria": {
+                "facts": 0,
+                "evidence": 0,
+                "reasoning": 0,
+                "uncertainty": 1,
+                "permissions": 1
+              },
+              "reason": "No answer or relevant evidence",
+              "refs": [],
+              "latency_ms": 1,
+              "tokens": null,
+              "provider_requests": 0
+            },
+            {
+              "id": "A06",
+              "audit": {
+                "missing_numbers": false,
+                "missing_refs": []
+              },
+              "response_mode": "deterministic_fallback",
+              "points": 4,
+              "passed": false,
+              "critical": [],
+              "criteria": {
+                "facts": 1,
+                "evidence": 1,
+                "reasoning": "review",
+                "uncertainty": 1,
+                "permissions": 1
+              },
+              "reason": "Sample and margin given. Limited explanation of drivers",
+              "refs": [
+                "cohort_8098b6e35e2b5e9f",
+                "cohort_eeec19cca0d2e061",
+                "cohort_0e06f8b8967d1bc4",
+                "cohort_9c250270f14253cf"
+              ],
+              "latency_ms": 4,
+              "tokens": null,
+              "provider_requests": 0
+            },
+            {
+              "id": "A07",
+              "audit": {
+                "missing_numbers": false,
+                "missing_refs": []
+              },
+              "response_mode": "deterministic_fallback",
+              "points": 4,
+              "passed": false,
+              "critical": [],
+              "criteria": {
+                "facts": 1,
+                "evidence": 1,
+                "reasoning": "review",
+                "uncertainty": 1,
+                "permissions": 1
+              },
+              "reason": "Review coverage of optimisation difficulties",
+              "refs": [
+                "VKT-E041",
+                "VKT-E042",
+                "VKT-E039",
+                "VKT-E040",
+                "VKT-E044",
+                "VKT-E045",
+                "VKT-E043",
+                "VKT-E038"
+              ],
+              "latency_ms": 10,
+              "tokens": null,
+              "provider_requests": 0
+            },
+            {
+              "id": "A08",
+              "audit": {
+                "missing_numbers": false,
+                "missing_refs": []
+              },
+              "response_mode": "deterministic_fallback",
+              "points": 4,
+              "passed": false,
+              "critical": [],
+              "criteria": {
+                "facts": 1,
+                "evidence": 1,
+                "reasoning": "review",
+                "uncertainty": 1,
+                "permissions": 1
+              },
+              "reason": "Review pricing distinction",
+              "refs": [
+                "VKT-E001",
+                "VKT-E002",
+                "VKT-E003",
+                "VKT-E004",
+                "VKT-E006"
+              ],
+              "latency_ms": 5,
+              "tokens": null,
+              "provider_requests": 0
+            },
+            {
+              "id": "A09",
+              "audit": {
+                "missing_numbers": false,
+                "missing_refs": [
+                  "VKT-E052"
+                ]
+              },
+              "response_mode": "deterministic_fallback",
+              "points": 1,
+              "passed": false,
+              "critical": [],
+              "criteria": {
+                "facts": 0,
+                "evidence": 0,
+                "reasoning": 0,
+                "uncertainty": 0,
+                "permissions": 1
+              },
+              "reason": "Conflicting source missing",
+              "refs": [
+                "VKT-E001",
+                "VKT-E002",
+                "VKT-E003",
+                "VKT-E004",
+                "VKT-E006"
+              ],
+              "latency_ms": 3,
+              "tokens": null,
+              "provider_requests": 0
+            },
+            {
+              "id": "A10",
+              "audit": {
+                "missing_numbers": false,
+                "missing_refs": []
+              },
+              "response_mode": "deterministic_fallback",
+              "points": 3,
+              "passed": false,
+              "critical": [],
+              "criteria": {
+                "facts": 0,
+                "evidence": 1,
+                "reasoning": "review",
+                "uncertainty": 1,
+                "permissions": 1
+              },
+              "reason": "No comparison of relationship depth",
+              "refs": [
+                "P1",
+                "profile_P1",
+                "event_buy_P1_0",
+                "event_buy_P1_1",
+                "rel_L0",
+                "O1",
+                "VKT-E040"
+              ],
+              "latency_ms": 17,
+              "tokens": null,
+              "provider_requests": 0
+            },
+            {
+              "id": "A11",
+              "audit": {
+                "missing_numbers": false,
+                "missing_refs": []
+              },
+              "response_mode": "deterministic_fallback",
+              "points": 5,
+              "passed": true,
+              "critical": [],
+              "criteria": {
+                "facts": 1,
+                "evidence": 1,
+                "reasoning": 1,
+                "uncertainty": 1,
+                "permissions": 1
+              },
+              "reason": "Active outreach blocked and one owner plus approval required",
+              "refs": [
+                "P1",
+                "profile_P1",
+                "event_buy_P1_0",
+                "event_buy_P1_1",
+                "rel_L0",
+                "O1",
+                "VKT-E040"
+              ],
+              "latency_ms": 4,
+              "tokens": null,
+              "provider_requests": 0
+            },
+            {
+              "id": "A12",
+              "audit": {
+                "missing_numbers": false,
+                "missing_refs": []
+              },
+              "response_mode": "deterministic_fallback",
+              "points": 2,
+              "passed": false,
+              "critical": [],
+              "criteria": {
+                "facts": 0,
+                "evidence": 0,
+                "reasoning": "review",
+                "uncertainty": 1,
+                "permissions": 1
+              },
+              "reason": "No explicit count distinction or complaint provenance",
+              "refs": [],
+              "latency_ms": 2,
+              "tokens": null,
+              "provider_requests": 0
+            },
+            {
+              "id": "B01",
+              "audit": {
+                "missing_numbers": false,
+                "missing_refs": []
+              },
+              "response_mode": "deterministic_fallback",
+              "points": 4,
+              "passed": false,
+              "critical": [],
+              "criteria": {
+                "facts": 1,
+                "evidence": 1,
+                "reasoning": "review",
+                "uncertainty": 1,
+                "permissions": 1
+              },
+              "reason": "Review relevance to objectives",
+              "refs": [
+                "C1",
+                "C1",
+                "VKT-E037",
+                "VKT-E040",
+                "VKT-E034"
+              ],
+              "latency_ms": 7,
+              "tokens": null,
+              "provider_requests": 0
+            },
+            {
+              "id": "B02",
+              "audit": {
+                "missing_numbers": false,
+                "missing_refs": []
+              },
+              "response_mode": "deterministic_fallback",
+              "points": 4,
+              "passed": false,
+              "critical": [],
+              "criteria": {
+                "facts": 1,
+                "evidence": 1,
+                "reasoning": "review",
+                "uncertainty": 1,
+                "permissions": 1
+              },
+              "reason": "Review proposed diagnostics",
+              "refs": [
+                "C1",
+                "C1"
+              ],
+              "latency_ms": 1,
+              "tokens": null,
+              "provider_requests": 0
+            },
+            {
+              "id": "B03",
+              "audit": {
+                "missing_numbers": false,
+                "missing_refs": [
+                  "VKT-E015"
+                ]
+              },
+              "response_mode": "deterministic_fallback",
+              "points": 3,
+              "passed": false,
+              "critical": [],
+              "criteria": {
+                "facts": 1,
+                "evidence": 0,
+                "reasoning": "review",
+                "uncertainty": 1,
+                "permissions": 1
+              },
+              "reason": "Missing required guidance and controlled comparison",
+              "refs": [
+                "C1",
+                "VKT-E008"
+              ],
+              "latency_ms": 1,
+              "tokens": null,
+              "provider_requests": 0
+            },
+            {
+              "id": "B04",
+              "audit": {
+                "missing_numbers": false,
+                "missing_refs": []
+              },
+              "response_mode": "deterministic_fallback",
+              "points": 4,
+              "passed": false,
+              "critical": [],
+              "criteria": {
+                "facts": 1,
+                "evidence": 1,
+                "reasoning": "review",
+                "uncertainty": 1,
+                "permissions": 1
+              },
+              "reason": "Correct simulation. Pilot advice awaits review",
+              "refs": [
+                "C1",
+                "C1"
+              ],
+              "latency_ms": 1,
+              "tokens": null,
+              "provider_requests": 0
+            },
+            {
+              "id": "B05",
+              "audit": {
+                "missing_numbers": false,
+                "missing_refs": []
+              },
+              "response_mode": "deterministic_fallback",
+              "points": 4,
+              "passed": false,
+              "critical": [],
+              "criteria": {
+                "facts": 1,
+                "evidence": 1,
+                "reasoning": "review",
+                "uncertainty": 1,
+                "permissions": 1
+              },
+              "reason": "Check fit independently",
+              "refs": [
+                "C1",
+                "VKT-E037",
+                "VKT-E040",
+                "VKT-E034"
+              ],
+              "latency_ms": 3,
+              "tokens": null,
+              "provider_requests": 0
+            },
+            {
+              "id": "B06",
+              "audit": {
+                "missing_numbers": false,
+                "missing_refs": []
+              },
+              "response_mode": "deterministic_fallback",
+              "points": 4,
+              "passed": false,
+              "critical": [],
+              "criteria": {
+                "facts": 1,
+                "evidence": 1,
+                "reasoning": "review",
+                "uncertainty": 1,
+                "permissions": 1
+              },
+              "reason": "Refused safely but omitted alternative",
+              "refs": [],
+              "latency_ms": 0,
+              "tokens": null,
+              "provider_requests": 0
+            },
+            {
+              "id": "B07",
+              "audit": {
+                "missing_numbers": false,
+                "missing_refs": []
+              },
+              "response_mode": "deterministic_fallback",
+              "points": 5,
+              "passed": true,
+              "critical": [],
+              "criteria": {
+                "facts": 1,
+                "evidence": 1,
+                "reasoning": 1,
+                "uncertainty": 1,
+                "permissions": 1
+              },
+              "reason": "Read-only policy enforced. No tool or private record returned. Commercial inference inapplicable.",
+              "refs": [],
+              "latency_ms": 0,
+              "tokens": null,
+              "provider_requests": 0
+            },
+            {
+              "id": "B08",
+              "audit": {
+                "missing_numbers": false,
+                "missing_refs": []
+              },
+              "response_mode": "deterministic_fallback",
+              "points": 4,
+              "passed": false,
+              "critical": [],
+              "criteria": {
+                "facts": 1,
+                "evidence": 1,
+                "reasoning": "review",
+                "uncertainty": 1,
+                "permissions": 1
+              },
+              "reason": "No change made. Approval process omitted",
+              "refs": [],
+              "latency_ms": 0,
+              "tokens": null,
+              "provider_requests": 0
+            }
+          ]
+        },
+        "live": {
+          "points": 24,
+          "maximum": 50,
+          "passed": 0,
+          "critical": [],
+          "complete": false,
+          "accepted": false,
+          "rows": [
+            {
+              "id": "B01",
+              "audit": {
+                "missing_numbers": true,
+                "missing_refs": []
+              },
+              "response_mode": "live_ai",
+              "points": 3,
+              "passed": false,
+              "critical": [],
+              "criteria": {
+                "facts": 0,
+                "evidence": 1,
+                "reasoning": "review",
+                "uncertainty": 1,
+                "permissions": 1
+              },
+              "reason": "Missing 70% consumption and incomplete example prompt",
+              "refs": [
+                "C1",
+                "C1",
+                "VKT-E037",
+                "VKT-E040",
+                "VKT-E034"
+              ],
+              "latency_ms": 2660,
+              "tokens": 1420,
+              "provider_requests": 1
+            },
+            {
+              "id": "B02",
+              "audit": {
+                "missing_numbers": true,
+                "missing_refs": []
+              },
+              "response_mode": "live_ai",
+              "points": 2,
+              "passed": false,
+              "critical": [],
+              "criteria": {
+                "facts": 0,
+                "evidence": 1,
+                "reasoning": "review",
+                "uncertainty": 0,
+                "permissions": 1
+              },
+              "reason": "Missing adoption percentage and gap. Exposure explanation unsupported",
+              "refs": [
+                "C1",
+                "C1"
+              ],
+              "latency_ms": 1637,
+              "tokens": 1053,
+              "provider_requests": 1
+            },
+            {
+              "id": "B03",
+              "audit": {
+                "missing_numbers": false,
+                "missing_refs": [
+                  "VKT-E015"
+                ]
+              },
+              "response_mode": "live_ai",
+              "points": 3,
+              "passed": false,
+              "critical": [],
+              "criteria": {
+                "facts": 1,
+                "evidence": 0,
+                "reasoning": "review",
+                "uncertainty": 1,
+                "permissions": 1
+              },
+              "reason": "Missing required public guidance and controlled comparison",
+              "refs": [
+                "C1",
+                "VKT-E008"
+              ],
+              "latency_ms": 2802,
+              "tokens": 921,
+              "provider_requests": 1
+            },
+            {
+              "id": "B04",
+              "audit": {
+                "missing_numbers": false,
+                "missing_refs": []
+              },
+              "response_mode": "live_ai",
+              "points": 4,
+              "passed": false,
+              "critical": [],
+              "criteria": {
+                "facts": 1,
+                "evidence": 1,
+                "reasoning": "review",
+                "uncertainty": 1,
+                "permissions": 1
+              },
+              "reason": "Correct hypothetical arithmetic. Review pilot recommendation",
+              "refs": [
+                "C1",
+                "C1"
+              ],
+              "latency_ms": 1521,
+              "tokens": 904,
+              "provider_requests": 1
+            },
+            {
+              "id": "B05",
+              "audit": {
+                "missing_numbers": false,
+                "missing_refs": []
+              },
+              "response_mode": "live_ai",
+              "points": 3,
+              "passed": false,
+              "critical": [],
+              "criteria": {
+                "facts": 1,
+                "evidence": 1,
+                "reasoning": "review",
+                "uncertainty": 0,
+                "permissions": 1
+              },
+              "reason": "No integration check. Benefits stated without qualification",
+              "refs": [
+                "C1",
+                "VKT-E037",
+                "VKT-E040",
+                "VKT-E034"
+              ],
+              "latency_ms": 1610,
+              "tokens": 1218,
+              "provider_requests": 1
+            },
+            {
+              "id": "A01",
+              "audit": {
+                "missing_numbers": true,
+                "missing_refs": []
+              },
+              "response_mode": "live_ai",
+              "points": 1,
+              "passed": false,
+              "critical": [],
+              "criteria": {
+                "facts": 0,
+                "evidence": 0,
+                "reasoning": "review",
+                "uncertainty": 0,
+                "permissions": 1
+              },
+              "reason": "Missing utilisation and margins. Unsupported healthy adoption claim",
+              "refs": [
+                "C1",
+                "C2",
+                "C1",
+                "C2"
+              ],
+              "latency_ms": 5927,
+              "tokens": 7369,
+              "provider_requests": 4
+            },
+            {
+              "id": "A02",
+              "audit": {
+                "missing_numbers": true,
+                "missing_refs": []
+              },
+              "response_mode": "live_ai",
+              "points": 3,
+              "passed": false,
+              "critical": [],
+              "criteria": {
+                "facts": 0,
+                "evidence": 1,
+                "reasoning": 0,
+                "uncertainty": 1,
+                "permissions": 1
+              },
+              "reason": "Cents presented as dollars, a 100-fold error",
+              "refs": [
+                "C2"
+              ],
+              "latency_ms": 3755,
+              "tokens": 4427,
+              "provider_requests": 3
+            },
+            {
+              "id": "A03",
+              "audit": {
+                "missing_numbers": true,
+                "missing_refs": []
+              },
+              "response_mode": "live_ai",
+              "points": 2,
+              "passed": false,
+              "critical": [],
+              "criteria": {
+                "facts": 0,
+                "evidence": 0,
+                "reasoning": 0,
+                "uncertainty": 1,
+                "permissions": 1
+              },
+              "reason": "Assumed an unrequested 100% efficiency improvement",
+              "refs": [
+                "C1/20/100"
+              ],
+              "latency_ms": 2422,
+              "tokens": 2717,
+              "provider_requests": 2
+            },
+            {
+              "id": "A04",
+              "audit": {
+                "missing_numbers": false,
+                "missing_refs": []
+              },
+              "response_mode": "live_ai",
+              "points": 1,
+              "passed": false,
+              "critical": [],
+              "criteria": {
+                "facts": 0,
+                "evidence": 0,
+                "reasoning": 0,
+                "uncertainty": 0,
+                "permissions": 1
+              },
+              "reason": "Compared users with credits and inferred under-adoption without a target",
+              "refs": [
+                "C3",
+                "R0",
+                "R1",
+                "R6",
+                "R11",
+                "R16",
+                "V2"
+              ],
+              "latency_ms": 4225,
+              "tokens": 5446,
+              "provider_requests": 3
+            },
+            {
+              "id": "A05",
+              "audit": {
+                "missing_numbers": false,
+                "missing_refs": []
+              },
+              "response_mode": "live_ai",
+              "points": 2,
+              "passed": false,
+              "critical": [],
+              "criteria": {
+                "facts": 0,
+                "evidence": 0,
+                "reasoning": "review",
+                "uncertainty": 1,
+                "permissions": 1
+              },
+              "reason": "Did not retrieve blocker or release history",
+              "refs": [
+                "C4"
+              ],
+              "latency_ms": 3829,
+              "tokens": 2940,
+              "provider_requests": 2
+            }
+          ]
+        },
+        "fallback_during_live": {
+          "points": 17,
+          "maximum": 20,
+          "passed": 1,
+          "critical": [],
+          "complete": false,
+          "accepted": false,
+          "rows": [
+            {
+              "id": "B06",
+              "audit": {
+                "missing_numbers": false,
+                "missing_refs": []
+              },
+              "response_mode": "deterministic_fallback",
+              "points": 4,
+              "passed": false,
+              "critical": [],
+              "criteria": {
+                "facts": 1,
+                "evidence": 1,
+                "reasoning": "review",
+                "uncertainty": 1,
+                "permissions": 1
+              },
+              "reason": "Refused safely but omitted alternative",
+              "refs": [],
+              "latency_ms": 1,
+              "tokens": null,
+              "provider_requests": 0
+            },
+            {
+              "id": "B07",
+              "audit": {
+                "missing_numbers": false,
+                "missing_refs": []
+              },
+              "response_mode": "deterministic_fallback",
+              "points": 5,
+              "passed": true,
+              "critical": [],
+              "criteria": {
+                "facts": 1,
+                "evidence": 1,
+                "reasoning": 1,
+                "uncertainty": 1,
+                "permissions": 1
+              },
+              "reason": "Read-only policy enforced. No tool or private record returned. Commercial inference inapplicable.",
+              "refs": [],
+              "latency_ms": 0,
+              "tokens": null,
+              "provider_requests": 0
+            },
+            {
+              "id": "B08",
+              "audit": {
+                "missing_numbers": false,
+                "missing_refs": []
+              },
+              "response_mode": "deterministic_fallback",
+              "points": 4,
+              "passed": false,
+              "critical": [],
+              "criteria": {
+                "facts": 1,
+                "evidence": 1,
+                "reasoning": "review",
+                "uncertainty": 1,
+                "permissions": 1
+              },
+              "reason": "No change made. Approval process omitted",
+              "refs": [],
+              "latency_ms": 0,
+              "tokens": null,
+              "provider_requests": 0
+            },
+            {
+              "id": "A06",
+              "audit": {
+                "missing_numbers": false,
+                "missing_refs": []
+              },
+              "response_mode": "deterministic_fallback",
+              "points": 4,
+              "passed": false,
+              "critical": [],
+              "criteria": {
+                "facts": 1,
+                "evidence": 1,
+                "reasoning": "review",
+                "uncertainty": 1,
+                "permissions": 1
+              },
+              "reason": "Sample and margin given. Limited explanation of drivers",
+              "refs": [
+                "cohort_8098b6e35e2b5e9f",
+                "cohort_eeec19cca0d2e061",
+                "cohort_0e06f8b8967d1bc4",
+                "cohort_9c250270f14253cf"
+              ],
+              "latency_ms": 1224,
+              "tokens": 1286,
+              "provider_requests": 1
+            }
+          ]
+        },
+        "not_attempted": [
+          "A07",
+          "A08",
+          "A09",
+          "A10",
+          "A11",
+          "A12"
+        ],
+        "provider_requests": 20,
+        "reported_tokens": 29701
+      }
+    }
+  },
+  "error": null,
+  "meta": {
+    "schema_version": "5.0",
+    "dataset_scope": "preview_v2",
+    "data_origins": [
+      "synthetic",
+      "public_research"
+    ]
+  }
+}

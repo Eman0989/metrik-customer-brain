@@ -1,0 +1,318 @@
+{
+  "success": true,
+  "data": {
+    "prospect": {
+      "prospect_id": "P10",
+      "company_id": "org_P10",
+      "display_name": "Ava Pike",
+      "job_title": "Operations lead",
+      "industry": "Consulting",
+      "company_size": "51–200",
+      "professional_profile_url": null,
+      "relevant_use_cases": [
+        "meeting"
+      ],
+      "external_signal_ids": [
+        "buy_P10_0",
+        "buy_P10_1"
+      ],
+      "matched_segment_ids": [
+        "cohort_eeec19cca0d2e061"
+      ],
+      "contact_status": "uncontacted",
+      "evidence_ids": [
+        "profile_P10"
+      ],
+      "data_origin": "synthetic",
+      "company_name": "Wren Labs",
+      "identity_verified": true,
+      "permission": true,
+      "owner_id": null,
+      "customer_conflict": false,
+      "workflow": "Client meeting preparation",
+      "need": "Prepare recurring client meetings",
+      "team": "Client services",
+      "integrations": [
+        "Closed document repository"
+      ],
+      "potential": 80,
+      "risks": [
+        "unsupported",
+        "capability"
+      ]
+    },
+    "opportunity": {
+      "prospect_id": "P10",
+      "company_name": "Wren Labs",
+      "recipient": "Ava Pike",
+      "data_origin": "synthetic",
+      "score": 38,
+      "confidence": 0.86,
+      "components": {
+        "fit": 89,
+        "relationship": 90,
+        "signal": 85,
+        "commercial": 80,
+        "timing": 96
+      },
+      "matched": [
+        "industry",
+        "workflow",
+        "need",
+        "team",
+        "use_case"
+      ],
+      "missing": [
+        "size"
+      ],
+      "contradictions": [
+        "integration mismatch"
+      ],
+      "segment_id": "cohort_eeec19cca0d2e061",
+      "comparable_customer_ids": [
+        "C9"
+      ],
+      "pattern_ids": [
+        "success_reliable"
+      ],
+      "use_case_id": "meeting",
+      "use_case_title": "Client meeting preparation",
+      "precedent_ids": [
+        "VKT-E037"
+      ],
+      "risk_adjustment": 50,
+      "risks": [
+        "unsupported",
+        "capability"
+      ],
+      "risk_diagnosis": "PRODUCT_FRICTION",
+      "ranked_employees": [
+        {
+          "employee_id": "E1",
+          "name": "Maya",
+          "relationship_id": "link_P10_0",
+          "relationship_context": "Worked together on an operations project.",
+          "score": 90,
+          "eligible": true,
+          "explanation": [
+            "type 25",
+            "collaboration 20",
+            "recency 20",
+            "relevance 15",
+            "introduction 0",
+            "availability 10"
+          ],
+          "missing": [],
+          "blocks": [],
+          "evidence_ids": [
+            "rel_link_P10_0"
+          ]
+        },
+        {
+          "employee_id": "E3",
+          "name": "Lina",
+          "relationship_id": "link_P10_1",
+          "relationship_context": "Professional network connection only.",
+          "score": 15,
+          "eligible": true,
+          "explanation": [
+            "type 5",
+            "collaboration 0",
+            "recency 0",
+            "relevance 0",
+            "introduction 0",
+            "availability 10"
+          ],
+          "missing": [],
+          "blocks": [],
+          "evidence_ids": [
+            "rel_link_P10_1"
+          ]
+        }
+      ],
+      "excluded_employees": [],
+      "recommended_sender": null,
+      "current_signal_ids": [
+        "buy_P10_0",
+        "buy_P10_1"
+      ],
+      "ignored_signal_ids": [],
+      "why_now": "Your operations team has a new lead.",
+      "decision": "INVESTIGATE",
+      "reasons": [
+        "Resolve contradictory evidence",
+        "Check mandatory product requirements",
+        "Below contact threshold"
+      ],
+      "evidence_ids": [
+        "profile_P10",
+        "event_buy_P10_0",
+        "event_buy_P10_1",
+        "rel_link_P10_0"
+      ],
+      "recommendation": {
+        "data_origin": "synthetic",
+        "recommendation_id": "out_P10",
+        "customer_id": null,
+        "prospect_id": "P10",
+        "assigned_employee_id": null,
+        "action": "INVESTIGATE",
+        "priority": "medium",
+        "reasoning": "Resolve contradictory evidence. Check mandatory product requirements. Below contact threshold",
+        "supporting_signal_ids": [
+          "buy_P10_0",
+          "buy_P10_1"
+        ],
+        "evidence_ids": [
+          "profile_P10",
+          "event_buy_P10_0",
+          "event_buy_P10_1",
+          "rel_link_P10_0"
+        ],
+        "confidence": 0.86,
+        "expected_outcome": null,
+        "limitations": [
+          "Synthetic heuristic. Public workflow matches are suggestions. Small cohorts do not establish likelihood."
+        ],
+        "approval_required": false,
+        "approval_status": "not_required",
+        "created_at": "2026-12-19T12:00:00.000Z"
+      }
+    },
+    "relationships": [
+      {
+        "relationship_id": "link_P10_0",
+        "employee_id": "E1",
+        "prospect_id": "P10",
+        "relationship_type": "former_colleague",
+        "relationship_context": "Worked together on an operations project.",
+        "last_interaction": "2026-12-03T12:00:00.000Z",
+        "relationship_strength": null,
+        "evidence_ids": [
+          "rel_link_P10_0"
+        ],
+        "data_origin": "synthetic",
+        "collaborated": true,
+        "relevant": true,
+        "introduction": false,
+        "permitted": true
+      },
+      {
+        "relationship_id": "link_P10_1",
+        "employee_id": "E3",
+        "prospect_id": "P10",
+        "relationship_type": "existing_connection",
+        "relationship_context": "Professional network connection only.",
+        "last_interaction": "2026-03-04T12:00:00.000Z",
+        "relationship_strength": null,
+        "evidence_ids": [
+          "rel_link_P10_1"
+        ],
+        "data_origin": "synthetic",
+        "collaborated": false,
+        "relevant": false,
+        "introduction": false,
+        "permitted": true
+      }
+    ],
+    "buying_signals": [
+      {
+        "signal_id": "buy_P10_0",
+        "customer_id": null,
+        "prospect_id": "P10",
+        "signal_type": "new_leadership",
+        "signal_category": "buying_intent",
+        "description": "Your operations team has a new lead.",
+        "severity": null,
+        "confidence": null,
+        "claim_status": "reported",
+        "detected_at": "2026-12-17T12:00:00.000Z",
+        "expires_at": "2027-01-31T12:00:00.000Z",
+        "evidence_ids": [
+          "event_buy_P10_0"
+        ],
+        "data_origin": "synthetic",
+        "source": "Synthetic event register",
+        "observed_at": "2026-12-17T12:00:00.000Z",
+        "relevance": 85,
+        "evidence_quality": "high",
+        "conflicting": false
+      },
+      {
+        "signal_id": "buy_P10_1",
+        "customer_id": null,
+        "prospect_id": "P10",
+        "signal_type": "new_markets",
+        "signal_category": "buying_intent",
+        "description": "Your team is entering a new market.",
+        "severity": null,
+        "confidence": null,
+        "claim_status": "reported",
+        "detected_at": "2026-12-16T12:00:00.000Z",
+        "expires_at": "2027-01-30T12:00:00.000Z",
+        "evidence_ids": [
+          "event_buy_P10_1"
+        ],
+        "data_origin": "synthetic",
+        "source": "Synthetic event register",
+        "observed_at": "2026-12-16T12:00:00.000Z",
+        "relevance": 75,
+        "evidence_quality": "high",
+        "conflicting": false
+      }
+    ],
+    "evidence": [
+      {
+        "evidence_id": "profile_P10",
+        "prospect_id": "P10",
+        "source": "Synthetic scenario P10",
+        "claim": "Wren Labs. Consulting. 51–200. Client meeting preparation. Prepare recurring client meetings. Client services. Closed document repository. Requires a connector outside the demo support list. Requires unattended sign-off beyond the reviewed draft workflow. Potential rubric 80. Permission true. Owner none. Account conflict false",
+        "observed_at": "2026-12-07T12:00:00.000Z",
+        "data_origin": "synthetic"
+      },
+      {
+        "evidence_id": "event_buy_P10_0",
+        "prospect_id": "P10",
+        "source": "Synthetic scenario P10",
+        "claim": "Your operations team has a new lead.",
+        "observed_at": "2026-12-17T12:00:00.000Z",
+        "data_origin": "synthetic"
+      },
+      {
+        "evidence_id": "event_buy_P10_1",
+        "prospect_id": "P10",
+        "source": "Synthetic scenario P10",
+        "claim": "Your team is entering a new market.",
+        "observed_at": "2026-12-16T12:00:00.000Z",
+        "data_origin": "synthetic"
+      },
+      {
+        "evidence_id": "rel_link_P10_0",
+        "prospect_id": "P10",
+        "source": "Synthetic scenario P10",
+        "claim": "E1 Worked together on an operations project.",
+        "observed_at": "2026-12-03T12:00:00.000Z",
+        "data_origin": "synthetic"
+      },
+      {
+        "evidence_id": "rel_link_P10_1",
+        "prospect_id": "P10",
+        "source": "Synthetic scenario P10",
+        "claim": "E3 Professional network connection only.",
+        "observed_at": "2026-03-04T12:00:00.000Z",
+        "data_origin": "synthetic"
+      }
+    ],
+    "outreach": []
+  },
+  "error": null,
+  "meta": {
+    "dataset_scope": "preview_v2",
+    "schema_version": "1.0.0",
+    "data_origins": [
+      "synthetic"
+    ],
+    "source_ids": [],
+    "pagination": null
+  }
+}

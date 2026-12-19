@@ -1,0 +1,354 @@
+{
+  "data_origin": "synthetic",
+  "customer": {
+    "created_at": "2026-02-01T00:00:00Z",
+    "updated_at": "2026-03-01T00:00:00Z",
+    "customer_id": "cus_2",
+    "company_id": "co_2",
+    "display_name": "Demo frustrated",
+    "customer_type": null,
+    "industry": null,
+    "company_size": null,
+    "country": null,
+    "acquisition_channel": null,
+    "subscription_plan": null,
+    "customer_status": "active",
+    "signup_date": null,
+    "cancellation_date": null,
+    "reported_cancellation_reason": null,
+    "primary_use_cases": null,
+    "evidence_ids": [
+      "ev_2"
+    ],
+    "data_origin": "synthetic"
+  },
+  "company": {
+    "company_id": "co_2",
+    "name": "Synthetic Team 2",
+    "domain": null,
+    "industry": null,
+    "company_size": null,
+    "country": null,
+    "business_model": null,
+    "products": null,
+    "integrations": null,
+    "pricing_model": null,
+    "evidence_ids": [
+      "ev_2"
+    ],
+    "data_origin": "synthetic"
+  },
+  "discovery": [],
+  "usage": [
+    {
+      "period_start": "2026-02-01T00:00:00Z",
+      "period_end": "2026-03-01T00:00:00Z",
+      "snapshot_id": "snap_2",
+      "customer_id": "cus_2",
+      "active_users": 14,
+      "total_credits": 1000,
+      "credits_consumed": 950,
+      "tasks_attempted": 100,
+      "tasks_successful": 12,
+      "tasks_failed": 88,
+      "tasks_abandoned": 0,
+      "tasks_retried": null,
+      "outputs_generated": 12,
+      "outputs_accepted": null,
+      "recurring_workflows": null,
+      "connected_integrations": null,
+      "active_departments": null,
+      "support_tickets": null,
+      "last_activity": null,
+      "evidence_ids": [
+        "ev_2"
+      ],
+      "data_origin": "synthetic"
+    }
+  ],
+  "profitability": [],
+  "evidence": [
+    {
+      "evidence_id": "ev_2",
+      "source_id": "src_demo",
+      "customer_id": "cus_2",
+      "claim": "Repeated failures consumed most of our credits.",
+      "supporting_excerpt": null,
+      "claim_status": "reported",
+      "sentiment": "negative",
+      "topic_tags": [
+        "technical_friction"
+      ],
+      "evidence_quality": "medium",
+      "observed_at": null,
+      "extracted_at": "2026-03-01T00:00:00Z",
+      "contradicting_evidence_ids": [],
+      "data_origin": "synthetic"
+    }
+  ],
+  "signals": [
+    {
+      "signal_id": "sig_2",
+      "customer_id": "cus_2",
+      "prospect_id": null,
+      "signal_type": "frustrated",
+      "signal_category": "technical_friction",
+      "description": "Repeated failures consumed most of our credits.",
+      "severity": "medium",
+      "confidence": 0.7,
+      "claim_status": "inferred",
+      "detected_at": "2026-03-01T00:00:00Z",
+      "expires_at": null,
+      "evidence_ids": [
+        "ev_2"
+      ],
+      "data_origin": "synthetic"
+    }
+  ],
+  "recommendations": [
+    {
+      "recommendation_id": "rec_2",
+      "customer_id": "cus_2",
+      "prospect_id": null,
+      "assigned_employee_id": null,
+      "action": "OPTIMISE",
+      "priority": "medium",
+      "reasoning": "Repeated failures consumed most of our credits.",
+      "supporting_signal_ids": [
+        "sig_2"
+      ],
+      "evidence_ids": [
+        "ev_2"
+      ],
+      "confidence": 0.6,
+      "expected_outcome": null,
+      "limitations": [
+        "Synthetic example"
+      ],
+      "approval_required": true,
+      "approval_status": "pending",
+      "created_at": "2026-03-01T00:00:00Z"
+    }
+  ],
+  "interventions": [],
+  "memory": [
+    {
+      "event_id": "event_2",
+      "customer_id": "cus_2",
+      "event_type": "report",
+      "timestamp": "2026-03-01T00:00:00Z",
+      "summary": "Repeated failures consumed most of our credits.",
+      "related_entity_ids": [
+        "sig_2"
+      ],
+      "evidence_ids": [
+        "ev_2"
+      ],
+      "claim_status": "reported",
+      "data_origin": "synthetic"
+    }
+  ],
+  "do_not_contact": null,
+  "resolution": null,
+  "complaints": [
+    {
+      "evidence_id": "ev_2",
+      "source_id": "src_demo",
+      "customer_id": "cus_2",
+      "claim": "Repeated failures consumed most of our credits.",
+      "supporting_excerpt": null,
+      "claim_status": "reported",
+      "sentiment": "negative",
+      "topic_tags": [
+        "technical_friction"
+      ],
+      "evidence_quality": "medium",
+      "observed_at": null,
+      "extracted_at": "2026-03-01T00:00:00Z",
+      "contradicting_evidence_ids": [],
+      "data_origin": "synthetic"
+    }
+  ],
+  "reported_successes": [],
+  "observed_outcomes": [],
+  "current_review": {
+    "signals": [
+      {
+        "measurement_ids": [
+          "cus_2",
+          "snap_2",
+          "sig_2"
+        ],
+        "missing_information": [
+          "retry_rate",
+          "output_acceptance_rate",
+          "workflow_adoption",
+          "recurring_automation_usage",
+          "complexity_mix",
+          "adoption_rate: no matching discovery at period start",
+          "adoption_gap: no matching discovery at period start",
+          "projected_full_adoption_consumption: no matching discovery at period start",
+          "projected_capacity_percentage: no matching discovery at period start",
+          "subscription_revenue",
+          "additional_revenue",
+          "infrastructure_cost",
+          "support_cost",
+          "other_variable_cost",
+          "currency"
+        ],
+        "limitations": [
+          "Acceptance is a proxy for value. Recurring workflows count distinct names, not runs.",
+          "Task complexity unknown. No cost-efficiency inference from raw spend.",
+          "Demonstration rules. Confidence measures input coverage, not likelihood."
+        ],
+        "signal_id": "sig_7c67d4950c4460f12c65622d8c4d8919de86b30c38d5aa410f880817a5dd6d4c",
+        "customer_id": "cus_2",
+        "prospect_id": null,
+        "signal_type": "HIGH_FAILURE_RATE",
+        "signal_category": "technical_friction",
+        "description": "Task failure rate reached the review threshold.",
+        "severity": "high",
+        "confidence": 0.6,
+        "claim_status": "inferred",
+        "detected_at": "2026-03-01T00:00:00Z",
+        "expires_at": null,
+        "evidence_ids": [
+          "ev_2"
+        ],
+        "data_origin": "synthetic"
+      }
+    ],
+    "recommendation": {
+      "supporting_metrics": {
+        "adoption_rate": null,
+        "adoption_gap": null,
+        "consumption_rate": 95,
+        "task_success_rate": 12,
+        "failure_rate": 88,
+        "credits_per_successful_task": 79.16666666666667,
+        "retry_rate": null,
+        "abandonment_rate": 0,
+        "output_acceptance_rate": null,
+        "credits_per_active_user": 67.85714285714286,
+        "workflow_adoption": null,
+        "recurring_automation_usage": null,
+        "complexity_mix": null,
+        "active_user_decline": null,
+        "currency": null,
+        "total_revenue": null,
+        "total_variable_cost": null,
+        "contribution": null,
+        "contribution_margin": null,
+        "financial_completeness": 0
+      },
+      "measurement_ids": [
+        "cus_2",
+        "snap_2",
+        "sig_2"
+      ],
+      "missing_information": [
+        "retry_rate",
+        "output_acceptance_rate",
+        "workflow_adoption",
+        "recurring_automation_usage",
+        "complexity_mix",
+        "adoption_rate: no matching discovery at period start",
+        "adoption_gap: no matching discovery at period start",
+        "projected_full_adoption_consumption: no matching discovery at period start",
+        "projected_capacity_percentage: no matching discovery at period start",
+        "subscription_revenue",
+        "additional_revenue",
+        "infrastructure_cost",
+        "support_cost",
+        "other_variable_cost",
+        "currency"
+      ],
+      "data_origin": "synthetic",
+      "recommendation_id": "rec_bcbb54f912937df555d75aa8dd5e12f086b31876412c3819d64052afd167fac1",
+      "customer_id": "cus_2",
+      "prospect_id": null,
+      "assigned_employee_id": null,
+      "action": "INVESTIGATE",
+      "priority": "high",
+      "reasoning": "Resolve technical friction before considering expansion.",
+      "supporting_signal_ids": [
+        "sig_7c67d4950c4460f12c65622d8c4d8919de86b30c38d5aa410f880817a5dd6d4c"
+      ],
+      "evidence_ids": [
+        "ev_2"
+      ],
+      "confidence": null,
+      "expected_outcome": null,
+      "limitations": [
+        "Acceptance is a proxy for value. Recurring workflows count distinct names, not runs.",
+        "Task complexity unknown. No cost-efficiency inference from raw spend.",
+        "Demonstration rules. Confidence measures input coverage, not likelihood."
+      ],
+      "approval_required": true,
+      "approval_status": "pending",
+      "created_at": "2026-03-01T00:00:00Z"
+    },
+    "analysis": {
+      "metrics": {
+        "adoption_rate": null,
+        "adoption_gap": null,
+        "consumption_rate": 95,
+        "task_success_rate": 12,
+        "failure_rate": 88,
+        "credits_per_successful_task": 79.16666666666667,
+        "retry_rate": null,
+        "abandonment_rate": 0,
+        "output_acceptance_rate": null,
+        "credits_per_active_user": 67.85714285714286,
+        "workflow_adoption": null,
+        "recurring_automation_usage": null,
+        "complexity_mix": null,
+        "active_user_decline": null,
+        "currency": null,
+        "total_revenue": null,
+        "total_variable_cost": null,
+        "contribution": null,
+        "contribution_margin": null,
+        "financial_completeness": 0
+      },
+      "projection": {
+        "claim_status": "hypothetical",
+        "assumption": "Linear scenario holding per-user credits constant for the same period.",
+        "projected_capacity_percentage": null,
+        "projected_full_adoption_consumption": null
+      },
+      "classification": "POTENTIAL_FRICTION",
+      "profitability": "UNKNOWN",
+      "missing_information": [
+        "retry_rate",
+        "output_acceptance_rate",
+        "workflow_adoption",
+        "recurring_automation_usage",
+        "complexity_mix",
+        "adoption_rate: no matching discovery at period start",
+        "adoption_gap: no matching discovery at period start",
+        "projected_full_adoption_consumption: no matching discovery at period start",
+        "projected_capacity_percentage: no matching discovery at period start",
+        "subscription_revenue",
+        "additional_revenue",
+        "infrastructure_cost",
+        "support_cost",
+        "other_variable_cost",
+        "currency"
+      ],
+      "limitations": [
+        "Acceptance is a proxy for value. Recurring workflows count distinct names, not runs.",
+        "Task complexity unknown. No cost-efficiency inference from raw spend.",
+        "Demonstration rules. Confidence measures input coverage, not likelihood."
+      ],
+      "explanations": [
+        "Failure, retry or abandonment rate crossed a review threshold.",
+        "Calculation incomplete. Missing subscription_revenue, additional_revenue, infrastructure_cost, support_cost, other_variable_cost, currency",
+        "adoption_rate: no matching discovery at period start",
+        "adoption_gap: no matching discovery at period start",
+        "projected_full_adoption_consumption: no matching discovery at period start",
+        "projected_capacity_percentage: no matching discovery at period start"
+      ]
+    }
+  }
+}

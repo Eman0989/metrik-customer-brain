@@ -1,0 +1,26 @@
+{
+  "pattern_id": "stay_trial",
+  "title": "Successful trial",
+  "category": "trial",
+  "direction": "stay",
+  "description": "A reviewer reported subscribing after a successful trial and still requested integrations.",
+  "supporting_evidence_ids": [
+    "VKT-E044"
+  ],
+  "contradicting_evidence_ids": [],
+  "unique_source_count": 1,
+  "evidence_count": 1,
+  "evidence_origin": "public_research",
+  "applicable_customer_characteristics": [
+    "Trial users"
+  ],
+  "possible_business_implication": "A useful first result may support conversion.",
+  "recommended_investigation": "Ask which trial result mattered and verify the subscription.",
+  "limitations": [
+    "Reported themes only. No verified renewal, cancellation or population rate.",
+    "Launch/community bias; older cached page; relative review dates not converted."
+  ],
+  "source_urls": [
+    "https://www.producthunt.com/products/viktor/reviews"
+  ]
+}

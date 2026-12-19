@@ -1,0 +1,588 @@
+{
+  "success": true,
+  "data": [
+    {
+      "evidence_id": "VKT-E001",
+      "source_id": "VKT-S001",
+      "customer_id": null,
+      "claim": "Team card: $100 monthly includes 40,000 workspace credits; selector also displays $200 and 80,000.",
+      "supporting_excerpt": null,
+      "claim_status": "reported",
+      "sentiment": "neutral",
+      "topic_tags": [
+        "pricing"
+      ],
+      "evidence_quality": null,
+      "observed_at": null,
+      "extracted_at": null,
+      "research": {
+        "source_url": "https://viktor.com/pricing",
+        "publication_date": null,
+        "retrieval_date": "2026-12-19",
+        "evidence_type": "vendor_documented",
+        "source_locator": "Plan cards and selector",
+        "conflict_group": "pricing_selector_conflict",
+        "review_reference": null,
+        "confirmed_churn": null,
+        "synthetic": false
+      },
+      "contradicting_evidence_ids": [],
+      "data_origin": "public_research"
+    },
+    {
+      "evidence_id": "VKT-E002",
+      "source_id": "VKT-S001",
+      "customer_id": null,
+      "claim": "Free offer advertises up to $100 in starter credits; enterprise terms are bespoke.",
+      "supporting_excerpt": null,
+      "claim_status": "reported",
+      "sentiment": "neutral",
+      "topic_tags": [
+        "pricing"
+      ],
+      "evidence_quality": null,
+      "observed_at": null,
+      "extracted_at": null,
+      "research": {
+        "source_url": "https://viktor.com/pricing",
+        "publication_date": null,
+        "retrieval_date": "2026-12-19",
+        "evidence_type": "vendor_documented",
+        "source_locator": "Free and Enterprise cards",
+        "conflict_group": null,
+        "review_reference": null,
+        "confirmed_churn": null,
+        "synthetic": false
+      },
+      "contradicting_evidence_ids": [],
+      "data_origin": "public_research"
+    },
+    {
+      "evidence_id": "VKT-E003",
+      "source_id": "VKT-S001",
+      "customer_id": null,
+      "claim": "Advertised examples range from 100–300 credits for quick work, 500–1,500 for complex flows, and 2,000–5,000 for full projects; FAQ separately estimates 50–100 for a simple question.",
+      "supporting_excerpt": null,
+      "claim_status": "reported",
+      "sentiment": "neutral",
+      "topic_tags": [
+        "pricing"
+      ],
+      "evidence_quality": null,
+      "observed_at": null,
+      "extracted_at": null,
+      "research": {
+        "source_url": "https://viktor.com/pricing",
+        "publication_date": null,
+        "retrieval_date": "2026-12-19",
+        "evidence_type": "vendor_documented",
+        "source_locator": "Example cards and FAQ",
+        "conflict_group": null,
+        "review_reference": null,
+        "confirmed_churn": null,
+        "synthetic": false
+      },
+      "contradicting_evidence_ids": [],
+      "data_origin": "public_research"
+    },
+    {
+      "evidence_id": "VKT-E004",
+      "source_id": "VKT-S001",
+      "customer_id": null,
+      "claim": "Workspace credits replace per-seat charging; listed prices exclude VAT; caching can lower repeated-work consumption.",
+      "supporting_excerpt": null,
+      "claim_status": "reported",
+      "sentiment": "neutral",
+      "topic_tags": [
+        "pricing"
+      ],
+      "evidence_quality": null,
+      "observed_at": null,
+      "extracted_at": null,
+      "research": {
+        "source_url": "https://viktor.com/pricing",
+        "publication_date": null,
+        "retrieval_date": "2026-12-19",
+        "evidence_type": "vendor_documented",
+        "source_locator": "How credits work and FAQ",
+        "conflict_group": null,
+        "review_reference": null,
+        "confirmed_churn": null,
+        "synthetic": false
+      },
+      "contradicting_evidence_ids": [],
+      "data_origin": "public_research"
+    },
+    {
+      "evidence_id": "VKT-E005",
+      "source_id": "VKT-S002",
+      "customer_id": null,
+      "claim": "Starter allowance varies by signup route; work pauses on depletion and starter cannot buy top-ups or roll over.",
+      "supporting_excerpt": null,
+      "claim_status": "reported",
+      "sentiment": "neutral",
+      "topic_tags": [
+        "pricing"
+      ],
+      "evidence_quality": null,
+      "observed_at": null,
+      "extracted_at": null,
+      "research": {
+        "source_url": "https://viktor.com/docs/plans-and-credits",
+        "publication_date": null,
+        "retrieval_date": "2026-12-19",
+        "evidence_type": "vendor_documented",
+        "source_locator": "Starter credits",
+        "conflict_group": null,
+        "review_reference": null,
+        "confirmed_churn": null,
+        "synthetic": false
+      },
+      "contradicting_evidence_ids": [],
+      "data_origin": "public_research"
+    },
+    {
+      "evidence_id": "VKT-E006",
+      "source_id": "VKT-S002",
+      "customer_id": null,
+      "claim": "Credit spend order is rollover, current plan, purchased top-ups, then rewards. Rollover expires after one further billing period; purchased/reward credits do not expire.",
+      "supporting_excerpt": null,
+      "claim_status": "reported",
+      "sentiment": "neutral",
+      "topic_tags": [
+        "pricing"
+      ],
+      "evidence_quality": null,
+      "observed_at": null,
+      "extracted_at": null,
+      "research": {
+        "source_url": "https://viktor.com/docs/plans-and-credits",
+        "publication_date": null,
+        "retrieval_date": "2026-12-19",
+        "evidence_type": "vendor_documented",
+        "source_locator": "Credit types and rollover",
+        "conflict_group": null,
+        "review_reference": null,
+        "confirmed_churn": null,
+        "synthetic": false
+      },
+      "contradicting_evidence_ids": [],
+      "data_origin": "public_research"
+    },
+    {
+      "evidence_id": "VKT-E007",
+      "source_id": "VKT-S002",
+      "customer_id": null,
+      "claim": "Tool/API rate multipliers relative to entry are 0.5x free, 1x entry below 80k monthly credits, 2x at 80k–<300k, 4x at ≥300k, 8x enterprise.",
+      "supporting_excerpt": null,
+      "claim_status": "reported",
+      "sentiment": "neutral",
+      "topic_tags": [
+        "limitations"
+      ],
+      "evidence_quality": null,
+      "observed_at": null,
+      "extracted_at": null,
+      "research": {
+        "source_url": "https://viktor.com/docs/plans-and-credits",
+        "publication_date": null,
+        "retrieval_date": "2026-12-19",
+        "evidence_type": "vendor_documented",
+        "source_locator": "Rate limits",
+        "conflict_group": null,
+        "review_reference": null,
+        "confirmed_churn": null,
+        "synthetic": false
+      },
+      "contradicting_evidence_ids": [],
+      "data_origin": "public_research"
+    },
+    {
+      "evidence_id": "VKT-E008",
+      "source_id": "VKT-S003",
+      "customer_id": null,
+      "claim": "Member profile exposes credits used, threads, routine runs, active days and model information; admins can inspect workplace spend by period and may see teammate, routine and Space breakdowns.",
+      "supporting_excerpt": null,
+      "claim_status": "reported",
+      "sentiment": "neutral",
+      "topic_tags": [
+        "telemetry"
+      ],
+      "evidence_quality": null,
+      "observed_at": null,
+      "extracted_at": null,
+      "research": {
+        "source_url": "https://viktor.com/docs/check-usage",
+        "publication_date": null,
+        "retrieval_date": "2026-12-19",
+        "evidence_type": "vendor_documented",
+        "source_locator": "Usage sections",
+        "conflict_group": null,
+        "review_reference": null,
+        "confirmed_churn": null,
+        "synthetic": false
+      },
+      "contradicting_evidence_ids": [],
+      "data_origin": "public_research"
+    },
+    {
+      "evidence_id": "VKT-E009",
+      "source_id": "VKT-S003",
+      "customer_id": null,
+      "claim": "Usage alerts trigger at 70% and 90% for payer/admin; auto-top-up workspaces do not receive them.",
+      "supporting_excerpt": null,
+      "claim_status": "reported",
+      "sentiment": "neutral",
+      "topic_tags": [
+        "telemetry"
+      ],
+      "evidence_quality": null,
+      "observed_at": null,
+      "extracted_at": null,
+      "research": {
+        "source_url": "https://viktor.com/docs/check-usage",
+        "publication_date": null,
+        "retrieval_date": "2026-12-19",
+        "evidence_type": "vendor_documented",
+        "source_locator": "Usage alerts",
+        "conflict_group": null,
+        "review_reference": null,
+        "confirmed_churn": null,
+        "synthetic": false
+      },
+      "contradicting_evidence_ids": [],
+      "data_origin": "public_research"
+    },
+    {
+      "evidence_id": "VKT-E010",
+      "source_id": "VKT-S003",
+      "customer_id": null,
+      "claim": "Chat can inspect balances and usage but has no ready-made runout forecast; changing billing requires the billing interface.",
+      "supporting_excerpt": null,
+      "claim_status": "reported",
+      "sentiment": "neutral",
+      "topic_tags": [
+        "limitations"
+      ],
+      "evidence_quality": null,
+      "observed_at": null,
+      "extracted_at": null,
+      "research": {
+        "source_url": "https://viktor.com/docs/check-usage",
+        "publication_date": null,
+        "retrieval_date": "2026-12-19",
+        "evidence_type": "vendor_documented",
+        "source_locator": "Ask Viktor in chat",
+        "conflict_group": null,
+        "review_reference": null,
+        "confirmed_churn": null,
+        "synthetic": false
+      },
+      "contradicting_evidence_ids": [],
+      "data_origin": "public_research"
+    },
+    {
+      "evidence_id": "VKT-E011",
+      "source_id": "VKT-S004",
+      "customer_id": null,
+      "claim": "Viktor can create reports and decks, generate media, transcribe, browse sites without integrations, and propose GitHub changes via pull requests.",
+      "supporting_excerpt": null,
+      "claim_status": "reported",
+      "sentiment": "neutral",
+      "topic_tags": [
+        "product"
+      ],
+      "evidence_quality": null,
+      "observed_at": null,
+      "extracted_at": null,
+      "research": {
+        "source_url": "https://viktor.com/docs/what-viktor-can-do",
+        "publication_date": null,
+        "retrieval_date": "2026-12-19",
+        "evidence_type": "vendor_documented",
+        "source_locator": "Capabilities",
+        "conflict_group": null,
+        "review_reference": null,
+        "confirmed_churn": null,
+        "synthetic": false
+      },
+      "contradicting_evidence_ids": [],
+      "data_origin": "public_research"
+    },
+    {
+      "evidence_id": "VKT-E012",
+      "source_id": "VKT-S004",
+      "customer_id": null,
+      "claim": "GitHub work is constrained by authorized repository access; drawn PDF signatures are not certified digital signatures; helpers are normally read/research only.",
+      "supporting_excerpt": null,
+      "claim_status": "reported",
+      "sentiment": "neutral",
+      "topic_tags": [
+        "limitations"
+      ],
+      "evidence_quality": null,
+      "observed_at": null,
+      "extracted_at": null,
+      "research": {
+        "source_url": "https://viktor.com/docs/what-viktor-can-do",
+        "publication_date": null,
+        "retrieval_date": "2026-12-19",
+        "evidence_type": "vendor_documented",
+        "source_locator": "Limits and common problems",
+        "conflict_group": null,
+        "review_reference": null,
+        "confirmed_churn": null,
+        "synthetic": false
+      },
+      "contradicting_evidence_ids": [],
+      "data_origin": "public_research"
+    },
+    {
+      "evidence_id": "VKT-E013",
+      "source_id": "VKT-S005",
+      "customer_id": null,
+      "claim": "Usage views support drilldown into conversations, scheduled runs, and daily integration charges; parent totals include helper costs, so summing both doubles expenditure.",
+      "supporting_excerpt": null,
+      "claim_status": "reported",
+      "sentiment": "neutral",
+      "topic_tags": [
+        "telemetry"
+      ],
+      "evidence_quality": null,
+      "observed_at": null,
+      "extracted_at": null,
+      "research": {
+        "source_url": "https://viktor.com/blog/how-to-optimize-viktor-credits",
+        "publication_date": null,
+        "retrieval_date": "2026-12-19",
+        "evidence_type": "vendor_documented",
+        "source_locator": "Find what used credits",
+        "conflict_group": null,
+        "review_reference": null,
+        "confirmed_churn": null,
+        "synthetic": false
+      },
+      "contradicting_evidence_ids": [],
+      "data_origin": "public_research"
+    },
+    {
+      "evidence_id": "VKT-E014",
+      "source_id": "VKT-S005",
+      "customer_id": null,
+      "claim": "Routine transcripts are limited to creators even if another user is admin; charged integrations may be aggregated daily.",
+      "supporting_excerpt": null,
+      "claim_status": "reported",
+      "sentiment": "neutral",
+      "topic_tags": [
+        "limitations"
+      ],
+      "evidence_quality": null,
+      "observed_at": null,
+      "extracted_at": null,
+      "research": {
+        "source_url": "https://viktor.com/blog/how-to-optimize-viktor-credits",
+        "publication_date": null,
+        "retrieval_date": "2026-12-19",
+        "evidence_type": "vendor_documented",
+        "source_locator": "Usage investigation",
+        "conflict_group": null,
+        "review_reference": null,
+        "confirmed_churn": null,
+        "synthetic": false
+      },
+      "contradicting_evidence_ids": [],
+      "data_origin": "public_research"
+    },
+    {
+      "evidence_id": "VKT-E015",
+      "source_id": "VKT-S005",
+      "customer_id": null,
+      "claim": "Vendor suggests comparing equally scoped run periods, reducing excessive frequency, checking output usefulness, and testing cheaper models; inexpensive runs needing repair may be inefficient.",
+      "supporting_excerpt": null,
+      "claim_status": "reported",
+      "sentiment": "neutral",
+      "topic_tags": [
+        "workflows"
+      ],
+      "evidence_quality": null,
+      "observed_at": null,
+      "extracted_at": null,
+      "research": {
+        "source_url": "https://viktor.com/blog/how-to-optimize-viktor-credits",
+        "publication_date": null,
+        "retrieval_date": "2026-12-19",
+        "evidence_type": "vendor_documented",
+        "source_locator": "Scheduled report example and optimization guidance",
+        "conflict_group": null,
+        "review_reference": null,
+        "confirmed_churn": null,
+        "synthetic": false
+      },
+      "contradicting_evidence_ids": [],
+      "data_origin": "public_research"
+    },
+    {
+      "evidence_id": "VKT-E016",
+      "source_id": "VKT-S005",
+      "customer_id": null,
+      "claim": "Failed-run review can be requested; dissatisfaction or unclear prompting alone does not establish a refund. Auto-top-up cap is not a cap on all workspace charges.",
+      "supporting_excerpt": null,
+      "claim_status": "reported",
+      "sentiment": "neutral",
+      "topic_tags": [
+        "limitations"
+      ],
+      "evidence_quality": null,
+      "observed_at": null,
+      "extracted_at": null,
+      "research": {
+        "source_url": "https://viktor.com/blog/how-to-optimize-viktor-credits",
+        "publication_date": null,
+        "retrieval_date": "2026-12-19",
+        "evidence_type": "vendor_documented",
+        "source_locator": "Refund/controls sections",
+        "conflict_group": null,
+        "review_reference": null,
+        "confirmed_churn": null,
+        "synthetic": false
+      },
+      "contradicting_evidence_ids": [],
+      "data_origin": "public_research"
+    },
+    {
+      "evidence_id": "VKT-E017",
+      "source_id": "VKT-S006",
+      "customer_id": null,
+      "claim": "Configurable retention is not currently offered on enterprise page; discuss specific data location requirements with sales.",
+      "supporting_excerpt": null,
+      "claim_status": "reported",
+      "sentiment": "neutral",
+      "topic_tags": [
+        "limitations"
+      ],
+      "evidence_quality": null,
+      "observed_at": null,
+      "extracted_at": null,
+      "research": {
+        "source_url": "https://viktor.com/enterprise",
+        "publication_date": null,
+        "retrieval_date": "2026-12-19",
+        "evidence_type": "vendor_documented",
+        "source_locator": "Retention roadmap",
+        "conflict_group": null,
+        "review_reference": null,
+        "confirmed_churn": null,
+        "synthetic": false
+      },
+      "contradicting_evidence_ids": [],
+      "data_origin": "public_research"
+    },
+    {
+      "evidence_id": "VKT-E018",
+      "source_id": "VKT-S006",
+      "customer_id": null,
+      "claim": "Viktor says its team can prepare usage reports from admin data for procurement and adoption reviews.",
+      "supporting_excerpt": null,
+      "claim_status": "reported",
+      "sentiment": "neutral",
+      "topic_tags": [
+        "telemetry"
+      ],
+      "evidence_quality": null,
+      "observed_at": null,
+      "extracted_at": null,
+      "research": {
+        "source_url": "https://viktor.com/enterprise",
+        "publication_date": null,
+        "retrieval_date": "2026-12-19",
+        "evidence_type": "vendor_documented",
+        "source_locator": "Usage reporting",
+        "conflict_group": null,
+        "review_reference": null,
+        "confirmed_churn": null,
+        "synthetic": false
+      },
+      "contradicting_evidence_ids": [],
+      "data_origin": "public_research"
+    },
+    {
+      "evidence_id": "VKT-E019",
+      "source_id": "VKT-S007",
+      "customer_id": null,
+      "claim": "Certain workspace actions always require approval; integration-specific requirements can be configured, including persistent approval where permitted.",
+      "supporting_excerpt": null,
+      "claim_status": "reported",
+      "sentiment": "neutral",
+      "topic_tags": [
+        "product"
+      ],
+      "evidence_quality": null,
+      "observed_at": null,
+      "extracted_at": null,
+      "research": {
+        "source_url": "https://viktor.com/docs/approvals",
+        "publication_date": null,
+        "retrieval_date": "2026-12-19",
+        "evidence_type": "vendor_documented",
+        "source_locator": "Which actions need approval",
+        "conflict_group": null,
+        "review_reference": null,
+        "confirmed_churn": null,
+        "synthetic": false
+      },
+      "contradicting_evidence_ids": [],
+      "data_origin": "public_research"
+    },
+    {
+      "evidence_id": "VKT-E020",
+      "source_id": "VKT-S008",
+      "customer_id": null,
+      "claim": "Tools are connected through app sign-in, with access choices for personal or shared connections; defaults vary across apps and workspace types.",
+      "supporting_excerpt": null,
+      "claim_status": "reported",
+      "sentiment": "neutral",
+      "topic_tags": [
+        "integrations"
+      ],
+      "evidence_quality": null,
+      "observed_at": null,
+      "extracted_at": null,
+      "research": {
+        "source_url": "https://viktor.com/docs/connect-your-tools",
+        "publication_date": null,
+        "retrieval_date": "2026-12-19",
+        "evidence_type": "vendor_documented",
+        "source_locator": "Connect and access",
+        "conflict_group": null,
+        "review_reference": null,
+        "confirmed_churn": null,
+        "synthetic": false
+      },
+      "contradicting_evidence_ids": [],
+      "data_origin": "public_research"
+    }
+  ],
+  "error": null,
+  "meta": {
+    "dataset_scope": "public_research",
+    "schema_version": "1.0.0",
+    "data_origins": [
+      "public_research"
+    ],
+    "source_ids": [
+      "VKT-S001",
+      "VKT-S002",
+      "VKT-S003",
+      "VKT-S004",
+      "VKT-S005",
+      "VKT-S006",
+      "VKT-S007",
+      "VKT-S008"
+    ],
+    "pagination": {
+      "page": 1,
+      "page_size": 20,
+      "total": 58
+    }
+  }
+}

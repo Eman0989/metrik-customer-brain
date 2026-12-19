@@ -1,0 +1,1808 @@
+[
+  {
+    "node_id": "public_case_VKT-E031",
+    "node_type": "company",
+    "label": "Element Turf",
+    "summary": null,
+    "relative_file_path": "intelligence/reverse_icp/public_research.json",
+    "evidence_ids": [
+      "VKT-E031"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "public_case_VKT-E032",
+    "node_type": "company",
+    "label": "helloBill",
+    "summary": null,
+    "relative_file_path": "intelligence/reverse_icp/public_research.json",
+    "evidence_ids": [
+      "VKT-E032"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "public_case_VKT-E033",
+    "node_type": "company",
+    "label": "TWL",
+    "summary": null,
+    "relative_file_path": "intelligence/reverse_icp/public_research.json",
+    "evidence_ids": [
+      "VKT-E033"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "public_case_VKT-E034",
+    "node_type": "company",
+    "label": "True Classic",
+    "summary": null,
+    "relative_file_path": "intelligence/reverse_icp/public_research.json",
+    "evidence_ids": [
+      "VKT-E034"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "public_case_VKT-E035",
+    "node_type": "company",
+    "label": "Hampton",
+    "summary": null,
+    "relative_file_path": "intelligence/reverse_icp/public_research.json",
+    "evidence_ids": [
+      "VKT-E035"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "public_case_VKT-E036",
+    "node_type": "company",
+    "label": "AlphaSignal",
+    "summary": null,
+    "relative_file_path": "intelligence/reverse_icp/public_research.json",
+    "evidence_ids": [
+      "VKT-E036"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "public_case_VKT-E037",
+    "node_type": "company",
+    "label": "O8",
+    "summary": null,
+    "relative_file_path": "intelligence/reverse_icp/public_research.json",
+    "evidence_ids": [
+      "VKT-E037"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "public_use_meeting",
+    "node_type": "use_case",
+    "label": "Client meeting preparation",
+    "summary": null,
+    "relative_file_path": "intelligence/use_cases/meeting.json",
+    "evidence_ids": [
+      "VKT-E037"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "public_outcome_meeting",
+    "node_type": "outcome",
+    "label": "O8 describes recurring client-meeting agenda assembly from verified project context and human review before external delivery.",
+    "summary": null,
+    "relative_file_path": "intelligence/use_cases/meeting.json",
+    "evidence_ids": [
+      "VKT-E037"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "public_use_reporting",
+    "node_type": "use_case",
+    "label": "Recurring client reporting",
+    "summary": null,
+    "relative_file_path": "intelligence/use_cases/reporting.json",
+    "evidence_ids": [
+      "VKT-E040"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "public_outcome_reporting",
+    "node_type": "outcome",
+    "label": "A PR agency partner reports daily dashboards and monthly reporting; finds model-level selection and credit optimization unclear despite perceived value.",
+    "summary": null,
+    "relative_file_path": "intelligence/use_cases/reporting.json",
+    "evidence_ids": [
+      "VKT-E040"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "public_use_competitor",
+    "node_type": "use_case",
+    "label": "Competitor research",
+    "summary": null,
+    "relative_file_path": "intelligence/use_cases/competitor.json",
+    "evidence_ids": [
+      "VKT-E034"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "public_outcome_competitor",
+    "node_type": "outcome",
+    "label": "True Classic reports five teams using Viktor, competitor research in under an hour versus five days, and rights checks for 11,000 images.",
+    "summary": null,
+    "relative_file_path": "intelligence/use_cases/competitor.json",
+    "evidence_ids": [
+      "VKT-E034"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "public_use_hr",
+    "node_type": "use_case",
+    "label": "HR administration",
+    "summary": null,
+    "relative_file_path": "intelligence/use_cases/hr.json",
+    "evidence_ids": [
+      "VKT-E031"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "public_outcome_hr",
+    "node_type": "outcome",
+    "label": "Element Turf reports 62 automated workflows across 15 tools within 2 weeks, including HR, inbox triage and SOP work.",
+    "summary": null,
+    "relative_file_path": "intelligence/use_cases/hr.json",
+    "evidence_ids": [
+      "VKT-E031"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "public_use_inbox",
+    "node_type": "use_case",
+    "label": "Inbox triage",
+    "summary": null,
+    "relative_file_path": "intelligence/use_cases/inbox.json",
+    "evidence_ids": [
+      "VKT-E031"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "public_outcome_inbox",
+    "node_type": "outcome",
+    "label": "Element Turf reports 62 automated workflows across 15 tools within 2 weeks, including HR, inbox triage and SOP work.",
+    "summary": null,
+    "relative_file_path": "intelligence/use_cases/inbox.json",
+    "evidence_ids": [
+      "VKT-E031"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "public_use_prospecting",
+    "node_type": "use_case",
+    "label": "Prospect research",
+    "summary": null,
+    "relative_file_path": "intelligence/use_cases/prospecting.json",
+    "evidence_ids": [
+      "VKT-E036"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "public_outcome_prospecting",
+    "node_type": "outcome",
+    "label": "AlphaSignal reports 18 workflows in 67 days, beginning with prospect research in an eight-person team.",
+    "summary": null,
+    "relative_file_path": "intelligence/use_cases/prospecting.json",
+    "evidence_ids": [
+      "VKT-E036"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "public_use_dashboard",
+    "node_type": "use_case",
+    "label": "Dashboard generation",
+    "summary": null,
+    "relative_file_path": "intelligence/use_cases/dashboard.json",
+    "evidence_ids": [
+      "VKT-E039"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "public_outcome_dashboard",
+    "node_type": "outcome",
+    "label": "A CTO reviewer reports fewer repetitive support tasks and faster dashboards, but initial price shock outweighed by perceived value.",
+    "summary": null,
+    "relative_file_path": "intelligence/use_cases/dashboard.json",
+    "evidence_ids": [
+      "VKT-E039"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "public_use_alerts",
+    "node_type": "use_case",
+    "label": "Operational alert review",
+    "summary": null,
+    "relative_file_path": "intelligence/use_cases/alerts.json",
+    "evidence_ids": [
+      "VKT-E032"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "public_outcome_alerts",
+    "node_type": "outcome",
+    "label": "helloBill reports Slack-based alert analysis and scheduled/event-driven operations across departments. Credits provided for case participation.",
+    "summary": null,
+    "relative_file_path": "intelligence/use_cases/alerts.json",
+    "evidence_ids": [
+      "VKT-E032"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "public_use_operations",
+    "node_type": "use_case",
+    "label": "Scheduled operational checks",
+    "summary": null,
+    "relative_file_path": "intelligence/use_cases/operations.json",
+    "evidence_ids": [
+      "VKT-E033"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "public_outcome_operations",
+    "node_type": "outcome",
+    "label": "TWL reports 12 scheduled workflows in 8 channels within 15 days, replacing about 2 hours of manual work daily.",
+    "summary": null,
+    "relative_file_path": "intelligence/use_cases/operations.json",
+    "evidence_ids": [
+      "VKT-E033"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "public_leave_credit_spend",
+    "node_type": "complaint",
+    "label": "Unexpected credit spend",
+    "summary": null,
+    "relative_file_path": "intelligence/retention_patterns/leave_credit_spend.json",
+    "evidence_ids": [
+      "VKT-E041",
+      "VKT-E042"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "public_feature_credit_spend",
+    "node_type": "feature",
+    "label": "credit_spend",
+    "summary": null,
+    "relative_file_path": "intelligence/retention_patterns/leave_credit_spend.json",
+    "evidence_ids": [
+      "VKT-E041",
+      "VKT-E042"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "public_leave_pricing",
+    "node_type": "complaint",
+    "label": "Pricing and model confusion",
+    "summary": null,
+    "relative_file_path": "intelligence/retention_patterns/leave_pricing.json",
+    "evidence_ids": [
+      "VKT-E039",
+      "VKT-E040"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "public_feature_pricing",
+    "node_type": "feature",
+    "label": "pricing",
+    "summary": null,
+    "relative_file_path": "intelligence/retention_patterns/leave_pricing.json",
+    "evidence_ids": [
+      "VKT-E039",
+      "VKT-E040"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "public_leave_onboarding",
+    "node_type": "complaint",
+    "label": "Activation barriers",
+    "summary": null,
+    "relative_file_path": "intelligence/retention_patterns/leave_onboarding.json",
+    "evidence_ids": [
+      "VKT-E044",
+      "VKT-E045"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "public_feature_onboarding",
+    "node_type": "feature",
+    "label": "onboarding",
+    "summary": null,
+    "relative_file_path": "intelligence/retention_patterns/leave_onboarding.json",
+    "evidence_ids": [
+      "VKT-E044",
+      "VKT-E045"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "public_leave_integration",
+    "node_type": "complaint",
+    "label": "Missing connections",
+    "summary": null,
+    "relative_file_path": "intelligence/retention_patterns/leave_integration.json",
+    "evidence_ids": [
+      "VKT-E043",
+      "VKT-E044"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "public_feature_integration",
+    "node_type": "feature",
+    "label": "integration",
+    "summary": null,
+    "relative_file_path": "intelligence/retention_patterns/leave_integration.json",
+    "evidence_ids": [
+      "VKT-E043",
+      "VKT-E044"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "public_leave_quality",
+    "node_type": "complaint",
+    "label": "Unreliable results",
+    "summary": null,
+    "relative_file_path": "intelligence/retention_patterns/leave_quality.json",
+    "evidence_ids": [
+      "VKT-E038",
+      "VKT-E043"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "public_feature_quality",
+    "node_type": "feature",
+    "label": "quality",
+    "summary": null,
+    "relative_file_path": "intelligence/retention_patterns/leave_quality.json",
+    "evidence_ids": [
+      "VKT-E038",
+      "VKT-E043"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "public_stay_time",
+    "node_type": "retention_pattern",
+    "label": "Time returned to teams",
+    "summary": null,
+    "relative_file_path": "intelligence/retention_patterns/stay_time.json",
+    "evidence_ids": [
+      "VKT-E033",
+      "VKT-E034",
+      "VKT-E039"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "public_stay_automation",
+    "node_type": "retention_pattern",
+    "label": "Recurring work embedded in processes",
+    "summary": null,
+    "relative_file_path": "intelligence/retention_patterns/stay_automation.json",
+    "evidence_ids": [
+      "VKT-E032",
+      "VKT-E033",
+      "VKT-E037",
+      "VKT-E040"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "public_stay_cross_team",
+    "node_type": "retention_pattern",
+    "label": "Use across teams and tools",
+    "summary": null,
+    "relative_file_path": "intelligence/retention_patterns/stay_cross_team.json",
+    "evidence_ids": [
+      "VKT-E031",
+      "VKT-E032",
+      "VKT-E034",
+      "VKT-E035"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "public_stay_support",
+    "node_type": "retention_pattern",
+    "label": "Support resolution and stated intent",
+    "summary": null,
+    "relative_file_path": "intelligence/retention_patterns/stay_support.json",
+    "evidence_ids": [
+      "VKT-E042"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "public_stay_trial",
+    "node_type": "retention_pattern",
+    "label": "Successful trial",
+    "summary": null,
+    "relative_file_path": "intelligence/retention_patterns/stay_trial.json",
+    "evidence_ids": [
+      "VKT-E044"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "synthetic_cohort_d7f5afe631db0337",
+    "node_type": "segment",
+    "label": "Unclassified",
+    "summary": null,
+    "relative_file_path": "intelligence/reverse_icp/synthetic.json",
+    "evidence_ids": [
+      "ev_1",
+      "ev_2",
+      "ev_3",
+      "ev_4",
+      "ev_5"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "synthetic_cus_1",
+    "node_type": "customer",
+    "label": "cus_1",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/synthetic/cus_1.json",
+    "evidence_ids": [
+      "ev_1"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "synthetic_cus_1_value",
+    "node_type": "value_indicator",
+    "label": "MODERATE_VALUE",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/synthetic/cus_1.json",
+    "evidence_ids": [
+      "ev_1"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "synthetic_cus_2",
+    "node_type": "customer",
+    "label": "cus_2",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/synthetic/cus_2.json",
+    "evidence_ids": [
+      "ev_2"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "synthetic_cus_2_value",
+    "node_type": "value_indicator",
+    "label": "LOW_VALUE",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/synthetic/cus_2.json",
+    "evidence_ids": [
+      "ev_2"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "synthetic_cus_3",
+    "node_type": "customer",
+    "label": "cus_3",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/synthetic/cus_3.json",
+    "evidence_ids": [
+      "ev_3"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "synthetic_cus_3_value",
+    "node_type": "value_indicator",
+    "label": "LOW_VALUE",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/synthetic/cus_3.json",
+    "evidence_ids": [
+      "ev_3"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "synthetic_cus_4",
+    "node_type": "customer",
+    "label": "cus_4",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/synthetic/cus_4.json",
+    "evidence_ids": [
+      "ev_4"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "synthetic_cus_4_value",
+    "node_type": "value_indicator",
+    "label": "INSUFFICIENT_EVIDENCE",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/synthetic/cus_4.json",
+    "evidence_ids": [
+      "ev_4"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "synthetic_cus_5",
+    "node_type": "customer",
+    "label": "cus_5",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/synthetic/cus_5.json",
+    "evidence_ids": [
+      "ev_5"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "synthetic_cus_5_value",
+    "node_type": "value_indicator",
+    "label": "MODERATE_VALUE",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/synthetic/cus_5.json",
+    "evidence_ids": [
+      "ev_5"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "synthetic_cus_7",
+    "node_type": "customer",
+    "label": "cus_7",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/synthetic/cus_7.json",
+    "evidence_ids": [],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "synthetic_cus_7_value",
+    "node_type": "value_indicator",
+    "label": "INSUFFICIENT_EVIDENCE",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/synthetic/cus_7.json",
+    "evidence_ids": [],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "synthetic_demo_A",
+    "node_type": "customer",
+    "label": "demo_A",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/synthetic/demo_A.json",
+    "evidence_ids": [],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "synthetic_demo_A_value",
+    "node_type": "value_indicator",
+    "label": "MODERATE_VALUE",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/synthetic/demo_A.json",
+    "evidence_ids": [],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "synthetic_demo_B",
+    "node_type": "customer",
+    "label": "demo_B",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/synthetic/demo_B.json",
+    "evidence_ids": [],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "synthetic_demo_B_value",
+    "node_type": "value_indicator",
+    "label": "LOW_VALUE",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/synthetic/demo_B.json",
+    "evidence_ids": [],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "synthetic_demo_C",
+    "node_type": "customer",
+    "label": "demo_C",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/synthetic/demo_C.json",
+    "evidence_ids": [],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "synthetic_demo_C_value",
+    "node_type": "value_indicator",
+    "label": "MODERATE_VALUE",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/synthetic/demo_C.json",
+    "evidence_ids": [],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "synthetic_demo_D",
+    "node_type": "customer",
+    "label": "demo_D",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/synthetic/demo_D.json",
+    "evidence_ids": [],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "synthetic_demo_D_value",
+    "node_type": "value_indicator",
+    "label": "INSUFFICIENT_EVIDENCE",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/synthetic/demo_D.json",
+    "evidence_ids": [],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "synthetic_demo_E",
+    "node_type": "customer",
+    "label": "demo_E",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/synthetic/demo_E.json",
+    "evidence_ids": [],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "synthetic_demo_E_value",
+    "node_type": "value_indicator",
+    "label": "INSUFFICIENT_EVIDENCE",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/synthetic/demo_E.json",
+    "evidence_ids": [],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "synthetic_demo_F",
+    "node_type": "customer",
+    "label": "demo_F",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/synthetic/demo_F.json",
+    "evidence_ids": [],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "synthetic_demo_F_value",
+    "node_type": "value_indicator",
+    "label": "INSUFFICIENT_EVIDENCE",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/synthetic/demo_F.json",
+    "evidence_ids": [],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "synthetic_demo_G",
+    "node_type": "customer",
+    "label": "demo_G",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/synthetic/demo_G.json",
+    "evidence_ids": [],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "synthetic_demo_G_value",
+    "node_type": "value_indicator",
+    "label": "HIGH_VALUE",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/synthetic/demo_G.json",
+    "evidence_ids": [],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "synthetic_demo_H",
+    "node_type": "customer",
+    "label": "demo_H",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/synthetic/demo_H.json",
+    "evidence_ids": [],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "synthetic_demo_H_value",
+    "node_type": "value_indicator",
+    "label": "MODERATE_VALUE",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/synthetic/demo_H.json",
+    "evidence_ids": [],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "preview_v2_cohort_8098b6e35e2b5e9f",
+    "node_type": "segment",
+    "label": "Agency",
+    "summary": null,
+    "relative_file_path": "intelligence/reverse_icp/preview_v2.json",
+    "evidence_ids": [
+      "V0",
+      "V3",
+      "V5",
+      "V10",
+      "V15",
+      "V20"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "preview_v2_cohort_eeec19cca0d2e061",
+    "node_type": "segment",
+    "label": "Consulting",
+    "summary": null,
+    "relative_file_path": "intelligence/reverse_icp/preview_v2.json",
+    "evidence_ids": [
+      "V8",
+      "V13",
+      "V18",
+      "V23"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "preview_v2_cohort_0e06f8b8967d1bc4",
+    "node_type": "segment",
+    "label": "Retail",
+    "summary": null,
+    "relative_file_path": "intelligence/reverse_icp/preview_v2.json",
+    "evidence_ids": [
+      "V7",
+      "V12",
+      "V17",
+      "V22"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "preview_v2_cohort_9c250270f14253cf",
+    "node_type": "segment",
+    "label": "Software",
+    "summary": null,
+    "relative_file_path": "intelligence/reverse_icp/preview_v2.json",
+    "evidence_ids": [
+      "V1",
+      "V2",
+      "V4",
+      "V6",
+      "V9",
+      "V11",
+      "V14",
+      "V16",
+      "V19",
+      "V21"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "preview_v2_success_reliable",
+    "node_type": "success_pattern",
+    "label": "Task success at or above 90%",
+    "summary": null,
+    "relative_file_path": "intelligence/success_patterns/preview_v2.json",
+    "evidence_ids": [
+      "V0",
+      "V5",
+      "V8",
+      "V10",
+      "V13",
+      "V15",
+      "V18",
+      "V20",
+      "V23"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "preview_v2_C1",
+    "node_type": "customer",
+    "label": "C1",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/preview_v2/C1.json",
+    "evidence_ids": [
+      "V0"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "preview_v2_C1_value",
+    "node_type": "value_indicator",
+    "label": "INSUFFICIENT_EVIDENCE",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/preview_v2/C1.json",
+    "evidence_ids": [
+      "V0"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "preview_v2_C1_suggest_meeting",
+    "node_type": "recommendation",
+    "label": "Client meeting preparation",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/preview_v2/C1.json",
+    "evidence_ids": [],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "preview_v2_C1_suggest_reporting",
+    "node_type": "recommendation",
+    "label": "Recurring client reporting",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/preview_v2/C1.json",
+    "evidence_ids": [],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "preview_v2_C1_suggest_competitor",
+    "node_type": "recommendation",
+    "label": "Competitor research",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/preview_v2/C1.json",
+    "evidence_ids": [],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "preview_v2_C2",
+    "node_type": "customer",
+    "label": "C2",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/preview_v2/C2.json",
+    "evidence_ids": [
+      "V1"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "preview_v2_C2_value",
+    "node_type": "value_indicator",
+    "label": "LOW_VALUE",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/preview_v2/C2.json",
+    "evidence_ids": [
+      "V1"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "preview_v2_C2_suggest_dashboard",
+    "node_type": "recommendation",
+    "label": "Dashboard generation",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/preview_v2/C2.json",
+    "evidence_ids": [],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "preview_v2_C2_suggest_alerts",
+    "node_type": "recommendation",
+    "label": "Operational alert review",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/preview_v2/C2.json",
+    "evidence_ids": [],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "preview_v2_C3",
+    "node_type": "customer",
+    "label": "C3",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/preview_v2/C3.json",
+    "evidence_ids": [
+      "V2"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "preview_v2_C3_value",
+    "node_type": "value_indicator",
+    "label": "INSUFFICIENT_EVIDENCE",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/preview_v2/C3.json",
+    "evidence_ids": [
+      "V2"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "preview_v2_C3_suggest_dashboard",
+    "node_type": "recommendation",
+    "label": "Dashboard generation",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/preview_v2/C3.json",
+    "evidence_ids": [],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "preview_v2_C3_suggest_alerts",
+    "node_type": "recommendation",
+    "label": "Operational alert review",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/preview_v2/C3.json",
+    "evidence_ids": [],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "preview_v2_C4",
+    "node_type": "customer",
+    "label": "C4",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/preview_v2/C4.json",
+    "evidence_ids": [
+      "V3"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "preview_v2_C4_value",
+    "node_type": "value_indicator",
+    "label": "LOW_VALUE",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/preview_v2/C4.json",
+    "evidence_ids": [
+      "V3"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "preview_v2_C4_suggest_meeting",
+    "node_type": "recommendation",
+    "label": "Client meeting preparation",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/preview_v2/C4.json",
+    "evidence_ids": [],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "preview_v2_C4_suggest_reporting",
+    "node_type": "recommendation",
+    "label": "Recurring client reporting",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/preview_v2/C4.json",
+    "evidence_ids": [],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "preview_v2_C4_suggest_competitor",
+    "node_type": "recommendation",
+    "label": "Competitor research",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/preview_v2/C4.json",
+    "evidence_ids": [],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "preview_v2_C5",
+    "node_type": "customer",
+    "label": "C5",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/preview_v2/C5.json",
+    "evidence_ids": [
+      "V4"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "preview_v2_C5_value",
+    "node_type": "value_indicator",
+    "label": "INSUFFICIENT_EVIDENCE",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/preview_v2/C5.json",
+    "evidence_ids": [
+      "V4"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "preview_v2_C5_suggest_dashboard",
+    "node_type": "recommendation",
+    "label": "Dashboard generation",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/preview_v2/C5.json",
+    "evidence_ids": [],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "preview_v2_C5_suggest_alerts",
+    "node_type": "recommendation",
+    "label": "Operational alert review",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/preview_v2/C5.json",
+    "evidence_ids": [],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "preview_v2_C6",
+    "node_type": "customer",
+    "label": "C6",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/preview_v2/C6.json",
+    "evidence_ids": [
+      "V5"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "preview_v2_C6_value",
+    "node_type": "value_indicator",
+    "label": "INSUFFICIENT_EVIDENCE",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/preview_v2/C6.json",
+    "evidence_ids": [
+      "V5"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "preview_v2_C6_suggest_meeting",
+    "node_type": "recommendation",
+    "label": "Client meeting preparation",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/preview_v2/C6.json",
+    "evidence_ids": [],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "preview_v2_C6_suggest_reporting",
+    "node_type": "recommendation",
+    "label": "Recurring client reporting",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/preview_v2/C6.json",
+    "evidence_ids": [],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "preview_v2_C6_suggest_competitor",
+    "node_type": "recommendation",
+    "label": "Competitor research",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/preview_v2/C6.json",
+    "evidence_ids": [],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "preview_v2_C7",
+    "node_type": "customer",
+    "label": "C7",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/preview_v2/C7.json",
+    "evidence_ids": [
+      "V6"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "preview_v2_C7_value",
+    "node_type": "value_indicator",
+    "label": "LOW_VALUE",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/preview_v2/C7.json",
+    "evidence_ids": [
+      "V6"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "preview_v2_C7_suggest_dashboard",
+    "node_type": "recommendation",
+    "label": "Dashboard generation",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/preview_v2/C7.json",
+    "evidence_ids": [],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "preview_v2_C7_suggest_alerts",
+    "node_type": "recommendation",
+    "label": "Operational alert review",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/preview_v2/C7.json",
+    "evidence_ids": [],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "preview_v2_C8",
+    "node_type": "customer",
+    "label": "C8",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/preview_v2/C8.json",
+    "evidence_ids": [
+      "V7"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "preview_v2_C8_value",
+    "node_type": "value_indicator",
+    "label": "LOW_VALUE",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/preview_v2/C8.json",
+    "evidence_ids": [
+      "V7"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "preview_v2_C8_suggest_competitor",
+    "node_type": "recommendation",
+    "label": "Competitor research",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/preview_v2/C8.json",
+    "evidence_ids": [],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "preview_v2_C9",
+    "node_type": "customer",
+    "label": "C9",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/preview_v2/C9.json",
+    "evidence_ids": [
+      "V8"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "preview_v2_C9_value",
+    "node_type": "value_indicator",
+    "label": "INSUFFICIENT_EVIDENCE",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/preview_v2/C9.json",
+    "evidence_ids": [
+      "V8"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "preview_v2_C9_suggest_meeting",
+    "node_type": "recommendation",
+    "label": "Client meeting preparation",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/preview_v2/C9.json",
+    "evidence_ids": [],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "preview_v2_C9_suggest_reporting",
+    "node_type": "recommendation",
+    "label": "Recurring client reporting",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/preview_v2/C9.json",
+    "evidence_ids": [],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "preview_v2_C10",
+    "node_type": "customer",
+    "label": "C10",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/preview_v2/C10.json",
+    "evidence_ids": [
+      "V9"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "preview_v2_C10_value",
+    "node_type": "value_indicator",
+    "label": "INSUFFICIENT_EVIDENCE",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/preview_v2/C10.json",
+    "evidence_ids": [
+      "V9"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "preview_v2_C10_suggest_dashboard",
+    "node_type": "recommendation",
+    "label": "Dashboard generation",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/preview_v2/C10.json",
+    "evidence_ids": [],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "preview_v2_C10_suggest_alerts",
+    "node_type": "recommendation",
+    "label": "Operational alert review",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/preview_v2/C10.json",
+    "evidence_ids": [],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "preview_v2_C11",
+    "node_type": "customer",
+    "label": "C11",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/preview_v2/C11.json",
+    "evidence_ids": [
+      "V10"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "preview_v2_C11_value",
+    "node_type": "value_indicator",
+    "label": "INSUFFICIENT_EVIDENCE",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/preview_v2/C11.json",
+    "evidence_ids": [
+      "V10"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "preview_v2_C11_suggest_meeting",
+    "node_type": "recommendation",
+    "label": "Client meeting preparation",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/preview_v2/C11.json",
+    "evidence_ids": [],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "preview_v2_C11_suggest_reporting",
+    "node_type": "recommendation",
+    "label": "Recurring client reporting",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/preview_v2/C11.json",
+    "evidence_ids": [],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "preview_v2_C11_suggest_competitor",
+    "node_type": "recommendation",
+    "label": "Competitor research",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/preview_v2/C11.json",
+    "evidence_ids": [],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "preview_v2_C12",
+    "node_type": "customer",
+    "label": "C12",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/preview_v2/C12.json",
+    "evidence_ids": [
+      "V11"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "preview_v2_C12_value",
+    "node_type": "value_indicator",
+    "label": "LOW_VALUE",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/preview_v2/C12.json",
+    "evidence_ids": [
+      "V11"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "preview_v2_C12_suggest_dashboard",
+    "node_type": "recommendation",
+    "label": "Dashboard generation",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/preview_v2/C12.json",
+    "evidence_ids": [],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "preview_v2_C12_suggest_alerts",
+    "node_type": "recommendation",
+    "label": "Operational alert review",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/preview_v2/C12.json",
+    "evidence_ids": [],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "preview_v2_C13",
+    "node_type": "customer",
+    "label": "C13",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/preview_v2/C13.json",
+    "evidence_ids": [
+      "V12"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "preview_v2_C13_value",
+    "node_type": "value_indicator",
+    "label": "LOW_VALUE",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/preview_v2/C13.json",
+    "evidence_ids": [
+      "V12"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "preview_v2_C13_suggest_competitor",
+    "node_type": "recommendation",
+    "label": "Competitor research",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/preview_v2/C13.json",
+    "evidence_ids": [],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "preview_v2_C14",
+    "node_type": "customer",
+    "label": "C14",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/preview_v2/C14.json",
+    "evidence_ids": [
+      "V13"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "preview_v2_C14_value",
+    "node_type": "value_indicator",
+    "label": "INSUFFICIENT_EVIDENCE",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/preview_v2/C14.json",
+    "evidence_ids": [
+      "V13"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "preview_v2_C14_suggest_meeting",
+    "node_type": "recommendation",
+    "label": "Client meeting preparation",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/preview_v2/C14.json",
+    "evidence_ids": [],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "preview_v2_C14_suggest_reporting",
+    "node_type": "recommendation",
+    "label": "Recurring client reporting",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/preview_v2/C14.json",
+    "evidence_ids": [],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "preview_v2_C15",
+    "node_type": "customer",
+    "label": "C15",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/preview_v2/C15.json",
+    "evidence_ids": [
+      "V14"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "preview_v2_C15_value",
+    "node_type": "value_indicator",
+    "label": "INSUFFICIENT_EVIDENCE",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/preview_v2/C15.json",
+    "evidence_ids": [
+      "V14"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "preview_v2_C15_suggest_dashboard",
+    "node_type": "recommendation",
+    "label": "Dashboard generation",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/preview_v2/C15.json",
+    "evidence_ids": [],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "preview_v2_C15_suggest_alerts",
+    "node_type": "recommendation",
+    "label": "Operational alert review",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/preview_v2/C15.json",
+    "evidence_ids": [],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "preview_v2_C16",
+    "node_type": "customer",
+    "label": "C16",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/preview_v2/C16.json",
+    "evidence_ids": [
+      "V15"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "preview_v2_C16_value",
+    "node_type": "value_indicator",
+    "label": "INSUFFICIENT_EVIDENCE",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/preview_v2/C16.json",
+    "evidence_ids": [
+      "V15"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "preview_v2_C16_suggest_meeting",
+    "node_type": "recommendation",
+    "label": "Client meeting preparation",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/preview_v2/C16.json",
+    "evidence_ids": [],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "preview_v2_C16_suggest_reporting",
+    "node_type": "recommendation",
+    "label": "Recurring client reporting",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/preview_v2/C16.json",
+    "evidence_ids": [],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "preview_v2_C16_suggest_competitor",
+    "node_type": "recommendation",
+    "label": "Competitor research",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/preview_v2/C16.json",
+    "evidence_ids": [],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "preview_v2_C17",
+    "node_type": "customer",
+    "label": "C17",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/preview_v2/C17.json",
+    "evidence_ids": [
+      "V16"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "preview_v2_C17_value",
+    "node_type": "value_indicator",
+    "label": "LOW_VALUE",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/preview_v2/C17.json",
+    "evidence_ids": [
+      "V16"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "preview_v2_C17_suggest_dashboard",
+    "node_type": "recommendation",
+    "label": "Dashboard generation",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/preview_v2/C17.json",
+    "evidence_ids": [],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "preview_v2_C17_suggest_alerts",
+    "node_type": "recommendation",
+    "label": "Operational alert review",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/preview_v2/C17.json",
+    "evidence_ids": [],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "preview_v2_C18",
+    "node_type": "customer",
+    "label": "C18",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/preview_v2/C18.json",
+    "evidence_ids": [
+      "V17"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "preview_v2_C18_value",
+    "node_type": "value_indicator",
+    "label": "LOW_VALUE",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/preview_v2/C18.json",
+    "evidence_ids": [
+      "V17"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "preview_v2_C18_suggest_competitor",
+    "node_type": "recommendation",
+    "label": "Competitor research",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/preview_v2/C18.json",
+    "evidence_ids": [],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "preview_v2_C19",
+    "node_type": "customer",
+    "label": "C19",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/preview_v2/C19.json",
+    "evidence_ids": [
+      "V18"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "preview_v2_C19_value",
+    "node_type": "value_indicator",
+    "label": "INSUFFICIENT_EVIDENCE",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/preview_v2/C19.json",
+    "evidence_ids": [
+      "V18"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "preview_v2_C19_suggest_meeting",
+    "node_type": "recommendation",
+    "label": "Client meeting preparation",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/preview_v2/C19.json",
+    "evidence_ids": [],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "preview_v2_C19_suggest_reporting",
+    "node_type": "recommendation",
+    "label": "Recurring client reporting",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/preview_v2/C19.json",
+    "evidence_ids": [],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "preview_v2_C20",
+    "node_type": "customer",
+    "label": "C20",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/preview_v2/C20.json",
+    "evidence_ids": [
+      "V19"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "preview_v2_C20_value",
+    "node_type": "value_indicator",
+    "label": "INSUFFICIENT_EVIDENCE",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/preview_v2/C20.json",
+    "evidence_ids": [
+      "V19"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "preview_v2_C20_suggest_dashboard",
+    "node_type": "recommendation",
+    "label": "Dashboard generation",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/preview_v2/C20.json",
+    "evidence_ids": [],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "preview_v2_C20_suggest_alerts",
+    "node_type": "recommendation",
+    "label": "Operational alert review",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/preview_v2/C20.json",
+    "evidence_ids": [],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "preview_v2_C21",
+    "node_type": "customer",
+    "label": "C21",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/preview_v2/C21.json",
+    "evidence_ids": [
+      "V20"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "preview_v2_C21_value",
+    "node_type": "value_indicator",
+    "label": "INSUFFICIENT_EVIDENCE",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/preview_v2/C21.json",
+    "evidence_ids": [
+      "V20"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "preview_v2_C21_suggest_meeting",
+    "node_type": "recommendation",
+    "label": "Client meeting preparation",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/preview_v2/C21.json",
+    "evidence_ids": [],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "preview_v2_C21_suggest_reporting",
+    "node_type": "recommendation",
+    "label": "Recurring client reporting",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/preview_v2/C21.json",
+    "evidence_ids": [],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "preview_v2_C21_suggest_competitor",
+    "node_type": "recommendation",
+    "label": "Competitor research",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/preview_v2/C21.json",
+    "evidence_ids": [],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "preview_v2_C22",
+    "node_type": "customer",
+    "label": "C22",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/preview_v2/C22.json",
+    "evidence_ids": [
+      "V21"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "preview_v2_C22_value",
+    "node_type": "value_indicator",
+    "label": "LOW_VALUE",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/preview_v2/C22.json",
+    "evidence_ids": [
+      "V21"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "preview_v2_C22_suggest_dashboard",
+    "node_type": "recommendation",
+    "label": "Dashboard generation",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/preview_v2/C22.json",
+    "evidence_ids": [],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "preview_v2_C22_suggest_alerts",
+    "node_type": "recommendation",
+    "label": "Operational alert review",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/preview_v2/C22.json",
+    "evidence_ids": [],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "preview_v2_C23",
+    "node_type": "customer",
+    "label": "C23",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/preview_v2/C23.json",
+    "evidence_ids": [
+      "V22"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "preview_v2_C23_value",
+    "node_type": "value_indicator",
+    "label": "LOW_VALUE",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/preview_v2/C23.json",
+    "evidence_ids": [
+      "V22"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "preview_v2_C23_suggest_competitor",
+    "node_type": "recommendation",
+    "label": "Competitor research",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/preview_v2/C23.json",
+    "evidence_ids": [],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "preview_v2_C24",
+    "node_type": "customer",
+    "label": "C24",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/preview_v2/C24.json",
+    "evidence_ids": [
+      "V23"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "preview_v2_C24_value",
+    "node_type": "value_indicator",
+    "label": "INSUFFICIENT_EVIDENCE",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/preview_v2/C24.json",
+    "evidence_ids": [
+      "V23"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "preview_v2_C24_suggest_meeting",
+    "node_type": "recommendation",
+    "label": "Client meeting preparation",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/preview_v2/C24.json",
+    "evidence_ids": [],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "preview_v2_C24_suggest_reporting",
+    "node_type": "recommendation",
+    "label": "Recurring client reporting",
+    "summary": null,
+    "relative_file_path": "intelligence/value_realisation/preview_v2/C24.json",
+    "evidence_ids": [],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  }
+]

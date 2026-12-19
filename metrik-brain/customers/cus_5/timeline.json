@@ -1,0 +1,105 @@
+[
+  {
+    "event_id": "event_85f3cb19d3efc94347496e4392389f2314dc59f0dc2235906d7be2e1a3d10268",
+    "customer_id": "cus_5",
+    "event_type": "record_created",
+    "timestamp": "2026-02-01T00:00:00Z",
+    "summary": "Customer record created",
+    "related_entity_ids": [
+      "cus_5"
+    ],
+    "evidence_ids": [],
+    "claim_status": "observed",
+    "data_origin": "synthetic"
+  },
+  {
+    "event_id": "event_5",
+    "customer_id": "cus_5",
+    "event_type": "report",
+    "timestamp": "2026-03-01T00:00:00Z",
+    "summary": "The customer volunteered to host a peer workshop.",
+    "related_entity_ids": [
+      "sig_5"
+    ],
+    "evidence_ids": [
+      "ev_5"
+    ],
+    "claim_status": "reported",
+    "data_origin": "synthetic"
+  },
+  {
+    "event_id": "event_5af288e8f9eda9729cf145e4001f3820c63400d6ad76dc93643aeb501d3f4954",
+    "customer_id": "cus_5",
+    "event_type": "commercial",
+    "timestamp": "2026-03-01T00:00:00Z",
+    "summary": "Financial period closed",
+    "related_entity_ids": [
+      "profit_5"
+    ],
+    "evidence_ids": [
+      "ev_5"
+    ],
+    "claim_status": "observed",
+    "data_origin": "synthetic"
+  },
+  {
+    "event_id": "event_836ba452515d3c420de8e3ce3e5facb60749f06f86869f4906c893c09be711b1",
+    "customer_id": "cus_5",
+    "event_type": "usage",
+    "timestamp": "2026-03-01T00:00:00Z",
+    "summary": "Usage period closed",
+    "related_entity_ids": [
+      "snap_5"
+    ],
+    "evidence_ids": [
+      "ev_5"
+    ],
+    "claim_status": "observed",
+    "data_origin": "synthetic"
+  },
+  {
+    "event_id": "event_87c9233dd9622901f1c2438eeeaba81de7fe848d01f450f98306e4cc6146f0f3",
+    "customer_id": "cus_5",
+    "event_type": "signal",
+    "timestamp": "2026-03-01T00:00:00Z",
+    "summary": "The customer volunteered to host a peer workshop.",
+    "related_entity_ids": [
+      "sig_5"
+    ],
+    "evidence_ids": [
+      "ev_5"
+    ],
+    "claim_status": "inferred",
+    "data_origin": "synthetic"
+  },
+  {
+    "event_id": "event_9579bc1aa60274d72936bc85b6977139a2b8490585bd400bddcf395b11fc1355",
+    "customer_id": "cus_5",
+    "event_type": "evidence",
+    "timestamp": "2026-03-01T00:00:00Z",
+    "summary": "The customer volunteered to host a peer workshop.",
+    "related_entity_ids": [
+      "ev_5"
+    ],
+    "evidence_ids": [
+      "ev_5"
+    ],
+    "claim_status": "reported",
+    "data_origin": "synthetic"
+  },
+  {
+    "event_id": "event_9e1d24b0ef98602181c367057f97b04abde2d1213dca478e7a2f4a66435b9d8c",
+    "customer_id": "cus_5",
+    "event_type": "recommendation",
+    "timestamp": "2026-03-01T00:00:00Z",
+    "summary": "The customer volunteered to host a peer workshop.",
+    "related_entity_ids": [
+      "rec_5"
+    ],
+    "evidence_ids": [
+      "ev_5"
+    ],
+    "claim_status": "inferred",
+    "data_origin": "synthetic"
+  }
+]

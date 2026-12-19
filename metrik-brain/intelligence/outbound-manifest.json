@@ -1,0 +1,9 @@
+{
+  "as_of": "2026-12-19T12:00:00.000Z",
+  "data_origin": "synthetic",
+  "index": "indexes/outbound.json",
+  "nodes": 287,
+  "edges": 363,
+  "index_hash": "04d1eb75aae500304c449684dfdcb872f5283f253e9d48295abcce872b5bb6de",
+  "snapshot_hash": "711fbbd043aac95e3c8e241e108a0619a34fc515ee5b7c6811a9464f7dce55e0"
+}

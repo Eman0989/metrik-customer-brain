@@ -1,0 +1,17 @@
+{
+  "evidence_id": "ev_3",
+  "source_id": "src_demo",
+  "customer_id": "cus_3",
+  "claim": "Five users are active. A second department requested training.",
+  "supporting_excerpt": null,
+  "claim_status": "reported",
+  "sentiment": "positive",
+  "topic_tags": [
+    "expansion"
+  ],
+  "evidence_quality": "medium",
+  "observed_at": null,
+  "extracted_at": "2026-03-01T00:00:00Z",
+  "contradicting_evidence_ids": [],
+  "data_origin": "synthetic"
+}

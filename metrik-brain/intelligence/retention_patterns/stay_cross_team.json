@@ -1,0 +1,35 @@
+{
+  "pattern_id": "stay_cross_team",
+  "title": "Use across teams and tools",
+  "category": "cross_team",
+  "direction": "stay",
+  "description": "Cases describe cross-department workflows and multi-tool adoption.",
+  "supporting_evidence_ids": [
+    "VKT-E031",
+    "VKT-E032",
+    "VKT-E034",
+    "VKT-E035"
+  ],
+  "contradicting_evidence_ids": [],
+  "unique_source_count": 4,
+  "evidence_count": 4,
+  "evidence_origin": "public_research",
+  "applicable_customer_characteristics": [
+    "Multiple departments"
+  ],
+  "possible_business_implication": "Existing workflows could be shared.",
+  "recommended_investigation": "Confirm which teams still use the work.",
+  "limitations": [
+    "Reported themes only. No verified renewal, cancellation or population rate.",
+    "Reported by vendor/customer; no verified cost or current retention.",
+    "Featured Builder received credits; hiring savings are customer estimates.",
+    "Selected case; reported timing not controlled evaluation.",
+    "May date from older accessible version; budgeted hires avoided not realized audited savings."
+  ],
+  "source_urls": [
+    "https://viktor.com/case-study/element-turf",
+    "https://viktor.com/case-study/hellobill",
+    "https://viktor.com/case-study/true-classic",
+    "https://viktor.com/case-study/hampton"
+  ]
+}

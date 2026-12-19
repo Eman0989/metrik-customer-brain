@@ -1,0 +1,43 @@
+{
+  "files_inspected": 2,
+  "records_discovered": 97,
+  "records_imported": 97,
+  "records_rejected": 0,
+  "duplicate_records": 0,
+  "quarantined_records": 0,
+  "review": [],
+  "contradictions": [
+    [
+      "VKT-E052",
+      "VKT-E004"
+    ]
+  ],
+  "issues": [],
+  "sources_indexed": 39,
+  "evidence_indexed": 58,
+  "graph_nodes_created": 97,
+  "graph_edges_created": 59,
+  "topics": {
+    "pricing": 7,
+    "limitations": 6,
+    "telemetry": 4,
+    "product": 4,
+    "workflows": 2,
+    "integrations": 4,
+    "segments": 4,
+    "business": 3,
+    "changelog": 2,
+    "case_studies": 8,
+    "reviews": 11,
+    "competition": 3
+  },
+  "sentiments": {
+    "neutral": 37,
+    "negative": 2,
+    "positive": 12,
+    "mixed": 7
+  },
+  "provenance": {
+    "public_research": 58
+  }
+}

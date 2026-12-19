@@ -1,0 +1,32 @@
+[
+  {
+    "name": "potential_churn_signals",
+    "claim_status": "hypothetical",
+    "evidence_count": 2,
+    "unique_source_count": 2,
+    "positive": 0,
+    "negative": 1,
+    "mixed": 1,
+    "neutral": 0,
+    "evidence_ids": [
+      "VKT-E041",
+      "VKT-E045"
+    ],
+    "source_ids": [
+      "VKT-S023",
+      "VKT-S026"
+    ],
+    "source_urls": [
+      "https://www.g2.com/products/viktor-com/reviews",
+      "https://www.reddit.com/r/AI_Agents/comments/1toph7s/viktor_ai/"
+    ],
+    "contradictions": [],
+    "conflict_groups": [],
+    "limitations": [
+      "Overlapping observations, not prevalence or account telemetry.",
+      "Hypothesis only. No account outcome or commercial intent established.",
+      "Self-selected reviews; verification not independent outcome audit; dynamic counts.",
+      "Single anonymous post; no verification or resolution; competitor replies not user evidence."
+    ]
+  }
+]

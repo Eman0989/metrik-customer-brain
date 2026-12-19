@@ -1,0 +1,330 @@
+{
+  "success": true,
+  "data": {
+    "prospect": {
+      "prospect_id": "P3",
+      "company_id": "org_P3",
+      "display_name": "Noa West",
+      "job_title": "Operations lead",
+      "industry": "Consulting",
+      "company_size": "11–50",
+      "professional_profile_url": null,
+      "relevant_use_cases": [
+        "meeting"
+      ],
+      "external_signal_ids": [
+        "buy_P3_0",
+        "buy_P3_1"
+      ],
+      "matched_segment_ids": [
+        "cohort_eeec19cca0d2e061"
+      ],
+      "contact_status": "uncontacted",
+      "evidence_ids": [
+        "profile_P3"
+      ],
+      "data_origin": "synthetic",
+      "company_name": "Harbour Advisory",
+      "identity_verified": true,
+      "permission": true,
+      "owner_id": null,
+      "customer_conflict": false,
+      "workflow": "Client meeting preparation",
+      "need": "Prepare recurring client meetings",
+      "team": "Client services",
+      "integrations": [
+        "Calendar",
+        "Project notes"
+      ],
+      "potential": 85,
+      "risks": []
+    },
+    "opportunity": {
+      "prospect_id": "P3",
+      "company_name": "Harbour Advisory",
+      "recipient": "Noa West",
+      "data_origin": "synthetic",
+      "score": 92,
+      "confidence": 0.86,
+      "components": {
+        "fit": 100,
+        "relationship": 90,
+        "signal": 85,
+        "commercial": 85,
+        "timing": 89
+      },
+      "matched": [
+        "industry",
+        "workflow",
+        "need",
+        "team",
+        "integration",
+        "use_case"
+      ],
+      "missing": [
+        "size"
+      ],
+      "contradictions": [],
+      "segment_id": "cohort_eeec19cca0d2e061",
+      "comparable_customer_ids": [
+        "C9"
+      ],
+      "pattern_ids": [
+        "success_reliable"
+      ],
+      "use_case_id": "meeting",
+      "use_case_title": "Client meeting preparation",
+      "precedent_ids": [
+        "VKT-E037"
+      ],
+      "risk_adjustment": 0,
+      "risks": [],
+      "risk_diagnosis": "INSUFFICIENT_EVIDENCE",
+      "ranked_employees": [
+        {
+          "employee_id": "E4",
+          "name": "Omar",
+          "relationship_id": "link_P3_0",
+          "relationship_context": "Worked together on an operations project.",
+          "score": 90,
+          "eligible": true,
+          "explanation": [
+            "type 25",
+            "collaboration 20",
+            "recency 20",
+            "relevance 15",
+            "introduction 0",
+            "availability 10"
+          ],
+          "missing": [],
+          "blocks": [],
+          "evidence_ids": [
+            "rel_link_P3_0"
+          ]
+        },
+        {
+          "employee_id": "E6",
+          "name": "Ben",
+          "relationship_id": "link_P3_1",
+          "relationship_context": "A mutual contact offered an introduction.",
+          "score": 41,
+          "eligible": true,
+          "explanation": [
+            "type 12",
+            "collaboration 0",
+            "recency 0",
+            "relevance 15",
+            "introduction 10",
+            "availability 4"
+          ],
+          "missing": [],
+          "blocks": [],
+          "evidence_ids": [
+            "rel_link_P3_1"
+          ]
+        }
+      ],
+      "excluded_employees": [],
+      "recommended_sender": {
+        "employee_id": "E4",
+        "name": "Omar",
+        "relationship_id": "link_P3_0",
+        "relationship_context": "Worked together on an operations project.",
+        "score": 90,
+        "eligible": true,
+        "explanation": [
+          "type 25",
+          "collaboration 20",
+          "recency 20",
+          "relevance 15",
+          "introduction 0",
+          "availability 10"
+        ],
+        "missing": [],
+        "blocks": [],
+        "evidence_ids": [
+          "rel_link_P3_0"
+        ]
+      },
+      "current_signal_ids": [
+        "buy_P3_0",
+        "buy_P3_1"
+      ],
+      "ignored_signal_ids": [],
+      "why_now": "Your operations team has a new lead.",
+      "decision": "CONTACT",
+      "reasons": [
+        "Matched industry, workflow, need, team, integration, use_case. Your operations team has a new lead. Omar — Worked together on an operations project."
+      ],
+      "evidence_ids": [
+        "profile_P3",
+        "event_buy_P3_0",
+        "event_buy_P3_1",
+        "rel_link_P3_0"
+      ],
+      "recommendation": {
+        "data_origin": "synthetic",
+        "recommendation_id": "out_P3",
+        "customer_id": null,
+        "prospect_id": "P3",
+        "assigned_employee_id": "E4",
+        "action": "CONTACT",
+        "priority": "high",
+        "reasoning": "Matched industry, workflow, need, team, integration, use_case. Your operations team has a new lead. Omar — Worked together on an operations project.",
+        "supporting_signal_ids": [
+          "buy_P3_0",
+          "buy_P3_1"
+        ],
+        "evidence_ids": [
+          "profile_P3",
+          "event_buy_P3_0",
+          "event_buy_P3_1",
+          "rel_link_P3_0"
+        ],
+        "confidence": 0.86,
+        "expected_outcome": null,
+        "limitations": [
+          "Synthetic heuristic. Public workflow matches are suggestions. Small cohorts do not establish likelihood."
+        ],
+        "approval_required": true,
+        "approval_status": "pending",
+        "created_at": "2026-12-19T12:00:00.000Z"
+      }
+    },
+    "relationships": [
+      {
+        "relationship_id": "link_P3_0",
+        "employee_id": "E4",
+        "prospect_id": "P3",
+        "relationship_type": "former_colleague",
+        "relationship_context": "Worked together on an operations project.",
+        "last_interaction": "2026-12-03T12:00:00.000Z",
+        "relationship_strength": null,
+        "evidence_ids": [
+          "rel_link_P3_0"
+        ],
+        "data_origin": "synthetic",
+        "collaborated": true,
+        "relevant": true,
+        "introduction": false,
+        "permitted": true
+      },
+      {
+        "relationship_id": "link_P3_1",
+        "employee_id": "E6",
+        "prospect_id": "P3",
+        "relationship_type": "mutual_connection",
+        "relationship_context": "A mutual contact offered an introduction.",
+        "last_interaction": "2026-03-04T12:00:00.000Z",
+        "relationship_strength": null,
+        "evidence_ids": [
+          "rel_link_P3_1"
+        ],
+        "data_origin": "synthetic",
+        "collaborated": false,
+        "relevant": true,
+        "introduction": true,
+        "permitted": true
+      }
+    ],
+    "buying_signals": [
+      {
+        "signal_id": "buy_P3_0",
+        "customer_id": null,
+        "prospect_id": "P3",
+        "signal_type": "new_leadership",
+        "signal_category": "buying_intent",
+        "description": "Your operations team has a new lead.",
+        "severity": null,
+        "confidence": null,
+        "claim_status": "reported",
+        "detected_at": "2026-12-14T12:00:00.000Z",
+        "expires_at": "2027-01-28T12:00:00.000Z",
+        "evidence_ids": [
+          "event_buy_P3_0"
+        ],
+        "data_origin": "synthetic",
+        "source": "Synthetic event register",
+        "observed_at": "2026-12-14T12:00:00.000Z",
+        "relevance": 85,
+        "evidence_quality": "high",
+        "conflicting": false
+      },
+      {
+        "signal_id": "buy_P3_1",
+        "customer_id": null,
+        "prospect_id": "P3",
+        "signal_type": "new_markets",
+        "signal_category": "buying_intent",
+        "description": "Your team is entering a new market.",
+        "severity": null,
+        "confidence": null,
+        "claim_status": "reported",
+        "detected_at": "2026-12-13T12:00:00.000Z",
+        "expires_at": "2027-01-27T12:00:00.000Z",
+        "evidence_ids": [
+          "event_buy_P3_1"
+        ],
+        "data_origin": "synthetic",
+        "source": "Synthetic event register",
+        "observed_at": "2026-12-13T12:00:00.000Z",
+        "relevance": 75,
+        "evidence_quality": "high",
+        "conflicting": false
+      }
+    ],
+    "evidence": [
+      {
+        "evidence_id": "profile_P3",
+        "prospect_id": "P3",
+        "source": "Synthetic scenario P3",
+        "claim": "Harbour Advisory. Consulting. 11–50. Client meeting preparation. Prepare recurring client meetings. Client services. Calendar. Project notes. Potential rubric 85. Permission true. Owner none. Account conflict false",
+        "observed_at": "2026-12-07T12:00:00.000Z",
+        "data_origin": "synthetic"
+      },
+      {
+        "evidence_id": "event_buy_P3_0",
+        "prospect_id": "P3",
+        "source": "Synthetic scenario P3",
+        "claim": "Your operations team has a new lead.",
+        "observed_at": "2026-12-14T12:00:00.000Z",
+        "data_origin": "synthetic"
+      },
+      {
+        "evidence_id": "event_buy_P3_1",
+        "prospect_id": "P3",
+        "source": "Synthetic scenario P3",
+        "claim": "Your team is entering a new market.",
+        "observed_at": "2026-12-13T12:00:00.000Z",
+        "data_origin": "synthetic"
+      },
+      {
+        "evidence_id": "rel_link_P3_0",
+        "prospect_id": "P3",
+        "source": "Synthetic scenario P3",
+        "claim": "E4 Worked together on an operations project.",
+        "observed_at": "2026-12-03T12:00:00.000Z",
+        "data_origin": "synthetic"
+      },
+      {
+        "evidence_id": "rel_link_P3_1",
+        "prospect_id": "P3",
+        "source": "Synthetic scenario P3",
+        "claim": "E6 A mutual contact offered an introduction.",
+        "observed_at": "2026-03-04T12:00:00.000Z",
+        "data_origin": "synthetic"
+      }
+    ],
+    "outreach": []
+  },
+  "error": null,
+  "meta": {
+    "dataset_scope": "preview_v2",
+    "schema_version": "1.0.0",
+    "data_origins": [
+      "synthetic"
+    ],
+    "source_ids": [],
+    "pagination": null
+  }
+}

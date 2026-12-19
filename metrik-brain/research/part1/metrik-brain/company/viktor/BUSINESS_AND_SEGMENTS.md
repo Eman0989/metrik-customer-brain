@@ -1,0 +1,11 @@
+# Viktor — business and customer segments
+
+- **VKT-E024** (vendor_documented; neutral): Small and growing businesses can start without minimum seat count and gradually add colleagues and tools. [Source](https://viktor.com/business) — FAQ.
+- **VKT-E025** (vendor_claim; neutral): Founder reports 80,000+ signed-up teams by Dec 7 and $100m Series B at $2bn valuation; signed-up teams are not paying accounts. [Source](https://viktor.com/blog/viktor-series-b) — Founder post.
+- **VKT-E026** (vendor_claim; negative): Predecessor email agent Jace had uneconomic cost growth because it ran on every incoming email; this is historical and not a claim about Viktor margins. [Source](https://viktor.com/blog/viktor-series-b) — Origin story.
+- **VKT-E050** (interview_description; neutral): Public CEO interview description identifies pricing, customer use, internal spread and biggest use cases as discussed topics; audio not independently transcribed. [Source](https://www.youtube.com/watch?v=HHrtTZ-YqIA) — Description and chapter list.
+- **VKT-E051** (secondary_report; neutral): Interview summary identifies ecommerce, marketing agencies and tech startups as core digital SMB/mid-market segments. [Source](https://dealroom.co/news/talk-HHrtTZ-YqIA-viktors-ai-employee-hits-a-50m-run-rate-in-seven-months-from-warsaw/) — Key points.
+- **VKT-E053** (reported_interview; neutral): Founder describes subscription sales to SMEs, commonly marketing agencies, tech startups and ecommerce, with large-enterprise conversations. [Source](https://www.pb.pl/viktor-com-automatyzuje-prace-umyslowa-i-ma-znanych-inwestorow-z-branzy-ai-otworzyl-biuro-w-nowym-jorku-1261427) — Public indexed interview excerpt.
+- **VKT-E057** (press_report; neutral): Tech.eu reports the $100m Series B and $2bn valuation, identifying Warsaw headquarters and founders Fryd Wiatrowski and Peter Albert. [Source](https://tech.eu/2026/12/07/polish-ai-startup-viktor-raises-100m-at-2bn-valuation/) — News report.
+
+The observed review sample skews small business but cannot estimate the population mix. The founder's Jace cost problem is historical precedent, not a financial measurement of Viktor. Signed-up teams must not be interpreted as paying teams.

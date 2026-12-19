@@ -1,0 +1,29 @@
+{
+  "pattern_id": "leave_quality",
+  "title": "Unreliable results",
+  "category": "quality",
+  "direction": "leave",
+  "description": "Review summaries mention inaccuracies, disconnects and debugging difficulties.",
+  "supporting_evidence_ids": [
+    "VKT-E038",
+    "VKT-E043"
+  ],
+  "contradicting_evidence_ids": [],
+  "unique_source_count": 2,
+  "evidence_count": 2,
+  "evidence_origin": "public_research",
+  "applicable_customer_characteristics": [
+    "Cross-tool workflows"
+  ],
+  "possible_business_implication": "Manual correction may erode usefulness.",
+  "recommended_investigation": "Inspect rejected work and error logs.",
+  "limitations": [
+    "Reported themes only. No verified renewal, cancellation or population rate.",
+    "Self-selected reviews; verification not independent outcome audit; dynamic counts.",
+    "Launch/community bias; older cached page; relative review dates not converted."
+  ],
+  "source_urls": [
+    "https://www.g2.com/products/viktor-com/reviews",
+    "https://www.producthunt.com/products/viktor/reviews"
+  ]
+}

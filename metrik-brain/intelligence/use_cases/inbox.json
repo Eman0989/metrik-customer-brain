@@ -1,0 +1,35 @@
+{
+  "use_case_id": "inbox",
+  "title": "Inbox triage",
+  "plain_language_description": "Group incoming requests for review.",
+  "applicable_industries": [],
+  "applicable_departments": [
+    "Operations",
+    "Support"
+  ],
+  "business_problem": "Incoming mail competes for attention.",
+  "suggested_workflow": "Group incoming requests for review.",
+  "implementation_steps": [
+    "Define categories on a small redacted sample.",
+    "Run one supervised example.",
+    "Review the result against the baseline."
+  ],
+  "required_integrations": [
+    "Email"
+  ],
+  "expected_business_outcome": "Reduce manual effort while maintaining reviewed quality.",
+  "reported_business_outcome": "Element Turf reports 62 automated workflows across 15 tools within 2 weeks, including HR, inbox triage and SOP work.",
+  "success_measurement": "Correct routing and handling time",
+  "supporting_evidence_ids": [
+    "VKT-E031"
+  ],
+  "source_urls": [
+    "https://viktor.com/case-study/element-turf"
+  ],
+  "evidence_type": "vendor_selected_case",
+  "limitations": [
+    "Steps, prerequisites and applicability are suggested. The source describes its own experience only.",
+    "Reported by vendor/customer; no verified cost or current retention."
+  ],
+  "evidence_origin": "public_research"
+}

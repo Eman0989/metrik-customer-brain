@@ -1,0 +1,41 @@
+[
+  {
+    "event_id": "event_6d5472a72d5b01189462e1d1ff37991ccce86594f893a85402a1061ed197cc1c",
+    "customer_id": "demo_H",
+    "event_type": "record_created",
+    "timestamp": "2026-02-01T00:00:00Z",
+    "summary": "Customer record created",
+    "related_entity_ids": [
+      "demo_H"
+    ],
+    "evidence_ids": [],
+    "claim_status": "observed",
+    "data_origin": "synthetic"
+  },
+  {
+    "event_id": "event_f72f292baa5e16b635dcd49201377256aba55e97c4d5e60ad1c831b7b2d63bc4",
+    "customer_id": "demo_H",
+    "event_type": "discovery",
+    "timestamp": "2026-02-01T00:00:00Z",
+    "summary": "Purchase expectations recorded",
+    "related_entity_ids": [
+      "intent_H"
+    ],
+    "evidence_ids": [],
+    "claim_status": "reported",
+    "data_origin": "synthetic"
+  },
+  {
+    "event_id": "event_354e4a94e7fcdde7c74b71845d76e957c35d38b4bc07d4b3e0b2f87c4985c7be",
+    "customer_id": "demo_H",
+    "event_type": "usage",
+    "timestamp": "2026-03-01T00:00:00Z",
+    "summary": "Usage period closed",
+    "related_entity_ids": [
+      "usage_H"
+    ],
+    "evidence_ids": [],
+    "claim_status": "observed",
+    "data_origin": "synthetic"
+  }
+]

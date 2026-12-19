@@ -1,0 +1,19 @@
+{
+  "source_id": "VKT-S031",
+  "source_type": "interview",
+  "title": "Scaling Europe interview with Viktor CEO",
+  "url": "https://www.youtube.com/watch?v=HHrtTZ-YqIA",
+  "publication_date": "2026-12-08",
+  "retrieval_date": "2026-12-19",
+  "research_source": {
+    "source_type": "interviews",
+    "publication_date_precision": "day",
+    "access_status": "description_only"
+  },
+  "publisher": null,
+  "relevance": "Public interview and timestamped topic index",
+  "limitations": [
+    "Description only inspected, not full audio/transcript; self-reported numbers."
+  ],
+  "data_origin": "public_research"
+}

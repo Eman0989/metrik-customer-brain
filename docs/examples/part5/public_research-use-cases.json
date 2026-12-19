@@ -1,0 +1,339 @@
+{
+  "success": true,
+  "data": [
+    {
+      "use_case_id": "meeting",
+      "title": "Client meeting preparation",
+      "plain_language_description": "Build an agenda from verified project updates.",
+      "applicable_industries": [
+        "Agency",
+        "Consulting"
+      ],
+      "applicable_departments": [
+        "Client services"
+      ],
+      "business_problem": "Meeting preparation is scattered across tools.",
+      "suggested_workflow": "Build an agenda from verified project updates.",
+      "implementation_steps": [
+        "Select one recurring client meeting and its approved notes.",
+        "Run one supervised example.",
+        "Review the result against the baseline."
+      ],
+      "required_integrations": [
+        "Project notes",
+        "Calendar"
+      ],
+      "expected_business_outcome": "Reduce manual effort while maintaining reviewed quality.",
+      "reported_business_outcome": "O8 describes recurring client-meeting agenda assembly from verified project context and human review before external delivery.",
+      "success_measurement": "Preparation minutes and reviewer corrections",
+      "supporting_evidence_ids": [
+        "VKT-E037"
+      ],
+      "source_urls": [
+        "https://viktor.com/case-study/o8"
+      ],
+      "evidence_type": "vendor_selected_case",
+      "limitations": [
+        "Steps, prerequisites and applicability are suggested. The source describes its own experience only.",
+        "Vendor-authored case; specific customer-reported experience."
+      ],
+      "evidence_origin": "public_research"
+    },
+    {
+      "use_case_id": "reporting",
+      "title": "Recurring client reporting",
+      "plain_language_description": "Draft a monthly report using an approved dashboard.",
+      "applicable_industries": [
+        "Agency",
+        "Consulting"
+      ],
+      "applicable_departments": [
+        "Marketing",
+        "Client services"
+      ],
+      "business_problem": "Manual reporting repeats each month.",
+      "suggested_workflow": "Draft a monthly report using an approved dashboard.",
+      "implementation_steps": [
+        "Choose a client report and agree on three metrics.",
+        "Run one supervised example.",
+        "Review the result against the baseline."
+      ],
+      "required_integrations": [
+        "Reporting dashboard"
+      ],
+      "expected_business_outcome": "Reduce manual effort while maintaining reviewed quality.",
+      "reported_business_outcome": "A PR agency partner reports daily dashboards and monthly reporting; finds model-level selection and credit optimization unclear despite perceived value.",
+      "success_measurement": "Preparation time and accepted reports",
+      "supporting_evidence_ids": [
+        "VKT-E040"
+      ],
+      "source_urls": [
+        "https://www.g2.com/products/viktor-com/reviews"
+      ],
+      "evidence_type": "self_report",
+      "limitations": [
+        "Steps, prerequisites and applicability are suggested. The source describes its own experience only.",
+        "Self-selected reviews; verification not independent outcome audit; dynamic counts."
+      ],
+      "evidence_origin": "public_research"
+    },
+    {
+      "use_case_id": "competitor",
+      "title": "Competitor research",
+      "plain_language_description": "Summarise changes across a reviewed competitor list.",
+      "applicable_industries": [
+        "Retail",
+        "Agency",
+        "Ecommerce"
+      ],
+      "applicable_departments": [
+        "Marketing",
+        "Strategy"
+      ],
+      "business_problem": "Manual competitor checks take time.",
+      "suggested_workflow": "Summarise changes across a reviewed competitor list.",
+      "implementation_steps": [
+        "Select two competitors and a public information source.",
+        "Run one supervised example.",
+        "Review the result against the baseline."
+      ],
+      "required_integrations": [],
+      "expected_business_outcome": "Reduce manual effort while maintaining reviewed quality.",
+      "reported_business_outcome": "True Classic reports five teams using Viktor, competitor research in under an hour versus five days, and rights checks for 11,000 images.",
+      "success_measurement": "Research turnaround and verified findings",
+      "supporting_evidence_ids": [
+        "VKT-E034"
+      ],
+      "source_urls": [
+        "https://viktor.com/case-study/true-classic"
+      ],
+      "evidence_type": "vendor_selected_case",
+      "limitations": [
+        "Steps, prerequisites and applicability are suggested. The source describes its own experience only.",
+        "Selected case; reported timing not controlled evaluation."
+      ],
+      "evidence_origin": "public_research"
+    },
+    {
+      "use_case_id": "hr",
+      "title": "HR administration",
+      "plain_language_description": "Draft an onboarding checklist from approved procedures.",
+      "applicable_industries": [],
+      "applicable_departments": [
+        "HR"
+      ],
+      "business_problem": "Routine HR instructions are hard to find.",
+      "suggested_workflow": "Draft an onboarding checklist from approved procedures.",
+      "implementation_steps": [
+        "Choose a non-sensitive procedure with an HR owner.",
+        "Run one supervised example.",
+        "Review the result against the baseline."
+      ],
+      "required_integrations": [
+        "Procedure library"
+      ],
+      "expected_business_outcome": "Reduce manual effort while maintaining reviewed quality.",
+      "reported_business_outcome": "Element Turf reports 62 automated workflows across 15 tools within 2 weeks, including HR, inbox triage and SOP work.",
+      "success_measurement": "Checklist completion and corrections",
+      "supporting_evidence_ids": [
+        "VKT-E031"
+      ],
+      "source_urls": [
+        "https://viktor.com/case-study/element-turf"
+      ],
+      "evidence_type": "vendor_selected_case",
+      "limitations": [
+        "Steps, prerequisites and applicability are suggested. The source describes its own experience only.",
+        "Reported by vendor/customer; no verified cost or current retention."
+      ],
+      "evidence_origin": "public_research"
+    },
+    {
+      "use_case_id": "inbox",
+      "title": "Inbox triage",
+      "plain_language_description": "Group incoming requests for review.",
+      "applicable_industries": [],
+      "applicable_departments": [
+        "Operations",
+        "Support"
+      ],
+      "business_problem": "Incoming mail competes for attention.",
+      "suggested_workflow": "Group incoming requests for review.",
+      "implementation_steps": [
+        "Define categories on a small redacted sample.",
+        "Run one supervised example.",
+        "Review the result against the baseline."
+      ],
+      "required_integrations": [
+        "Email"
+      ],
+      "expected_business_outcome": "Reduce manual effort while maintaining reviewed quality.",
+      "reported_business_outcome": "Element Turf reports 62 automated workflows across 15 tools within 2 weeks, including HR, inbox triage and SOP work.",
+      "success_measurement": "Correct routing and handling time",
+      "supporting_evidence_ids": [
+        "VKT-E031"
+      ],
+      "source_urls": [
+        "https://viktor.com/case-study/element-turf"
+      ],
+      "evidence_type": "vendor_selected_case",
+      "limitations": [
+        "Steps, prerequisites and applicability are suggested. The source describes its own experience only.",
+        "Reported by vendor/customer; no verified cost or current retention."
+      ],
+      "evidence_origin": "public_research"
+    },
+    {
+      "use_case_id": "prospecting",
+      "title": "Prospect research",
+      "plain_language_description": "Prepare a brief from approved company sources.",
+      "applicable_industries": [
+        "Media"
+      ],
+      "applicable_departments": [
+        "Sales"
+      ],
+      "business_problem": "Account research requires repeated lookups.",
+      "suggested_workflow": "Prepare a brief from approved company sources.",
+      "implementation_steps": [
+        "Choose one company and agree on qualifying facts.",
+        "Run one supervised example.",
+        "Review the result against the baseline."
+      ],
+      "required_integrations": [],
+      "expected_business_outcome": "Reduce manual effort while maintaining reviewed quality.",
+      "reported_business_outcome": "AlphaSignal reports 18 workflows in 67 days, beginning with prospect research in an eight-person team.",
+      "success_measurement": "Verified facts per brief and time spent",
+      "supporting_evidence_ids": [
+        "VKT-E036"
+      ],
+      "source_urls": [
+        "https://viktor.com/case-study/alpha-signal"
+      ],
+      "evidence_type": "vendor_selected_case",
+      "limitations": [
+        "Steps, prerequisites and applicability are suggested. The source describes its own experience only.",
+        "Selected case; cached version; no billing evidence."
+      ],
+      "evidence_origin": "public_research"
+    },
+    {
+      "use_case_id": "dashboard",
+      "title": "Dashboard generation",
+      "plain_language_description": "Draft a support dashboard from approved metrics.",
+      "applicable_industries": [
+        "Software"
+      ],
+      "applicable_departments": [
+        "Support"
+      ],
+      "business_problem": "Support reporting requires repetitive work.",
+      "suggested_workflow": "Draft a support dashboard from approved metrics.",
+      "implementation_steps": [
+        "Select one queue and define its status measures.",
+        "Run one supervised example.",
+        "Review the result against the baseline."
+      ],
+      "required_integrations": [
+        "Support data"
+      ],
+      "expected_business_outcome": "Reduce manual effort while maintaining reviewed quality.",
+      "reported_business_outcome": "A CTO reviewer reports fewer repetitive support tasks and faster dashboards, but initial price shock outweighed by perceived value.",
+      "success_measurement": "Accepted dashboards and manual preparation time",
+      "supporting_evidence_ids": [
+        "VKT-E039"
+      ],
+      "source_urls": [
+        "https://www.g2.com/products/viktor-com/reviews"
+      ],
+      "evidence_type": "self_report",
+      "limitations": [
+        "Steps, prerequisites and applicability are suggested. The source describes its own experience only.",
+        "Self-selected reviews; verification not independent outcome audit; dynamic counts."
+      ],
+      "evidence_origin": "public_research"
+    },
+    {
+      "use_case_id": "alerts",
+      "title": "Operational alert review",
+      "plain_language_description": "Summarise recurring alerts for operator review.",
+      "applicable_industries": [
+        "Software"
+      ],
+      "applicable_departments": [
+        "Operations"
+      ],
+      "business_problem": "Teams repeat the same alert checks.",
+      "suggested_workflow": "Summarise recurring alerts for operator review.",
+      "implementation_steps": [
+        "Choose one low-risk alert stream.",
+        "Run one supervised example.",
+        "Review the result against the baseline."
+      ],
+      "required_integrations": [
+        "Slack"
+      ],
+      "expected_business_outcome": "Reduce manual effort while maintaining reviewed quality.",
+      "reported_business_outcome": "helloBill reports Slack-based alert analysis and scheduled/event-driven operations across departments. Credits provided for case participation.",
+      "success_measurement": "Correctly escalated alerts and review time",
+      "supporting_evidence_ids": [
+        "VKT-E032"
+      ],
+      "source_urls": [
+        "https://viktor.com/case-study/hellobill"
+      ],
+      "evidence_type": "incentivized_case",
+      "limitations": [
+        "Steps, prerequisites and applicability are suggested. The source describes its own experience only.",
+        "Featured Builder received credits; hiring savings are customer estimates."
+      ],
+      "evidence_origin": "public_research"
+    },
+    {
+      "use_case_id": "operations",
+      "title": "Scheduled operational checks",
+      "plain_language_description": "Prepare a recurring operations checklist.",
+      "applicable_industries": [],
+      "applicable_departments": [
+        "Operations"
+      ],
+      "business_problem": "Manual tasks recur on a schedule.",
+      "suggested_workflow": "Prepare a recurring operations checklist.",
+      "implementation_steps": [
+        "Document one recurring check and its current duration.",
+        "Run one supervised example.",
+        "Review the result against the baseline."
+      ],
+      "required_integrations": [],
+      "expected_business_outcome": "Reduce manual effort while maintaining reviewed quality.",
+      "reported_business_outcome": "TWL reports 12 scheduled workflows in 8 channels within 15 days, replacing about 2 hours of manual work daily.",
+      "success_measurement": "Manual minutes per completed check",
+      "supporting_evidence_ids": [
+        "VKT-E033"
+      ],
+      "source_urls": [
+        "https://viktor.com/case-study/twl"
+      ],
+      "evidence_type": "vendor_selected_case",
+      "limitations": [
+        "Steps, prerequisites and applicability are suggested. The source describes its own experience only.",
+        "Vendor-authored case; cached page; month precision only."
+      ],
+      "evidence_origin": "public_research"
+    }
+  ],
+  "error": null,
+  "meta": {
+    "dataset_scope": "public_research",
+    "schema_version": "1.0.0",
+    "data_origins": [
+      "public_research"
+    ],
+    "source_ids": [],
+    "pagination": {
+      "page": 1,
+      "page_size": 20,
+      "total": 9
+    }
+  }
+}

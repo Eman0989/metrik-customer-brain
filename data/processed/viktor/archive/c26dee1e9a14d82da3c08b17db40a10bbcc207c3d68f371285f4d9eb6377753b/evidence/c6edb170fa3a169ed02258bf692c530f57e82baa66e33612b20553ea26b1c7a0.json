@@ -1,0 +1,17 @@
+{
+  "evidence_id": "ev_4",
+  "source_id": "src_demo",
+  "customer_id": "cus_4",
+  "claim": "The missing export option was fixed after cancellation.",
+  "supporting_excerpt": null,
+  "claim_status": "reported",
+  "sentiment": "mixed",
+  "topic_tags": [
+    "recovery"
+  ],
+  "evidence_quality": "medium",
+  "observed_at": null,
+  "extracted_at": "2026-03-01T00:00:00Z",
+  "contradicting_evidence_ids": [],
+  "data_origin": "synthetic"
+}

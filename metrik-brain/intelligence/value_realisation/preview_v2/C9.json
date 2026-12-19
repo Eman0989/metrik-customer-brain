@@ -1,0 +1,128 @@
+{
+  "customer_id": "C9",
+  "dataset_scope": "preview_v2",
+  "value": {
+    "customer_id": "C9",
+    "dataset_scope": "preview_v2",
+    "value_classification": "INSUFFICIENT_EVIDENCE",
+    "value_evidence_type": "UNKNOWN_VALUE",
+    "positive_indicators": [
+      "Reliable task completion (technical only)"
+    ],
+    "negative_indicators": [],
+    "achieved_objectives": [],
+    "unmet_objectives": [],
+    "supporting_evidence_ids": [
+      "V8"
+    ],
+    "supporting_measurements": {
+      "task_success_rate": 93,
+      "failure_rate": 7.000000000000001,
+      "acceptance": null,
+      "recurring_workflows": null,
+      "retry_rate": null,
+      "abandonment_rate": null
+    },
+    "measurement_ids": [
+      "C9"
+    ],
+    "missing_information": [
+      "verified business outcome",
+      "output acceptance",
+      "original objectives"
+    ],
+    "confidence": "unknown",
+    "explanation": "Activity and technical completion alone cannot establish business value.",
+    "limitations": [
+      "No financial ROI or renewal is established.",
+      "Usage volume and vendor margin are independent of this assessment."
+    ]
+  },
+  "matrix": {
+    "classification": "INSUFFICIENT_EVIDENCE",
+    "consumption_rate": 65.5,
+    "interpretation": "Request consumption and business outcome evidence before proposing a change."
+  },
+  "time_to_value": {
+    "first_successful_task_days": null,
+    "first_accepted_output_days": null,
+    "first_recurring_workflow_days": null,
+    "first_verified_outcome_days": null,
+    "limitations": [
+      "Elapsed days from timestamped signup. Missing events do not prove inactivity."
+    ]
+  },
+  "diagnosis": {
+    "customer_id": "C9",
+    "dataset_scope": "preview_v2",
+    "classification": "INSUFFICIENT_EVIDENCE",
+    "findings": [],
+    "investigation": "Collect outcome and cost evidence",
+    "corrective_actions": [
+      "Avoid a fit judgement"
+    ],
+    "evidence_ids": [
+      "V8"
+    ],
+    "limitations": [
+      "Diagnostic only. Neither industry nor negative contribution warrants exclusion.",
+      "Two-cost preview basis."
+    ]
+  },
+  "contribution": 18000,
+  "contribution_basis": "preview_two_cost",
+  "currency": "USD",
+  "period": "2026-11",
+  "revenue_basis": "statement_period",
+  "workflows": [
+    {
+      "use_case_id": "meeting",
+      "recommended_workflow": "Client meeting preparation",
+      "why_it_fits": "Suggested for Consulting teams.",
+      "prerequisites": [
+        "Project notes",
+        "Calendar"
+      ],
+      "first_practical_step": "Select one recurring client meeting and its approved notes.",
+      "success_measurement": "Preparation minutes and reviewer corrections",
+      "supporting_evidence_ids": [
+        "VKT-E037"
+      ],
+      "source_urls": [
+        "https://viktor.com/case-study/o8"
+      ],
+      "limitations": [
+        "Steps, prerequisites and applicability are suggested. The source describes its own experience only.",
+        "Vendor-authored case; specific customer-reported experience.",
+        "Confirm need, access and prior implementation before starting."
+      ],
+      "evidence_origin": "public_research",
+      "dataset_scope": "preview_v2",
+      "claim_status": "hypothetical"
+    },
+    {
+      "use_case_id": "reporting",
+      "recommended_workflow": "Recurring client reporting",
+      "why_it_fits": "Suggested for Consulting teams.",
+      "prerequisites": [
+        "Reporting dashboard"
+      ],
+      "first_practical_step": "Choose a client report and agree on three metrics.",
+      "success_measurement": "Preparation time and accepted reports",
+      "supporting_evidence_ids": [
+        "VKT-E040"
+      ],
+      "source_urls": [
+        "https://www.g2.com/products/viktor-com/reviews"
+      ],
+      "limitations": [
+        "Steps, prerequisites and applicability are suggested. The source describes its own experience only.",
+        "Self-selected reviews; verification not independent outcome audit; dynamic counts.",
+        "Confirm need, access and prior implementation before starting."
+      ],
+      "evidence_origin": "public_research",
+      "dataset_scope": "preview_v2",
+      "claim_status": "hypothetical"
+    }
+  ]
+}

@@ -1,0 +1,1087 @@
+[
+  {
+    "node_id": "source_58a951cc3ad141ddba2de649bf452713e36f2901521fbbacfa507f046a2806d9",
+    "node_type": "source",
+    "label": "Pricing",
+    "summary": null,
+    "relative_file_path": "sources/official/58a951cc3ad141ddba2de649bf452713e36f2901521fbbacfa507f046a2806d9.json",
+    "evidence_ids": [
+      "VKT-E001",
+      "VKT-E002",
+      "VKT-E003",
+      "VKT-E004"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "source_ff5110166510826acb099063c819acdf5d0c176e91bf8e53389857fa056b2080",
+    "node_type": "source",
+    "label": "Plans and credits",
+    "summary": null,
+    "relative_file_path": "sources/official/ff5110166510826acb099063c819acdf5d0c176e91bf8e53389857fa056b2080.json",
+    "evidence_ids": [
+      "VKT-E005",
+      "VKT-E006",
+      "VKT-E007"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "source_7c6f4ee10486bb61d2d99aeb7a3be6addfc809ba77f1d6c68066c083bb2d748e",
+    "node_type": "source",
+    "label": "Check your usage",
+    "summary": null,
+    "relative_file_path": "sources/official/7c6f4ee10486bb61d2d99aeb7a3be6addfc809ba77f1d6c68066c083bb2d748e.json",
+    "evidence_ids": [
+      "VKT-E008",
+      "VKT-E009",
+      "VKT-E010"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "source_f55acc203c2916aebd91a309714d67cfd1d5b337a5b86c4c059c91d33026425e",
+    "node_type": "source",
+    "label": "What Viktor can do",
+    "summary": null,
+    "relative_file_path": "sources/official/f55acc203c2916aebd91a309714d67cfd1d5b337a5b86c4c059c91d33026425e.json",
+    "evidence_ids": [
+      "VKT-E011",
+      "VKT-E012"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "source_34579b8c3d7f63d360b9bf918e83978cd5651f0a29c385032cda1209f7b2a946",
+    "node_type": "source",
+    "label": "How to reduce Viktor credit costs",
+    "summary": null,
+    "relative_file_path": "sources/official/34579b8c3d7f63d360b9bf918e83978cd5651f0a29c385032cda1209f7b2a946.json",
+    "evidence_ids": [
+      "VKT-E013",
+      "VKT-E014",
+      "VKT-E015",
+      "VKT-E016"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "source_ea3a3dfeaa7e8bc7edbdd41cf2c3d8bfc367dc48d4c5f06ed4d7702a3a5d315a",
+    "node_type": "source",
+    "label": "Enterprise",
+    "summary": null,
+    "relative_file_path": "sources/official/ea3a3dfeaa7e8bc7edbdd41cf2c3d8bfc367dc48d4c5f06ed4d7702a3a5d315a.json",
+    "evidence_ids": [
+      "VKT-E017",
+      "VKT-E018"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "source_3f5cfec8669a404df7252d1203968dbf6d324d8f4f0fe7a3e739f3fee5ab799d",
+    "node_type": "source",
+    "label": "Approvals",
+    "summary": null,
+    "relative_file_path": "sources/official/3f5cfec8669a404df7252d1203968dbf6d324d8f4f0fe7a3e739f3fee5ab799d.json",
+    "evidence_ids": [
+      "VKT-E019"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "source_e662d2e0303df98612003b94cc818fed7ef959bfb295cc5cc529e8140bde957c",
+    "node_type": "source",
+    "label": "Connect your tools",
+    "summary": null,
+    "relative_file_path": "sources/official/e662d2e0303df98612003b94cc818fed7ef959bfb295cc5cc529e8140bde957c.json",
+    "evidence_ids": [
+      "VKT-E020"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "source_066d0519f46ea74006e3237f5d9d3421e3b6d2f3770f70b75d6184a658d89607",
+    "node_type": "source",
+    "label": "Integration directory",
+    "summary": null,
+    "relative_file_path": "sources/official/066d0519f46ea74006e3237f5d9d3421e3b6d2f3770f70b75d6184a658d89607.json",
+    "evidence_ids": [
+      "VKT-E021"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "source_a6453894d2f10aead689086839c226697040493f23c332e482a59bb2333b2aa4",
+    "node_type": "source",
+    "label": "Viktor homepage",
+    "summary": null,
+    "relative_file_path": "sources/official/a6453894d2f10aead689086839c226697040493f23c332e482a59bb2333b2aa4.json",
+    "evidence_ids": [
+      "VKT-E022",
+      "VKT-E023"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "source_6d2c8ee757cd95ab02f9c6f9b0849c733d0ae6b5751d5c7834190727ba787a2a",
+    "node_type": "source",
+    "label": "Viktor for business",
+    "summary": null,
+    "relative_file_path": "sources/official/6d2c8ee757cd95ab02f9c6f9b0849c733d0ae6b5751d5c7834190727ba787a2a.json",
+    "evidence_ids": [
+      "VKT-E024"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "source_ceadd8e3082ab0f859bd7021ff4b3dd5934c3ce15806d2c159f60b455461cb19",
+    "node_type": "source",
+    "label": "Founder on Series B and Viktor Jobs",
+    "summary": null,
+    "relative_file_path": "sources/official/ceadd8e3082ab0f859bd7021ff4b3dd5934c3ce15806d2c159f60b455461cb19.json",
+    "evidence_ids": [
+      "VKT-E025",
+      "VKT-E026",
+      "VKT-E027"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "source_375e3daeeb88ba18ad48a144d4f2168ede38b76bf6c917329e09199a233927ba",
+    "node_type": "source",
+    "label": "Changelog",
+    "summary": null,
+    "relative_file_path": "sources/official/375e3daeeb88ba18ad48a144d4f2168ede38b76bf6c917329e09199a233927ba.json",
+    "evidence_ids": [
+      "VKT-E028"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "source_a41e9d999bd25e6576e7c7d0305805260e1d4d6e35f7e4614ea911a0849799d1",
+    "node_type": "source",
+    "label": "Viktor Slack marketplace listing",
+    "summary": null,
+    "relative_file_path": "sources/official/a41e9d999bd25e6576e7c7d0305805260e1d4d6e35f7e4614ea911a0849799d1.json",
+    "evidence_ids": [
+      "VKT-E029"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "source_644b81b4b210671ad10ea1423964cbfc4e29374245fc2432b541c2e6244a31c2",
+    "node_type": "source",
+    "label": "Case study catalogue",
+    "summary": null,
+    "relative_file_path": "sources/case_studies/644b81b4b210671ad10ea1423964cbfc4e29374245fc2432b541c2e6244a31c2.json",
+    "evidence_ids": [
+      "VKT-E030"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "source_62113164d250738ff6de04b4b77c502a47cee51ba13f03a5e1a36b72027972a6",
+    "node_type": "source",
+    "label": "Element Turf: 62 workflows in two weeks",
+    "summary": null,
+    "relative_file_path": "sources/case_studies/62113164d250738ff6de04b4b77c502a47cee51ba13f03a5e1a36b72027972a6.json",
+    "evidence_ids": [
+      "VKT-E031"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "source_9ba90faa8a9a9347ae8ef0dd84e12c8a4f6f50eef9cd564877cf78f8fce9a071",
+    "node_type": "source",
+    "label": "helloBill daily operations",
+    "summary": null,
+    "relative_file_path": "sources/case_studies/9ba90faa8a9a9347ae8ef0dd84e12c8a4f6f50eef9cd564877cf78f8fce9a071.json",
+    "evidence_ids": [
+      "VKT-E032"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "source_fa2a59bf0faa27598e09f3ab69862a5d79c5ccfe0d52417fdaf1279d9559f461",
+    "node_type": "source",
+    "label": "TWL scheduled workflows",
+    "summary": null,
+    "relative_file_path": "sources/case_studies/fa2a59bf0faa27598e09f3ab69862a5d79c5ccfe0d52417fdaf1279d9559f461.json",
+    "evidence_ids": [
+      "VKT-E033"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "source_8fc78b505d87f1650917632a799e3cab51f51f2aa7ed0f0880672dae88f6fdd1",
+    "node_type": "source",
+    "label": "True Classic five functions",
+    "summary": null,
+    "relative_file_path": "sources/case_studies/8fc78b505d87f1650917632a799e3cab51f51f2aa7ed0f0880672dae88f6fdd1.json",
+    "evidence_ids": [
+      "VKT-E034"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "source_96de9a5b1da9da093117a4731f3d021f76f8d9c45246f9d889e1ef91cefe8c7d",
+    "node_type": "source",
+    "label": "Hampton operational adoption",
+    "summary": null,
+    "relative_file_path": "sources/case_studies/96de9a5b1da9da093117a4731f3d021f76f8d9c45246f9d889e1ef91cefe8c7d.json",
+    "evidence_ids": [
+      "VKT-E035"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "source_ac0fb56611327656f95394a9af42dbce204cd4121750b8df9348af89815d3e77",
+    "node_type": "source",
+    "label": "AlphaSignal",
+    "summary": null,
+    "relative_file_path": "sources/case_studies/ac0fb56611327656f95394a9af42dbce204cd4121750b8df9348af89815d3e77.json",
+    "evidence_ids": [
+      "VKT-E036"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "source_dd2069d5684fd77e077caba444af72e83858fcfc7a57cc4f420d1605027570f1",
+    "node_type": "source",
+    "label": "O8 agency",
+    "summary": null,
+    "relative_file_path": "sources/case_studies/dd2069d5684fd77e077caba444af72e83858fcfc7a57cc4f420d1605027570f1.json",
+    "evidence_ids": [
+      "VKT-E037"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "source_e3dc0fb3acc7f137c7993593bbf715d773914478edfafb32e0d1d89a2f745bde",
+    "node_type": "source",
+    "label": "Viktor product reviews",
+    "summary": null,
+    "relative_file_path": "sources/g2/e3dc0fb3acc7f137c7993593bbf715d773914478edfafb32e0d1d89a2f745bde.json",
+    "evidence_ids": [
+      "VKT-E038",
+      "VKT-E039",
+      "VKT-E040",
+      "VKT-E041"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "source_5e98722413a3470c1b729af26cc523578f362fa82e63dd0fe4a40309b221fdad",
+    "node_type": "source",
+    "label": "Viktor reviews",
+    "summary": null,
+    "relative_file_path": "sources/trustpilot/5e98722413a3470c1b729af26cc523578f362fa82e63dd0fe4a40309b221fdad.json",
+    "evidence_ids": [
+      "VKT-E042"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "source_7a01197b2663347a87be7b9736b3b8ae4d9cb557c9c054d336916e70311e4bad",
+    "node_type": "source",
+    "label": "Viktor reviews",
+    "summary": null,
+    "relative_file_path": "sources/producthunt/7a01197b2663347a87be7b9736b3b8ae4d9cb557c9c054d336916e70311e4bad.json",
+    "evidence_ids": [
+      "VKT-E043",
+      "VKT-E044"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "source_d53ed7cfde341c9130332dcfb6268f55680ba243bdca44c835aaf13142cf9b0d",
+    "node_type": "source",
+    "label": "Viktor AI login issue",
+    "summary": null,
+    "relative_file_path": "sources/reddit/d53ed7cfde341c9130332dcfb6268f55680ba243bdca44c835aaf13142cf9b0d.json",
+    "evidence_ids": [
+      "VKT-E045"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "source_d160a06e7a46d84f1e84c7866afa2dd38b4b5a2b8bd20db08c01b730923f2af5",
+    "node_type": "source",
+    "label": "Grzegorz Berezowski public test of Viktor",
+    "summary": null,
+    "relative_file_path": "sources/linkedin/d160a06e7a46d84f1e84c7866afa2dd38b4b5a2b8bd20db08c01b730923f2af5.json",
+    "evidence_ids": [
+      "VKT-E046"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "source_ee9b48e9923e42332b0330396ca47626fa506adb267074bc2e9453f31eaefa10",
+    "node_type": "source",
+    "label": "Viktor ships 11 improvements",
+    "summary": null,
+    "relative_file_path": "sources/linkedin/ee9b48e9923e42332b0330396ca47626fa506adb267074bc2e9453f31eaefa10.json",
+    "evidence_ids": [
+      "VKT-E047"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "source_abe25fb3c8688b6e24399ebea62bdba88bf63a2da63feed1209164c86682b1fb",
+    "node_type": "source",
+    "label": "Georgia Sarjeant paid partnership",
+    "summary": null,
+    "relative_file_path": "sources/linkedin/abe25fb3c8688b6e24399ebea62bdba88bf63a2da63feed1209164c86682b1fb.json",
+    "evidence_ids": [
+      "VKT-E048"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "source_c4f594a13ac9af6dc80eec3fe50e7757000293880ebbbf017c947837524f8c6b",
+    "node_type": "source",
+    "label": "Moe Lueker hands-on project management review",
+    "summary": null,
+    "relative_file_path": "sources/other/c4f594a13ac9af6dc80eec3fe50e7757000293880ebbbf017c947837524f8c6b.json",
+    "evidence_ids": [
+      "VKT-E049"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "source_e30fd0ef6445d0ba96ba2a61c51ffc166b993fe79b91cd8544cfc0a905250543",
+    "node_type": "source",
+    "label": "Scaling Europe interview with Viktor CEO",
+    "summary": null,
+    "relative_file_path": "sources/other/e30fd0ef6445d0ba96ba2a61c51ffc166b993fe79b91cd8544cfc0a905250543.json",
+    "evidence_ids": [
+      "VKT-E050"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "source_8c6cbfda0cef717165519c815b2abdeb48ccc480bd39c73aacbaa35df72040b2",
+    "node_type": "source",
+    "label": "Dealroom summary of Scaling Europe interview",
+    "summary": null,
+    "relative_file_path": "sources/other/8c6cbfda0cef717165519c815b2abdeb48ccc480bd39c73aacbaa35df72040b2.json",
+    "evidence_ids": [
+      "VKT-E051",
+      "VKT-E052"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "source_534abebd4b6b27e5b27b69c5ce5a93cd1ab1dcb028b137bd7cdc91bcfb8baf6e",
+    "node_type": "source",
+    "label": "Puls Biznesu founder interview",
+    "summary": null,
+    "relative_file_path": "sources/other/534abebd4b6b27e5b27b69c5ce5a93cd1ab1dcb028b137bd7cdc91bcfb8baf6e.json",
+    "evidence_ids": [
+      "VKT-E053"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "source_a535781563f161ef727a5f82870ae46caf6da8bc691938a4a86280cc6b6c6d2c",
+    "node_type": "source",
+    "label": "Viktor comparisons",
+    "summary": null,
+    "relative_file_path": "sources/other/a535781563f161ef727a5f82870ae46caf6da8bc691938a4a86280cc6b6c6d2c.json",
+    "evidence_ids": [
+      "VKT-E054"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "source_39d40c46c3b6d803b842920c724827189fcae42237e979f90a5a672816dfb058",
+    "node_type": "source",
+    "label": "Tasklet pricing",
+    "summary": null,
+    "relative_file_path": "sources/other/39d40c46c3b6d803b842920c724827189fcae42237e979f90a5a672816dfb058.json",
+    "evidence_ids": [
+      "VKT-E055"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "source_cb812b771c3fe4f636bcd8c78b9f0e07379ebb2a596fafb70462c3e9f939285b",
+    "node_type": "source",
+    "label": "ChatGPT Business overview",
+    "summary": null,
+    "relative_file_path": "sources/other/cb812b771c3fe4f636bcd8c78b9f0e07379ebb2a596fafb70462c3e9f939285b.json",
+    "evidence_ids": [
+      "VKT-E056"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "source_86caf916a2c42aa5157551e6b5a73d9a226764bce1b29f5e0432d6d626b0b16c",
+    "node_type": "source",
+    "label": "Tech.eu Series B report",
+    "summary": null,
+    "relative_file_path": "sources/other/86caf916a2c42aa5157551e6b5a73d9a226764bce1b29f5e0432d6d626b0b16c.json",
+    "evidence_ids": [
+      "VKT-E057"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "source_24ab5a54f588e43084b0b28e4ec19b62e1bd57c687ef646e9faf7adfc43476f6",
+    "node_type": "source",
+    "label": "Passionfroot partner story",
+    "summary": null,
+    "relative_file_path": "sources/other/24ab5a54f588e43084b0b28e4ec19b62e1bd57c687ef646e9faf7adfc43476f6.json",
+    "evidence_ids": [
+      "VKT-E058"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "source_2ceef4a19902303ed2a2e44d98671e0393bbd1acdd9fa6a544ec5f38dfae40f9",
+    "node_type": "source",
+    "label": "Sifted CEO interview",
+    "summary": null,
+    "relative_file_path": "sources/other/2ceef4a19902303ed2a2e44d98671e0393bbd1acdd9fa6a544ec5f38dfae40f9.json",
+    "evidence_ids": [],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "evidence_f68a625660a096c5060a9ab9906439830dfc85aebf827076e89b81361d0480d5",
+    "node_type": "evidence",
+    "label": "VKT-E001",
+    "summary": null,
+    "relative_file_path": "evidence/f68a625660a096c5060a9ab9906439830dfc85aebf827076e89b81361d0480d5.json",
+    "evidence_ids": [
+      "VKT-E001"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "evidence_385c2ed80a6d3cc46d3a1b8e66a09b74e7477a18ce2a77bb304c80290d01ac56",
+    "node_type": "evidence",
+    "label": "VKT-E002",
+    "summary": null,
+    "relative_file_path": "evidence/385c2ed80a6d3cc46d3a1b8e66a09b74e7477a18ce2a77bb304c80290d01ac56.json",
+    "evidence_ids": [
+      "VKT-E002"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "evidence_ad986f51737868406617b1c9d84a0fd6cf0372bb5be4fb909e533ae714da449f",
+    "node_type": "evidence",
+    "label": "VKT-E003",
+    "summary": null,
+    "relative_file_path": "evidence/ad986f51737868406617b1c9d84a0fd6cf0372bb5be4fb909e533ae714da449f.json",
+    "evidence_ids": [
+      "VKT-E003"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "evidence_8aaac31ab27c62c07c0f23090ae5e37c0f57637150570942c5c1f675bfbfdf60",
+    "node_type": "evidence",
+    "label": "VKT-E004",
+    "summary": null,
+    "relative_file_path": "evidence/8aaac31ab27c62c07c0f23090ae5e37c0f57637150570942c5c1f675bfbfdf60.json",
+    "evidence_ids": [
+      "VKT-E004"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "evidence_31d7945632bfd31c0856ae10cc2a8ea09bea0b0e42726c2b184a48ce1f31303b",
+    "node_type": "evidence",
+    "label": "VKT-E005",
+    "summary": null,
+    "relative_file_path": "evidence/31d7945632bfd31c0856ae10cc2a8ea09bea0b0e42726c2b184a48ce1f31303b.json",
+    "evidence_ids": [
+      "VKT-E005"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "evidence_ca761cf171dc172a6caaf1f5ae27a8fabb0f5789c7533c8a2e833695972735a8",
+    "node_type": "evidence",
+    "label": "VKT-E006",
+    "summary": null,
+    "relative_file_path": "evidence/ca761cf171dc172a6caaf1f5ae27a8fabb0f5789c7533c8a2e833695972735a8.json",
+    "evidence_ids": [
+      "VKT-E006"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "evidence_31e45ce5566542973d3a7fa3e15be67259a240c781a98ec60d22137c53f15655",
+    "node_type": "evidence",
+    "label": "VKT-E007",
+    "summary": null,
+    "relative_file_path": "evidence/31e45ce5566542973d3a7fa3e15be67259a240c781a98ec60d22137c53f15655.json",
+    "evidence_ids": [
+      "VKT-E007"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "evidence_170d9b2dbb6897adf37fa6ef887534d84f22fbdc3c0bf7263dcbcdf4811cb680",
+    "node_type": "evidence",
+    "label": "VKT-E008",
+    "summary": null,
+    "relative_file_path": "evidence/170d9b2dbb6897adf37fa6ef887534d84f22fbdc3c0bf7263dcbcdf4811cb680.json",
+    "evidence_ids": [
+      "VKT-E008"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "evidence_6a5e6a8ada5c009975cdb61ace10a9e9f5f29940e85171b474793bf2b9df9faf",
+    "node_type": "evidence",
+    "label": "VKT-E009",
+    "summary": null,
+    "relative_file_path": "evidence/6a5e6a8ada5c009975cdb61ace10a9e9f5f29940e85171b474793bf2b9df9faf.json",
+    "evidence_ids": [
+      "VKT-E009"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "evidence_1d6ea23e452d1f64784645c9a63a75686448379d037bdd7b1e6e156df02b691e",
+    "node_type": "evidence",
+    "label": "VKT-E010",
+    "summary": null,
+    "relative_file_path": "evidence/1d6ea23e452d1f64784645c9a63a75686448379d037bdd7b1e6e156df02b691e.json",
+    "evidence_ids": [
+      "VKT-E010"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "evidence_9cd26930398e07919c91ce550296857df24db56d8137ca630fe907bbc4e06cac",
+    "node_type": "evidence",
+    "label": "VKT-E011",
+    "summary": null,
+    "relative_file_path": "evidence/9cd26930398e07919c91ce550296857df24db56d8137ca630fe907bbc4e06cac.json",
+    "evidence_ids": [
+      "VKT-E011"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "evidence_05270677fca9a19baaa49c123342b4eaabd1750f5e2266c0384ddd97fa4a48a0",
+    "node_type": "evidence",
+    "label": "VKT-E012",
+    "summary": null,
+    "relative_file_path": "evidence/05270677fca9a19baaa49c123342b4eaabd1750f5e2266c0384ddd97fa4a48a0.json",
+    "evidence_ids": [
+      "VKT-E012"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "evidence_b8ccb4782e7967f10549149f4c48861435bea9652341654b805ef412a113e3b5",
+    "node_type": "evidence",
+    "label": "VKT-E013",
+    "summary": null,
+    "relative_file_path": "evidence/b8ccb4782e7967f10549149f4c48861435bea9652341654b805ef412a113e3b5.json",
+    "evidence_ids": [
+      "VKT-E013"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "evidence_ffc7892be27b7b0a5b1ece0243ed2ffcd2b6bbe752a5c5c2d2b2dabe945818d2",
+    "node_type": "evidence",
+    "label": "VKT-E014",
+    "summary": null,
+    "relative_file_path": "evidence/ffc7892be27b7b0a5b1ece0243ed2ffcd2b6bbe752a5c5c2d2b2dabe945818d2.json",
+    "evidence_ids": [
+      "VKT-E014"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "evidence_06b6926ef15d76a958763f1eadfa15cc07cc83e6a4243be34a438f0f88064d00",
+    "node_type": "evidence",
+    "label": "VKT-E015",
+    "summary": null,
+    "relative_file_path": "evidence/06b6926ef15d76a958763f1eadfa15cc07cc83e6a4243be34a438f0f88064d00.json",
+    "evidence_ids": [
+      "VKT-E015"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "evidence_ee9e0d3f52c20d74f4b25f695e368359e34abc99f4642ab506acabb7a7a26ace",
+    "node_type": "evidence",
+    "label": "VKT-E016",
+    "summary": null,
+    "relative_file_path": "evidence/ee9e0d3f52c20d74f4b25f695e368359e34abc99f4642ab506acabb7a7a26ace.json",
+    "evidence_ids": [
+      "VKT-E016"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "evidence_e6ce5a1905bc450073c4b7bea6a6e9b52b4312ac993aa8d5da48bf199064588f",
+    "node_type": "evidence",
+    "label": "VKT-E017",
+    "summary": null,
+    "relative_file_path": "evidence/e6ce5a1905bc450073c4b7bea6a6e9b52b4312ac993aa8d5da48bf199064588f.json",
+    "evidence_ids": [
+      "VKT-E017"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "evidence_30aee8a6b4f52516d63d97ddba011ce2c8a3b8e1ff2900f86ac896be84dd121c",
+    "node_type": "evidence",
+    "label": "VKT-E018",
+    "summary": null,
+    "relative_file_path": "evidence/30aee8a6b4f52516d63d97ddba011ce2c8a3b8e1ff2900f86ac896be84dd121c.json",
+    "evidence_ids": [
+      "VKT-E018"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "evidence_744d83cd1bd1fe6011fd00f196681e025d34a16b53c71e7fc90f6a4b0c25ff66",
+    "node_type": "evidence",
+    "label": "VKT-E019",
+    "summary": null,
+    "relative_file_path": "evidence/744d83cd1bd1fe6011fd00f196681e025d34a16b53c71e7fc90f6a4b0c25ff66.json",
+    "evidence_ids": [
+      "VKT-E019"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "evidence_32bebdf3eb41fdf58eeee855e11d560a6766f2bdcb16d6be38da6268c50afa21",
+    "node_type": "evidence",
+    "label": "VKT-E020",
+    "summary": null,
+    "relative_file_path": "evidence/32bebdf3eb41fdf58eeee855e11d560a6766f2bdcb16d6be38da6268c50afa21.json",
+    "evidence_ids": [
+      "VKT-E020"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "evidence_21593f828b9bb8e7d9ff4a2b2394a9bb340c91a803ce2b7577ee3dd964582b8f",
+    "node_type": "evidence",
+    "label": "VKT-E021",
+    "summary": null,
+    "relative_file_path": "evidence/21593f828b9bb8e7d9ff4a2b2394a9bb340c91a803ce2b7577ee3dd964582b8f.json",
+    "evidence_ids": [
+      "VKT-E021"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "evidence_9988de401bcdd5c5181b15d45654de6501706a55448f0f1ba759ce73fa3138b6",
+    "node_type": "evidence",
+    "label": "VKT-E022",
+    "summary": null,
+    "relative_file_path": "evidence/9988de401bcdd5c5181b15d45654de6501706a55448f0f1ba759ce73fa3138b6.json",
+    "evidence_ids": [
+      "VKT-E022"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "evidence_c748a1759e66c2728b807b7ce1334fa187fe8243a25b84f4e5758882b3166703",
+    "node_type": "evidence",
+    "label": "VKT-E023",
+    "summary": null,
+    "relative_file_path": "evidence/c748a1759e66c2728b807b7ce1334fa187fe8243a25b84f4e5758882b3166703.json",
+    "evidence_ids": [
+      "VKT-E023"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "evidence_47d0bebf51450f82ecaeb3a1af1538c9486fba68fc9f7cc2f7bc2051e678bfe7",
+    "node_type": "evidence",
+    "label": "VKT-E024",
+    "summary": null,
+    "relative_file_path": "evidence/47d0bebf51450f82ecaeb3a1af1538c9486fba68fc9f7cc2f7bc2051e678bfe7.json",
+    "evidence_ids": [
+      "VKT-E024"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "evidence_2f91f0e6d3b55384a0b2f5830badd939b2f0e404361379a97b433cf36a42af41",
+    "node_type": "evidence",
+    "label": "VKT-E025",
+    "summary": null,
+    "relative_file_path": "evidence/2f91f0e6d3b55384a0b2f5830badd939b2f0e404361379a97b433cf36a42af41.json",
+    "evidence_ids": [
+      "VKT-E025"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "evidence_94e2aef291144fae0c93686c52c0f2d0fe403960eebecc84f66f71b482f0a19e",
+    "node_type": "evidence",
+    "label": "VKT-E026",
+    "summary": null,
+    "relative_file_path": "evidence/94e2aef291144fae0c93686c52c0f2d0fe403960eebecc84f66f71b482f0a19e.json",
+    "evidence_ids": [
+      "VKT-E026"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "evidence_3b4fb9092c5e5f9229f621760dbb2be64d47f5197b0142e8600a3f0e8c13bb5d",
+    "node_type": "evidence",
+    "label": "VKT-E027",
+    "summary": null,
+    "relative_file_path": "evidence/3b4fb9092c5e5f9229f621760dbb2be64d47f5197b0142e8600a3f0e8c13bb5d.json",
+    "evidence_ids": [
+      "VKT-E027"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "evidence_273755acf26d65a728451302b6a5734a99a711d2c234e9e1ee91ad7369ded389",
+    "node_type": "evidence",
+    "label": "VKT-E028",
+    "summary": null,
+    "relative_file_path": "evidence/273755acf26d65a728451302b6a5734a99a711d2c234e9e1ee91ad7369ded389.json",
+    "evidence_ids": [
+      "VKT-E028"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "evidence_3944f129ad696c5b046f475eaf57cfba13b92cb3824080b37cbefae2abb6300d",
+    "node_type": "evidence",
+    "label": "VKT-E029",
+    "summary": null,
+    "relative_file_path": "evidence/3944f129ad696c5b046f475eaf57cfba13b92cb3824080b37cbefae2abb6300d.json",
+    "evidence_ids": [
+      "VKT-E029"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "evidence_f35e8dfabe5ab04c0016b4d462e9b13ccf13ef89ba57605d97ea05e3f13cad81",
+    "node_type": "evidence",
+    "label": "VKT-E030",
+    "summary": null,
+    "relative_file_path": "evidence/f35e8dfabe5ab04c0016b4d462e9b13ccf13ef89ba57605d97ea05e3f13cad81.json",
+    "evidence_ids": [
+      "VKT-E030"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "evidence_653b13ecc2091c4b99bbb55791c4502b94e32d8b7222061a4ee7474c4c58062b",
+    "node_type": "evidence",
+    "label": "VKT-E031",
+    "summary": null,
+    "relative_file_path": "evidence/653b13ecc2091c4b99bbb55791c4502b94e32d8b7222061a4ee7474c4c58062b.json",
+    "evidence_ids": [
+      "VKT-E031"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "evidence_15508f8cacb7a1a0a749c1f296f96d49f7658b888b7a22cd7b6bcea1d0d84874",
+    "node_type": "evidence",
+    "label": "VKT-E032",
+    "summary": null,
+    "relative_file_path": "evidence/15508f8cacb7a1a0a749c1f296f96d49f7658b888b7a22cd7b6bcea1d0d84874.json",
+    "evidence_ids": [
+      "VKT-E032"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "evidence_3c14e30fe7776e7635a5405e50d7a1db899958ad76e579a4667a490297ccd641",
+    "node_type": "evidence",
+    "label": "VKT-E033",
+    "summary": null,
+    "relative_file_path": "evidence/3c14e30fe7776e7635a5405e50d7a1db899958ad76e579a4667a490297ccd641.json",
+    "evidence_ids": [
+      "VKT-E033"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "evidence_130b5cc10a824bf8dbca4ef14bf84843b8a696e3d2428e1038c445cee48cf72c",
+    "node_type": "evidence",
+    "label": "VKT-E034",
+    "summary": null,
+    "relative_file_path": "evidence/130b5cc10a824bf8dbca4ef14bf84843b8a696e3d2428e1038c445cee48cf72c.json",
+    "evidence_ids": [
+      "VKT-E034"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "evidence_bdd572bb5de37224e3ca36069bf63cc1cfa3e5272a08954a18afa1eee0b00254",
+    "node_type": "evidence",
+    "label": "VKT-E035",
+    "summary": null,
+    "relative_file_path": "evidence/bdd572bb5de37224e3ca36069bf63cc1cfa3e5272a08954a18afa1eee0b00254.json",
+    "evidence_ids": [
+      "VKT-E035"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "evidence_73f59a705e0d80e591a37ca9d813396eca6c6af8c01081be809f5e9ea95f1771",
+    "node_type": "evidence",
+    "label": "VKT-E036",
+    "summary": null,
+    "relative_file_path": "evidence/73f59a705e0d80e591a37ca9d813396eca6c6af8c01081be809f5e9ea95f1771.json",
+    "evidence_ids": [
+      "VKT-E036"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "evidence_b68dc13d9c416a2c853accbe660ff66603b6d34140b62270d3c12e0feeae12aa",
+    "node_type": "evidence",
+    "label": "VKT-E037",
+    "summary": null,
+    "relative_file_path": "evidence/b68dc13d9c416a2c853accbe660ff66603b6d34140b62270d3c12e0feeae12aa.json",
+    "evidence_ids": [
+      "VKT-E037"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "evidence_88a37222391f29cb4d24068e60f217a1404b94ad50a38c50cbe92aeb1fb12a41",
+    "node_type": "evidence",
+    "label": "VKT-E038",
+    "summary": null,
+    "relative_file_path": "evidence/88a37222391f29cb4d24068e60f217a1404b94ad50a38c50cbe92aeb1fb12a41.json",
+    "evidence_ids": [
+      "VKT-E038"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "evidence_dfc08c8bee4397862bcdcf07a6773aac69b68e46d5793945b69dd179425c078c",
+    "node_type": "evidence",
+    "label": "VKT-E039",
+    "summary": null,
+    "relative_file_path": "evidence/dfc08c8bee4397862bcdcf07a6773aac69b68e46d5793945b69dd179425c078c.json",
+    "evidence_ids": [
+      "VKT-E039"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "evidence_ca66b9f7de5d2e75c3e1b711410b6623074d8587910c6d80f88797e7b1ea975c",
+    "node_type": "evidence",
+    "label": "VKT-E040",
+    "summary": null,
+    "relative_file_path": "evidence/ca66b9f7de5d2e75c3e1b711410b6623074d8587910c6d80f88797e7b1ea975c.json",
+    "evidence_ids": [
+      "VKT-E040"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "evidence_f3e11d44b0bce1c167e368a7cdde301ff3f62e649a54638cd375e4b4f6982075",
+    "node_type": "evidence",
+    "label": "VKT-E041",
+    "summary": null,
+    "relative_file_path": "evidence/f3e11d44b0bce1c167e368a7cdde301ff3f62e649a54638cd375e4b4f6982075.json",
+    "evidence_ids": [
+      "VKT-E041"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "evidence_f9768deac9d4c23951b48c4c0f6390606f7008be98ce6174ccba50fceddcff73",
+    "node_type": "evidence",
+    "label": "VKT-E042",
+    "summary": null,
+    "relative_file_path": "evidence/f9768deac9d4c23951b48c4c0f6390606f7008be98ce6174ccba50fceddcff73.json",
+    "evidence_ids": [
+      "VKT-E042"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "evidence_92f5c49fd2813f3256abc25a48968da9b30916b46b7be567f45e306bc05bdb5c",
+    "node_type": "evidence",
+    "label": "VKT-E043",
+    "summary": null,
+    "relative_file_path": "evidence/92f5c49fd2813f3256abc25a48968da9b30916b46b7be567f45e306bc05bdb5c.json",
+    "evidence_ids": [
+      "VKT-E043"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "evidence_0c3a0f3e1dc3edc0b0be43c5ebbbdb7cfaf3fb5777423b2e9465048d15c92a7e",
+    "node_type": "evidence",
+    "label": "VKT-E044",
+    "summary": null,
+    "relative_file_path": "evidence/0c3a0f3e1dc3edc0b0be43c5ebbbdb7cfaf3fb5777423b2e9465048d15c92a7e.json",
+    "evidence_ids": [
+      "VKT-E044"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "evidence_b9685abe005c12cbdc7cb7da8b475e3bbd37b292e03b0e717bf4fddaa0d031fd",
+    "node_type": "evidence",
+    "label": "VKT-E045",
+    "summary": null,
+    "relative_file_path": "evidence/b9685abe005c12cbdc7cb7da8b475e3bbd37b292e03b0e717bf4fddaa0d031fd.json",
+    "evidence_ids": [
+      "VKT-E045"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "evidence_4961e7898befea9c9ce242d0a7f8c0f945417b044ea8ef863716116649c83b37",
+    "node_type": "evidence",
+    "label": "VKT-E046",
+    "summary": null,
+    "relative_file_path": "evidence/4961e7898befea9c9ce242d0a7f8c0f945417b044ea8ef863716116649c83b37.json",
+    "evidence_ids": [
+      "VKT-E046"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "evidence_e365acd9329d6d97d8c3e00f4be287c233a6b9b7169098405387cdfaa6127c5d",
+    "node_type": "evidence",
+    "label": "VKT-E047",
+    "summary": null,
+    "relative_file_path": "evidence/e365acd9329d6d97d8c3e00f4be287c233a6b9b7169098405387cdfaa6127c5d.json",
+    "evidence_ids": [
+      "VKT-E047"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "evidence_cc6ccedb327b8c868f5390281f3025a1a09c26640ad564f2c6fa370656a3947a",
+    "node_type": "evidence",
+    "label": "VKT-E048",
+    "summary": null,
+    "relative_file_path": "evidence/cc6ccedb327b8c868f5390281f3025a1a09c26640ad564f2c6fa370656a3947a.json",
+    "evidence_ids": [
+      "VKT-E048"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "evidence_e17df58e5a8ec7bff29041aee222a77b29dc041bb60f22342a9a7b0b79356965",
+    "node_type": "evidence",
+    "label": "VKT-E049",
+    "summary": null,
+    "relative_file_path": "evidence/e17df58e5a8ec7bff29041aee222a77b29dc041bb60f22342a9a7b0b79356965.json",
+    "evidence_ids": [
+      "VKT-E049"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "evidence_c4230834f1713276500764d7703fe0116e58bdf7583f4944fa7f6c55055ce9e2",
+    "node_type": "evidence",
+    "label": "VKT-E050",
+    "summary": null,
+    "relative_file_path": "evidence/c4230834f1713276500764d7703fe0116e58bdf7583f4944fa7f6c55055ce9e2.json",
+    "evidence_ids": [
+      "VKT-E050"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "evidence_aaafbcc901531d8374b34e37445371ef00665db0aa6bd93c3b7884284ece0371",
+    "node_type": "evidence",
+    "label": "VKT-E051",
+    "summary": null,
+    "relative_file_path": "evidence/aaafbcc901531d8374b34e37445371ef00665db0aa6bd93c3b7884284ece0371.json",
+    "evidence_ids": [
+      "VKT-E051"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "evidence_f0dfbbfe38df220dfcb15a9d6f73d19f701d23f8f23f8f22a90b9387aec64a70",
+    "node_type": "evidence",
+    "label": "VKT-E052",
+    "summary": null,
+    "relative_file_path": "evidence/f0dfbbfe38df220dfcb15a9d6f73d19f701d23f8f23f8f22a90b9387aec64a70.json",
+    "evidence_ids": [
+      "VKT-E052"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "evidence_ecfd94530ef583073472f87c76cac83a63192feffc22894616d7054c9de7665d",
+    "node_type": "evidence",
+    "label": "VKT-E053",
+    "summary": null,
+    "relative_file_path": "evidence/ecfd94530ef583073472f87c76cac83a63192feffc22894616d7054c9de7665d.json",
+    "evidence_ids": [
+      "VKT-E053"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "evidence_98ca3ac952fb77a8ea6ec4f776528be6494dfba6f18398a98ed7334cac30b9e3",
+    "node_type": "evidence",
+    "label": "VKT-E054",
+    "summary": null,
+    "relative_file_path": "evidence/98ca3ac952fb77a8ea6ec4f776528be6494dfba6f18398a98ed7334cac30b9e3.json",
+    "evidence_ids": [
+      "VKT-E054"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "evidence_807661bf046c4c4f5b789dbc27e26e281f32122fb587631e1357fb68e797c1fc",
+    "node_type": "evidence",
+    "label": "VKT-E055",
+    "summary": null,
+    "relative_file_path": "evidence/807661bf046c4c4f5b789dbc27e26e281f32122fb587631e1357fb68e797c1fc.json",
+    "evidence_ids": [
+      "VKT-E055"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "evidence_c36a137e4787efebf109096e438b1aa2571d124d555f59fabcdd825560b7dc82",
+    "node_type": "evidence",
+    "label": "VKT-E056",
+    "summary": null,
+    "relative_file_path": "evidence/c36a137e4787efebf109096e438b1aa2571d124d555f59fabcdd825560b7dc82.json",
+    "evidence_ids": [
+      "VKT-E056"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "evidence_78365e83da33db0909bb2ee70de8f1d0b578ac060242c71d084fe4bf13515fa6",
+    "node_type": "evidence",
+    "label": "VKT-E057",
+    "summary": null,
+    "relative_file_path": "evidence/78365e83da33db0909bb2ee70de8f1d0b578ac060242c71d084fe4bf13515fa6.json",
+    "evidence_ids": [
+      "VKT-E057"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  },
+  {
+    "node_id": "evidence_8e2909faa79e3075c265292ffdcad2a0b56bc09a1a65df9080f2a89fa9529e23",
+    "node_type": "evidence",
+    "label": "VKT-E058",
+    "summary": null,
+    "relative_file_path": "evidence/8e2909faa79e3075c265292ffdcad2a0b56bc09a1a65df9080f2a89fa9529e23.json",
+    "evidence_ids": [
+      "VKT-E058"
+    ],
+    "updated_at": "2026-12-19T11:42:36.533Z"
+  }
+]

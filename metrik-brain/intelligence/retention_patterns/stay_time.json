@@ -1,0 +1,32 @@
+{
+  "pattern_id": "stay_time",
+  "title": "Time returned to teams",
+  "category": "time",
+  "direction": "stay",
+  "description": "Scheduled work and faster research reportedly reduced manual effort.",
+  "supporting_evidence_ids": [
+    "VKT-E033",
+    "VKT-E034",
+    "VKT-E039"
+  ],
+  "contradicting_evidence_ids": [],
+  "unique_source_count": 3,
+  "evidence_count": 3,
+  "evidence_origin": "public_research",
+  "applicable_customer_characteristics": [
+    "Operations and support"
+  ],
+  "possible_business_implication": "Less repetitive work may justify spend.",
+  "recommended_investigation": "Measure time saved against a baseline.",
+  "limitations": [
+    "Reported themes only. No verified renewal, cancellation or population rate.",
+    "Vendor-authored case; cached page; month precision only.",
+    "Selected case; reported timing not controlled evaluation.",
+    "Self-selected reviews; verification not independent outcome audit; dynamic counts."
+  ],
+  "source_urls": [
+    "https://viktor.com/case-study/twl",
+    "https://viktor.com/case-study/true-classic",
+    "https://www.g2.com/products/viktor-com/reviews"
+  ]
+}

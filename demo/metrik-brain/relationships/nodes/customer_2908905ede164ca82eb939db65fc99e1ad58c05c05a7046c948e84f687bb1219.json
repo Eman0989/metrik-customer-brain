@@ -1,0 +1,11 @@
+{
+  "node_id": "customer_2908905ede164ca82eb939db65fc99e1ad58c05c05a7046c948e84f687bb1219",
+  "node_type": "customer",
+  "label": "Demo productive",
+  "summary": null,
+  "relative_file_path": "customers/2908905ede164ca82eb939db65fc99e1ad58c05c05a7046c948e84f687bb1219.json",
+  "evidence_ids": [
+    "ev_1"
+  ],
+  "updated_at": "2026-12-19T11:42:36.503Z"
+}

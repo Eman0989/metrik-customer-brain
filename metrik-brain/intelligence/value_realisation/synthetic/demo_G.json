@@ -1,0 +1,77 @@
+{
+  "customer_id": "demo_G",
+  "dataset_scope": "synthetic",
+  "value": {
+    "customer_id": "demo_G",
+    "dataset_scope": "synthetic",
+    "value_classification": "HIGH_VALUE",
+    "value_evidence_type": "INFERRED_VALUE",
+    "positive_indicators": [
+      "Reliable task completion (technical only)",
+      "High output acceptance",
+      "Recurring automation"
+    ],
+    "negative_indicators": [],
+    "achieved_objectives": [],
+    "unmet_objectives": [],
+    "supporting_evidence_ids": [],
+    "supporting_measurements": {
+      "task_success_rate": 96,
+      "failure_rate": 4,
+      "acceptance": 95.83333333333334,
+      "recurring_workflows": 2,
+      "retry_rate": 2,
+      "abandonment_rate": 0
+    },
+    "measurement_ids": [
+      "demo_G",
+      "intent_G",
+      "usage_G"
+    ],
+    "missing_information": [
+      "verified business outcome",
+      "original objectives"
+    ],
+    "confidence": "limited",
+    "explanation": "Accepted outputs coincide with reliable recurring work.",
+    "limitations": [
+      "No financial ROI or renewal is established.",
+      "Usage volume and vendor margin are independent of this assessment."
+    ]
+  },
+  "matrix": {
+    "classification": "HIGH_USAGE_HIGH_VALUE",
+    "consumption_rate": 70,
+    "interpretation": "Investigate expansion only after confirming capacity constraints and expected adoption."
+  },
+  "time_to_value": {
+    "first_successful_task_days": null,
+    "first_accepted_output_days": null,
+    "first_recurring_workflow_days": null,
+    "first_verified_outcome_days": null,
+    "limitations": [
+      "Elapsed days from timestamped signup. Missing events do not prove inactivity."
+    ]
+  },
+  "diagnosis": {
+    "customer_id": "demo_G",
+    "dataset_scope": "synthetic",
+    "classification": "INSUFFICIENT_EVIDENCE",
+    "findings": [],
+    "investigation": "Collect outcome and cost evidence",
+    "corrective_actions": [
+      "Avoid a fit judgement"
+    ],
+    "evidence_ids": [],
+    "limitations": [
+      "Diagnostic only. Neither industry nor negative contribution warrants exclusion.",
+      "Full statement basis where available."
+    ]
+  },
+  "contribution": null,
+  "contribution_basis": "full_statement",
+  "currency": null,
+  "period": null,
+  "revenue_basis": "statement_period",
+  "workflows": []
+}

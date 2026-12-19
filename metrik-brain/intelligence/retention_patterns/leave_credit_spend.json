@@ -1,0 +1,29 @@
+{
+  "pattern_id": "leave_credit_spend",
+  "title": "Unexpected credit spend",
+  "category": "credit_spend",
+  "direction": "leave",
+  "description": "Unwanted suggested tasks and apparent unused automations depleted credits.",
+  "supporting_evidence_ids": [
+    "VKT-E041",
+    "VKT-E042"
+  ],
+  "contradicting_evidence_ids": [],
+  "unique_source_count": 2,
+  "evidence_count": 2,
+  "evidence_origin": "public_research",
+  "applicable_customer_characteristics": [
+    "Teams experimenting with routines"
+  ],
+  "possible_business_implication": "Useful work may compete with unwanted runs.",
+  "recommended_investigation": "Audit run logs with the owner before changing plans.",
+  "limitations": [
+    "Reported themes only. No verified renewal, cancellation or population rate.",
+    "Self-selected reviews; verification not independent outcome audit; dynamic counts.",
+    "Accessible open was cached older than search snippet; individual review permalink inaccessible."
+  ],
+  "source_urls": [
+    "https://www.g2.com/products/viktor-com/reviews",
+    "https://www.trustpilot.com/review/viktor.com"
+  ]
+}

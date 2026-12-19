@@ -1,0 +1,214 @@
+{
+  "request": {
+    "mode": "customer_consultant",
+    "dataset_scope": "preview_v2",
+    "synthetic_demo": true,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can my current plan support 20 employees?"
+      }
+    ]
+  },
+  "http_status": 200,
+  "events": [
+    {
+      "type": "start",
+      "messageId": "0a807260-75b5-46ff-89aa-f92e90beba84"
+    },
+    {
+      "type": "data-trace",
+      "data": {
+        "trace_id": "0a807260-75b5-46ff-89aa-f92e90beba84",
+        "conversation_id": "0a807260-75b5-46ff-89aa-f92e90beba84",
+        "dataset_scope": "preview_v2"
+      }
+    },
+    {
+      "type": "data-activity",
+      "id": "ea9a5ffa-c669-4362-8926-9b6b5db5cd71",
+      "data": {
+        "event_id": "ea9a5ffa-c669-4362-8926-9b6b5db5cd71",
+        "tool_name": "myUsage",
+        "display_label": "Check your usage and adoption",
+        "status": "running",
+        "started_at": "2026-12-19T13:03:11.459Z",
+        "completed_at": null,
+        "duration_ms": null,
+        "result_count": null,
+        "evidence_ids": [],
+        "dataset_scope": "preview_v2"
+      }
+    },
+    {
+      "type": "data-activity",
+      "id": "ea9a5ffa-c669-4362-8926-9b6b5db5cd71",
+      "data": {
+        "event_id": "ea9a5ffa-c669-4362-8926-9b6b5db5cd71",
+        "tool_name": "myUsage",
+        "display_label": "Check your usage and adoption",
+        "status": "completed",
+        "started_at": "2026-12-19T13:03:11.459Z",
+        "completed_at": "2026-12-19T13:03:11.459Z",
+        "duration_ms": 0,
+        "result_count": 1,
+        "evidence_ids": [],
+        "dataset_scope": "preview_v2"
+      }
+    },
+    {
+      "type": "data-activity",
+      "id": "8b57299b-8743-415a-bfeb-f5953196b035",
+      "data": {
+        "event_id": "8b57299b-8743-415a-bfeb-f5953196b035",
+        "tool_name": "myCapacity",
+        "display_label": "Calculate hypothetical team capacity",
+        "status": "running",
+        "started_at": "2026-12-19T13:03:11.459Z",
+        "completed_at": null,
+        "duration_ms": null,
+        "result_count": null,
+        "evidence_ids": [],
+        "dataset_scope": "preview_v2"
+      }
+    },
+    {
+      "type": "data-activity",
+      "id": "8b57299b-8743-415a-bfeb-f5953196b035",
+      "data": {
+        "event_id": "8b57299b-8743-415a-bfeb-f5953196b035",
+        "tool_name": "myCapacity",
+        "display_label": "Calculate hypothetical team capacity",
+        "status": "completed",
+        "started_at": "2026-12-19T13:03:11.459Z",
+        "completed_at": "2026-12-19T13:03:11.460Z",
+        "duration_ms": 1,
+        "result_count": 1,
+        "evidence_ids": [],
+        "dataset_scope": "preview_v2"
+      }
+    },
+    {
+      "type": "text-start",
+      "id": "0a807260-75b5-46ff-89aa-f92e90beba84"
+    },
+    {
+      "type": "text-delta",
+      "id": "0a807260-75b5-46ff-89aa-f92e90beba84",
+      "delta": "The finding: for this hypothetical rollout to 20 users, the allowance would not cover expected usage.\n"
+    },
+    {
+      "type": "text-delta",
+      "id": "0a807260-75b5-46ff-89aa-f92e90beba84",
+      "delta": "Business consequence: using the same usage per active user, the projected credits are 112000 against an allocated 40000, leaving a hypothetical shortfall of 72000.\n"
+    },
+    {
+      "type": "text-delta",
+      "id": "0a807260-75b5-46ff-89aa-f92e90beba84",
+      "delta": "Next step: test a small group first and inspect repeated requests, failed runs, and unused recurring outputs before changing the workflow.\n"
+    },
+    {
+      "type": "text-delta",
+      "id": "0a807260-75b5-46ff-89aa-f92e90beba84",
+      "delta": "Practical check:\n"
+    },
+    {
+      "type": "text-delta",
+      "id": "0a807260-75b5-46ff-89aa-f92e90beba84",
+      "delta": "- Target: 20 users\n"
+    },
+    {
+      "type": "text-delta",
+      "id": "0a807260-75b5-46ff-89aa-f92e90beba84",
+      "delta": "- Allowance: 40000 credits\n"
+    },
+    {
+      "type": "text-delta",
+      "id": "0a807260-75b5-46ff-89aa-f92e90beba84",
+      "delta": "- Projected credits: 112000\n"
+    },
+    {
+      "type": "text-delta",
+      "id": "0a807260-75b5-46ff-89aa-f92e90beba84",
+      "delta": "- Shortfall: 72000\n"
+    },
+    {
+      "type": "text-delta",
+      "id": "0a807260-75b5-46ff-89aa-f92e90beba84",
+      "delta": "If you want, I can help you turn this into a small pilot plan.\n"
+    },
+    {
+      "type": "data-citation",
+      "data": {
+        "citation_id": "ref-1",
+        "record_ref": "C1",
+        "title": "Your usage summary",
+        "source_type": "usage",
+        "dataset_scope": "preview_v2",
+        "data_origin": "synthetic",
+        "explanation": "Your synthetic demonstration record",
+        "customer_id": "C1"
+      }
+    },
+    {
+      "type": "data-citation",
+      "data": {
+        "citation_id": "ref-2",
+        "record_ref": "C1",
+        "title": "Hypothetical team capacity",
+        "source_type": "simulation",
+        "dataset_scope": "preview_v2",
+        "data_origin": "synthetic",
+        "explanation": "Linear projection based on your usage",
+        "customer_id": "C1"
+      }
+    },
+    {
+      "type": "data-action",
+      "data": {
+        "type": "VIEW_MY_USAGE",
+        "label": "Review usage",
+        "refs": [
+          "C1"
+        ],
+        "dataset_scope": "preview_v2"
+      }
+    },
+    {
+      "type": "data-action",
+      "data": {
+        "type": "SIMULATE_MY_CAPACITY",
+        "label": "Try another projection",
+        "refs": [
+          "C1"
+        ],
+        "dataset_scope": "preview_v2"
+      }
+    },
+    {
+      "type": "data-action",
+      "data": {
+        "type": "VIEW_MY_PLAN",
+        "label": "Review capacity",
+        "refs": [
+          "C1"
+        ],
+        "dataset_scope": "preview_v2"
+      }
+    },
+    {
+      "type": "data-status",
+      "data": {
+        "mode": "live_ai",
+        "selected_customer_id": "C1"
+      }
+    },
+    {
+      "type": "text-end",
+      "id": "0a807260-75b5-46ff-89aa-f92e90beba84"
+    },
+    {
+      "type": "finish"
+    }
+  ]
+}

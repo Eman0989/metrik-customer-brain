@@ -1,0 +1,615 @@
+{
+  "success": true,
+  "data": {
+    "nodes": [],
+    "edges": [],
+    "sources": [],
+    "groups": [],
+    "reported_companies": [],
+    "part5": {
+      "candidate_companies": [],
+      "reverse_icp": [
+        {
+          "segment_id": "cohort_8098b6e35e2b5e9f",
+          "segment_name": "Agency",
+          "segment_type": "reverse_icp",
+          "description": "Industry snapshot. Active accounts only for behavioural and financial measures.",
+          "customer_ids": [
+            "C1",
+            "C4",
+            "C6",
+            "C11",
+            "C16",
+            "C21"
+          ],
+          "characteristics": [],
+          "sample_size": 6,
+          "average_revenue": {
+            "amount_minor": 32000,
+            "currency": "USD"
+          },
+          "average_contribution_margin": 71.875,
+          "retention_rate": null,
+          "common_workflows": [],
+          "common_integrations": [],
+          "common_pain_points": null,
+          "evidence_ids": [
+            "V0",
+            "V3",
+            "V5",
+            "V10",
+            "V15",
+            "V20"
+          ],
+          "limitations": [
+            "Exploratory synthetic snapshot. Cancellation counts are statuses, not churn rates.",
+            "No retention window or expansion history. Missing financial inputs excluded from matched margin.",
+            "Only infrastructure and support costs included."
+          ],
+          "confidence": null,
+          "dataset_scope": "preview_v2",
+          "customer_count": 6,
+          "active_customer_count": 5,
+          "cancelled_customer_count": 1,
+          "financial_sample_size": 5,
+          "total_contribution": 115000,
+          "contribution_basis": "preview_two_cost",
+          "contribution_margin": 71.875,
+          "average_adoption": 35.098814229249015,
+          "average_task_success": 94.8,
+          "active_mrr": 160000,
+          "currency": "USD",
+          "period": "2026-11",
+          "common_use_cases": [],
+          "observed_characteristics": [
+            "Agency"
+          ],
+          "distinguishing_characteristics": [
+            "Active margin difference versus other eligible industry mean (percentage points): 0.04"
+          ],
+          "data_coverage": {
+            "revenue": 5,
+            "contribution": 5,
+            "adoption": 5,
+            "task_success": 5
+          },
+          "rank": 1,
+          "exploratory": true
+        },
+        {
+          "segment_id": "cohort_eeec19cca0d2e061",
+          "segment_name": "Consulting",
+          "segment_type": "reverse_icp",
+          "description": "Industry snapshot. Active accounts only for behavioural and financial measures.",
+          "customer_ids": [
+            "C9",
+            "C14",
+            "C19",
+            "C24"
+          ],
+          "characteristics": [],
+          "sample_size": 4,
+          "average_revenue": {
+            "amount_minor": 35500,
+            "currency": "USD"
+          },
+          "average_contribution_margin": 71.83098591549296,
+          "retention_rate": null,
+          "common_workflows": [],
+          "common_integrations": [],
+          "common_pain_points": null,
+          "evidence_ids": [
+            "V8",
+            "V13",
+            "V18",
+            "V23"
+          ],
+          "limitations": [
+            "Exploratory synthetic snapshot. Cancellation counts are statuses, not churn rates.",
+            "No retention window or expansion history. Missing financial inputs excluded from matched margin.",
+            "Only infrastructure and support costs included."
+          ],
+          "confidence": null,
+          "dataset_scope": "preview_v2",
+          "customer_count": 4,
+          "active_customer_count": 4,
+          "cancelled_customer_count": 0,
+          "financial_sample_size": 4,
+          "total_contribution": 102000,
+          "contribution_basis": "preview_two_cost",
+          "contribution_margin": 71.83098591549296,
+          "average_adoption": 55.445369847543766,
+          "average_task_success": 94.5,
+          "active_mrr": 142000,
+          "currency": "USD",
+          "period": "2026-11",
+          "common_use_cases": [],
+          "observed_characteristics": [
+            "Consulting"
+          ],
+          "distinguishing_characteristics": [
+            "Active margin difference versus other eligible industry mean (percentage points): -0.04"
+          ],
+          "data_coverage": {
+            "revenue": 4,
+            "contribution": 4,
+            "adoption": 4,
+            "task_success": 4
+          },
+          "rank": 2,
+          "exploratory": true
+        },
+        {
+          "segment_id": "cohort_0e06f8b8967d1bc4",
+          "segment_name": "Retail",
+          "segment_type": "reverse_icp",
+          "description": "Industry snapshot. Active accounts only for behavioural and financial measures.",
+          "customer_ids": [
+            "C8",
+            "C13",
+            "C18",
+            "C23"
+          ],
+          "characteristics": [],
+          "sample_size": 4,
+          "average_revenue": null,
+          "average_contribution_margin": null,
+          "retention_rate": null,
+          "common_workflows": [],
+          "common_integrations": [],
+          "common_pain_points": null,
+          "evidence_ids": [
+            "V7",
+            "V12",
+            "V17",
+            "V22"
+          ],
+          "limitations": [
+            "Exploratory synthetic snapshot. Cancellation counts are statuses, not churn rates.",
+            "No retention window or expansion history. Missing financial inputs excluded from matched margin.",
+            "Only infrastructure and support costs included.",
+            "No active accounts."
+          ],
+          "confidence": null,
+          "dataset_scope": "preview_v2",
+          "customer_count": 4,
+          "active_customer_count": 0,
+          "cancelled_customer_count": 4,
+          "financial_sample_size": 0,
+          "total_contribution": null,
+          "contribution_basis": "preview_two_cost",
+          "contribution_margin": null,
+          "average_adoption": null,
+          "average_task_success": null,
+          "active_mrr": 0,
+          "currency": null,
+          "period": null,
+          "common_use_cases": [],
+          "observed_characteristics": [
+            "Retail"
+          ],
+          "distinguishing_characteristics": [],
+          "data_coverage": {
+            "revenue": 0,
+            "contribution": 0,
+            "adoption": 0,
+            "task_success": 0
+          },
+          "rank": null,
+          "exploratory": true
+        },
+        {
+          "segment_id": "cohort_9c250270f14253cf",
+          "segment_name": "Software",
+          "segment_type": "reverse_icp",
+          "description": "Industry snapshot. Active accounts only for behavioural and financial measures.",
+          "customer_ids": [
+            "C2",
+            "C3",
+            "C5",
+            "C7",
+            "C10",
+            "C12",
+            "C15",
+            "C17",
+            "C20",
+            "C22"
+          ],
+          "characteristics": [],
+          "sample_size": 10,
+          "average_revenue": {
+            "amount_minor": 32000,
+            "currency": "USD"
+          },
+          "average_contribution_margin": -6.707317073170732,
+          "retention_rate": null,
+          "common_workflows": [],
+          "common_integrations": [],
+          "common_pain_points": null,
+          "evidence_ids": [
+            "V1",
+            "V2",
+            "V4",
+            "V6",
+            "V9",
+            "V11",
+            "V14",
+            "V16",
+            "V19",
+            "V21"
+          ],
+          "limitations": [
+            "Exploratory synthetic snapshot. Cancellation counts are statuses, not churn rates.",
+            "No retention window or expansion history. Missing financial inputs excluded from matched margin.",
+            "Only infrastructure and support costs included."
+          ],
+          "confidence": null,
+          "dataset_scope": "preview_v2",
+          "customer_count": 10,
+          "active_customer_count": 10,
+          "cancelled_customer_count": 0,
+          "financial_sample_size": 5,
+          "total_contribution": -11000,
+          "contribution_basis": "preview_two_cost",
+          "contribution_margin": -6.707317073170732,
+          "average_adoption": 24.74580170232344,
+          "average_task_success": 32.4,
+          "active_mrr": 320000,
+          "currency": "USD",
+          "period": "2026-11",
+          "common_use_cases": [],
+          "observed_characteristics": [
+            "Software"
+          ],
+          "distinguishing_characteristics": [],
+          "data_coverage": {
+            "revenue": 10,
+            "contribution": 5,
+            "adoption": 9,
+            "task_success": 5
+          },
+          "rank": null,
+          "exploratory": true
+        }
+      ],
+      "negative_icp": [
+        {
+          "customer_id": "C2",
+          "dataset_scope": "preview_v2",
+          "classification": "PRODUCT_FRICTION",
+          "findings": [
+            "Negative statement contribution",
+            "Infrastructure exceeds revenue",
+            "Technical friction requires investigation",
+            "Limited benefit with adverse signals"
+          ],
+          "investigation": "Trace failed tasks and integration errors",
+          "corrective_actions": [
+            "Repair and retest a representative workflow"
+          ],
+          "evidence_ids": [
+            "V1"
+          ],
+          "limitations": [
+            "Diagnostic only. Neither industry nor negative contribution warrants exclusion.",
+            "Two-cost preview basis."
+          ]
+        },
+        {
+          "customer_id": "C4",
+          "dataset_scope": "preview_v2",
+          "classification": "INSUFFICIENT_EVIDENCE",
+          "findings": [
+            "Limited benefit with adverse signals"
+          ],
+          "investigation": "Collect outcome and cost evidence",
+          "corrective_actions": [
+            "Avoid a fit judgement"
+          ],
+          "evidence_ids": [
+            "V3"
+          ],
+          "limitations": [
+            "Diagnostic only. Neither industry nor negative contribution warrants exclusion.",
+            "Two-cost preview basis."
+          ]
+        },
+        {
+          "customer_id": "C7",
+          "dataset_scope": "preview_v2",
+          "classification": "PRODUCT_FRICTION",
+          "findings": [
+            "Negative statement contribution",
+            "Technical friction requires investigation",
+            "Limited benefit with adverse signals"
+          ],
+          "investigation": "Trace failed tasks and integration errors",
+          "corrective_actions": [
+            "Repair and retest a representative workflow"
+          ],
+          "evidence_ids": [
+            "V6"
+          ],
+          "limitations": [
+            "Diagnostic only. Neither industry nor negative contribution warrants exclusion.",
+            "Two-cost preview basis."
+          ]
+        },
+        {
+          "customer_id": "C8",
+          "dataset_scope": "preview_v2",
+          "classification": "INSUFFICIENT_EVIDENCE",
+          "findings": [
+            "Limited benefit with adverse signals"
+          ],
+          "investigation": "Collect outcome and cost evidence",
+          "corrective_actions": [
+            "Avoid a fit judgement"
+          ],
+          "evidence_ids": [
+            "V7"
+          ],
+          "limitations": [
+            "Diagnostic only. Neither industry nor negative contribution warrants exclusion.",
+            "Two-cost preview basis."
+          ]
+        },
+        {
+          "customer_id": "C12",
+          "dataset_scope": "preview_v2",
+          "classification": "PRODUCT_FRICTION",
+          "findings": [
+            "Negative statement contribution",
+            "Technical friction requires investigation",
+            "Limited benefit with adverse signals"
+          ],
+          "investigation": "Trace failed tasks and integration errors",
+          "corrective_actions": [
+            "Repair and retest a representative workflow"
+          ],
+          "evidence_ids": [
+            "V11"
+          ],
+          "limitations": [
+            "Diagnostic only. Neither industry nor negative contribution warrants exclusion.",
+            "Two-cost preview basis."
+          ]
+        },
+        {
+          "customer_id": "C13",
+          "dataset_scope": "preview_v2",
+          "classification": "INSUFFICIENT_EVIDENCE",
+          "findings": [
+            "Limited benefit with adverse signals"
+          ],
+          "investigation": "Collect outcome and cost evidence",
+          "corrective_actions": [
+            "Avoid a fit judgement"
+          ],
+          "evidence_ids": [
+            "V12"
+          ],
+          "limitations": [
+            "Diagnostic only. Neither industry nor negative contribution warrants exclusion.",
+            "Two-cost preview basis."
+          ]
+        },
+        {
+          "customer_id": "C17",
+          "dataset_scope": "preview_v2",
+          "classification": "PRODUCT_FRICTION",
+          "findings": [
+            "Negative statement contribution",
+            "Technical friction requires investigation",
+            "Limited benefit with adverse signals"
+          ],
+          "investigation": "Trace failed tasks and integration errors",
+          "corrective_actions": [
+            "Repair and retest a representative workflow"
+          ],
+          "evidence_ids": [
+            "V16"
+          ],
+          "limitations": [
+            "Diagnostic only. Neither industry nor negative contribution warrants exclusion.",
+            "Two-cost preview basis."
+          ]
+        },
+        {
+          "customer_id": "C18",
+          "dataset_scope": "preview_v2",
+          "classification": "INSUFFICIENT_EVIDENCE",
+          "findings": [
+            "Limited benefit with adverse signals"
+          ],
+          "investigation": "Collect outcome and cost evidence",
+          "corrective_actions": [
+            "Avoid a fit judgement"
+          ],
+          "evidence_ids": [
+            "V17"
+          ],
+          "limitations": [
+            "Diagnostic only. Neither industry nor negative contribution warrants exclusion.",
+            "Two-cost preview basis."
+          ]
+        },
+        {
+          "customer_id": "C22",
+          "dataset_scope": "preview_v2",
+          "classification": "PRODUCT_FRICTION",
+          "findings": [
+            "Negative statement contribution",
+            "Technical friction requires investigation",
+            "Limited benefit with adverse signals"
+          ],
+          "investigation": "Trace failed tasks and integration errors",
+          "corrective_actions": [
+            "Repair and retest a representative workflow"
+          ],
+          "evidence_ids": [
+            "V21"
+          ],
+          "limitations": [
+            "Diagnostic only. Neither industry nor negative contribution warrants exclusion.",
+            "Two-cost preview basis."
+          ]
+        },
+        {
+          "customer_id": "C23",
+          "dataset_scope": "preview_v2",
+          "classification": "INSUFFICIENT_EVIDENCE",
+          "findings": [
+            "Limited benefit with adverse signals"
+          ],
+          "investigation": "Collect outcome and cost evidence",
+          "corrective_actions": [
+            "Avoid a fit judgement"
+          ],
+          "evidence_ids": [
+            "V22"
+          ],
+          "limitations": [
+            "Diagnostic only. Neither industry nor negative contribution warrants exclusion.",
+            "Two-cost preview basis."
+          ]
+        }
+      ],
+      "success_patterns": [
+        {
+          "pattern_id": "success_reliable",
+          "pattern_name": "Task success at or above 90%",
+          "behaviour": "Task success at or above 90%",
+          "dataset_scope": "preview_v2",
+          "eligible_sample_size": 14,
+          "successful_group_size": 9,
+          "comparison_group_size": 5,
+          "supporting_customer_count": 9,
+          "observed_frequency": 100,
+          "comparison_frequency": 0,
+          "percentage_point_difference": 100,
+          "supporting_evidence_ids": [
+            "V0",
+            "V5",
+            "V8",
+            "V10",
+            "V13",
+            "V15",
+            "V18",
+            "V20",
+            "V23"
+          ],
+          "example_customer_ids": [
+            "C1",
+            "C6",
+            "C9"
+          ],
+          "applicability": "EXPLORATORY",
+          "limitations": [
+            "Synthetic active accounts. Positive versus nonpositive contribution, not customer value or retention.",
+            "At least two accounts per group required. Unadjusted industry mix. No causal inference.",
+            "No industry overlaps the two groups. Industry and commercial group cannot be separated.",
+            "Two-cost preview contribution."
+          ]
+        },
+        {
+          "pattern_id": "success_recurring",
+          "pattern_name": "Recurring workflows",
+          "behaviour": "Recurring workflows",
+          "dataset_scope": "preview_v2",
+          "eligible_sample_size": 0,
+          "successful_group_size": 0,
+          "comparison_group_size": 0,
+          "supporting_customer_count": 0,
+          "observed_frequency": null,
+          "comparison_frequency": null,
+          "percentage_point_difference": null,
+          "supporting_evidence_ids": [],
+          "example_customer_ids": [],
+          "applicability": "INSUFFICIENT_EVIDENCE",
+          "limitations": [
+            "Synthetic active accounts. Positive versus nonpositive contribution, not customer value or retention.",
+            "At least two accounts per group required. Unadjusted industry mix. No causal inference.",
+            "Two-cost preview contribution."
+          ]
+        },
+        {
+          "pattern_id": "success_integrated",
+          "pattern_name": "Connected tools",
+          "behaviour": "Connected tools",
+          "dataset_scope": "preview_v2",
+          "eligible_sample_size": 0,
+          "successful_group_size": 0,
+          "comparison_group_size": 0,
+          "supporting_customer_count": 0,
+          "observed_frequency": null,
+          "comparison_frequency": null,
+          "percentage_point_difference": null,
+          "supporting_evidence_ids": [],
+          "example_customer_ids": [],
+          "applicability": "INSUFFICIENT_EVIDENCE",
+          "limitations": [
+            "Synthetic active accounts. Positive versus nonpositive contribution, not customer value or retention.",
+            "At least two accounts per group required. Unadjusted industry mix. No causal inference.",
+            "Two-cost preview contribution."
+          ]
+        },
+        {
+          "pattern_id": "success_accepted",
+          "pattern_name": "Output acceptance at or above 80%",
+          "behaviour": "Output acceptance at or above 80%",
+          "dataset_scope": "preview_v2",
+          "eligible_sample_size": 0,
+          "successful_group_size": 0,
+          "comparison_group_size": 0,
+          "supporting_customer_count": 0,
+          "observed_frequency": null,
+          "comparison_frequency": null,
+          "percentage_point_difference": null,
+          "supporting_evidence_ids": [],
+          "example_customer_ids": [],
+          "applicability": "INSUFFICIENT_EVIDENCE",
+          "limitations": [
+            "Synthetic active accounts. Positive versus nonpositive contribution, not customer value or retention.",
+            "At least two accounts per group required. Unadjusted industry mix. No causal inference.",
+            "Two-cost preview contribution."
+          ]
+        },
+        {
+          "pattern_id": "success_departments",
+          "pattern_name": "Multiple active departments",
+          "behaviour": "Multiple active departments",
+          "dataset_scope": "preview_v2",
+          "eligible_sample_size": 0,
+          "successful_group_size": 0,
+          "comparison_group_size": 0,
+          "supporting_customer_count": 0,
+          "observed_frequency": null,
+          "comparison_frequency": null,
+          "percentage_point_difference": null,
+          "supporting_evidence_ids": [],
+          "example_customer_ids": [],
+          "applicability": "INSUFFICIENT_EVIDENCE",
+          "limitations": [
+            "Synthetic active accounts. Positive versus nonpositive contribution, not customer value or retention.",
+            "At least two accounts per group required. Unadjusted industry mix. No causal inference.",
+            "Two-cost preview contribution."
+          ]
+        }
+      ],
+      "reasons_to_stay": [],
+      "reasons_to_leave": [],
+      "use_cases": []
+    }
+  },
+  "error": null,
+  "meta": {
+    "dataset_scope": "preview_v2",
+    "schema_version": "1.0.0",
+    "data_origins": [
+      "synthetic"
+    ],
+    "source_ids": [],
+    "pagination": null
+  }
+}

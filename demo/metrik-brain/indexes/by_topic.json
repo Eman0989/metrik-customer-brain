@@ -1,0 +1,20 @@
+{
+  "recovery": [
+    "ev_4"
+  ],
+  "customer_success": [
+    "ev_5"
+  ],
+  "expansion": [
+    "ev_3"
+  ],
+  "technical_friction": [
+    "ev_2"
+  ],
+  "network": [
+    "ev_6"
+  ],
+  "credit_efficiency": [
+    "ev_1"
+  ]
+}

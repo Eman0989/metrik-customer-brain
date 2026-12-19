@@ -1,0 +1,17 @@
+{
+  "data_origin": "synthetic",
+  "source": {
+    "source_id": "src_demo",
+    "source_type": "synthetic",
+    "title": "Fictional contract examples",
+    "url": null,
+    "publication_date": null,
+    "retrieval_date": "2026-03-01T00:00:00Z",
+    "publisher": null,
+    "relevance": "Interface testing",
+    "limitations": [
+      "No real customers or relationships"
+    ],
+    "data_origin": "synthetic"
+  }
+}

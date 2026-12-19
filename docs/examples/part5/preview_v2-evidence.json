@@ -1,0 +1,139 @@
+{
+  "success": true,
+  "error": null,
+  "data": [
+    {
+      "customer_id": "C1",
+      "evidence_id": "V0",
+      "claim": "Five of 20 planned users consumed 70% of credits with 96 successful tasks.",
+      "data_origin": "synthetic"
+    },
+    {
+      "customer_id": "C2",
+      "evidence_id": "V1",
+      "claim": "68 of 100 tasks failed.",
+      "data_origin": "synthetic"
+    },
+    {
+      "customer_id": "C3",
+      "evidence_id": "V2",
+      "claim": "Discovery notes and task outcomes unavailable.",
+      "data_origin": "synthetic"
+    },
+    {
+      "customer_id": "C4",
+      "evidence_id": "V3",
+      "claim": "Cancelled over missing integration. Release notes now list it.",
+      "data_origin": "synthetic"
+    },
+    {
+      "customer_id": "C5",
+      "evidence_id": "V4",
+      "claim": "Task outcomes unavailable.",
+      "data_origin": "synthetic"
+    },
+    {
+      "customer_id": "C6",
+      "evidence_id": "V5",
+      "claim": "96 of 100 tasks succeeded.",
+      "data_origin": "synthetic"
+    },
+    {
+      "customer_id": "C7",
+      "evidence_id": "V6",
+      "claim": "31 of 100 tasks succeeded.",
+      "data_origin": "synthetic"
+    },
+    {
+      "customer_id": "C8",
+      "evidence_id": "V7",
+      "claim": "Cancelled over missing integration. New release lists it.",
+      "data_origin": "synthetic"
+    },
+    {
+      "customer_id": "C9",
+      "evidence_id": "V8",
+      "claim": "93 of 100 tasks succeeded.",
+      "data_origin": "synthetic"
+    },
+    {
+      "customer_id": "C10",
+      "evidence_id": "V9",
+      "claim": "Task outcomes unavailable.",
+      "data_origin": "synthetic"
+    },
+    {
+      "customer_id": "C11",
+      "evidence_id": "V10",
+      "claim": "95 of 100 tasks succeeded.",
+      "data_origin": "synthetic"
+    },
+    {
+      "customer_id": "C12",
+      "evidence_id": "V11",
+      "claim": "32 of 100 tasks succeeded.",
+      "data_origin": "synthetic"
+    },
+    {
+      "customer_id": "C13",
+      "evidence_id": "V12",
+      "claim": "Cancelled over missing integration. New release lists it.",
+      "data_origin": "synthetic"
+    },
+    {
+      "customer_id": "C14",
+      "evidence_id": "V13",
+      "claim": "94 of 100 tasks succeeded.",
+      "data_origin": "synthetic"
+    },
+    {
+      "customer_id": "C15",
+      "evidence_id": "V14",
+      "claim": "Task outcomes unavailable.",
+      "data_origin": "synthetic"
+    },
+    {
+      "customer_id": "C16",
+      "evidence_id": "V15",
+      "claim": "94 of 100 tasks succeeded.",
+      "data_origin": "synthetic"
+    },
+    {
+      "customer_id": "C17",
+      "evidence_id": "V16",
+      "claim": "33 of 100 tasks succeeded.",
+      "data_origin": "synthetic"
+    },
+    {
+      "customer_id": "C18",
+      "evidence_id": "V17",
+      "claim": "Cancelled over missing integration. New release lists it.",
+      "data_origin": "synthetic"
+    },
+    {
+      "customer_id": "C19",
+      "evidence_id": "V18",
+      "claim": "95 of 100 tasks succeeded.",
+      "data_origin": "synthetic"
+    },
+    {
+      "customer_id": "C20",
+      "evidence_id": "V19",
+      "claim": "Task outcomes unavailable.",
+      "data_origin": "synthetic"
+    }
+  ],
+  "meta": {
+    "schema_version": "1.0.0",
+    "data_origins": [
+      "synthetic"
+    ],
+    "source_ids": [],
+    "pagination": {
+      "page": 1,
+      "page_size": 20,
+      "total": 24
+    },
+    "dataset_scope": "preview_v2"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "success": true,
+  "data": {
+    "customer_count": 0,
+    "prospect_count": null,
+    "signal_count": 0
+  },
+  "error": null,
+  "meta": {
+    "schema_version": "1.0.0",
+    "data_origins": [
+      "public_research"
+    ],
+    "source_ids": [],
+    "pagination": null
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "customer_id": "demo_E",
+  "dataset_scope": "synthetic",
+  "value": {
+    "customer_id": "demo_E",
+    "dataset_scope": "synthetic",
+    "value_classification": "INSUFFICIENT_EVIDENCE",
+    "value_evidence_type": "UNKNOWN_VALUE",
+    "positive_indicators": [],
+    "negative_indicators": [],
+    "achieved_objectives": [],
+    "unmet_objectives": [],
+    "supporting_evidence_ids": [],
+    "supporting_measurements": {
+      "task_success_rate": null,
+      "failure_rate": null,
+      "acceptance": null,
+      "recurring_workflows": null,
+      "retry_rate": null,
+      "abandonment_rate": null
+    },
+    "measurement_ids": [
+      "demo_E",
+      "costs_E"
+    ],
+    "missing_information": [
+      "verified business outcome",
+      "output acceptance",
+      "original objectives"
+    ],
+    "confidence": "unknown",
+    "explanation": "Activity and technical completion alone cannot establish business value.",
+    "limitations": [
+      "No financial ROI or renewal is established.",
+      "Usage volume and vendor margin are independent of this assessment."
+    ]
+  },
+  "matrix": {
+    "classification": "INSUFFICIENT_EVIDENCE",
+    "consumption_rate": null,
+    "interpretation": "Request consumption and business outcome evidence before proposing a change."
+  },
+  "time_to_value": {
+    "first_successful_task_days": null,
+    "first_accepted_output_days": null,
+    "first_recurring_workflow_days": null,
+    "first_verified_outcome_days": null,
+    "limitations": [
+      "Elapsed days from timestamped signup. Missing events do not prove inactivity."
+    ]
+  },
+  "diagnosis": {
+    "customer_id": "demo_E",
+    "dataset_scope": "synthetic",
+    "classification": "COST_STRUCTURE_PROBLEM",
+    "findings": [
+      "Negative statement contribution",
+      "Infrastructure exceeds revenue"
+    ],
+    "investigation": "Separate infrastructure and support drivers",
+    "corrective_actions": [
+      "Review delivery costs and pricing while preserving customer benefit"
+    ],
+    "evidence_ids": [],
+    "limitations": [
+      "Diagnostic only. Neither industry nor negative contribution warrants exclusion.",
+      "Full statement basis where available."
+    ]
+  },
+  "contribution": -103000,
+  "contribution_basis": "full_statement",
+  "currency": "USD",
+  "period": "2026-02-01T00:00:00Z/2026-03-01T00:00:00Z",
+  "revenue_basis": "statement_period",
+  "workflows": []
+}

@@ -1,0 +1,28 @@
+{
+  "evidence_id": "VKT-E031",
+  "source_id": "VKT-S016",
+  "customer_id": null,
+  "claim": "Element Turf reports 62 automated workflows across 15 tools within 2 weeks, including HR, inbox triage and SOP work.",
+  "supporting_excerpt": null,
+  "claim_status": "reported",
+  "sentiment": "positive",
+  "topic_tags": [
+    "case_studies"
+  ],
+  "evidence_quality": null,
+  "observed_at": null,
+  "extracted_at": null,
+  "research": {
+    "source_url": "https://viktor.com/case-study/element-turf",
+    "publication_date": null,
+    "retrieval_date": "2026-12-19",
+    "evidence_type": "vendor_selected_case",
+    "source_locator": "Day one and problem",
+    "conflict_group": null,
+    "review_reference": null,
+    "confirmed_churn": null,
+    "synthetic": false
+  },
+  "contradicting_evidence_ids": [],
+  "data_origin": "public_research"
+}

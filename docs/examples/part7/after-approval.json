@@ -1,0 +1,40 @@
+{
+  "success": true,
+  "data": [
+    {
+      "outreach_id": "draft_b6fab1bd9b6fd0eb198cd896",
+      "prospect_id": "P7",
+      "employee_id": "E3",
+      "recommendation_id": "out_P7",
+      "channel": "email",
+      "message": "Hi Ari Park,\nWe worked together on an operations project. Your team flagged manual reporting as a bottleneck. I thought Canvas & Co might try Viktor for recurring client reporting. Would a short example be useful? — Lina",
+      "personalisation_reason": "Worked together on an operations project. Your team flagged manual reporting as a bottleneck.",
+      "evidence_ids": [
+        "profile_P7",
+        "event_buy_P7_0",
+        "event_buy_P7_1",
+        "rel_link_P7_0",
+        "VKT-E040"
+      ],
+      "approval_status": "approved",
+      "delivery_status": "draft",
+      "created_at": "2026-12-19T12:00:00.000Z",
+      "sent_at": null,
+      "response_status": "unknown"
+    }
+  ],
+  "error": null,
+  "meta": {
+    "dataset_scope": "preview_v2",
+    "schema_version": "1.0.0",
+    "data_origins": [
+      "synthetic"
+    ],
+    "source_ids": [],
+    "pagination": {
+      "page": 1,
+      "page_size": 20,
+      "total": 1
+    }
+  }
+}

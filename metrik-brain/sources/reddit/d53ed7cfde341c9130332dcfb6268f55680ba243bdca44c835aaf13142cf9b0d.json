@@ -1,0 +1,19 @@
+{
+  "source_id": "VKT-S026",
+  "source_type": "reddit",
+  "title": "Viktor AI login issue",
+  "url": "https://www.reddit.com/r/AI_Agents/comments/1toph7s/viktor_ai/",
+  "publication_date": "2026-05-27",
+  "retrieval_date": "2026-12-19",
+  "research_source": {
+    "source_type": "reddit",
+    "publication_date_precision": "day",
+    "access_status": "public_indexed_post"
+  },
+  "publisher": null,
+  "relevance": "Unauthenticated user report of Slack login issue",
+  "limitations": [
+    "Single anonymous post; no verification or resolution; competitor replies not user evidence."
+  ],
+  "data_origin": "public_research"
+}

@@ -1,0 +1,244 @@
+{
+  "VKT-E031": [
+    "public_case_VKT-E031",
+    "public_use_hr",
+    "public_outcome_hr",
+    "public_use_inbox",
+    "public_outcome_inbox",
+    "public_stay_cross_team"
+  ],
+  "VKT-E032": [
+    "public_case_VKT-E032",
+    "public_use_alerts",
+    "public_outcome_alerts",
+    "public_stay_automation",
+    "public_stay_cross_team"
+  ],
+  "VKT-E033": [
+    "public_case_VKT-E033",
+    "public_use_operations",
+    "public_outcome_operations",
+    "public_stay_time",
+    "public_stay_automation"
+  ],
+  "VKT-E034": [
+    "public_case_VKT-E034",
+    "public_use_competitor",
+    "public_outcome_competitor",
+    "public_stay_time",
+    "public_stay_cross_team"
+  ],
+  "VKT-E035": [
+    "public_case_VKT-E035",
+    "public_stay_cross_team"
+  ],
+  "VKT-E036": [
+    "public_case_VKT-E036",
+    "public_use_prospecting",
+    "public_outcome_prospecting"
+  ],
+  "VKT-E037": [
+    "public_case_VKT-E037",
+    "public_use_meeting",
+    "public_outcome_meeting",
+    "public_stay_automation"
+  ],
+  "VKT-E040": [
+    "public_use_reporting",
+    "public_outcome_reporting",
+    "public_leave_pricing",
+    "public_feature_pricing",
+    "public_stay_automation"
+  ],
+  "VKT-E039": [
+    "public_use_dashboard",
+    "public_outcome_dashboard",
+    "public_leave_pricing",
+    "public_feature_pricing",
+    "public_stay_time"
+  ],
+  "VKT-E041": [
+    "public_leave_credit_spend",
+    "public_feature_credit_spend"
+  ],
+  "VKT-E042": [
+    "public_leave_credit_spend",
+    "public_feature_credit_spend",
+    "public_stay_support"
+  ],
+  "VKT-E044": [
+    "public_leave_onboarding",
+    "public_feature_onboarding",
+    "public_leave_integration",
+    "public_feature_integration",
+    "public_stay_trial"
+  ],
+  "VKT-E045": [
+    "public_leave_onboarding",
+    "public_feature_onboarding"
+  ],
+  "VKT-E043": [
+    "public_leave_integration",
+    "public_feature_integration",
+    "public_leave_quality",
+    "public_feature_quality"
+  ],
+  "VKT-E038": [
+    "public_leave_quality",
+    "public_feature_quality"
+  ],
+  "ev_1": [
+    "synthetic_cohort_d7f5afe631db0337",
+    "synthetic_cus_1",
+    "synthetic_cus_1_value"
+  ],
+  "ev_2": [
+    "synthetic_cohort_d7f5afe631db0337",
+    "synthetic_cus_2",
+    "synthetic_cus_2_value"
+  ],
+  "ev_3": [
+    "synthetic_cohort_d7f5afe631db0337",
+    "synthetic_cus_3",
+    "synthetic_cus_3_value"
+  ],
+  "ev_4": [
+    "synthetic_cohort_d7f5afe631db0337",
+    "synthetic_cus_4",
+    "synthetic_cus_4_value"
+  ],
+  "ev_5": [
+    "synthetic_cohort_d7f5afe631db0337",
+    "synthetic_cus_5",
+    "synthetic_cus_5_value"
+  ],
+  "V0": [
+    "preview_v2_cohort_8098b6e35e2b5e9f",
+    "preview_v2_success_reliable",
+    "preview_v2_C1",
+    "preview_v2_C1_value"
+  ],
+  "V3": [
+    "preview_v2_cohort_8098b6e35e2b5e9f",
+    "preview_v2_C4",
+    "preview_v2_C4_value"
+  ],
+  "V5": [
+    "preview_v2_cohort_8098b6e35e2b5e9f",
+    "preview_v2_success_reliable",
+    "preview_v2_C6",
+    "preview_v2_C6_value"
+  ],
+  "V10": [
+    "preview_v2_cohort_8098b6e35e2b5e9f",
+    "preview_v2_success_reliable",
+    "preview_v2_C11",
+    "preview_v2_C11_value"
+  ],
+  "V15": [
+    "preview_v2_cohort_8098b6e35e2b5e9f",
+    "preview_v2_success_reliable",
+    "preview_v2_C16",
+    "preview_v2_C16_value"
+  ],
+  "V20": [
+    "preview_v2_cohort_8098b6e35e2b5e9f",
+    "preview_v2_success_reliable",
+    "preview_v2_C21",
+    "preview_v2_C21_value"
+  ],
+  "V8": [
+    "preview_v2_cohort_eeec19cca0d2e061",
+    "preview_v2_success_reliable",
+    "preview_v2_C9",
+    "preview_v2_C9_value"
+  ],
+  "V13": [
+    "preview_v2_cohort_eeec19cca0d2e061",
+    "preview_v2_success_reliable",
+    "preview_v2_C14",
+    "preview_v2_C14_value"
+  ],
+  "V18": [
+    "preview_v2_cohort_eeec19cca0d2e061",
+    "preview_v2_success_reliable",
+    "preview_v2_C19",
+    "preview_v2_C19_value"
+  ],
+  "V23": [
+    "preview_v2_cohort_eeec19cca0d2e061",
+    "preview_v2_success_reliable",
+    "preview_v2_C24",
+    "preview_v2_C24_value"
+  ],
+  "V7": [
+    "preview_v2_cohort_0e06f8b8967d1bc4",
+    "preview_v2_C8",
+    "preview_v2_C8_value"
+  ],
+  "V12": [
+    "preview_v2_cohort_0e06f8b8967d1bc4",
+    "preview_v2_C13",
+    "preview_v2_C13_value"
+  ],
+  "V17": [
+    "preview_v2_cohort_0e06f8b8967d1bc4",
+    "preview_v2_C18",
+    "preview_v2_C18_value"
+  ],
+  "V22": [
+    "preview_v2_cohort_0e06f8b8967d1bc4",
+    "preview_v2_C23",
+    "preview_v2_C23_value"
+  ],
+  "V1": [
+    "preview_v2_cohort_9c250270f14253cf",
+    "preview_v2_C2",
+    "preview_v2_C2_value"
+  ],
+  "V2": [
+    "preview_v2_cohort_9c250270f14253cf",
+    "preview_v2_C3",
+    "preview_v2_C3_value"
+  ],
+  "V4": [
+    "preview_v2_cohort_9c250270f14253cf",
+    "preview_v2_C5",
+    "preview_v2_C5_value"
+  ],
+  "V6": [
+    "preview_v2_cohort_9c250270f14253cf",
+    "preview_v2_C7",
+    "preview_v2_C7_value"
+  ],
+  "V9": [
+    "preview_v2_cohort_9c250270f14253cf",
+    "preview_v2_C10",
+    "preview_v2_C10_value"
+  ],
+  "V11": [
+    "preview_v2_cohort_9c250270f14253cf",
+    "preview_v2_C12",
+    "preview_v2_C12_value"
+  ],
+  "V14": [
+    "preview_v2_cohort_9c250270f14253cf",
+    "preview_v2_C15",
+    "preview_v2_C15_value"
+  ],
+  "V16": [
+    "preview_v2_cohort_9c250270f14253cf",
+    "preview_v2_C17",
+    "preview_v2_C17_value"
+  ],
+  "V19": [
+    "preview_v2_cohort_9c250270f14253cf",
+    "preview_v2_C20",
+    "preview_v2_C20_value"
+  ],
+  "V21": [
+    "preview_v2_cohort_9c250270f14253cf",
+    "preview_v2_C22",
+    "preview_v2_C22_value"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "use_case_id": "meeting",
+  "title": "Client meeting preparation",
+  "plain_language_description": "Build an agenda from verified project updates.",
+  "applicable_industries": [
+    "Agency",
+    "Consulting"
+  ],
+  "applicable_departments": [
+    "Client services"
+  ],
+  "business_problem": "Meeting preparation is scattered across tools.",
+  "suggested_workflow": "Build an agenda from verified project updates.",
+  "implementation_steps": [
+    "Select one recurring client meeting and its approved notes.",
+    "Run one supervised example.",
+    "Review the result against the baseline."
+  ],
+  "required_integrations": [
+    "Project notes",
+    "Calendar"
+  ],
+  "expected_business_outcome": "Reduce manual effort while maintaining reviewed quality.",
+  "reported_business_outcome": "O8 describes recurring client-meeting agenda assembly from verified project context and human review before external delivery.",
+  "success_measurement": "Preparation minutes and reviewer corrections",
+  "supporting_evidence_ids": [
+    "VKT-E037"
+  ],
+  "source_urls": [
+    "https://viktor.com/case-study/o8"
+  ],
+  "evidence_type": "vendor_selected_case",
+  "limitations": [
+    "Steps, prerequisites and applicability are suggested. The source describes its own experience only.",
+    "Vendor-authored case; specific customer-reported experience."
+  ],
+  "evidence_origin": "public_research"
+}

@@ -1,0 +1,19 @@
+[
+  {
+    "evidence_id": "ev_5",
+    "source_id": "src_demo",
+    "customer_id": "cus_5",
+    "claim": "The customer volunteered to host a peer workshop.",
+    "supporting_excerpt": null,
+    "claim_status": "reported",
+    "sentiment": "positive",
+    "topic_tags": [
+      "customer_success"
+    ],
+    "evidence_quality": "medium",
+    "observed_at": null,
+    "extracted_at": "2026-03-01T00:00:00Z",
+    "contradicting_evidence_ids": [],
+    "data_origin": "synthetic"
+  }
+]

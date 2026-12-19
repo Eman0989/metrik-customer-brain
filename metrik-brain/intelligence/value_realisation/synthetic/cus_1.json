@@ -1,0 +1,81 @@
+{
+  "customer_id": "cus_1",
+  "dataset_scope": "synthetic",
+  "value": {
+    "customer_id": "cus_1",
+    "dataset_scope": "synthetic",
+    "value_classification": "MODERATE_VALUE",
+    "value_evidence_type": "REPORTED_VALUE",
+    "positive_indicators": [
+      "The team accepted 86 outputs while consuming 920 credits.",
+      "Reliable task completion (technical only)",
+      "High output acceptance"
+    ],
+    "negative_indicators": [],
+    "achieved_objectives": [],
+    "unmet_objectives": [],
+    "supporting_evidence_ids": [
+      "ev_1"
+    ],
+    "supporting_measurements": {
+      "task_success_rate": 90,
+      "failure_rate": 10,
+      "acceptance": 95.55555555555556,
+      "recurring_workflows": null,
+      "retry_rate": null,
+      "abandonment_rate": 0
+    },
+    "measurement_ids": [
+      "cus_1",
+      "snap_1",
+      "sig_1"
+    ],
+    "missing_information": [
+      "verified business outcome",
+      "original objectives"
+    ],
+    "confidence": "limited",
+    "explanation": "A benefit is reported or outputs were accepted. Validate its business impact.",
+    "limitations": [
+      "No financial ROI or renewal is established.",
+      "Usage volume and vendor margin are independent of this assessment."
+    ]
+  },
+  "matrix": {
+    "classification": "MODERATE_OR_MIXED",
+    "consumption_rate": 92,
+    "interpretation": "Review the benefits and remaining friction with the customer."
+  },
+  "time_to_value": {
+    "first_successful_task_days": null,
+    "first_accepted_output_days": null,
+    "first_recurring_workflow_days": null,
+    "first_verified_outcome_days": null,
+    "limitations": [
+      "Elapsed days from timestamped signup. Missing events do not prove inactivity."
+    ]
+  },
+  "diagnosis": {
+    "customer_id": "cus_1",
+    "dataset_scope": "synthetic",
+    "classification": "INSUFFICIENT_EVIDENCE",
+    "findings": [],
+    "investigation": "Collect outcome and cost evidence",
+    "corrective_actions": [
+      "Avoid a fit judgement"
+    ],
+    "evidence_ids": [
+      "ev_1"
+    ],
+    "limitations": [
+      "Diagnostic only. Neither industry nor negative contribution warrants exclusion.",
+      "Full statement basis where available."
+    ]
+  },
+  "contribution": null,
+  "contribution_basis": "full_statement",
+  "currency": null,
+  "period": null,
+  "revenue_basis": "statement_period",
+  "workflows": []
+}

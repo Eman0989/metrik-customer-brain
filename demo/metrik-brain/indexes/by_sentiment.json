@@ -1,0 +1,16 @@
+{
+  "mixed": [
+    "ev_4"
+  ],
+  "positive": [
+    "ev_1",
+    "ev_3",
+    "ev_5"
+  ],
+  "negative": [
+    "ev_2"
+  ],
+  "unknown": [
+    "ev_6"
+  ]
+}

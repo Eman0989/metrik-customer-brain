@@ -1,0 +1,34 @@
+{
+  "use_case_id": "prospecting",
+  "title": "Prospect research",
+  "plain_language_description": "Prepare a brief from approved company sources.",
+  "applicable_industries": [
+    "Media"
+  ],
+  "applicable_departments": [
+    "Sales"
+  ],
+  "business_problem": "Account research requires repeated lookups.",
+  "suggested_workflow": "Prepare a brief from approved company sources.",
+  "implementation_steps": [
+    "Choose one company and agree on qualifying facts.",
+    "Run one supervised example.",
+    "Review the result against the baseline."
+  ],
+  "required_integrations": [],
+  "expected_business_outcome": "Reduce manual effort while maintaining reviewed quality.",
+  "reported_business_outcome": "AlphaSignal reports 18 workflows in 67 days, beginning with prospect research in an eight-person team.",
+  "success_measurement": "Verified facts per brief and time spent",
+  "supporting_evidence_ids": [
+    "VKT-E036"
+  ],
+  "source_urls": [
+    "https://viktor.com/case-study/alpha-signal"
+  ],
+  "evidence_type": "vendor_selected_case",
+  "limitations": [
+    "Steps, prerequisites and applicability are suggested. The source describes its own experience only.",
+    "Selected case; cached version; no billing evidence."
+  ],
+  "evidence_origin": "public_research"
+}

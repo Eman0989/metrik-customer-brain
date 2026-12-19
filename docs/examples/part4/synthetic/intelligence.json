@@ -1,0 +1,525 @@
+{
+  "success": true,
+  "data": {
+    "nodes": [
+      {
+        "node_id": "customer_beea271f07809eb62ef717e4360c2558fb98180ce70041809cfb85db00df659a",
+        "node_type": "customer",
+        "label": "Demo cancelled",
+        "summary": null,
+        "relative_file_path": "customers/beea271f07809eb62ef717e4360c2558fb98180ce70041809cfb85db00df659a.json",
+        "evidence_ids": [
+          "ev_4"
+        ],
+        "updated_at": "2026-12-19T11:42:36.503Z"
+      },
+      {
+        "node_id": "company_ed742c37dd670d259b91daeb52438dd792311d8e1a0c03c1ffcdbbb0a913787e",
+        "node_type": "company",
+        "label": "Synthetic Team 4",
+        "summary": null,
+        "relative_file_path": "company/records/ed742c37dd670d259b91daeb52438dd792311d8e1a0c03c1ffcdbbb0a913787e.json",
+        "evidence_ids": [
+          "ev_4"
+        ],
+        "updated_at": "2026-12-19T11:42:36.503Z"
+      },
+      {
+        "node_id": "customer_73660ffb959a968bc03ebb75bbb1c15d6cde8e5dc1461b426f2262082f0c0a3f",
+        "node_type": "customer",
+        "label": "Demo champion",
+        "summary": null,
+        "relative_file_path": "customers/73660ffb959a968bc03ebb75bbb1c15d6cde8e5dc1461b426f2262082f0c0a3f.json",
+        "evidence_ids": [
+          "ev_5"
+        ],
+        "updated_at": "2026-12-19T11:42:36.503Z"
+      },
+      {
+        "node_id": "company_383184e350bbbaf70ada02b21ed3608dc60af8a287230091e70ec613fe68afd2",
+        "node_type": "company",
+        "label": "Synthetic Team 5",
+        "summary": null,
+        "relative_file_path": "company/records/383184e350bbbaf70ada02b21ed3608dc60af8a287230091e70ec613fe68afd2.json",
+        "evidence_ids": [
+          "ev_5"
+        ],
+        "updated_at": "2026-12-19T11:42:36.503Z"
+      },
+      {
+        "node_id": "customer_5af40bb5f4b398539c7de6ff44a7036b5589054ff288e25c6f74730005eccf9f",
+        "node_type": "customer",
+        "label": "Demo expansion",
+        "summary": null,
+        "relative_file_path": "customers/5af40bb5f4b398539c7de6ff44a7036b5589054ff288e25c6f74730005eccf9f.json",
+        "evidence_ids": [
+          "ev_3"
+        ],
+        "updated_at": "2026-12-19T11:42:36.503Z"
+      },
+      {
+        "node_id": "company_58f4c3640f4a2bd5ac9bfe3c60a1cbf54174d1dfc5021aca2072e7d5afc9fb52",
+        "node_type": "company",
+        "label": "Synthetic Team 3",
+        "summary": null,
+        "relative_file_path": "company/records/58f4c3640f4a2bd5ac9bfe3c60a1cbf54174d1dfc5021aca2072e7d5afc9fb52.json",
+        "evidence_ids": [
+          "ev_3"
+        ],
+        "updated_at": "2026-12-19T11:42:36.503Z"
+      },
+      {
+        "node_id": "customer_3197c961eea6667607f0a954b9ca381f7d1b0558ec657f3821314196b643d9f8",
+        "node_type": "customer",
+        "label": "Demo frustrated",
+        "summary": null,
+        "relative_file_path": "customers/3197c961eea6667607f0a954b9ca381f7d1b0558ec657f3821314196b643d9f8.json",
+        "evidence_ids": [
+          "ev_2"
+        ],
+        "updated_at": "2026-12-19T11:42:36.503Z"
+      },
+      {
+        "node_id": "company_20186366e57de1732e2babd7e93c0000973312c351c6ac5daa700b37d7b2c716",
+        "node_type": "company",
+        "label": "Synthetic Team 2",
+        "summary": null,
+        "relative_file_path": "company/records/20186366e57de1732e2babd7e93c0000973312c351c6ac5daa700b37d7b2c716.json",
+        "evidence_ids": [
+          "ev_2"
+        ],
+        "updated_at": "2026-12-19T11:42:36.503Z"
+      },
+      {
+        "node_id": "customer_2091f7d2bf073ca157b6754bf455c1ec3bfc080cfcf84976818973be08d9f4dc",
+        "node_type": "customer",
+        "label": "cus_7",
+        "summary": null,
+        "relative_file_path": "customers/2091f7d2bf073ca157b6754bf455c1ec3bfc080cfcf84976818973be08d9f4dc.json",
+        "evidence_ids": [],
+        "updated_at": "2026-12-19T11:42:36.503Z"
+      },
+      {
+        "node_id": "customer_2908905ede164ca82eb939db65fc99e1ad58c05c05a7046c948e84f687bb1219",
+        "node_type": "customer",
+        "label": "Demo productive",
+        "summary": null,
+        "relative_file_path": "customers/2908905ede164ca82eb939db65fc99e1ad58c05c05a7046c948e84f687bb1219.json",
+        "evidence_ids": [
+          "ev_1"
+        ],
+        "updated_at": "2026-12-19T11:42:36.503Z"
+      },
+      {
+        "node_id": "company_4af147e8801b824e7bd03b000e1d4b643a3a46dcd8b6d2a9017619cd45843de8",
+        "node_type": "company",
+        "label": "Synthetic Team 1",
+        "summary": null,
+        "relative_file_path": "company/records/4af147e8801b824e7bd03b000e1d4b643a3a46dcd8b6d2a9017619cd45843de8.json",
+        "evidence_ids": [
+          "ev_1"
+        ],
+        "updated_at": "2026-12-19T11:42:36.503Z"
+      },
+      {
+        "node_id": "source_7831675ef1c4ec7ed8c9e1ff942981ce36eaa0d2722b77f1ca7b1080e469447a",
+        "node_type": "source",
+        "label": "Fictional contract examples",
+        "summary": null,
+        "relative_file_path": "sources/other/7831675ef1c4ec7ed8c9e1ff942981ce36eaa0d2722b77f1ca7b1080e469447a.json",
+        "evidence_ids": [
+          "ev_1",
+          "ev_2",
+          "ev_3",
+          "ev_4",
+          "ev_5",
+          "ev_6"
+        ],
+        "updated_at": "2026-12-19T11:42:36.503Z"
+      },
+      {
+        "node_id": "evidence_c6edb170fa3a169ed02258bf692c530f57e82baa66e33612b20553ea26b1c7a0",
+        "node_type": "evidence",
+        "label": "ev_4",
+        "summary": null,
+        "relative_file_path": "evidence/c6edb170fa3a169ed02258bf692c530f57e82baa66e33612b20553ea26b1c7a0.json",
+        "evidence_ids": [
+          "ev_4"
+        ],
+        "updated_at": "2026-12-19T11:42:36.503Z"
+      },
+      {
+        "node_id": "evidence_104c1d9273c8044d0df87c3cd48d5e2ec9e2599d352fa17fc0cdd695d351d3b7",
+        "node_type": "evidence",
+        "label": "ev_5",
+        "summary": null,
+        "relative_file_path": "evidence/104c1d9273c8044d0df87c3cd48d5e2ec9e2599d352fa17fc0cdd695d351d3b7.json",
+        "evidence_ids": [
+          "ev_5"
+        ],
+        "updated_at": "2026-12-19T11:42:36.503Z"
+      },
+      {
+        "node_id": "evidence_9f72b2cfa2f5d2e86cd9f406fc31017dab96bcb22dbd8f118e5cf43f21ae749d",
+        "node_type": "evidence",
+        "label": "ev_3",
+        "summary": null,
+        "relative_file_path": "evidence/9f72b2cfa2f5d2e86cd9f406fc31017dab96bcb22dbd8f118e5cf43f21ae749d.json",
+        "evidence_ids": [
+          "ev_3"
+        ],
+        "updated_at": "2026-12-19T11:42:36.503Z"
+      },
+      {
+        "node_id": "evidence_d5c2e4dfd44a140098ed0ffe13fcfb103bae487291b5e88a2447735f20250da7",
+        "node_type": "evidence",
+        "label": "ev_2",
+        "summary": null,
+        "relative_file_path": "evidence/d5c2e4dfd44a140098ed0ffe13fcfb103bae487291b5e88a2447735f20250da7.json",
+        "evidence_ids": [
+          "ev_2"
+        ],
+        "updated_at": "2026-12-19T11:42:36.503Z"
+      },
+      {
+        "node_id": "evidence_db5ed24d91d2f70c35668b1fd6bea674939a9034400e7d49ce46857790942eba",
+        "node_type": "evidence",
+        "label": "ev_6",
+        "summary": null,
+        "relative_file_path": "evidence/db5ed24d91d2f70c35668b1fd6bea674939a9034400e7d49ce46857790942eba.json",
+        "evidence_ids": [
+          "ev_6"
+        ],
+        "updated_at": "2026-12-19T11:42:36.503Z"
+      },
+      {
+        "node_id": "evidence_b770ed203f67498cd812a0ae450118da1937d5ecd1966b7667083a14fc2cc123",
+        "node_type": "evidence",
+        "label": "ev_1",
+        "summary": null,
+        "relative_file_path": "evidence/b770ed203f67498cd812a0ae450118da1937d5ecd1966b7667083a14fc2cc123.json",
+        "evidence_ids": [
+          "ev_1"
+        ],
+        "updated_at": "2026-12-19T11:42:36.503Z"
+      }
+    ],
+    "edges": [
+      {
+        "edge_id": "edge_610b45667807544b4a0e895e710c31f333bc81acef881bd6b9ef2277f00dcefa",
+        "source_node_id": "customer_beea271f07809eb62ef717e4360c2558fb98180ce70041809cfb85db00df659a",
+        "target_node_id": "company_ed742c37dd670d259b91daeb52438dd792311d8e1a0c03c1ffcdbbb0a913787e",
+        "relationship_type": "associated_with",
+        "confidence": null,
+        "claim_status": "unknown",
+        "evidence_ids": [
+          "ev_4"
+        ]
+      },
+      {
+        "edge_id": "edge_36251be1628dcdfc3174ba9c95cb230f1570996978cd2a441b0f772d4b2452ea",
+        "source_node_id": "customer_beea271f07809eb62ef717e4360c2558fb98180ce70041809cfb85db00df659a",
+        "target_node_id": "evidence_c6edb170fa3a169ed02258bf692c530f57e82baa66e33612b20553ea26b1c7a0",
+        "relationship_type": "cites",
+        "confidence": null,
+        "claim_status": "unknown",
+        "evidence_ids": [
+          "ev_4"
+        ]
+      },
+      {
+        "edge_id": "edge_a23a976432a3817f3314e7ad3bc699177f07256d00e8779291b6c28de7f3bf77",
+        "source_node_id": "company_ed742c37dd670d259b91daeb52438dd792311d8e1a0c03c1ffcdbbb0a913787e",
+        "target_node_id": "evidence_c6edb170fa3a169ed02258bf692c530f57e82baa66e33612b20553ea26b1c7a0",
+        "relationship_type": "cites",
+        "confidence": null,
+        "claim_status": "unknown",
+        "evidence_ids": [
+          "ev_4"
+        ]
+      },
+      {
+        "edge_id": "edge_786630b99aa2402fdcc7091f1894861f7b503d090425589f640d535f5c877d51",
+        "source_node_id": "customer_73660ffb959a968bc03ebb75bbb1c15d6cde8e5dc1461b426f2262082f0c0a3f",
+        "target_node_id": "company_383184e350bbbaf70ada02b21ed3608dc60af8a287230091e70ec613fe68afd2",
+        "relationship_type": "associated_with",
+        "confidence": null,
+        "claim_status": "unknown",
+        "evidence_ids": [
+          "ev_5"
+        ]
+      },
+      {
+        "edge_id": "edge_d6035aea174d9dec41d649268cd13ba7d576666323aa28723bd3df939f0ca696",
+        "source_node_id": "customer_73660ffb959a968bc03ebb75bbb1c15d6cde8e5dc1461b426f2262082f0c0a3f",
+        "target_node_id": "evidence_104c1d9273c8044d0df87c3cd48d5e2ec9e2599d352fa17fc0cdd695d351d3b7",
+        "relationship_type": "cites",
+        "confidence": null,
+        "claim_status": "unknown",
+        "evidence_ids": [
+          "ev_5"
+        ]
+      },
+      {
+        "edge_id": "edge_5827691eb6141923e9cbe2a406ccb32474bec8f6d5b8dc5c555ebee39326fc4b",
+        "source_node_id": "company_383184e350bbbaf70ada02b21ed3608dc60af8a287230091e70ec613fe68afd2",
+        "target_node_id": "evidence_104c1d9273c8044d0df87c3cd48d5e2ec9e2599d352fa17fc0cdd695d351d3b7",
+        "relationship_type": "cites",
+        "confidence": null,
+        "claim_status": "unknown",
+        "evidence_ids": [
+          "ev_5"
+        ]
+      },
+      {
+        "edge_id": "edge_5f10d4ebfb91fba60972252e90376e66aac137e17cd7b26622d64d47f4c25087",
+        "source_node_id": "customer_5af40bb5f4b398539c7de6ff44a7036b5589054ff288e25c6f74730005eccf9f",
+        "target_node_id": "company_58f4c3640f4a2bd5ac9bfe3c60a1cbf54174d1dfc5021aca2072e7d5afc9fb52",
+        "relationship_type": "associated_with",
+        "confidence": null,
+        "claim_status": "unknown",
+        "evidence_ids": [
+          "ev_3"
+        ]
+      },
+      {
+        "edge_id": "edge_c38e29fa1356bc4e7fee37b9bdf070b4da0c7f65d89124db5276a3f5be443551",
+        "source_node_id": "customer_5af40bb5f4b398539c7de6ff44a7036b5589054ff288e25c6f74730005eccf9f",
+        "target_node_id": "evidence_9f72b2cfa2f5d2e86cd9f406fc31017dab96bcb22dbd8f118e5cf43f21ae749d",
+        "relationship_type": "cites",
+        "confidence": null,
+        "claim_status": "unknown",
+        "evidence_ids": [
+          "ev_3"
+        ]
+      },
+      {
+        "edge_id": "edge_2f0fb1d6812aa25cf165dbf1c4281eab93de731d56f049df8a96d4bba90eeb75",
+        "source_node_id": "company_58f4c3640f4a2bd5ac9bfe3c60a1cbf54174d1dfc5021aca2072e7d5afc9fb52",
+        "target_node_id": "evidence_9f72b2cfa2f5d2e86cd9f406fc31017dab96bcb22dbd8f118e5cf43f21ae749d",
+        "relationship_type": "cites",
+        "confidence": null,
+        "claim_status": "unknown",
+        "evidence_ids": [
+          "ev_3"
+        ]
+      },
+      {
+        "edge_id": "edge_dd62e4f39a3908a471df4308aa54e12adda22930903bd672f5b088ea65a18d2c",
+        "source_node_id": "customer_3197c961eea6667607f0a954b9ca381f7d1b0558ec657f3821314196b643d9f8",
+        "target_node_id": "company_20186366e57de1732e2babd7e93c0000973312c351c6ac5daa700b37d7b2c716",
+        "relationship_type": "associated_with",
+        "confidence": null,
+        "claim_status": "unknown",
+        "evidence_ids": [
+          "ev_2"
+        ]
+      },
+      {
+        "edge_id": "edge_6f2a248b8463cf3b708f7d509d55e91a2b262a57ed4a1a84f45e4314401f21d6",
+        "source_node_id": "customer_3197c961eea6667607f0a954b9ca381f7d1b0558ec657f3821314196b643d9f8",
+        "target_node_id": "evidence_d5c2e4dfd44a140098ed0ffe13fcfb103bae487291b5e88a2447735f20250da7",
+        "relationship_type": "cites",
+        "confidence": null,
+        "claim_status": "unknown",
+        "evidence_ids": [
+          "ev_2"
+        ]
+      },
+      {
+        "edge_id": "edge_ec7e52126f6f679d44cd459322ba41a6dddddc90fa51664d401931cd44b94217",
+        "source_node_id": "company_20186366e57de1732e2babd7e93c0000973312c351c6ac5daa700b37d7b2c716",
+        "target_node_id": "evidence_d5c2e4dfd44a140098ed0ffe13fcfb103bae487291b5e88a2447735f20250da7",
+        "relationship_type": "cites",
+        "confidence": null,
+        "claim_status": "unknown",
+        "evidence_ids": [
+          "ev_2"
+        ]
+      },
+      {
+        "edge_id": "edge_ae316426a63f42c18ac9a266e47b6af2b7935f883567101564713a0368bf375f",
+        "source_node_id": "customer_2908905ede164ca82eb939db65fc99e1ad58c05c05a7046c948e84f687bb1219",
+        "target_node_id": "company_4af147e8801b824e7bd03b000e1d4b643a3a46dcd8b6d2a9017619cd45843de8",
+        "relationship_type": "associated_with",
+        "confidence": null,
+        "claim_status": "unknown",
+        "evidence_ids": [
+          "ev_1"
+        ]
+      },
+      {
+        "edge_id": "edge_80f302f54df22bd872ec6aa576ef90885d4b0b533fa09ad847cfd6b93a87b7e8",
+        "source_node_id": "customer_2908905ede164ca82eb939db65fc99e1ad58c05c05a7046c948e84f687bb1219",
+        "target_node_id": "evidence_b770ed203f67498cd812a0ae450118da1937d5ecd1966b7667083a14fc2cc123",
+        "relationship_type": "cites",
+        "confidence": null,
+        "claim_status": "unknown",
+        "evidence_ids": [
+          "ev_1"
+        ]
+      },
+      {
+        "edge_id": "edge_08831d19eddb75d96e0dda0096f328c3e70f34372f059cf7e2b427e4629cd291",
+        "source_node_id": "company_4af147e8801b824e7bd03b000e1d4b643a3a46dcd8b6d2a9017619cd45843de8",
+        "target_node_id": "evidence_b770ed203f67498cd812a0ae450118da1937d5ecd1966b7667083a14fc2cc123",
+        "relationship_type": "cites",
+        "confidence": null,
+        "claim_status": "unknown",
+        "evidence_ids": [
+          "ev_1"
+        ]
+      },
+      {
+        "edge_id": "edge_e0533720a2265c18f9b630d3babd268546b75644bf3012296378d01a4f13cfec",
+        "source_node_id": "evidence_c6edb170fa3a169ed02258bf692c530f57e82baa66e33612b20553ea26b1c7a0",
+        "target_node_id": "source_7831675ef1c4ec7ed8c9e1ff942981ce36eaa0d2722b77f1ca7b1080e469447a",
+        "relationship_type": "reported_in",
+        "confidence": null,
+        "claim_status": "reported",
+        "evidence_ids": [
+          "ev_4"
+        ]
+      },
+      {
+        "edge_id": "edge_cc222d1615c51338ceb156a404d8cbbd4f68132fd0a924dd8e726364c09a6d24",
+        "source_node_id": "evidence_c6edb170fa3a169ed02258bf692c530f57e82baa66e33612b20553ea26b1c7a0",
+        "target_node_id": "customer_beea271f07809eb62ef717e4360c2558fb98180ce70041809cfb85db00df659a",
+        "relationship_type": "associated_with",
+        "confidence": null,
+        "claim_status": "reported",
+        "evidence_ids": [
+          "ev_4"
+        ]
+      },
+      {
+        "edge_id": "edge_c5bb7f5b28137a793ea98725d6fe4c807a0c158c5631f686e6cc0cdf49b6206f",
+        "source_node_id": "evidence_104c1d9273c8044d0df87c3cd48d5e2ec9e2599d352fa17fc0cdd695d351d3b7",
+        "target_node_id": "source_7831675ef1c4ec7ed8c9e1ff942981ce36eaa0d2722b77f1ca7b1080e469447a",
+        "relationship_type": "reported_in",
+        "confidence": null,
+        "claim_status": "reported",
+        "evidence_ids": [
+          "ev_5"
+        ]
+      },
+      {
+        "edge_id": "edge_85e7840962f50037e9724f4457a9225e1d36c6b0a5ac4059b4ad96d030a177d0",
+        "source_node_id": "evidence_104c1d9273c8044d0df87c3cd48d5e2ec9e2599d352fa17fc0cdd695d351d3b7",
+        "target_node_id": "customer_73660ffb959a968bc03ebb75bbb1c15d6cde8e5dc1461b426f2262082f0c0a3f",
+        "relationship_type": "associated_with",
+        "confidence": null,
+        "claim_status": "reported",
+        "evidence_ids": [
+          "ev_5"
+        ]
+      },
+      {
+        "edge_id": "edge_b68a04ed0a8d51a48626557da84bb614d49c78fde7995b9f5cb54c215f7457f2",
+        "source_node_id": "evidence_9f72b2cfa2f5d2e86cd9f406fc31017dab96bcb22dbd8f118e5cf43f21ae749d",
+        "target_node_id": "source_7831675ef1c4ec7ed8c9e1ff942981ce36eaa0d2722b77f1ca7b1080e469447a",
+        "relationship_type": "reported_in",
+        "confidence": null,
+        "claim_status": "reported",
+        "evidence_ids": [
+          "ev_3"
+        ]
+      },
+      {
+        "edge_id": "edge_4e45ba424fde00430550de5a06e3ee6906d43c3305cf70ac00bb72d997f2d41c",
+        "source_node_id": "evidence_9f72b2cfa2f5d2e86cd9f406fc31017dab96bcb22dbd8f118e5cf43f21ae749d",
+        "target_node_id": "customer_5af40bb5f4b398539c7de6ff44a7036b5589054ff288e25c6f74730005eccf9f",
+        "relationship_type": "associated_with",
+        "confidence": null,
+        "claim_status": "reported",
+        "evidence_ids": [
+          "ev_3"
+        ]
+      },
+      {
+        "edge_id": "edge_a0a644394936270eb244a7d70dba4170710c40bf0423ac5808800ac405b49737",
+        "source_node_id": "evidence_d5c2e4dfd44a140098ed0ffe13fcfb103bae487291b5e88a2447735f20250da7",
+        "target_node_id": "source_7831675ef1c4ec7ed8c9e1ff942981ce36eaa0d2722b77f1ca7b1080e469447a",
+        "relationship_type": "reported_in",
+        "confidence": null,
+        "claim_status": "reported",
+        "evidence_ids": [
+          "ev_2"
+        ]
+      },
+      {
+        "edge_id": "edge_50a378747ee9ca29d2374a3a7874d9e9d97cea48b77aa2c91b0ef242a6084c0c",
+        "source_node_id": "evidence_d5c2e4dfd44a140098ed0ffe13fcfb103bae487291b5e88a2447735f20250da7",
+        "target_node_id": "customer_3197c961eea6667607f0a954b9ca381f7d1b0558ec657f3821314196b643d9f8",
+        "relationship_type": "associated_with",
+        "confidence": null,
+        "claim_status": "reported",
+        "evidence_ids": [
+          "ev_2"
+        ]
+      },
+      {
+        "edge_id": "edge_4e4a1324d626342bf864859b38fe9c706fa8be5ac5740d972e4b23ba04d91f70",
+        "source_node_id": "evidence_db5ed24d91d2f70c35668b1fd6bea674939a9034400e7d49ce46857790942eba",
+        "target_node_id": "source_7831675ef1c4ec7ed8c9e1ff942981ce36eaa0d2722b77f1ca7b1080e469447a",
+        "relationship_type": "reported_in",
+        "confidence": null,
+        "claim_status": "hypothetical",
+        "evidence_ids": [
+          "ev_6"
+        ]
+      },
+      {
+        "edge_id": "edge_ac6a2cc84453e85fec2d18920c55b0a98c619be510b1bc9eeac7c7847a3213a8",
+        "source_node_id": "evidence_b770ed203f67498cd812a0ae450118da1937d5ecd1966b7667083a14fc2cc123",
+        "target_node_id": "source_7831675ef1c4ec7ed8c9e1ff942981ce36eaa0d2722b77f1ca7b1080e469447a",
+        "relationship_type": "reported_in",
+        "confidence": null,
+        "claim_status": "reported",
+        "evidence_ids": [
+          "ev_1"
+        ]
+      },
+      {
+        "edge_id": "edge_f2590cd97cbfcfa7123dd552e797f233a1e4d2417207f111606088d5abcce002",
+        "source_node_id": "evidence_b770ed203f67498cd812a0ae450118da1937d5ecd1966b7667083a14fc2cc123",
+        "target_node_id": "customer_2908905ede164ca82eb939db65fc99e1ad58c05c05a7046c948e84f687bb1219",
+        "relationship_type": "associated_with",
+        "confidence": null,
+        "claim_status": "reported",
+        "evidence_ids": [
+          "ev_1"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "source_id": "src_demo",
+        "source_type": "synthetic",
+        "title": "Fictional contract examples",
+        "url": null,
+        "publication_date": null,
+        "retrieval_date": "2026-03-01T00:00:00Z",
+        "publisher": null,
+        "relevance": "Interface testing",
+        "limitations": [
+          "No real customers or relationships"
+        ],
+        "data_origin": "synthetic"
+      }
+    ],
+    "groups": [],
+    "reported_companies": []
+  },
+  "error": null,
+  "meta": {
+    "schema_version": "1.0.0",
+    "data_origins": [
+      "synthetic"
+    ],
+    "source_ids": [
+      "src_demo"
+    ],
+    "pagination": null
+  }
+}

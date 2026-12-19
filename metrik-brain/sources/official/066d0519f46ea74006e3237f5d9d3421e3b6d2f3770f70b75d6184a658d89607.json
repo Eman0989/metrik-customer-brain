@@ -1,0 +1,19 @@
+{
+  "source_id": "VKT-S009",
+  "source_type": "official_documentation",
+  "title": "Integration directory",
+  "url": "https://viktor.com/integrations",
+  "publication_date": null,
+  "retrieval_date": "2026-12-19",
+  "research_source": {
+    "source_type": "official",
+    "publication_date_precision": null,
+    "access_status": "public_content_retrieved"
+  },
+  "publisher": null,
+  "relevance": "Available integration categories",
+  "limitations": [
+    "Advertised 9,800+ includes managed connectors; not all listed individually or tested."
+  ],
+  "data_origin": "public_research"
+}

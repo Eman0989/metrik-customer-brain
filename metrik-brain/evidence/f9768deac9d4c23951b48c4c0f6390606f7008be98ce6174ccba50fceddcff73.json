@@ -1,0 +1,28 @@
+{
+  "evidence_id": "VKT-E042",
+  "source_id": "VKT-S024",
+  "customer_id": null,
+  "claim": "One reviewer updated a former negative review after rapid credit loss was addressed by support; stated intent to continue monthly use. Cause of loss was the reviewer's belief, not confirmed.",
+  "supporting_excerpt": null,
+  "claim_status": "reported",
+  "sentiment": "mixed",
+  "topic_tags": [
+    "reviews"
+  ],
+  "evidence_quality": null,
+  "observed_at": null,
+  "extracted_at": null,
+  "research": {
+    "source_url": "https://www.trustpilot.com/review/viktor.com",
+    "publication_date": "2026-06-26",
+    "retrieval_date": "2026-12-19",
+    "evidence_type": "self_report",
+    "source_locator": "Adam Watson, updated Jun 26, 2026",
+    "conflict_group": null,
+    "review_reference": "TP-ADAM-WATSON-20260626",
+    "confirmed_churn": null,
+    "synthetic": false
+  },
+  "contradicting_evidence_ids": [],
+  "data_origin": "public_research"
+}

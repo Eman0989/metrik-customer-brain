@@ -1,0 +1,15 @@
+.env*
+*.log
+*.zip
+docs/
+tests/evaluation/
+tests/part*/
+tests/integration/
+tests/unit/
+metrik-brain/research/
+metrik-brain/evaluation/
+scripts/
+tests/e2e/
+node_modules/
+.next/
+.git/

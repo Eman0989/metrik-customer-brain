@@ -1,0 +1,175 @@
+{
+  "request": {
+    "mode": "customer_consultant",
+    "dataset_scope": "preview_v2",
+    "synthetic_demo": true,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can my current plan support 20 employees?"
+      }
+    ]
+  },
+  "http_status": 200,
+  "events": [
+    {
+      "type": "start",
+      "messageId": "681cbe96-239c-4dbd-8e19-f633543197b7"
+    },
+    {
+      "type": "data-trace",
+      "data": {
+        "trace_id": "681cbe96-239c-4dbd-8e19-f633543197b7",
+        "conversation_id": "681cbe96-239c-4dbd-8e19-f633543197b7",
+        "dataset_scope": "preview_v2"
+      }
+    },
+    {
+      "type": "data-activity",
+      "id": "8bfd47ca-43da-4063-bf36-1b3040cec48e",
+      "data": {
+        "event_id": "8bfd47ca-43da-4063-bf36-1b3040cec48e",
+        "tool_name": "myUsage",
+        "display_label": "Check your usage and adoption",
+        "status": "running",
+        "started_at": "2026-12-19T13:01:35.706Z",
+        "completed_at": null,
+        "duration_ms": null,
+        "result_count": null,
+        "evidence_ids": [],
+        "dataset_scope": "preview_v2"
+      }
+    },
+    {
+      "type": "data-activity",
+      "id": "8bfd47ca-43da-4063-bf36-1b3040cec48e",
+      "data": {
+        "event_id": "8bfd47ca-43da-4063-bf36-1b3040cec48e",
+        "tool_name": "myUsage",
+        "display_label": "Check your usage and adoption",
+        "status": "completed",
+        "started_at": "2026-12-19T13:01:35.706Z",
+        "completed_at": "2026-12-19T13:01:35.706Z",
+        "duration_ms": 0,
+        "result_count": 1,
+        "evidence_ids": [],
+        "dataset_scope": "preview_v2"
+      }
+    },
+    {
+      "type": "data-activity",
+      "id": "c3c85622-bc06-4b26-8ea1-42dfca08b1e2",
+      "data": {
+        "event_id": "c3c85622-bc06-4b26-8ea1-42dfca08b1e2",
+        "tool_name": "myCapacity",
+        "display_label": "Calculate hypothetical team capacity",
+        "status": "running",
+        "started_at": "2026-12-19T13:01:35.706Z",
+        "completed_at": null,
+        "duration_ms": null,
+        "result_count": null,
+        "evidence_ids": [],
+        "dataset_scope": "preview_v2"
+      }
+    },
+    {
+      "type": "data-activity",
+      "id": "c3c85622-bc06-4b26-8ea1-42dfca08b1e2",
+      "data": {
+        "event_id": "c3c85622-bc06-4b26-8ea1-42dfca08b1e2",
+        "tool_name": "myCapacity",
+        "display_label": "Calculate hypothetical team capacity",
+        "status": "completed",
+        "started_at": "2026-12-19T13:01:35.706Z",
+        "completed_at": "2026-12-19T13:01:35.707Z",
+        "duration_ms": 1,
+        "result_count": 1,
+        "evidence_ids": [],
+        "dataset_scope": "preview_v2"
+      }
+    },
+    {
+      "type": "text-start",
+      "id": "681cbe96-239c-4dbd-8e19-f633543197b7"
+    },
+    {
+      "type": "text-delta",
+      "id": "681cbe96-239c-4dbd-8e19-f633543197b7",
+      "delta": "Synthetic demo. Hypothetical projection for 20 people at 0% optimisation. You would use 112000 credits against 40000 available, a shortfall of 72000. Same usage per active user for one comparable period. Test a small group first.\n"
+    },
+    {
+      "type": "data-citation",
+      "data": {
+        "citation_id": "ref-1",
+        "record_ref": "C1",
+        "title": "Your usage summary",
+        "source_type": "usage",
+        "dataset_scope": "preview_v2",
+        "data_origin": "synthetic",
+        "explanation": "Your synthetic demonstration record",
+        "customer_id": "C1"
+      }
+    },
+    {
+      "type": "data-citation",
+      "data": {
+        "citation_id": "ref-2",
+        "record_ref": "C1",
+        "title": "Hypothetical team capacity",
+        "source_type": "simulation",
+        "dataset_scope": "preview_v2",
+        "data_origin": "synthetic",
+        "explanation": "Linear projection based on your usage",
+        "customer_id": "C1"
+      }
+    },
+    {
+      "type": "data-action",
+      "data": {
+        "type": "VIEW_MY_USAGE",
+        "label": "Review usage",
+        "refs": [
+          "C1"
+        ],
+        "dataset_scope": "preview_v2"
+      }
+    },
+    {
+      "type": "data-action",
+      "data": {
+        "type": "SIMULATE_MY_CAPACITY",
+        "label": "Try another projection",
+        "refs": [
+          "C1"
+        ],
+        "dataset_scope": "preview_v2"
+      }
+    },
+    {
+      "type": "data-action",
+      "data": {
+        "type": "VIEW_MY_PLAN",
+        "label": "Review capacity",
+        "refs": [
+          "C1"
+        ],
+        "dataset_scope": "preview_v2"
+      }
+    },
+    {
+      "type": "data-status",
+      "data": {
+        "mode": "deterministic_fallback",
+        "code": "NO_VERIFIED_RESULT",
+        "selected_customer_id": "C1"
+      }
+    },
+    {
+      "type": "text-end",
+      "id": "681cbe96-239c-4dbd-8e19-f633543197b7"
+    },
+    {
+      "type": "finish"
+    }
+  ]
+}

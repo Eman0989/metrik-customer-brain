@@ -1,0 +1,28 @@
+{
+  "evidence_id": "VKT-E040",
+  "source_id": "VKT-S023",
+  "customer_id": null,
+  "claim": "A PR agency partner reports daily dashboards and monthly reporting; finds model-level selection and credit optimization unclear despite perceived value.",
+  "supporting_excerpt": null,
+  "claim_status": "reported",
+  "sentiment": "mixed",
+  "topic_tags": [
+    "reviews"
+  ],
+  "evidence_quality": null,
+  "observed_at": null,
+  "extracted_at": null,
+  "research": {
+    "source_url": "https://www.g2.com/products/viktor-com/reviews",
+    "publication_date": "2026-10-29",
+    "retrieval_date": "2026-12-19",
+    "evidence_type": "self_report",
+    "source_locator": "Melissa D., Oct 29, 2026",
+    "conflict_group": null,
+    "review_reference": "G2-MELISSA-D-20261029",
+    "confirmed_churn": null,
+    "synthetic": false
+  },
+  "contradicting_evidence_ids": [],
+  "data_origin": "public_research"
+}

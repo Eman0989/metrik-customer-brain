@@ -1,0 +1,15 @@
+[
+  {
+    "event_id": "event_935d50fcf61cf76746779b2f99d7e33c573bc720cbcf98c3e6afcd9aeee2b6b8",
+    "customer_id": "cus_7",
+    "event_type": "record_created",
+    "timestamp": "2026-02-01T00:00:00Z",
+    "summary": "Customer record created",
+    "related_entity_ids": [
+      "cus_7"
+    ],
+    "evidence_ids": [],
+    "claim_status": "observed",
+    "data_origin": "synthetic"
+  }
+]

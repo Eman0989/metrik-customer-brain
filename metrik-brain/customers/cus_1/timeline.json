@@ -1,0 +1,90 @@
+[
+  {
+    "event_id": "event_dd9f7b11b95a71f0cb3bf03c4c289a178ce6b749c7e4631b5e58ecdc2f952b56",
+    "customer_id": "cus_1",
+    "event_type": "record_created",
+    "timestamp": "2026-02-01T00:00:00Z",
+    "summary": "Customer record created",
+    "related_entity_ids": [
+      "cus_1"
+    ],
+    "evidence_ids": [],
+    "claim_status": "observed",
+    "data_origin": "synthetic"
+  },
+  {
+    "event_id": "event_1",
+    "customer_id": "cus_1",
+    "event_type": "report",
+    "timestamp": "2026-03-01T00:00:00Z",
+    "summary": "The team accepted 86 outputs while consuming 920 credits.",
+    "related_entity_ids": [
+      "sig_1"
+    ],
+    "evidence_ids": [
+      "ev_1"
+    ],
+    "claim_status": "reported",
+    "data_origin": "synthetic"
+  },
+  {
+    "event_id": "event_7c9260d4182ca9c6cfd134f38c354602b2fa357aceaeeeb592bfa8dd0c9c09b6",
+    "customer_id": "cus_1",
+    "event_type": "evidence",
+    "timestamp": "2026-03-01T00:00:00Z",
+    "summary": "The team accepted 86 outputs while consuming 920 credits.",
+    "related_entity_ids": [
+      "ev_1"
+    ],
+    "evidence_ids": [
+      "ev_1"
+    ],
+    "claim_status": "reported",
+    "data_origin": "synthetic"
+  },
+  {
+    "event_id": "event_84d35522805b80fe5dd443f8b14934a869610bb5007df554690f8350978f8575",
+    "customer_id": "cus_1",
+    "event_type": "usage",
+    "timestamp": "2026-03-01T00:00:00Z",
+    "summary": "Usage period closed",
+    "related_entity_ids": [
+      "snap_1"
+    ],
+    "evidence_ids": [
+      "ev_1"
+    ],
+    "claim_status": "observed",
+    "data_origin": "synthetic"
+  },
+  {
+    "event_id": "event_d1edc0c747762a9b807c94f20d1e1e7d379d5bd444bfdeae5e3c79b17ce97f90",
+    "customer_id": "cus_1",
+    "event_type": "recommendation",
+    "timestamp": "2026-03-01T00:00:00Z",
+    "summary": "The team accepted 86 outputs while consuming 920 credits.",
+    "related_entity_ids": [
+      "rec_1"
+    ],
+    "evidence_ids": [
+      "ev_1"
+    ],
+    "claim_status": "inferred",
+    "data_origin": "synthetic"
+  },
+  {
+    "event_id": "event_f96e176f741c71f75f306eb8456b57289932649c9df30e4f810b5825fc1926a9",
+    "customer_id": "cus_1",
+    "event_type": "signal",
+    "timestamp": "2026-03-01T00:00:00Z",
+    "summary": "The team accepted 86 outputs while consuming 920 credits.",
+    "related_entity_ids": [
+      "sig_1"
+    ],
+    "evidence_ids": [
+      "ev_1"
+    ],
+    "claim_status": "inferred",
+    "data_origin": "synthetic"
+  }
+]

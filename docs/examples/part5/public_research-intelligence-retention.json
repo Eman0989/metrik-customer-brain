@@ -1,0 +1,314 @@
+{
+  "success": true,
+  "data": [
+    {
+      "pattern_id": "stay_time",
+      "title": "Time returned to teams",
+      "category": "time",
+      "direction": "stay",
+      "description": "Scheduled work and faster research reportedly reduced manual effort.",
+      "supporting_evidence_ids": [
+        "VKT-E033",
+        "VKT-E034",
+        "VKT-E039"
+      ],
+      "contradicting_evidence_ids": [],
+      "unique_source_count": 3,
+      "evidence_count": 3,
+      "evidence_origin": "public_research",
+      "applicable_customer_characteristics": [
+        "Operations and support"
+      ],
+      "possible_business_implication": "Less repetitive work may justify spend.",
+      "recommended_investigation": "Measure time saved against a baseline.",
+      "limitations": [
+        "Reported themes only. No verified renewal, cancellation or population rate.",
+        "Vendor-authored case; cached page; month precision only.",
+        "Selected case; reported timing not controlled evaluation.",
+        "Self-selected reviews; verification not independent outcome audit; dynamic counts."
+      ],
+      "source_urls": [
+        "https://viktor.com/case-study/twl",
+        "https://viktor.com/case-study/true-classic",
+        "https://www.g2.com/products/viktor-com/reviews"
+      ]
+    },
+    {
+      "pattern_id": "stay_automation",
+      "title": "Recurring work embedded in processes",
+      "category": "automation",
+      "direction": "stay",
+      "description": "Teams describe recurring alerts, reports and meeting preparation.",
+      "supporting_evidence_ids": [
+        "VKT-E032",
+        "VKT-E033",
+        "VKT-E037",
+        "VKT-E040"
+      ],
+      "contradicting_evidence_ids": [],
+      "unique_source_count": 4,
+      "evidence_count": 4,
+      "evidence_origin": "public_research",
+      "applicable_customer_characteristics": [
+        "Reporting and client operations"
+      ],
+      "possible_business_implication": "Repeatable work may support continued use.",
+      "recommended_investigation": "Check run history, reuse and output acceptance.",
+      "limitations": [
+        "Reported themes only. No verified renewal, cancellation or population rate.",
+        "Featured Builder received credits; hiring savings are customer estimates.",
+        "Vendor-authored case; cached page; month precision only.",
+        "Vendor-authored case; specific customer-reported experience.",
+        "Self-selected reviews; verification not independent outcome audit; dynamic counts."
+      ],
+      "source_urls": [
+        "https://viktor.com/case-study/hellobill",
+        "https://viktor.com/case-study/twl",
+        "https://viktor.com/case-study/o8",
+        "https://www.g2.com/products/viktor-com/reviews"
+      ]
+    },
+    {
+      "pattern_id": "stay_cross_team",
+      "title": "Use across teams and tools",
+      "category": "cross_team",
+      "direction": "stay",
+      "description": "Cases describe cross-department workflows and multi-tool adoption.",
+      "supporting_evidence_ids": [
+        "VKT-E031",
+        "VKT-E032",
+        "VKT-E034",
+        "VKT-E035"
+      ],
+      "contradicting_evidence_ids": [],
+      "unique_source_count": 4,
+      "evidence_count": 4,
+      "evidence_origin": "public_research",
+      "applicable_customer_characteristics": [
+        "Multiple departments"
+      ],
+      "possible_business_implication": "Existing workflows could be shared.",
+      "recommended_investigation": "Confirm which teams still use the work.",
+      "limitations": [
+        "Reported themes only. No verified renewal, cancellation or population rate.",
+        "Reported by vendor/customer; no verified cost or current retention.",
+        "Featured Builder received credits; hiring savings are customer estimates.",
+        "Selected case; reported timing not controlled evaluation.",
+        "May date from older accessible version; budgeted hires avoided not realized audited savings."
+      ],
+      "source_urls": [
+        "https://viktor.com/case-study/element-turf",
+        "https://viktor.com/case-study/hellobill",
+        "https://viktor.com/case-study/true-classic",
+        "https://viktor.com/case-study/hampton"
+      ]
+    },
+    {
+      "pattern_id": "stay_support",
+      "title": "Support resolution and stated intent",
+      "category": "support",
+      "direction": "stay",
+      "description": "A reviewer updated feedback after support intervened and expressed intent to continue.",
+      "supporting_evidence_ids": [
+        "VKT-E042"
+      ],
+      "contradicting_evidence_ids": [],
+      "unique_source_count": 1,
+      "evidence_count": 1,
+      "evidence_origin": "public_research",
+      "applicable_customer_characteristics": [
+        "Credit support cases"
+      ],
+      "possible_business_implication": "Timely help may restore confidence.",
+      "recommended_investigation": "Check subsequent renewal separately.",
+      "limitations": [
+        "Reported themes only. No verified renewal, cancellation or population rate.",
+        "Accessible open was cached older than search snippet; individual review permalink inaccessible."
+      ],
+      "source_urls": [
+        "https://www.trustpilot.com/review/viktor.com"
+      ]
+    },
+    {
+      "pattern_id": "stay_trial",
+      "title": "Successful trial",
+      "category": "trial",
+      "direction": "stay",
+      "description": "A reviewer reported subscribing after a successful trial and still requested integrations.",
+      "supporting_evidence_ids": [
+        "VKT-E044"
+      ],
+      "contradicting_evidence_ids": [],
+      "unique_source_count": 1,
+      "evidence_count": 1,
+      "evidence_origin": "public_research",
+      "applicable_customer_characteristics": [
+        "Trial users"
+      ],
+      "possible_business_implication": "A useful first result may support conversion.",
+      "recommended_investigation": "Ask which trial result mattered and verify the subscription.",
+      "limitations": [
+        "Reported themes only. No verified renewal, cancellation or population rate.",
+        "Launch/community bias; older cached page; relative review dates not converted."
+      ],
+      "source_urls": [
+        "https://www.producthunt.com/products/viktor/reviews"
+      ]
+    },
+    {
+      "pattern_id": "leave_credit_spend",
+      "title": "Unexpected credit spend",
+      "category": "credit_spend",
+      "direction": "leave",
+      "description": "Unwanted suggested tasks and apparent unused automations depleted credits.",
+      "supporting_evidence_ids": [
+        "VKT-E041",
+        "VKT-E042"
+      ],
+      "contradicting_evidence_ids": [],
+      "unique_source_count": 2,
+      "evidence_count": 2,
+      "evidence_origin": "public_research",
+      "applicable_customer_characteristics": [
+        "Teams experimenting with routines"
+      ],
+      "possible_business_implication": "Useful work may compete with unwanted runs.",
+      "recommended_investigation": "Audit run logs with the owner before changing plans.",
+      "limitations": [
+        "Reported themes only. No verified renewal, cancellation or population rate.",
+        "Self-selected reviews; verification not independent outcome audit; dynamic counts.",
+        "Accessible open was cached older than search snippet; individual review permalink inaccessible."
+      ],
+      "source_urls": [
+        "https://www.g2.com/products/viktor-com/reviews",
+        "https://www.trustpilot.com/review/viktor.com"
+      ]
+    },
+    {
+      "pattern_id": "leave_pricing",
+      "title": "Pricing and model confusion",
+      "category": "pricing",
+      "direction": "leave",
+      "description": "Initial price shock and uncertainty about model selection coexist with reported benefits.",
+      "supporting_evidence_ids": [
+        "VKT-E039",
+        "VKT-E040"
+      ],
+      "contradicting_evidence_ids": [],
+      "unique_source_count": 1,
+      "evidence_count": 2,
+      "evidence_origin": "public_research",
+      "applicable_customer_characteristics": [
+        "Reporting and support teams"
+      ],
+      "possible_business_implication": "Customers may struggle to explain their bill.",
+      "recommended_investigation": "Compare accepted outputs with credits by workflow.",
+      "limitations": [
+        "Reported themes only. No verified renewal, cancellation or population rate.",
+        "Self-selected reviews; verification not independent outcome audit; dynamic counts."
+      ],
+      "source_urls": [
+        "https://www.g2.com/products/viktor-com/reviews"
+      ]
+    },
+    {
+      "pattern_id": "leave_onboarding",
+      "title": "Activation barriers",
+      "category": "onboarding",
+      "direction": "leave",
+      "description": "Login trouble and requests for beginner tutorials suggest setup obstacles.",
+      "supporting_evidence_ids": [
+        "VKT-E044",
+        "VKT-E045"
+      ],
+      "contradicting_evidence_ids": [],
+      "unique_source_count": 2,
+      "evidence_count": 2,
+      "evidence_origin": "public_research",
+      "applicable_customer_characteristics": [
+        "New or returning users"
+      ],
+      "possible_business_implication": "Access barriers can delay a first useful result.",
+      "recommended_investigation": "Verify permissions and walk through one task.",
+      "limitations": [
+        "Reported themes only. No verified renewal, cancellation or population rate.",
+        "Launch/community bias; older cached page; relative review dates not converted.",
+        "Single anonymous post; no verification or resolution; competitor replies not user evidence."
+      ],
+      "source_urls": [
+        "https://www.producthunt.com/products/viktor/reviews",
+        "https://www.reddit.com/r/AI_Agents/comments/1toph7s/viktor_ai/"
+      ]
+    },
+    {
+      "pattern_id": "leave_integration",
+      "title": "Missing connections",
+      "category": "integration",
+      "direction": "leave",
+      "description": "A reviewer requested additional connectors. A platform summary also reported gaps.",
+      "supporting_evidence_ids": [
+        "VKT-E043",
+        "VKT-E044"
+      ],
+      "contradicting_evidence_ids": [],
+      "unique_source_count": 1,
+      "evidence_count": 2,
+      "evidence_origin": "public_research",
+      "applicable_customer_characteristics": [
+        "Teams depending on connected apps"
+      ],
+      "possible_business_implication": "A missing dependency can interrupt work.",
+      "recommended_investigation": "Check current connector availability and the actual blocker.",
+      "limitations": [
+        "Reported themes only. No verified renewal, cancellation or population rate.",
+        "Launch/community bias; older cached page; relative review dates not converted."
+      ],
+      "source_urls": [
+        "https://www.producthunt.com/products/viktor/reviews"
+      ]
+    },
+    {
+      "pattern_id": "leave_quality",
+      "title": "Unreliable results",
+      "category": "quality",
+      "direction": "leave",
+      "description": "Review summaries mention inaccuracies, disconnects and debugging difficulties.",
+      "supporting_evidence_ids": [
+        "VKT-E038",
+        "VKT-E043"
+      ],
+      "contradicting_evidence_ids": [],
+      "unique_source_count": 2,
+      "evidence_count": 2,
+      "evidence_origin": "public_research",
+      "applicable_customer_characteristics": [
+        "Cross-tool workflows"
+      ],
+      "possible_business_implication": "Manual correction may erode usefulness.",
+      "recommended_investigation": "Inspect rejected work and error logs.",
+      "limitations": [
+        "Reported themes only. No verified renewal, cancellation or population rate.",
+        "Self-selected reviews; verification not independent outcome audit; dynamic counts.",
+        "Launch/community bias; older cached page; relative review dates not converted."
+      ],
+      "source_urls": [
+        "https://www.g2.com/products/viktor-com/reviews",
+        "https://www.producthunt.com/products/viktor/reviews"
+      ]
+    }
+  ],
+  "error": null,
+  "meta": {
+    "dataset_scope": "public_research",
+    "schema_version": "1.0.0",
+    "data_origins": [
+      "public_research"
+    ],
+    "source_ids": [],
+    "pagination": {
+      "page": 1,
+      "page_size": 20,
+      "total": 10
+    }
+  }
+}

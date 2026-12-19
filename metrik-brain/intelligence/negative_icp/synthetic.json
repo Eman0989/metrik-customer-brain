@@ -1,0 +1,234 @@
+[
+  {
+    "customer_id": "cus_1",
+    "dataset_scope": "synthetic",
+    "classification": "INSUFFICIENT_EVIDENCE",
+    "findings": [],
+    "investigation": "Collect outcome and cost evidence",
+    "corrective_actions": [
+      "Avoid a fit judgement"
+    ],
+    "evidence_ids": [
+      "ev_1"
+    ],
+    "limitations": [
+      "Diagnostic only. Neither industry nor negative contribution warrants exclusion.",
+      "Full statement basis where available."
+    ]
+  },
+  {
+    "customer_id": "cus_2",
+    "dataset_scope": "synthetic",
+    "classification": "PRODUCT_FRICTION",
+    "findings": [
+      "Technical friction requires investigation",
+      "Limited benefit with adverse signals"
+    ],
+    "investigation": "Trace failed tasks and integration errors",
+    "corrective_actions": [
+      "Repair and retest a representative workflow"
+    ],
+    "evidence_ids": [
+      "ev_2"
+    ],
+    "limitations": [
+      "Diagnostic only. Neither industry nor negative contribution warrants exclusion.",
+      "Full statement basis where available."
+    ]
+  },
+  {
+    "customer_id": "cus_3",
+    "dataset_scope": "synthetic",
+    "classification": "PRODUCT_FRICTION",
+    "findings": [
+      "Technical friction requires investigation",
+      "Limited benefit with adverse signals"
+    ],
+    "investigation": "Trace failed tasks and integration errors",
+    "corrective_actions": [
+      "Repair and retest a representative workflow"
+    ],
+    "evidence_ids": [
+      "ev_3"
+    ],
+    "limitations": [
+      "Diagnostic only. Neither industry nor negative contribution warrants exclusion.",
+      "Full statement basis where available."
+    ]
+  },
+  {
+    "customer_id": "cus_4",
+    "dataset_scope": "synthetic",
+    "classification": "INSUFFICIENT_EVIDENCE",
+    "findings": [],
+    "investigation": "Collect outcome and cost evidence",
+    "corrective_actions": [
+      "Avoid a fit judgement"
+    ],
+    "evidence_ids": [
+      "ev_4"
+    ],
+    "limitations": [
+      "Diagnostic only. Neither industry nor negative contribution warrants exclusion.",
+      "Full statement basis where available."
+    ]
+  },
+  {
+    "customer_id": "cus_5",
+    "dataset_scope": "synthetic",
+    "classification": "INSUFFICIENT_EVIDENCE",
+    "findings": [],
+    "investigation": "Collect outcome and cost evidence",
+    "corrective_actions": [
+      "Avoid a fit judgement"
+    ],
+    "evidence_ids": [
+      "ev_5"
+    ],
+    "limitations": [
+      "Diagnostic only. Neither industry nor negative contribution warrants exclusion.",
+      "Full statement basis where available."
+    ]
+  },
+  {
+    "customer_id": "cus_7",
+    "dataset_scope": "synthetic",
+    "classification": "INSUFFICIENT_EVIDENCE",
+    "findings": [],
+    "investigation": "Collect outcome and cost evidence",
+    "corrective_actions": [
+      "Avoid a fit judgement"
+    ],
+    "evidence_ids": [],
+    "limitations": [
+      "Diagnostic only. Neither industry nor negative contribution warrants exclusion.",
+      "Full statement basis where available."
+    ]
+  },
+  {
+    "customer_id": "demo_A",
+    "dataset_scope": "synthetic",
+    "classification": "INSUFFICIENT_EVIDENCE",
+    "findings": [],
+    "investigation": "Collect outcome and cost evidence",
+    "corrective_actions": [
+      "Avoid a fit judgement"
+    ],
+    "evidence_ids": [],
+    "limitations": [
+      "Diagnostic only. Neither industry nor negative contribution warrants exclusion.",
+      "Full statement basis where available."
+    ]
+  },
+  {
+    "customer_id": "demo_B",
+    "dataset_scope": "synthetic",
+    "classification": "PRODUCT_FRICTION",
+    "findings": [
+      "Technical friction requires investigation",
+      "Limited benefit with adverse signals"
+    ],
+    "investigation": "Trace failed tasks and integration errors",
+    "corrective_actions": [
+      "Repair and retest a representative workflow"
+    ],
+    "evidence_ids": [],
+    "limitations": [
+      "Diagnostic only. Neither industry nor negative contribution warrants exclusion.",
+      "Full statement basis where available."
+    ]
+  },
+  {
+    "customer_id": "demo_C",
+    "dataset_scope": "synthetic",
+    "classification": "INSUFFICIENT_EVIDENCE",
+    "findings": [],
+    "investigation": "Collect outcome and cost evidence",
+    "corrective_actions": [
+      "Avoid a fit judgement"
+    ],
+    "evidence_ids": [],
+    "limitations": [
+      "Diagnostic only. Neither industry nor negative contribution warrants exclusion.",
+      "Full statement basis where available."
+    ]
+  },
+  {
+    "customer_id": "demo_D",
+    "dataset_scope": "synthetic",
+    "classification": "INSUFFICIENT_EVIDENCE",
+    "findings": [],
+    "investigation": "Collect outcome and cost evidence",
+    "corrective_actions": [
+      "Avoid a fit judgement"
+    ],
+    "evidence_ids": [],
+    "limitations": [
+      "Diagnostic only. Neither industry nor negative contribution warrants exclusion.",
+      "Full statement basis where available."
+    ]
+  },
+  {
+    "customer_id": "demo_E",
+    "dataset_scope": "synthetic",
+    "classification": "COST_STRUCTURE_PROBLEM",
+    "findings": [
+      "Negative statement contribution",
+      "Infrastructure exceeds revenue"
+    ],
+    "investigation": "Separate infrastructure and support drivers",
+    "corrective_actions": [
+      "Review delivery costs and pricing while preserving customer benefit"
+    ],
+    "evidence_ids": [],
+    "limitations": [
+      "Diagnostic only. Neither industry nor negative contribution warrants exclusion.",
+      "Full statement basis where available."
+    ]
+  },
+  {
+    "customer_id": "demo_F",
+    "dataset_scope": "synthetic",
+    "classification": "INSUFFICIENT_EVIDENCE",
+    "findings": [],
+    "investigation": "Collect outcome and cost evidence",
+    "corrective_actions": [
+      "Avoid a fit judgement"
+    ],
+    "evidence_ids": [],
+    "limitations": [
+      "Diagnostic only. Neither industry nor negative contribution warrants exclusion.",
+      "Full statement basis where available."
+    ]
+  },
+  {
+    "customer_id": "demo_G",
+    "dataset_scope": "synthetic",
+    "classification": "INSUFFICIENT_EVIDENCE",
+    "findings": [],
+    "investigation": "Collect outcome and cost evidence",
+    "corrective_actions": [
+      "Avoid a fit judgement"
+    ],
+    "evidence_ids": [],
+    "limitations": [
+      "Diagnostic only. Neither industry nor negative contribution warrants exclusion.",
+      "Full statement basis where available."
+    ]
+  },
+  {
+    "customer_id": "demo_H",
+    "dataset_scope": "synthetic",
+    "classification": "INSUFFICIENT_EVIDENCE",
+    "findings": [],
+    "investigation": "Collect outcome and cost evidence",
+    "corrective_actions": [
+      "Avoid a fit judgement"
+    ],
+    "evidence_ids": [],
+    "limitations": [
+      "Diagnostic only. Neither industry nor negative contribution warrants exclusion.",
+      "Full statement basis where available."
+    ]
+  }
+]

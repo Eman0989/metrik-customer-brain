@@ -1,0 +1,264 @@
+[
+  {
+    "segment_id": "cohort_8098b6e35e2b5e9f",
+    "segment_name": "Agency",
+    "segment_type": "reverse_icp",
+    "description": "Industry snapshot. Active accounts only for behavioural and financial measures.",
+    "customer_ids": [
+      "C1",
+      "C4",
+      "C6",
+      "C11",
+      "C16",
+      "C21"
+    ],
+    "characteristics": [],
+    "sample_size": 6,
+    "average_revenue": {
+      "amount_minor": 32000,
+      "currency": "USD"
+    },
+    "average_contribution_margin": 71.875,
+    "retention_rate": null,
+    "common_workflows": [],
+    "common_integrations": [],
+    "common_pain_points": null,
+    "evidence_ids": [
+      "V0",
+      "V3",
+      "V5",
+      "V10",
+      "V15",
+      "V20"
+    ],
+    "limitations": [
+      "Exploratory synthetic snapshot. Cancellation counts are statuses, not churn rates.",
+      "No retention window or expansion history. Missing financial inputs excluded from matched margin.",
+      "Only infrastructure and support costs included."
+    ],
+    "confidence": null,
+    "dataset_scope": "preview_v2",
+    "customer_count": 6,
+    "active_customer_count": 5,
+    "cancelled_customer_count": 1,
+    "financial_sample_size": 5,
+    "total_contribution": 115000,
+    "contribution_basis": "preview_two_cost",
+    "contribution_margin": 71.875,
+    "average_adoption": 35.098814229249015,
+    "average_task_success": 94.8,
+    "active_mrr": 160000,
+    "currency": "USD",
+    "period": "2026-11",
+    "common_use_cases": [],
+    "observed_characteristics": [
+      "Agency"
+    ],
+    "distinguishing_characteristics": [
+      "Active margin difference versus other eligible industry mean (percentage points): 0.04"
+    ],
+    "data_coverage": {
+      "revenue": 5,
+      "contribution": 5,
+      "adoption": 5,
+      "task_success": 5
+    },
+    "rank": 1,
+    "exploratory": true
+  },
+  {
+    "segment_id": "cohort_eeec19cca0d2e061",
+    "segment_name": "Consulting",
+    "segment_type": "reverse_icp",
+    "description": "Industry snapshot. Active accounts only for behavioural and financial measures.",
+    "customer_ids": [
+      "C9",
+      "C14",
+      "C19",
+      "C24"
+    ],
+    "characteristics": [],
+    "sample_size": 4,
+    "average_revenue": {
+      "amount_minor": 35500,
+      "currency": "USD"
+    },
+    "average_contribution_margin": 71.83098591549296,
+    "retention_rate": null,
+    "common_workflows": [],
+    "common_integrations": [],
+    "common_pain_points": null,
+    "evidence_ids": [
+      "V8",
+      "V13",
+      "V18",
+      "V23"
+    ],
+    "limitations": [
+      "Exploratory synthetic snapshot. Cancellation counts are statuses, not churn rates.",
+      "No retention window or expansion history. Missing financial inputs excluded from matched margin.",
+      "Only infrastructure and support costs included."
+    ],
+    "confidence": null,
+    "dataset_scope": "preview_v2",
+    "customer_count": 4,
+    "active_customer_count": 4,
+    "cancelled_customer_count": 0,
+    "financial_sample_size": 4,
+    "total_contribution": 102000,
+    "contribution_basis": "preview_two_cost",
+    "contribution_margin": 71.83098591549296,
+    "average_adoption": 55.445369847543766,
+    "average_task_success": 94.5,
+    "active_mrr": 142000,
+    "currency": "USD",
+    "period": "2026-11",
+    "common_use_cases": [],
+    "observed_characteristics": [
+      "Consulting"
+    ],
+    "distinguishing_characteristics": [
+      "Active margin difference versus other eligible industry mean (percentage points): -0.04"
+    ],
+    "data_coverage": {
+      "revenue": 4,
+      "contribution": 4,
+      "adoption": 4,
+      "task_success": 4
+    },
+    "rank": 2,
+    "exploratory": true
+  },
+  {
+    "segment_id": "cohort_0e06f8b8967d1bc4",
+    "segment_name": "Retail",
+    "segment_type": "reverse_icp",
+    "description": "Industry snapshot. Active accounts only for behavioural and financial measures.",
+    "customer_ids": [
+      "C8",
+      "C13",
+      "C18",
+      "C23"
+    ],
+    "characteristics": [],
+    "sample_size": 4,
+    "average_revenue": null,
+    "average_contribution_margin": null,
+    "retention_rate": null,
+    "common_workflows": [],
+    "common_integrations": [],
+    "common_pain_points": null,
+    "evidence_ids": [
+      "V7",
+      "V12",
+      "V17",
+      "V22"
+    ],
+    "limitations": [
+      "Exploratory synthetic snapshot. Cancellation counts are statuses, not churn rates.",
+      "No retention window or expansion history. Missing financial inputs excluded from matched margin.",
+      "Only infrastructure and support costs included.",
+      "No active accounts."
+    ],
+    "confidence": null,
+    "dataset_scope": "preview_v2",
+    "customer_count": 4,
+    "active_customer_count": 0,
+    "cancelled_customer_count": 4,
+    "financial_sample_size": 0,
+    "total_contribution": null,
+    "contribution_basis": "preview_two_cost",
+    "contribution_margin": null,
+    "average_adoption": null,
+    "average_task_success": null,
+    "active_mrr": 0,
+    "currency": null,
+    "period": null,
+    "common_use_cases": [],
+    "observed_characteristics": [
+      "Retail"
+    ],
+    "distinguishing_characteristics": [],
+    "data_coverage": {
+      "revenue": 0,
+      "contribution": 0,
+      "adoption": 0,
+      "task_success": 0
+    },
+    "rank": null,
+    "exploratory": true
+  },
+  {
+    "segment_id": "cohort_9c250270f14253cf",
+    "segment_name": "Software",
+    "segment_type": "reverse_icp",
+    "description": "Industry snapshot. Active accounts only for behavioural and financial measures.",
+    "customer_ids": [
+      "C2",
+      "C3",
+      "C5",
+      "C7",
+      "C10",
+      "C12",
+      "C15",
+      "C17",
+      "C20",
+      "C22"
+    ],
+    "characteristics": [],
+    "sample_size": 10,
+    "average_revenue": {
+      "amount_minor": 32000,
+      "currency": "USD"
+    },
+    "average_contribution_margin": -6.707317073170732,
+    "retention_rate": null,
+    "common_workflows": [],
+    "common_integrations": [],
+    "common_pain_points": null,
+    "evidence_ids": [
+      "V1",
+      "V2",
+      "V4",
+      "V6",
+      "V9",
+      "V11",
+      "V14",
+      "V16",
+      "V19",
+      "V21"
+    ],
+    "limitations": [
+      "Exploratory synthetic snapshot. Cancellation counts are statuses, not churn rates.",
+      "No retention window or expansion history. Missing financial inputs excluded from matched margin.",
+      "Only infrastructure and support costs included."
+    ],
+    "confidence": null,
+    "dataset_scope": "preview_v2",
+    "customer_count": 10,
+    "active_customer_count": 10,
+    "cancelled_customer_count": 0,
+    "financial_sample_size": 5,
+    "total_contribution": -11000,
+    "contribution_basis": "preview_two_cost",
+    "contribution_margin": -6.707317073170732,
+    "average_adoption": 24.74580170232344,
+    "average_task_success": 32.4,
+    "active_mrr": 320000,
+    "currency": "USD",
+    "period": "2026-11",
+    "common_use_cases": [],
+    "observed_characteristics": [
+      "Software"
+    ],
+    "distinguishing_characteristics": [],
+    "data_coverage": {
+      "revenue": 10,
+      "contribution": 5,
+      "adoption": 9,
+      "task_success": 5
+    },
+    "rank": null,
+    "exploratory": true
+  }
+]

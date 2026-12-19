@@ -1,0 +1,16 @@
+{
+  "pricing_selector_conflict": [
+    "VKT-E001"
+  ],
+  "integration_count_versions": [
+    "VKT-E021",
+    "VKT-E029"
+  ],
+  "review_count_versions": [
+    "VKT-E038",
+    "VKT-E043"
+  ],
+  "pricing_model_conflict": [
+    "VKT-E052"
+  ]
+}

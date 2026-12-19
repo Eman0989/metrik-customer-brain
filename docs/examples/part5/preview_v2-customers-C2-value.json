@@ -1,0 +1,93 @@
+{
+  "success": true,
+  "data": {
+    "value": {
+      "customer_id": "C2",
+      "dataset_scope": "preview_v2",
+      "value_classification": "LOW_VALUE",
+      "value_evidence_type": "INFERRED_VALUE",
+      "positive_indicators": [],
+      "negative_indicators": [
+        "Frequent failures"
+      ],
+      "achieved_objectives": [],
+      "unmet_objectives": [],
+      "supporting_evidence_ids": [
+        "V1"
+      ],
+      "supporting_measurements": {
+        "task_success_rate": 32,
+        "failure_rate": 68,
+        "acceptance": null,
+        "recurring_workflows": null,
+        "retry_rate": null,
+        "abandonment_rate": null
+      },
+      "measurement_ids": [
+        "C2"
+      ],
+      "missing_information": [
+        "verified business outcome",
+        "output acceptance",
+        "original objectives"
+      ],
+      "confidence": "limited",
+      "explanation": "Friction or unmet needs are present without a demonstrated benefit.",
+      "limitations": [
+        "No financial ROI or renewal is established.",
+        "Usage volume and vendor margin are independent of this assessment."
+      ]
+    },
+    "matrix": {
+      "classification": "HIGH_USAGE_LOW_VALUE",
+      "consumption_rate": 70,
+      "interpretation": "Optimise failing workflows and offer technical assistance before upselling."
+    },
+    "time_to_value": {
+      "first_successful_task_days": null,
+      "first_accepted_output_days": null,
+      "first_recurring_workflow_days": null,
+      "first_verified_outcome_days": null,
+      "limitations": [
+        "Elapsed days from timestamped signup. Missing events do not prove inactivity."
+      ]
+    },
+    "diagnosis": {
+      "customer_id": "C2",
+      "dataset_scope": "preview_v2",
+      "classification": "PRODUCT_FRICTION",
+      "findings": [
+        "Negative statement contribution",
+        "Infrastructure exceeds revenue",
+        "Technical friction requires investigation",
+        "Limited benefit with adverse signals"
+      ],
+      "investigation": "Trace failed tasks and integration errors",
+      "corrective_actions": [
+        "Repair and retest a representative workflow"
+      ],
+      "evidence_ids": [
+        "V1"
+      ],
+      "limitations": [
+        "Diagnostic only. Neither industry nor negative contribution warrants exclusion.",
+        "Two-cost preview basis."
+      ]
+    },
+    "contribution": -3000,
+    "contribution_basis": "preview_two_cost",
+    "period": "2026-11",
+    "currency": "USD",
+    "revenue_basis": "statement_period"
+  },
+  "error": null,
+  "meta": {
+    "dataset_scope": "preview_v2",
+    "schema_version": "1.0.0",
+    "data_origins": [
+      "synthetic"
+    ],
+    "source_ids": [],
+    "pagination": null
+  }
+}

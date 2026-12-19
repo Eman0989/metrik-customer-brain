@@ -1,0 +1,17 @@
+{
+  "evidence_id": "ev_6",
+  "source_id": "src_demo",
+  "customer_id": null,
+  "claim": "Two fictional employee connections for UI testing.",
+  "supporting_excerpt": null,
+  "claim_status": "hypothetical",
+  "sentiment": "unknown",
+  "topic_tags": [
+    "network"
+  ],
+  "evidence_quality": null,
+  "observed_at": null,
+  "extracted_at": "2026-03-01T00:00:00Z",
+  "contradicting_evidence_ids": [],
+  "data_origin": "synthetic"
+}

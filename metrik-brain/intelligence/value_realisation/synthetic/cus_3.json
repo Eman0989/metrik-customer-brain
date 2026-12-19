@@ -1,0 +1,84 @@
+{
+  "customer_id": "cus_3",
+  "dataset_scope": "synthetic",
+  "value": {
+    "customer_id": "cus_3",
+    "dataset_scope": "synthetic",
+    "value_classification": "LOW_VALUE",
+    "value_evidence_type": "INFERRED_VALUE",
+    "positive_indicators": [],
+    "negative_indicators": [
+      "Frequent failures"
+    ],
+    "achieved_objectives": [],
+    "unmet_objectives": [],
+    "supporting_evidence_ids": [
+      "ev_3"
+    ],
+    "supporting_measurements": {
+      "task_success_rate": 72,
+      "failure_rate": 28.000000000000004,
+      "acceptance": null,
+      "recurring_workflows": null,
+      "retry_rate": null,
+      "abandonment_rate": 0
+    },
+    "measurement_ids": [
+      "cus_3",
+      "dis_3",
+      "snap_3",
+      "sig_3"
+    ],
+    "missing_information": [
+      "verified business outcome",
+      "output acceptance",
+      "original objectives"
+    ],
+    "confidence": "limited",
+    "explanation": "Friction or unmet needs are present without a demonstrated benefit.",
+    "limitations": [
+      "No financial ROI or renewal is established.",
+      "Usage volume and vendor margin are independent of this assessment."
+    ]
+  },
+  "matrix": {
+    "classification": "HIGH_USAGE_LOW_VALUE",
+    "consumption_rate": 70,
+    "interpretation": "Optimise failing workflows and offer technical assistance before upselling."
+  },
+  "time_to_value": {
+    "first_successful_task_days": null,
+    "first_accepted_output_days": null,
+    "first_recurring_workflow_days": null,
+    "first_verified_outcome_days": null,
+    "limitations": [
+      "Elapsed days from timestamped signup. Missing events do not prove inactivity."
+    ]
+  },
+  "diagnosis": {
+    "customer_id": "cus_3",
+    "dataset_scope": "synthetic",
+    "classification": "PRODUCT_FRICTION",
+    "findings": [
+      "Technical friction requires investigation",
+      "Limited benefit with adverse signals"
+    ],
+    "investigation": "Trace failed tasks and integration errors",
+    "corrective_actions": [
+      "Repair and retest a representative workflow"
+    ],
+    "evidence_ids": [
+      "ev_3"
+    ],
+    "limitations": [
+      "Diagnostic only. Neither industry nor negative contribution warrants exclusion.",
+      "Full statement basis where available."
+    ]
+  },
+  "contribution": null,
+  "contribution_basis": "full_statement",
+  "currency": null,
+  "period": null,
+  "revenue_basis": "statement_period",
+  "workflows": []
+}

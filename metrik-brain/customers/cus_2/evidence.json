@@ -1,0 +1,19 @@
+[
+  {
+    "evidence_id": "ev_2",
+    "source_id": "src_demo",
+    "customer_id": "cus_2",
+    "claim": "Repeated failures consumed most of our credits.",
+    "supporting_excerpt": null,
+    "claim_status": "reported",
+    "sentiment": "negative",
+    "topic_tags": [
+      "technical_friction"
+    ],
+    "evidence_quality": "medium",
+    "observed_at": null,
+    "extracted_at": "2026-03-01T00:00:00Z",
+    "contradicting_evidence_ids": [],
+    "data_origin": "synthetic"
+  }
+]

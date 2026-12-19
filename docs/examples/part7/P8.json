@@ -1,0 +1,328 @@
+{
+  "success": true,
+  "data": {
+    "prospect": {
+      "prospect_id": "P8",
+      "company_id": "org_P8",
+      "display_name": "Tao Ford",
+      "job_title": "Operations lead",
+      "industry": "Software",
+      "company_size": "51–200",
+      "professional_profile_url": null,
+      "relevant_use_cases": [
+        "alerts"
+      ],
+      "external_signal_ids": [
+        "buy_P8_0",
+        "buy_P8_1"
+      ],
+      "matched_segment_ids": [
+        "cohort_9c250270f14253cf"
+      ],
+      "contact_status": "uncontacted",
+      "evidence_ids": [
+        "profile_P8"
+      ],
+      "data_origin": "synthetic",
+      "company_name": "Delta Logic",
+      "identity_verified": true,
+      "permission": true,
+      "owner_id": null,
+      "customer_conflict": false,
+      "workflow": "Operational alert review",
+      "need": "Review operational alerts",
+      "team": "Operations",
+      "integrations": [
+        "Slack"
+      ],
+      "potential": 70,
+      "risks": []
+    },
+    "opportunity": {
+      "prospect_id": "P8",
+      "company_name": "Delta Logic",
+      "recipient": "Tao Ford",
+      "data_origin": "synthetic",
+      "score": 88,
+      "confidence": 0.71,
+      "components": {
+        "fit": 100,
+        "relationship": 80,
+        "signal": 85,
+        "commercial": 70,
+        "timing": 89
+      },
+      "matched": [
+        "workflow",
+        "need",
+        "team",
+        "integration",
+        "use_case"
+      ],
+      "missing": [
+        "industry",
+        "size"
+      ],
+      "contradictions": [],
+      "segment_id": "cohort_9c250270f14253cf",
+      "comparable_customer_ids": [],
+      "pattern_ids": [],
+      "use_case_id": "alerts",
+      "use_case_title": "Operational alert review",
+      "precedent_ids": [
+        "VKT-E032"
+      ],
+      "risk_adjustment": 0,
+      "risks": [],
+      "risk_diagnosis": "INSUFFICIENT_EVIDENCE",
+      "ranked_employees": [
+        {
+          "employee_id": "E3",
+          "name": "Lina",
+          "relationship_id": "link_P8_1",
+          "relationship_context": "Worked together on an operations project.",
+          "score": 80,
+          "eligible": true,
+          "explanation": [
+            "type 25",
+            "collaboration 20",
+            "recency 10",
+            "relevance 15",
+            "introduction 0",
+            "availability 10"
+          ],
+          "missing": [],
+          "blocks": [],
+          "evidence_ids": [
+            "rel_link_P8_1"
+          ]
+        }
+      ],
+      "excluded_employees": [
+        {
+          "employee_id": "E7",
+          "name": "Elisa",
+          "relationship_id": "link_P8_0",
+          "relationship_context": "Worked together on an operations project.",
+          "score": 80,
+          "eligible": false,
+          "explanation": [
+            "type 25",
+            "collaboration 20",
+            "recency 20",
+            "relevance 15",
+            "introduction 0",
+            "availability 0"
+          ],
+          "missing": [],
+          "blocks": [
+            "Employee unavailable"
+          ],
+          "evidence_ids": [
+            "rel_link_P8_0"
+          ]
+        }
+      ],
+      "recommended_sender": {
+        "employee_id": "E3",
+        "name": "Lina",
+        "relationship_id": "link_P8_1",
+        "relationship_context": "Worked together on an operations project.",
+        "score": 80,
+        "eligible": true,
+        "explanation": [
+          "type 25",
+          "collaboration 20",
+          "recency 10",
+          "relevance 15",
+          "introduction 0",
+          "availability 10"
+        ],
+        "missing": [],
+        "blocks": [],
+        "evidence_ids": [
+          "rel_link_P8_1"
+        ]
+      },
+      "current_signal_ids": [
+        "buy_P8_0",
+        "buy_P8_1"
+      ],
+      "ignored_signal_ids": [],
+      "why_now": "Your team is hiring for operations.",
+      "decision": "CONTACT",
+      "reasons": [
+        "Matched workflow, need, team, integration, use_case. Your team is hiring for operations. Lina — Worked together on an operations project."
+      ],
+      "evidence_ids": [
+        "profile_P8",
+        "event_buy_P8_0",
+        "event_buy_P8_1",
+        "rel_link_P8_1"
+      ],
+      "recommendation": {
+        "data_origin": "synthetic",
+        "recommendation_id": "out_P8",
+        "customer_id": null,
+        "prospect_id": "P8",
+        "assigned_employee_id": "E3",
+        "action": "CONTACT",
+        "priority": "high",
+        "reasoning": "Matched workflow, need, team, integration, use_case. Your team is hiring for operations. Lina — Worked together on an operations project.",
+        "supporting_signal_ids": [
+          "buy_P8_0",
+          "buy_P8_1"
+        ],
+        "evidence_ids": [
+          "profile_P8",
+          "event_buy_P8_0",
+          "event_buy_P8_1",
+          "rel_link_P8_1"
+        ],
+        "confidence": 0.71,
+        "expected_outcome": null,
+        "limitations": [
+          "Synthetic heuristic. Public workflow matches are suggestions. Small cohorts do not establish likelihood."
+        ],
+        "approval_required": true,
+        "approval_status": "pending",
+        "created_at": "2026-12-19T12:00:00.000Z"
+      }
+    },
+    "relationships": [
+      {
+        "relationship_id": "link_P8_0",
+        "employee_id": "E7",
+        "prospect_id": "P8",
+        "relationship_type": "former_colleague",
+        "relationship_context": "Worked together on an operations project.",
+        "last_interaction": "2026-12-03T12:00:00.000Z",
+        "relationship_strength": null,
+        "evidence_ids": [
+          "rel_link_P8_0"
+        ],
+        "data_origin": "synthetic",
+        "collaborated": true,
+        "relevant": true,
+        "introduction": false,
+        "permitted": true
+      },
+      {
+        "relationship_id": "link_P8_1",
+        "employee_id": "E3",
+        "prospect_id": "P8",
+        "relationship_type": "former_colleague",
+        "relationship_context": "Worked together on an operations project.",
+        "last_interaction": "2026-10-20T12:00:00.000Z",
+        "relationship_strength": null,
+        "evidence_ids": [
+          "rel_link_P8_1"
+        ],
+        "data_origin": "synthetic",
+        "collaborated": true,
+        "relevant": true,
+        "introduction": false,
+        "permitted": true
+      }
+    ],
+    "buying_signals": [
+      {
+        "signal_id": "buy_P8_0",
+        "customer_id": null,
+        "prospect_id": "P8",
+        "signal_type": "hiring",
+        "signal_category": "buying_intent",
+        "description": "Your team is hiring for operations.",
+        "severity": null,
+        "confidence": null,
+        "claim_status": "reported",
+        "detected_at": "2026-12-14T12:00:00.000Z",
+        "expires_at": "2027-01-28T12:00:00.000Z",
+        "evidence_ids": [
+          "event_buy_P8_0"
+        ],
+        "data_origin": "synthetic",
+        "source": "Synthetic event register",
+        "observed_at": "2026-12-14T12:00:00.000Z",
+        "relevance": 85,
+        "evidence_quality": "high",
+        "conflicting": false
+      },
+      {
+        "signal_id": "buy_P8_1",
+        "customer_id": null,
+        "prospect_id": "P8",
+        "signal_type": "team_expansion",
+        "signal_category": "buying_intent",
+        "description": "Your team is adding new colleagues.",
+        "severity": null,
+        "confidence": null,
+        "claim_status": "reported",
+        "detected_at": "2026-12-13T12:00:00.000Z",
+        "expires_at": "2027-01-27T12:00:00.000Z",
+        "evidence_ids": [
+          "event_buy_P8_1"
+        ],
+        "data_origin": "synthetic",
+        "source": "Synthetic event register",
+        "observed_at": "2026-12-13T12:00:00.000Z",
+        "relevance": 75,
+        "evidence_quality": "high",
+        "conflicting": false
+      }
+    ],
+    "evidence": [
+      {
+        "evidence_id": "profile_P8",
+        "prospect_id": "P8",
+        "source": "Synthetic scenario P8",
+        "claim": "Delta Logic. Software. 51–200. Operational alert review. Review operational alerts. Operations. Slack. Potential rubric 70. Permission true. Owner none. Account conflict false",
+        "observed_at": "2026-12-07T12:00:00.000Z",
+        "data_origin": "synthetic"
+      },
+      {
+        "evidence_id": "event_buy_P8_0",
+        "prospect_id": "P8",
+        "source": "Synthetic scenario P8",
+        "claim": "Your team is hiring for operations.",
+        "observed_at": "2026-12-14T12:00:00.000Z",
+        "data_origin": "synthetic"
+      },
+      {
+        "evidence_id": "event_buy_P8_1",
+        "prospect_id": "P8",
+        "source": "Synthetic scenario P8",
+        "claim": "Your team is adding new colleagues.",
+        "observed_at": "2026-12-13T12:00:00.000Z",
+        "data_origin": "synthetic"
+      },
+      {
+        "evidence_id": "rel_link_P8_0",
+        "prospect_id": "P8",
+        "source": "Synthetic scenario P8",
+        "claim": "E7 Worked together on an operations project.",
+        "observed_at": "2026-12-03T12:00:00.000Z",
+        "data_origin": "synthetic"
+      },
+      {
+        "evidence_id": "rel_link_P8_1",
+        "prospect_id": "P8",
+        "source": "Synthetic scenario P8",
+        "claim": "E3 Worked together on an operations project.",
+        "observed_at": "2026-10-20T12:00:00.000Z",
+        "data_origin": "synthetic"
+      }
+    ],
+    "outreach": []
+  },
+  "error": null,
+  "meta": {
+    "dataset_scope": "preview_v2",
+    "schema_version": "1.0.0",
+    "data_origins": [
+      "synthetic"
+    ],
+    "source_ids": [],
+    "pagination": null
+  }
+}

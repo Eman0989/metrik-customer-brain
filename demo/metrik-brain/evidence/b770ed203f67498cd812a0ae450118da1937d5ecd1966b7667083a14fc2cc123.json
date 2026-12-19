@@ -1,0 +1,17 @@
+{
+  "evidence_id": "ev_1",
+  "source_id": "src_demo",
+  "customer_id": "cus_1",
+  "claim": "The team accepted 86 outputs while consuming 920 credits.",
+  "supporting_excerpt": null,
+  "claim_status": "reported",
+  "sentiment": "positive",
+  "topic_tags": [
+    "credit_efficiency"
+  ],
+  "evidence_quality": "medium",
+  "observed_at": null,
+  "extracted_at": "2026-03-01T00:00:00Z",
+  "contradicting_evidence_ids": [],
+  "data_origin": "synthetic"
+}

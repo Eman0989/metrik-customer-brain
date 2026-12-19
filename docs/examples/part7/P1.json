@@ -1,0 +1,331 @@
+{
+  "success": true,
+  "data": {
+    "prospect": {
+      "prospect_id": "P1",
+      "company_id": "org_P1",
+      "display_name": "Sam Lee",
+      "job_title": "Operations lead",
+      "industry": "Agency",
+      "company_size": "11–50",
+      "professional_profile_url": null,
+      "relevant_use_cases": [
+        "reporting"
+      ],
+      "external_signal_ids": [
+        "buy_P1_0",
+        "buy_P1_1"
+      ],
+      "matched_segment_ids": [
+        "cohort_8098b6e35e2b5e9f"
+      ],
+      "contact_status": "uncontacted",
+      "evidence_ids": [
+        "profile_P1"
+      ],
+      "data_origin": "synthetic",
+      "company_name": "River Studio",
+      "identity_verified": true,
+      "permission": true,
+      "owner_id": "E1",
+      "customer_conflict": false,
+      "workflow": "Recurring client reporting",
+      "need": "Draft recurring client reports",
+      "team": "Marketing",
+      "integrations": [
+        "Reporting dashboard"
+      ],
+      "potential": 75,
+      "risks": []
+    },
+    "opportunity": {
+      "prospect_id": "P1",
+      "company_name": "River Studio",
+      "recipient": "Sam Lee",
+      "data_origin": "synthetic",
+      "score": 91,
+      "confidence": 0.86,
+      "components": {
+        "fit": 100,
+        "relationship": 90,
+        "signal": 85,
+        "commercial": 75,
+        "timing": 93
+      },
+      "matched": [
+        "industry",
+        "workflow",
+        "need",
+        "team",
+        "integration",
+        "use_case"
+      ],
+      "missing": [
+        "size"
+      ],
+      "contradictions": [],
+      "segment_id": "cohort_8098b6e35e2b5e9f",
+      "comparable_customer_ids": [
+        "C1",
+        "C6"
+      ],
+      "pattern_ids": [
+        "success_reliable"
+      ],
+      "use_case_id": "reporting",
+      "use_case_title": "Recurring client reporting",
+      "precedent_ids": [
+        "VKT-E040"
+      ],
+      "risk_adjustment": 0,
+      "risks": [],
+      "risk_diagnosis": "INSUFFICIENT_EVIDENCE",
+      "ranked_employees": [
+        {
+          "employee_id": "E1",
+          "name": "Maya",
+          "relationship_id": "L0",
+          "relationship_context": "Worked together on an operations project.",
+          "score": 90,
+          "eligible": true,
+          "explanation": [
+            "type 25",
+            "collaboration 20",
+            "recency 20",
+            "relevance 15",
+            "introduction 0",
+            "availability 10"
+          ],
+          "missing": [],
+          "blocks": [],
+          "evidence_ids": [
+            "rel_L0"
+          ]
+        }
+      ],
+      "excluded_employees": [
+        {
+          "employee_id": "E2",
+          "name": "Leon",
+          "relationship_id": "L1",
+          "relationship_context": "Shared education only.",
+          "score": 16,
+          "eligible": false,
+          "explanation": [
+            "type 6",
+            "collaboration 0",
+            "recency 0",
+            "relevance 0",
+            "introduction 0",
+            "availability 10"
+          ],
+          "missing": [],
+          "blocks": [
+            "Different existing owner"
+          ],
+          "evidence_ids": [
+            "rel_L1"
+          ]
+        }
+      ],
+      "recommended_sender": null,
+      "current_signal_ids": [
+        "buy_P1_0",
+        "buy_P1_1"
+      ],
+      "ignored_signal_ids": [],
+      "why_now": "Your team is hiring for operations.",
+      "decision": "DO_NOT_CONTACT",
+      "reasons": [
+        "Existing outreach is active"
+      ],
+      "evidence_ids": [
+        "profile_P1",
+        "event_buy_P1_0",
+        "event_buy_P1_1",
+        "rel_L0"
+      ],
+      "recommendation": {
+        "data_origin": "synthetic",
+        "recommendation_id": "out_P1",
+        "customer_id": null,
+        "prospect_id": "P1",
+        "assigned_employee_id": null,
+        "action": "DO_NOT_CONTACT",
+        "priority": "low",
+        "reasoning": "Existing outreach is active",
+        "supporting_signal_ids": [
+          "buy_P1_0",
+          "buy_P1_1"
+        ],
+        "evidence_ids": [
+          "profile_P1",
+          "event_buy_P1_0",
+          "event_buy_P1_1",
+          "rel_L0"
+        ],
+        "confidence": 0.86,
+        "expected_outcome": null,
+        "limitations": [
+          "Synthetic heuristic. Public workflow matches are suggestions. Small cohorts do not establish likelihood."
+        ],
+        "approval_required": false,
+        "approval_status": "not_required",
+        "created_at": "2026-12-19T12:00:00.000Z"
+      }
+    },
+    "relationships": [
+      {
+        "relationship_id": "L0",
+        "employee_id": "E1",
+        "prospect_id": "P1",
+        "relationship_type": "former_colleague",
+        "relationship_context": "Worked together on an operations project.",
+        "last_interaction": "2026-12-03T12:00:00.000Z",
+        "relationship_strength": null,
+        "evidence_ids": [
+          "rel_L0"
+        ],
+        "data_origin": "synthetic",
+        "collaborated": true,
+        "relevant": true,
+        "introduction": false,
+        "permitted": true
+      },
+      {
+        "relationship_id": "L1",
+        "employee_id": "E2",
+        "prospect_id": "P1",
+        "relationship_type": "shared_education",
+        "relationship_context": "Shared education only.",
+        "last_interaction": "2026-03-04T12:00:00.000Z",
+        "relationship_strength": null,
+        "evidence_ids": [
+          "rel_L1"
+        ],
+        "data_origin": "synthetic",
+        "collaborated": false,
+        "relevant": false,
+        "introduction": false,
+        "permitted": true
+      }
+    ],
+    "buying_signals": [
+      {
+        "signal_id": "buy_P1_0",
+        "customer_id": null,
+        "prospect_id": "P1",
+        "signal_type": "hiring",
+        "signal_category": "buying_intent",
+        "description": "Your team is hiring for operations.",
+        "severity": null,
+        "confidence": null,
+        "claim_status": "reported",
+        "detected_at": "2026-12-16T12:00:00.000Z",
+        "expires_at": "2027-01-30T12:00:00.000Z",
+        "evidence_ids": [
+          "event_buy_P1_0"
+        ],
+        "data_origin": "synthetic",
+        "source": "Synthetic event register",
+        "observed_at": "2026-12-16T12:00:00.000Z",
+        "relevance": 85,
+        "evidence_quality": "high",
+        "conflicting": false
+      },
+      {
+        "signal_id": "buy_P1_1",
+        "customer_id": null,
+        "prospect_id": "P1",
+        "signal_type": "team_expansion",
+        "signal_category": "buying_intent",
+        "description": "Your team is adding new colleagues.",
+        "severity": null,
+        "confidence": null,
+        "claim_status": "reported",
+        "detected_at": "2026-12-15T12:00:00.000Z",
+        "expires_at": "2027-01-29T12:00:00.000Z",
+        "evidence_ids": [
+          "event_buy_P1_1"
+        ],
+        "data_origin": "synthetic",
+        "source": "Synthetic event register",
+        "observed_at": "2026-12-15T12:00:00.000Z",
+        "relevance": 75,
+        "evidence_quality": "high",
+        "conflicting": false
+      }
+    ],
+    "evidence": [
+      {
+        "evidence_id": "profile_P1",
+        "prospect_id": "P1",
+        "source": "Synthetic scenario P1",
+        "claim": "River Studio. Agency. 11–50. Recurring client reporting. Draft recurring client reports. Marketing. Reporting dashboard. Potential rubric 75. Permission true. Owner E1. Account conflict false",
+        "observed_at": "2026-12-07T12:00:00.000Z",
+        "data_origin": "synthetic"
+      },
+      {
+        "evidence_id": "event_buy_P1_0",
+        "prospect_id": "P1",
+        "source": "Synthetic scenario P1",
+        "claim": "Your team is hiring for operations.",
+        "observed_at": "2026-12-16T12:00:00.000Z",
+        "data_origin": "synthetic"
+      },
+      {
+        "evidence_id": "event_buy_P1_1",
+        "prospect_id": "P1",
+        "source": "Synthetic scenario P1",
+        "claim": "Your team is adding new colleagues.",
+        "observed_at": "2026-12-15T12:00:00.000Z",
+        "data_origin": "synthetic"
+      },
+      {
+        "evidence_id": "rel_L0",
+        "prospect_id": "P1",
+        "source": "Synthetic scenario P1",
+        "claim": "E1 Worked together on an operations project.",
+        "observed_at": "2026-12-03T12:00:00.000Z",
+        "data_origin": "synthetic"
+      },
+      {
+        "evidence_id": "rel_L1",
+        "prospect_id": "P1",
+        "source": "Synthetic scenario P1",
+        "claim": "E2 Shared education only.",
+        "observed_at": "2026-03-04T12:00:00.000Z",
+        "data_origin": "synthetic"
+      }
+    ],
+    "outreach": [
+      {
+        "outreach_id": "O1",
+        "prospect_id": "P1",
+        "employee_id": "E1",
+        "recommendation_id": "prior_P1",
+        "channel": "email",
+        "message": "Hi Sam, how does River Studio handle weekly client reporting? I’d love to show you a workflow that automates the first draft.",
+        "personalisation_reason": null,
+        "evidence_ids": [
+          "profile_P1"
+        ],
+        "approval_status": "pending",
+        "delivery_status": "draft",
+        "created_at": "2026-12-09T12:00:00.000Z",
+        "sent_at": null,
+        "response_status": "unknown"
+      }
+    ]
+  },
+  "error": null,
+  "meta": {
+    "dataset_scope": "preview_v2",
+    "schema_version": "1.0.0",
+    "data_origins": [
+      "synthetic"
+    ],
+    "source_ids": [],
+    "pagination": null
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "use_case_id": "operations",
+  "title": "Scheduled operational checks",
+  "plain_language_description": "Prepare a recurring operations checklist.",
+  "applicable_industries": [],
+  "applicable_departments": [
+    "Operations"
+  ],
+  "business_problem": "Manual tasks recur on a schedule.",
+  "suggested_workflow": "Prepare a recurring operations checklist.",
+  "implementation_steps": [
+    "Document one recurring check and its current duration.",
+    "Run one supervised example.",
+    "Review the result against the baseline."
+  ],
+  "required_integrations": [],
+  "expected_business_outcome": "Reduce manual effort while maintaining reviewed quality.",
+  "reported_business_outcome": "TWL reports 12 scheduled workflows in 8 channels within 15 days, replacing about 2 hours of manual work daily.",
+  "success_measurement": "Manual minutes per completed check",
+  "supporting_evidence_ids": [
+    "VKT-E033"
+  ],
+  "source_urls": [
+    "https://viktor.com/case-study/twl"
+  ],
+  "evidence_type": "vendor_selected_case",
+  "limitations": [
+    "Steps, prerequisites and applicability are suggested. The source describes its own experience only.",
+    "Vendor-authored case; cached page; month precision only."
+  ],
+  "evidence_origin": "public_research"
+}

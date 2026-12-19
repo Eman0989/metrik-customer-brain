@@ -1,0 +1,90 @@
+[
+  {
+    "event_id": "event_33131abb26a9203d8147da958f70037333034be39fc77466475be40668c9b7b7",
+    "customer_id": "cus_2",
+    "event_type": "record_created",
+    "timestamp": "2026-02-01T00:00:00Z",
+    "summary": "Customer record created",
+    "related_entity_ids": [
+      "cus_2"
+    ],
+    "evidence_ids": [],
+    "claim_status": "observed",
+    "data_origin": "synthetic"
+  },
+  {
+    "event_id": "event_2",
+    "customer_id": "cus_2",
+    "event_type": "report",
+    "timestamp": "2026-03-01T00:00:00Z",
+    "summary": "Repeated failures consumed most of our credits.",
+    "related_entity_ids": [
+      "sig_2"
+    ],
+    "evidence_ids": [
+      "ev_2"
+    ],
+    "claim_status": "reported",
+    "data_origin": "synthetic"
+  },
+  {
+    "event_id": "event_41b92123abe836227be8968410af1bd6210f61636909b2445ae2ab4d376dcaef",
+    "customer_id": "cus_2",
+    "event_type": "evidence",
+    "timestamp": "2026-03-01T00:00:00Z",
+    "summary": "Repeated failures consumed most of our credits.",
+    "related_entity_ids": [
+      "ev_2"
+    ],
+    "evidence_ids": [
+      "ev_2"
+    ],
+    "claim_status": "reported",
+    "data_origin": "synthetic"
+  },
+  {
+    "event_id": "event_a89ab9deb6d88536a152958c24a7fa85075e85e4adf917bb3f787d760b33c84c",
+    "customer_id": "cus_2",
+    "event_type": "usage",
+    "timestamp": "2026-03-01T00:00:00Z",
+    "summary": "Usage period closed",
+    "related_entity_ids": [
+      "snap_2"
+    ],
+    "evidence_ids": [
+      "ev_2"
+    ],
+    "claim_status": "observed",
+    "data_origin": "synthetic"
+  },
+  {
+    "event_id": "event_d5d221aae950d464eaf65b5d55cae39e67af5fb5665b27d7f8668f3aac0525df",
+    "customer_id": "cus_2",
+    "event_type": "signal",
+    "timestamp": "2026-03-01T00:00:00Z",
+    "summary": "Repeated failures consumed most of our credits.",
+    "related_entity_ids": [
+      "sig_2"
+    ],
+    "evidence_ids": [
+      "ev_2"
+    ],
+    "claim_status": "inferred",
+    "data_origin": "synthetic"
+  },
+  {
+    "event_id": "event_e0de1cb1d61a8e13f5240c44796623afd87621b7701c1b5f6ed35f94635f5877",
+    "customer_id": "cus_2",
+    "event_type": "recommendation",
+    "timestamp": "2026-03-01T00:00:00Z",
+    "summary": "Repeated failures consumed most of our credits.",
+    "related_entity_ids": [
+      "rec_2"
+    ],
+    "evidence_ids": [
+      "ev_2"
+    ],
+    "claim_status": "inferred",
+    "data_origin": "synthetic"
+  }
+]

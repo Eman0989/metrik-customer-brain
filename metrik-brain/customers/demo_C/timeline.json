@@ -1,0 +1,41 @@
+[
+  {
+    "event_id": "event_8598297639e6492264851c4de7ff0bbfc72fb872f95f28e1d9a6f6baedc5ac8a",
+    "customer_id": "demo_C",
+    "event_type": "record_created",
+    "timestamp": "2026-02-01T00:00:00Z",
+    "summary": "Customer record created",
+    "related_entity_ids": [
+      "demo_C"
+    ],
+    "evidence_ids": [],
+    "claim_status": "observed",
+    "data_origin": "synthetic"
+  },
+  {
+    "event_id": "event_cdb7a8be3bc5e182dde4bc9486ec584e122a97643f974ba7d37f2ffa89163776",
+    "customer_id": "demo_C",
+    "event_type": "discovery",
+    "timestamp": "2026-02-01T00:00:00Z",
+    "summary": "Purchase expectations recorded",
+    "related_entity_ids": [
+      "intent_C"
+    ],
+    "evidence_ids": [],
+    "claim_status": "reported",
+    "data_origin": "synthetic"
+  },
+  {
+    "event_id": "event_168ad37402dcf0d6cdf3ef71e5287962ba1ced07597b4803855f38183fb87d9f",
+    "customer_id": "demo_C",
+    "event_type": "usage",
+    "timestamp": "2026-03-01T00:00:00Z",
+    "summary": "Usage period closed",
+    "related_entity_ids": [
+      "usage_C"
+    ],
+    "evidence_ids": [],
+    "claim_status": "observed",
+    "data_origin": "synthetic"
+  }
+]

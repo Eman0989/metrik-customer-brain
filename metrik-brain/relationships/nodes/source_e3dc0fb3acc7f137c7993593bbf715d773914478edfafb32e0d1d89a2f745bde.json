@@ -1,0 +1,14 @@
+{
+  "node_id": "source_e3dc0fb3acc7f137c7993593bbf715d773914478edfafb32e0d1d89a2f745bde",
+  "node_type": "source",
+  "label": "Viktor product reviews",
+  "summary": null,
+  "relative_file_path": "sources/g2/e3dc0fb3acc7f137c7993593bbf715d773914478edfafb32e0d1d89a2f745bde.json",
+  "evidence_ids": [
+    "VKT-E038",
+    "VKT-E039",
+    "VKT-E040",
+    "VKT-E041"
+  ],
+  "updated_at": "2026-12-19T11:42:36.533Z"
+}

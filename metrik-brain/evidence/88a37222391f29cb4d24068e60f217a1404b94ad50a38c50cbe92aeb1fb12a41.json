@@ -1,0 +1,28 @@
+{
+  "evidence_id": "VKT-E038",
+  "source_id": "VKT-S023",
+  "customer_id": null,
+  "claim": "G2 open snapshot shows 130 reviews, 127 small-business and 3 mid-market; platform-generated themes praise integrations and report credit expense, learning curve, inaccuracies, and disconnects.",
+  "supporting_excerpt": null,
+  "claim_status": "reported",
+  "sentiment": "mixed",
+  "topic_tags": [
+    "reviews"
+  ],
+  "evidence_quality": null,
+  "observed_at": null,
+  "extracted_at": null,
+  "research": {
+    "source_url": "https://www.g2.com/products/viktor-com/reviews",
+    "publication_date": null,
+    "retrieval_date": "2026-12-19",
+    "evidence_type": "platform_aggregate",
+    "source_locator": "Review aggregate and filters",
+    "conflict_group": "review_count_versions",
+    "review_reference": null,
+    "confirmed_churn": null,
+    "synthetic": false
+  },
+  "contradicting_evidence_ids": [],
+  "data_origin": "public_research"
+}

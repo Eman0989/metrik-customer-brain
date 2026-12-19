@@ -1,0 +1,73 @@
+[
+  {
+    "segment_id": "cohort_d7f5afe631db0337",
+    "segment_name": "Unclassified",
+    "segment_type": "reverse_icp",
+    "description": "Industry snapshot. Active accounts only for behavioural and financial measures.",
+    "customer_ids": [
+      "cus_1",
+      "cus_2",
+      "cus_3",
+      "cus_4",
+      "cus_5",
+      "cus_7",
+      "demo_A",
+      "demo_B",
+      "demo_C",
+      "demo_D",
+      "demo_E",
+      "demo_F",
+      "demo_G",
+      "demo_H"
+    ],
+    "characteristics": [],
+    "sample_size": 14,
+    "average_revenue": {
+      "amount_minor": 510000,
+      "currency": "USD"
+    },
+    "average_contribution_margin": -8.92156862745098,
+    "retention_rate": null,
+    "common_workflows": [],
+    "common_integrations": [],
+    "common_pain_points": null,
+    "evidence_ids": [
+      "ev_1",
+      "ev_2",
+      "ev_3",
+      "ev_4",
+      "ev_5"
+    ],
+    "limitations": [
+      "Exploratory synthetic snapshot. Cancellation counts are statuses, not churn rates.",
+      "No retention window or expansion history. Missing financial inputs excluded from matched margin."
+    ],
+    "confidence": null,
+    "dataset_scope": "synthetic",
+    "customer_count": 14,
+    "active_customer_count": 10,
+    "cancelled_customer_count": 2,
+    "financial_sample_size": 2,
+    "total_contribution": -91000,
+    "contribution_basis": "full_statement",
+    "contribution_margin": -8.92156862745098,
+    "average_adoption": 36.666666666666664,
+    "average_task_success": 74.88888888888889,
+    "active_mrr": null,
+    "currency": "USD",
+    "period": "2026-02-01T00:00:00Z/2026-03-01T00:00:00Z",
+    "common_use_cases": [],
+    "observed_characteristics": [
+      "Unclassified"
+    ],
+    "distinguishing_characteristics": [],
+    "data_coverage": {
+      "revenue": 2,
+      "contribution": 2,
+      "adoption": 6,
+      "task_success": 9
+    },
+    "rank": null,
+    "exploratory": true
+  }
+]

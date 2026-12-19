@@ -1,0 +1,24 @@
+{
+  "success": true,
+  "data": {
+    "customer_count": 24,
+    "prospect_count": 1,
+    "signal_count": null,
+    "currency": "USD",
+    "money_unit": "cents",
+    "active_count": 19,
+    "cancelled_count": 5,
+    "active_mrr": 622000,
+    "cancelled_last_paid_revenue": 168000
+  },
+  "error": null,
+  "meta": {
+    "dataset_scope": "preview_v2",
+    "schema_version": "1.0.0",
+    "data_origins": [
+      "synthetic"
+    ],
+    "source_ids": [],
+    "pagination": null
+  }
+}

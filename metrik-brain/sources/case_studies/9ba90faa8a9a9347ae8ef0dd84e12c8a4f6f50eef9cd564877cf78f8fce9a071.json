@@ -1,0 +1,19 @@
+{
+  "source_id": "VKT-S017",
+  "source_type": "case_study",
+  "title": "helloBill daily operations",
+  "url": "https://viktor.com/case-study/hellobill",
+  "publication_date": null,
+  "retrieval_date": "2026-12-19",
+  "research_source": {
+    "source_type": "case_studies",
+    "publication_date_precision": null,
+    "access_status": "public_content_retrieved"
+  },
+  "publisher": null,
+  "relevance": "Engineering alert triage and operations",
+  "limitations": [
+    "Featured Builder received credits; hiring savings are customer estimates."
+  ],
+  "data_origin": "public_research"
+}

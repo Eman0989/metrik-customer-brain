@@ -1,0 +1,114 @@
+[
+  {
+    "company_id": "case_VKT-E031",
+    "name": "Element Turf",
+    "domain": null,
+    "industry": null,
+    "company_size": null,
+    "country": null,
+    "business_model": null,
+    "products": null,
+    "integrations": null,
+    "pricing_model": null,
+    "evidence_ids": [
+      "VKT-E031"
+    ],
+    "data_origin": "public_research"
+  },
+  {
+    "company_id": "case_VKT-E032",
+    "name": "helloBill",
+    "domain": null,
+    "industry": null,
+    "company_size": null,
+    "country": null,
+    "business_model": null,
+    "products": null,
+    "integrations": null,
+    "pricing_model": null,
+    "evidence_ids": [
+      "VKT-E032"
+    ],
+    "data_origin": "public_research"
+  },
+  {
+    "company_id": "case_VKT-E033",
+    "name": "TWL",
+    "domain": null,
+    "industry": null,
+    "company_size": null,
+    "country": null,
+    "business_model": null,
+    "products": null,
+    "integrations": null,
+    "pricing_model": null,
+    "evidence_ids": [
+      "VKT-E033"
+    ],
+    "data_origin": "public_research"
+  },
+  {
+    "company_id": "case_VKT-E034",
+    "name": "True Classic",
+    "domain": null,
+    "industry": null,
+    "company_size": null,
+    "country": null,
+    "business_model": null,
+    "products": null,
+    "integrations": null,
+    "pricing_model": null,
+    "evidence_ids": [
+      "VKT-E034"
+    ],
+    "data_origin": "public_research"
+  },
+  {
+    "company_id": "case_VKT-E035",
+    "name": "Hampton",
+    "domain": null,
+    "industry": null,
+    "company_size": null,
+    "country": null,
+    "business_model": null,
+    "products": null,
+    "integrations": null,
+    "pricing_model": null,
+    "evidence_ids": [
+      "VKT-E035"
+    ],
+    "data_origin": "public_research"
+  },
+  {
+    "company_id": "case_VKT-E036",
+    "name": "AlphaSignal",
+    "domain": null,
+    "industry": null,
+    "company_size": null,
+    "country": null,
+    "business_model": null,
+    "products": null,
+    "integrations": null,
+    "pricing_model": null,
+    "evidence_ids": [
+      "VKT-E036"
+    ],
+    "data_origin": "public_research"
+  },
+  {
+    "company_id": "case_VKT-E037",
+    "name": "O8",
+    "domain": null,
+    "industry": null,
+    "company_size": null,
+    "country": null,
+    "business_model": null,
+    "products": null,
+    "integrations": null,
+    "pricing_model": null,
+    "evidence_ids": [
+      "VKT-E037"
+    ],
+    "data_origin": "public_research"
+  }
+]

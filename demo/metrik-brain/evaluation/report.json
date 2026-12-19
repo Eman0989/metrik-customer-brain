@@ -1,0 +1,32 @@
+{
+  "files_inspected": 8,
+  "records_discovered": 18,
+  "records_imported": 18,
+  "records_rejected": 0,
+  "duplicate_records": 0,
+  "quarantined_records": 0,
+  "review": [],
+  "contradictions": [],
+  "issues": [],
+  "sources_indexed": 1,
+  "evidence_indexed": 6,
+  "graph_nodes_created": 18,
+  "graph_edges_created": 26,
+  "topics": {
+    "recovery": 1,
+    "customer_success": 1,
+    "expansion": 1,
+    "technical_friction": 1,
+    "network": 1,
+    "credit_efficiency": 1
+  },
+  "sentiments": {
+    "mixed": 1,
+    "positive": 3,
+    "negative": 1,
+    "unknown": 1
+  },
+  "provenance": {
+    "synthetic": 6
+  }
+}

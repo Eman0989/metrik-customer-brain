@@ -1,0 +1,206 @@
+{
+  "success": true,
+  "data": [
+    {
+      "outreach_id": "O1",
+      "prospect_id": "P1",
+      "employee_id": "E1",
+      "recommendation_id": "prior_P1",
+      "channel": "email",
+      "message": "Hi Sam, how does River Studio handle weekly client reporting? I’d love to show you a workflow that automates the first draft.",
+      "personalisation_reason": null,
+      "evidence_ids": [
+        "profile_P1"
+      ],
+      "approval_status": "pending",
+      "delivery_status": "draft",
+      "created_at": "2026-12-09T12:00:00.000Z",
+      "sent_at": null,
+      "response_status": "unknown"
+    },
+    {
+      "outreach_id": "past_P4",
+      "prospect_id": "P4",
+      "employee_id": "E5",
+      "recommendation_id": "prior_P4",
+      "channel": "email",
+      "message": "Would a supervised workflow example be useful?",
+      "personalisation_reason": null,
+      "evidence_ids": [
+        "profile_P4"
+      ],
+      "approval_status": "approved",
+      "delivery_status": "sent",
+      "created_at": "2026-12-09T12:00:00.000Z",
+      "sent_at": "2026-12-10T12:00:00.000Z",
+      "response_status": "no_response"
+    },
+    {
+      "outreach_id": "past_P18",
+      "prospect_id": "P18",
+      "employee_id": "E4",
+      "recommendation_id": "prior_P18",
+      "channel": "email",
+      "message": "Would a supervised workflow example be useful?",
+      "personalisation_reason": null,
+      "evidence_ids": [
+        "profile_P18"
+      ],
+      "approval_status": "approved",
+      "delivery_status": "sent",
+      "created_at": "2026-12-09T12:00:00.000Z",
+      "sent_at": "2026-12-10T12:00:00.000Z",
+      "response_status": "no_response"
+    },
+    {
+      "outreach_id": "past_P19",
+      "prospect_id": "P19",
+      "employee_id": "E5",
+      "recommendation_id": "prior_P19",
+      "channel": "email",
+      "message": "Would a supervised workflow example be useful?",
+      "personalisation_reason": null,
+      "evidence_ids": [
+        "profile_P19"
+      ],
+      "approval_status": "approved",
+      "delivery_status": "sent",
+      "created_at": "2026-12-09T12:00:00.000Z",
+      "sent_at": "2026-12-10T12:00:00.000Z",
+      "response_status": "no_response"
+    },
+    {
+      "outreach_id": "past_P20",
+      "prospect_id": "P20",
+      "employee_id": "E1",
+      "recommendation_id": "prior_P20",
+      "channel": "email",
+      "message": "Would a supervised workflow example be useful?",
+      "personalisation_reason": null,
+      "evidence_ids": [
+        "profile_P20"
+      ],
+      "approval_status": "approved",
+      "delivery_status": "sent",
+      "created_at": "2026-12-09T12:00:00.000Z",
+      "sent_at": "2026-12-10T12:00:00.000Z",
+      "response_status": "no_response"
+    },
+    {
+      "outreach_id": "past_P21",
+      "prospect_id": "P21",
+      "employee_id": "E2",
+      "recommendation_id": "prior_P21",
+      "channel": "email",
+      "message": "Would a supervised workflow example be useful?",
+      "personalisation_reason": null,
+      "evidence_ids": [
+        "profile_P21"
+      ],
+      "approval_status": "approved",
+      "delivery_status": "sent",
+      "created_at": "2026-12-09T12:00:00.000Z",
+      "sent_at": "2026-12-10T12:00:00.000Z",
+      "response_status": "no_response"
+    },
+    {
+      "outreach_id": "past_P22",
+      "prospect_id": "P22",
+      "employee_id": "E3",
+      "recommendation_id": "prior_P22",
+      "channel": "email",
+      "message": "Would a supervised workflow example be useful?",
+      "personalisation_reason": null,
+      "evidence_ids": [
+        "profile_P22"
+      ],
+      "approval_status": "approved",
+      "delivery_status": "sent",
+      "created_at": "2026-12-09T12:00:00.000Z",
+      "sent_at": "2026-12-10T12:00:00.000Z",
+      "response_status": "no_response"
+    },
+    {
+      "outreach_id": "past_P23",
+      "prospect_id": "P23",
+      "employee_id": "E4",
+      "recommendation_id": "prior_P23",
+      "channel": "email",
+      "message": "Would a supervised workflow example be useful?",
+      "personalisation_reason": null,
+      "evidence_ids": [
+        "profile_P23"
+      ],
+      "approval_status": "approved",
+      "delivery_status": "sent",
+      "created_at": "2026-12-09T12:00:00.000Z",
+      "sent_at": "2026-12-10T12:00:00.000Z",
+      "response_status": "no_response"
+    },
+    {
+      "outreach_id": "past_P24",
+      "prospect_id": "P24",
+      "employee_id": "E5",
+      "recommendation_id": "prior_P24",
+      "channel": "email",
+      "message": "Would a supervised workflow example be useful?",
+      "personalisation_reason": null,
+      "evidence_ids": [
+        "profile_P24"
+      ],
+      "approval_status": "approved",
+      "delivery_status": "sent",
+      "created_at": "2026-12-09T12:00:00.000Z",
+      "sent_at": "2026-12-10T12:00:00.000Z",
+      "response_status": "no_response"
+    },
+    {
+      "outreach_id": "past_P25",
+      "prospect_id": "P25",
+      "employee_id": "E1",
+      "recommendation_id": "prior_P25",
+      "channel": "email",
+      "message": "Would a supervised workflow example be useful?",
+      "personalisation_reason": null,
+      "evidence_ids": [
+        "profile_P25"
+      ],
+      "approval_status": "approved",
+      "delivery_status": "sent",
+      "created_at": "2026-12-09T12:00:00.000Z",
+      "sent_at": "2026-12-10T12:00:00.000Z",
+      "response_status": "no_response"
+    },
+    {
+      "outreach_id": "past_P26",
+      "prospect_id": "P26",
+      "employee_id": "E2",
+      "recommendation_id": "prior_P26",
+      "channel": "email",
+      "message": "Would a supervised workflow example be useful?",
+      "personalisation_reason": null,
+      "evidence_ids": [
+        "profile_P26"
+      ],
+      "approval_status": "approved",
+      "delivery_status": "sent",
+      "created_at": "2026-12-09T12:00:00.000Z",
+      "sent_at": "2026-12-10T12:00:00.000Z",
+      "response_status": "no_response"
+    }
+  ],
+  "error": null,
+  "meta": {
+    "dataset_scope": "preview_v2",
+    "schema_version": "1.0.0",
+    "data_origins": [
+      "synthetic"
+    ],
+    "source_ids": [],
+    "pagination": {
+      "page": 1,
+      "page_size": 20,
+      "total": 11
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "data_origin": "synthetic",
+  "total": 8,
+  "passed": 8,
+  "failed": 0,
+  "decision_agreement": 100,
+  "scenarios": [
+    {
+      "scenario": "A",
+      "target": "EXPAND",
+      "actual": "EXPAND",
+      "pass": true,
+      "reason": "Review capacity for additional users given high acceptance and consumption."
+    },
+    {
+      "scenario": "B",
+      "target": "OPTIMISE",
+      "actual": "OPTIMISE",
+      "pass": true,
+      "reason": "Resolve technical friction before considering expansion."
+    },
+    {
+      "scenario": "C",
+      "target": "ONBOARD",
+      "actual": "ONBOARD",
+      "pass": true,
+      "reason": "Review setup with the under-engaged team."
+    },
+    {
+      "scenario": "D",
+      "target": "RECOVER",
+      "actual": "RECOVER",
+      "pass": true,
+      "reason": "Cancellation is confirmed and the original blocker was verified resolved. Review eligibility."
+    },
+    {
+      "scenario": "E",
+      "target": "INVESTIGATE",
+      "actual": "INVESTIGATE",
+      "pass": true,
+      "reason": "Review the recorded cost drivers before expanding."
+    },
+    {
+      "scenario": "F",
+      "target": "INVESTIGATE",
+      "actual": "INVESTIGATE",
+      "pass": true,
+      "reason": "Gather missing usage or value evidence."
+    },
+    {
+      "scenario": "G",
+      "target": "REPLICATE",
+      "actual": "REPLICATE",
+      "pass": true,
+      "reason": "Document repeatable workflows with accepted outputs."
+    },
+    {
+      "scenario": "H",
+      "target": "DO_NOT_CONTACT",
+      "actual": "DO_NOT_CONTACT",
+      "pass": true,
+      "reason": "An explicit contact restriction applies. Suppress contact."
+    }
+  ]
+}

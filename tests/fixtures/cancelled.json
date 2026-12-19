@@ -1,0 +1,124 @@
+{
+  "data_origin": "synthetic",
+  "customer": {
+    "customer_id": "cus_4",
+    "evidence_ids": [
+      "ev_4"
+    ],
+    "data_origin": "synthetic",
+    "company_id": "co_4",
+    "display_name": "Demo cancelled",
+    "customer_type": null,
+    "industry": null,
+    "company_size": null,
+    "country": null,
+    "acquisition_channel": null,
+    "subscription_plan": null,
+    "customer_status": "cancelled",
+    "signup_date": null,
+    "cancellation_date": "2026-02-10",
+    "reported_cancellation_reason": "Missing export option",
+    "primary_use_cases": null,
+    "created_at": "2026-02-01T00:00:00Z",
+    "updated_at": "2026-03-01T00:00:00Z"
+  },
+  "company": {
+    "company_id": "co_4",
+    "name": "Synthetic Team 4",
+    "domain": null,
+    "industry": null,
+    "company_size": null,
+    "country": null,
+    "business_model": null,
+    "products": null,
+    "integrations": null,
+    "pricing_model": null,
+    "evidence_ids": [
+      "ev_4"
+    ],
+    "data_origin": "synthetic"
+  },
+  "evidence": [
+    {
+      "evidence_id": "ev_4",
+      "source_id": "src_demo",
+      "customer_id": "cus_4",
+      "claim": "The missing export option was fixed after cancellation.",
+      "supporting_excerpt": null,
+      "claim_status": "reported",
+      "sentiment": "mixed",
+      "topic_tags": [
+        "recovery"
+      ],
+      "evidence_quality": "medium",
+      "observed_at": null,
+      "extracted_at": "2026-03-01T00:00:00Z",
+      "contradicting_evidence_ids": [],
+      "data_origin": "synthetic"
+    }
+  ],
+  "usage": [],
+  "discovery": [],
+  "profitability": [],
+  "signals": [
+    {
+      "signal_id": "sig_4",
+      "customer_id": "cus_4",
+      "evidence_ids": [
+        "ev_4"
+      ],
+      "data_origin": "synthetic",
+      "prospect_id": null,
+      "signal_type": "cancelled",
+      "signal_category": "recovery",
+      "description": "The missing export option was fixed after cancellation.",
+      "severity": "medium",
+      "confidence": 0.7,
+      "claim_status": "inferred",
+      "detected_at": "2026-03-01T00:00:00Z",
+      "expires_at": null
+    }
+  ],
+  "memory": [
+    {
+      "event_id": "event_4",
+      "customer_id": "cus_4",
+      "evidence_ids": [
+        "ev_4"
+      ],
+      "data_origin": "synthetic",
+      "event_type": "report",
+      "timestamp": "2026-03-01T00:00:00Z",
+      "summary": "The missing export option was fixed after cancellation.",
+      "related_entity_ids": [
+        "sig_4"
+      ],
+      "claim_status": "reported"
+    }
+  ],
+  "recommendations": [
+    {
+      "recommendation_id": "rec_4",
+      "customer_id": "cus_4",
+      "prospect_id": null,
+      "assigned_employee_id": null,
+      "action": "RECOVER",
+      "priority": "medium",
+      "reasoning": "The missing export option was fixed after cancellation.",
+      "supporting_signal_ids": [
+        "sig_4"
+      ],
+      "evidence_ids": [
+        "ev_4"
+      ],
+      "confidence": 0.6,
+      "expected_outcome": null,
+      "limitations": [
+        "Synthetic example"
+      ],
+      "approval_required": true,
+      "approval_status": "pending",
+      "created_at": "2026-03-01T00:00:00Z"
+    }
+  ]
+}

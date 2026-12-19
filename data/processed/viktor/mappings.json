@@ -1,0 +1,778 @@
+[
+  {
+    "file": "metrik-brain/research/part1/metrik-brain/company/viktor/source_inventory.json",
+    "row": 1,
+    "kind": "source",
+    "original_id": "VKT-S001",
+    "canonical_id": "VKT-S001",
+    "sha256": "09db3b609ec9bb1ee1890e9c52f4ccc14a03a1919a817b56604ea75117691bbd"
+  },
+  {
+    "file": "metrik-brain/research/part1/metrik-brain/company/viktor/source_inventory.json",
+    "row": 2,
+    "kind": "source",
+    "original_id": "VKT-S002",
+    "canonical_id": "VKT-S002",
+    "sha256": "6b27a99ec644a5f6ab9aea40a8861c76474b651298d3b7c85b7e9b1aa49cfbae"
+  },
+  {
+    "file": "metrik-brain/research/part1/metrik-brain/company/viktor/source_inventory.json",
+    "row": 3,
+    "kind": "source",
+    "original_id": "VKT-S003",
+    "canonical_id": "VKT-S003",
+    "sha256": "caa0404c34bedcf1fffa9514e47c19ed97055b7d61dbdb4a01bd9d44d8f89e15"
+  },
+  {
+    "file": "metrik-brain/research/part1/metrik-brain/company/viktor/source_inventory.json",
+    "row": 4,
+    "kind": "source",
+    "original_id": "VKT-S004",
+    "canonical_id": "VKT-S004",
+    "sha256": "a00d5770532eea2bbb8ff1269f86df279e887a13f321509663b555af037d493f"
+  },
+  {
+    "file": "metrik-brain/research/part1/metrik-brain/company/viktor/source_inventory.json",
+    "row": 5,
+    "kind": "source",
+    "original_id": "VKT-S005",
+    "canonical_id": "VKT-S005",
+    "sha256": "650fb90e119b62cb44949553777827bae2f92919f39bc61e9adeff9d4d296903"
+  },
+  {
+    "file": "metrik-brain/research/part1/metrik-brain/company/viktor/source_inventory.json",
+    "row": 6,
+    "kind": "source",
+    "original_id": "VKT-S006",
+    "canonical_id": "VKT-S006",
+    "sha256": "7601314a3afb9f348fca2834f15462cbd393826e40af3bf8c16def22236307c0"
+  },
+  {
+    "file": "metrik-brain/research/part1/metrik-brain/company/viktor/source_inventory.json",
+    "row": 7,
+    "kind": "source",
+    "original_id": "VKT-S007",
+    "canonical_id": "VKT-S007",
+    "sha256": "c90954a17f4209dda11c6012f93f85610c721021fdb09d769e15375c75420219"
+  },
+  {
+    "file": "metrik-brain/research/part1/metrik-brain/company/viktor/source_inventory.json",
+    "row": 8,
+    "kind": "source",
+    "original_id": "VKT-S008",
+    "canonical_id": "VKT-S008",
+    "sha256": "454fd853c98641e68b7395334b64c86a635a84e21cee2d58757eb3e86d3598f0"
+  },
+  {
+    "file": "metrik-brain/research/part1/metrik-brain/company/viktor/source_inventory.json",
+    "row": 9,
+    "kind": "source",
+    "original_id": "VKT-S009",
+    "canonical_id": "VKT-S009",
+    "sha256": "8665129d6cb911338070ee4d11b6e17238b926ddbb4b4c716c2df1b50f20a70e"
+  },
+  {
+    "file": "metrik-brain/research/part1/metrik-brain/company/viktor/source_inventory.json",
+    "row": 10,
+    "kind": "source",
+    "original_id": "VKT-S010",
+    "canonical_id": "VKT-S010",
+    "sha256": "8ccf4aa2aa97c0eb98d56406af4612e477df0ba6fe12ddc68c8ef34cfbab81a7"
+  },
+  {
+    "file": "metrik-brain/research/part1/metrik-brain/company/viktor/source_inventory.json",
+    "row": 11,
+    "kind": "source",
+    "original_id": "VKT-S011",
+    "canonical_id": "VKT-S011",
+    "sha256": "897949d2484ca7b2fa77a7a523b8d4ddc0ba71324f461d1de076053d006e4b4c"
+  },
+  {
+    "file": "metrik-brain/research/part1/metrik-brain/company/viktor/source_inventory.json",
+    "row": 12,
+    "kind": "source",
+    "original_id": "VKT-S012",
+    "canonical_id": "VKT-S012",
+    "sha256": "b97641c5c97dce38aacfd6debd94f33a121e6914df0d959b14c1dbcb07aea3c3"
+  },
+  {
+    "file": "metrik-brain/research/part1/metrik-brain/company/viktor/source_inventory.json",
+    "row": 13,
+    "kind": "source",
+    "original_id": "VKT-S013",
+    "canonical_id": "VKT-S013",
+    "sha256": "da7e6046aff4f6898842ff2883ca04b56b94cbeb44976c025049f37288499620"
+  },
+  {
+    "file": "metrik-brain/research/part1/metrik-brain/company/viktor/source_inventory.json",
+    "row": 14,
+    "kind": "source",
+    "original_id": "VKT-S014",
+    "canonical_id": "VKT-S014",
+    "sha256": "1fd67608a4fc09d66fdd0b3d9029f1698f2cda256397b66663d99c4535c2d8e6"
+  },
+  {
+    "file": "metrik-brain/research/part1/metrik-brain/company/viktor/source_inventory.json",
+    "row": 15,
+    "kind": "source",
+    "original_id": "VKT-S015",
+    "canonical_id": "VKT-S015",
+    "sha256": "79bfe579dfaa8c56a8187932044b6b484871bd83fda5b9349e143f0a7af3305a"
+  },
+  {
+    "file": "metrik-brain/research/part1/metrik-brain/company/viktor/source_inventory.json",
+    "row": 16,
+    "kind": "source",
+    "original_id": "VKT-S016",
+    "canonical_id": "VKT-S016",
+    "sha256": "4e83e2cf50f4fadb80dc20de89ace545821174cbbd3b3393880f621565d2f3e3"
+  },
+  {
+    "file": "metrik-brain/research/part1/metrik-brain/company/viktor/source_inventory.json",
+    "row": 17,
+    "kind": "source",
+    "original_id": "VKT-S017",
+    "canonical_id": "VKT-S017",
+    "sha256": "d414841ede2100658725cfd6917fb0751ef95919cdddcafa42b91ea1674c8896"
+  },
+  {
+    "file": "metrik-brain/research/part1/metrik-brain/company/viktor/source_inventory.json",
+    "row": 18,
+    "kind": "source",
+    "original_id": "VKT-S018",
+    "canonical_id": "VKT-S018",
+    "sha256": "5046182c444044bac262a60fd7e43329635864325e96c614df75a7fe46437842"
+  },
+  {
+    "file": "metrik-brain/research/part1/metrik-brain/company/viktor/source_inventory.json",
+    "row": 19,
+    "kind": "source",
+    "original_id": "VKT-S019",
+    "canonical_id": "VKT-S019",
+    "sha256": "851d5aabc3aa63a57586df97c1a66d2c6ec5309c3b43ff6d57e64a1019d90aa3"
+  },
+  {
+    "file": "metrik-brain/research/part1/metrik-brain/company/viktor/source_inventory.json",
+    "row": 20,
+    "kind": "source",
+    "original_id": "VKT-S020",
+    "canonical_id": "VKT-S020",
+    "sha256": "c95e8d775307366bd29f98b565375fae6525de2e6d16f721bcd54991b91e4f91"
+  },
+  {
+    "file": "metrik-brain/research/part1/metrik-brain/company/viktor/source_inventory.json",
+    "row": 21,
+    "kind": "source",
+    "original_id": "VKT-S021",
+    "canonical_id": "VKT-S021",
+    "sha256": "15e910f8f4a94cecf5950ee9f800fc40aa304f03411bc9d1ad871cfc218c34c9"
+  },
+  {
+    "file": "metrik-brain/research/part1/metrik-brain/company/viktor/source_inventory.json",
+    "row": 22,
+    "kind": "source",
+    "original_id": "VKT-S022",
+    "canonical_id": "VKT-S022",
+    "sha256": "284e781a73337281028cd716011f764b24a467dba51a2e11163a45acac74a415"
+  },
+  {
+    "file": "metrik-brain/research/part1/metrik-brain/company/viktor/source_inventory.json",
+    "row": 23,
+    "kind": "source",
+    "original_id": "VKT-S023",
+    "canonical_id": "VKT-S023",
+    "sha256": "a1d614402e0dfe4b5aeeea0fa7a921a6ab745fceba037d27d3f577087fe58aa8"
+  },
+  {
+    "file": "metrik-brain/research/part1/metrik-brain/company/viktor/source_inventory.json",
+    "row": 24,
+    "kind": "source",
+    "original_id": "VKT-S024",
+    "canonical_id": "VKT-S024",
+    "sha256": "3206065e65e2ca08e7dc728380fc049d87772ea6e49b75e77d5f8f3e01a2e82f"
+  },
+  {
+    "file": "metrik-brain/research/part1/metrik-brain/company/viktor/source_inventory.json",
+    "row": 25,
+    "kind": "source",
+    "original_id": "VKT-S025",
+    "canonical_id": "VKT-S025",
+    "sha256": "947a38d9c2a0cd35d04b27373b41e2444dea33207d48a1497291c3af5e407073"
+  },
+  {
+    "file": "metrik-brain/research/part1/metrik-brain/company/viktor/source_inventory.json",
+    "row": 26,
+    "kind": "source",
+    "original_id": "VKT-S026",
+    "canonical_id": "VKT-S026",
+    "sha256": "4b556750524849685345c3ab7ae7a9112ed2577337dd3c5a89a4c23b58f6f6f3"
+  },
+  {
+    "file": "metrik-brain/research/part1/metrik-brain/company/viktor/source_inventory.json",
+    "row": 27,
+    "kind": "source",
+    "original_id": "VKT-S027",
+    "canonical_id": "VKT-S027",
+    "sha256": "6b88c49cffd177ab7188558f17ff988a8caadfdebad170ec9f505487619e9c71"
+  },
+  {
+    "file": "metrik-brain/research/part1/metrik-brain/company/viktor/source_inventory.json",
+    "row": 28,
+    "kind": "source",
+    "original_id": "VKT-S028",
+    "canonical_id": "VKT-S028",
+    "sha256": "f40af9ce1fbf5a37504aa5f065771c11fc9e34b01160706f88b05071056a237a"
+  },
+  {
+    "file": "metrik-brain/research/part1/metrik-brain/company/viktor/source_inventory.json",
+    "row": 29,
+    "kind": "source",
+    "original_id": "VKT-S029",
+    "canonical_id": "VKT-S029",
+    "sha256": "2e6d66d40bb49fe97c65cc579e809ceeaea80985c1b0e45e3e6573e96ad04bd5"
+  },
+  {
+    "file": "metrik-brain/research/part1/metrik-brain/company/viktor/source_inventory.json",
+    "row": 30,
+    "kind": "source",
+    "original_id": "VKT-S030",
+    "canonical_id": "VKT-S030",
+    "sha256": "b237288c5bd6801f969f47c628e882316455227c322d61013de919d34d00a82e"
+  },
+  {
+    "file": "metrik-brain/research/part1/metrik-brain/company/viktor/source_inventory.json",
+    "row": 31,
+    "kind": "source",
+    "original_id": "VKT-S031",
+    "canonical_id": "VKT-S031",
+    "sha256": "49a1a07e99268272daef590ff523df8d0be6ac9af267dd9045a2c0865f09925e"
+  },
+  {
+    "file": "metrik-brain/research/part1/metrik-brain/company/viktor/source_inventory.json",
+    "row": 32,
+    "kind": "source",
+    "original_id": "VKT-S032",
+    "canonical_id": "VKT-S032",
+    "sha256": "46d6ef11e914fb27e36d64b06fd4035db565a1a1bbb4a7f707fa255418234641"
+  },
+  {
+    "file": "metrik-brain/research/part1/metrik-brain/company/viktor/source_inventory.json",
+    "row": 33,
+    "kind": "source",
+    "original_id": "VKT-S033",
+    "canonical_id": "VKT-S033",
+    "sha256": "da31407b435a9a052f573e1d2731eda5c7d175c019f669c9f08f15b476d8ecf3"
+  },
+  {
+    "file": "metrik-brain/research/part1/metrik-brain/company/viktor/source_inventory.json",
+    "row": 34,
+    "kind": "source",
+    "original_id": "VKT-S034",
+    "canonical_id": "VKT-S034",
+    "sha256": "b16e003847002d2f14716854b39981b1baec891647e08ea40ee6b15f34810a92"
+  },
+  {
+    "file": "metrik-brain/research/part1/metrik-brain/company/viktor/source_inventory.json",
+    "row": 35,
+    "kind": "source",
+    "original_id": "VKT-S035",
+    "canonical_id": "VKT-S035",
+    "sha256": "183d84afe67f1aed1b784e1754a5ab40aa672e5108a5484593b73e61d7286c05"
+  },
+  {
+    "file": "metrik-brain/research/part1/metrik-brain/company/viktor/source_inventory.json",
+    "row": 36,
+    "kind": "source",
+    "original_id": "VKT-S036",
+    "canonical_id": "VKT-S036",
+    "sha256": "e7f36edf0afeddd4f3335d7b0fa582bd6ebf47cab1784b3cf5701127b1b69eba"
+  },
+  {
+    "file": "metrik-brain/research/part1/metrik-brain/company/viktor/source_inventory.json",
+    "row": 37,
+    "kind": "source",
+    "original_id": "VKT-S037",
+    "canonical_id": "VKT-S037",
+    "sha256": "bb94ef901a199f7858f37873e3e99d0d45ed3aee6199c046814619818dd202f5"
+  },
+  {
+    "file": "metrik-brain/research/part1/metrik-brain/company/viktor/source_inventory.json",
+    "row": 38,
+    "kind": "source",
+    "original_id": "VKT-S038",
+    "canonical_id": "VKT-S038",
+    "sha256": "8cfc3b504bbe69a9fa218a5d5d8531bbd5cf420af22e1651bfa3846c5aeb0ed6"
+  },
+  {
+    "file": "metrik-brain/research/part1/metrik-brain/company/viktor/source_inventory.json",
+    "row": 39,
+    "kind": "source",
+    "original_id": "VKT-S039",
+    "canonical_id": "VKT-S039",
+    "sha256": "59c62bc08a0a663c3fe1376de35a9a12f3d5ef843ec35ab00ec4e31e41dd1c1d"
+  },
+  {
+    "file": "metrik-brain/research/part1/metrik-brain/company/viktor/evidence.json",
+    "row": 1,
+    "kind": "evidence",
+    "original_id": "VKT-E001",
+    "canonical_id": "VKT-E001",
+    "sha256": "744b4150d53a635bfe9007e036b1421e93aea9a66f87db91fa174e9aa44c1eb5"
+  },
+  {
+    "file": "metrik-brain/research/part1/metrik-brain/company/viktor/evidence.json",
+    "row": 2,
+    "kind": "evidence",
+    "original_id": "VKT-E002",
+    "canonical_id": "VKT-E002",
+    "sha256": "f0e8b8329a6da0648417e104203e8e607a005fc04d1ef3253cf394650571324e"
+  },
+  {
+    "file": "metrik-brain/research/part1/metrik-brain/company/viktor/evidence.json",
+    "row": 3,
+    "kind": "evidence",
+    "original_id": "VKT-E003",
+    "canonical_id": "VKT-E003",
+    "sha256": "e85b8119597ee45411667b4ad50b90012c92d5558b68e4d83078d52966bfa9af"
+  },
+  {
+    "file": "metrik-brain/research/part1/metrik-brain/company/viktor/evidence.json",
+    "row": 4,
+    "kind": "evidence",
+    "original_id": "VKT-E004",
+    "canonical_id": "VKT-E004",
+    "sha256": "c4949a8c66303449ad930fc22cc98e568d9b8da5fafc36baa10062f28b8f7c7c"
+  },
+  {
+    "file": "metrik-brain/research/part1/metrik-brain/company/viktor/evidence.json",
+    "row": 5,
+    "kind": "evidence",
+    "original_id": "VKT-E005",
+    "canonical_id": "VKT-E005",
+    "sha256": "a9b82d9d4c4812c922d624245b68a3c86ff6c5c3790a6236e5a3b784510876a9"
+  },
+  {
+    "file": "metrik-brain/research/part1/metrik-brain/company/viktor/evidence.json",
+    "row": 6,
+    "kind": "evidence",
+    "original_id": "VKT-E006",
+    "canonical_id": "VKT-E006",
+    "sha256": "8bc318132849c1c33c896e49501dbe3a10774be0a0d011ee4218f693cf08fdc0"
+  },
+  {
+    "file": "metrik-brain/research/part1/metrik-brain/company/viktor/evidence.json",
+    "row": 7,
+    "kind": "evidence",
+    "original_id": "VKT-E007",
+    "canonical_id": "VKT-E007",
+    "sha256": "6d48df10dc7fe0ebe89e356017e7c65c76e24cfcbae69468160a9c3dac676a6d"
+  },
+  {
+    "file": "metrik-brain/research/part1/metrik-brain/company/viktor/evidence.json",
+    "row": 8,
+    "kind": "evidence",
+    "original_id": "VKT-E008",
+    "canonical_id": "VKT-E008",
+    "sha256": "bba38b8587bd4f2509d3a98d0e7a72a7554dc3865ddf58b7cfe723b203abc8ca"
+  },
+  {
+    "file": "metrik-brain/research/part1/metrik-brain/company/viktor/evidence.json",
+    "row": 9,
+    "kind": "evidence",
+    "original_id": "VKT-E009",
+    "canonical_id": "VKT-E009",
+    "sha256": "6c343616ea20909101dc913d8f9aee2b649a6b2e242d344863b8331d954a12f9"
+  },
+  {
+    "file": "metrik-brain/research/part1/metrik-brain/company/viktor/evidence.json",
+    "row": 10,
+    "kind": "evidence",
+    "original_id": "VKT-E010",
+    "canonical_id": "VKT-E010",
+    "sha256": "9c8d1dbc9f12554a368d71e512edfc2e6ff2e03cfddd18c79aaef416991707ee"
+  },
+  {
+    "file": "metrik-brain/research/part1/metrik-brain/company/viktor/evidence.json",
+    "row": 11,
+    "kind": "evidence",
+    "original_id": "VKT-E011",
+    "canonical_id": "VKT-E011",
+    "sha256": "342e381bd5e5bffdd55fd67d30e288c3f08a9143c28bc66d9303f3f6263b41a2"
+  },
+  {
+    "file": "metrik-brain/research/part1/metrik-brain/company/viktor/evidence.json",
+    "row": 12,
+    "kind": "evidence",
+    "original_id": "VKT-E012",
+    "canonical_id": "VKT-E012",
+    "sha256": "2a134858a97e5d02369be8f1b8a8190ab0402d10a46b98e07204758a6e509e18"
+  },
+  {
+    "file": "metrik-brain/research/part1/metrik-brain/company/viktor/evidence.json",
+    "row": 13,
+    "kind": "evidence",
+    "original_id": "VKT-E013",
+    "canonical_id": "VKT-E013",
+    "sha256": "16e8e80055ecb98f225612e649839c33c2a9b4306a22497c68ba51e64f9fb0e9"
+  },
+  {
+    "file": "metrik-brain/research/part1/metrik-brain/company/viktor/evidence.json",
+    "row": 14,
+    "kind": "evidence",
+    "original_id": "VKT-E014",
+    "canonical_id": "VKT-E014",
+    "sha256": "43234b0dc2f6fe22ed40e21a75f03b058eb3545bd3b0d7a38832770329cbf1f8"
+  },
+  {
+    "file": "metrik-brain/research/part1/metrik-brain/company/viktor/evidence.json",
+    "row": 15,
+    "kind": "evidence",
+    "original_id": "VKT-E015",
+    "canonical_id": "VKT-E015",
+    "sha256": "8a6eab6929fc563b173ba67897c5221c681657bf2a44091eb6a4cec700a31a9c"
+  },
+  {
+    "file": "metrik-brain/research/part1/metrik-brain/company/viktor/evidence.json",
+    "row": 16,
+    "kind": "evidence",
+    "original_id": "VKT-E016",
+    "canonical_id": "VKT-E016",
+    "sha256": "43ddc66a5657dcabd5fd98f635636e8007e4931844a5704787579166361fa5a6"
+  },
+  {
+    "file": "metrik-brain/research/part1/metrik-brain/company/viktor/evidence.json",
+    "row": 17,
+    "kind": "evidence",
+    "original_id": "VKT-E017",
+    "canonical_id": "VKT-E017",
+    "sha256": "c3e146a6e79d6f5e61eaec11c8024fbccc9816b3b8c25f142db52a34dd8896ac"
+  },
+  {
+    "file": "metrik-brain/research/part1/metrik-brain/company/viktor/evidence.json",
+    "row": 18,
+    "kind": "evidence",
+    "original_id": "VKT-E018",
+    "canonical_id": "VKT-E018",
+    "sha256": "fa0cd10655df6a24acf32ba70e4d49f01447ab0953f5eb4936244fbd441a7b39"
+  },
+  {
+    "file": "metrik-brain/research/part1/metrik-brain/company/viktor/evidence.json",
+    "row": 19,
+    "kind": "evidence",
+    "original_id": "VKT-E019",
+    "canonical_id": "VKT-E019",
+    "sha256": "8b13eb183d8cbfc3877e1ea9cf3f71aa99abc6efb20bc3b0ef88b1e523cc6d4e"
+  },
+  {
+    "file": "metrik-brain/research/part1/metrik-brain/company/viktor/evidence.json",
+    "row": 20,
+    "kind": "evidence",
+    "original_id": "VKT-E020",
+    "canonical_id": "VKT-E020",
+    "sha256": "26bbca311d73f9dc51c445f33c5178489a9bc52d36c3d9a2302210b802e698a1"
+  },
+  {
+    "file": "metrik-brain/research/part1/metrik-brain/company/viktor/evidence.json",
+    "row": 21,
+    "kind": "evidence",
+    "original_id": "VKT-E021",
+    "canonical_id": "VKT-E021",
+    "sha256": "fbfc000b935c33112850e2b6246f453b94021d4af1a99a5fd2fe3eeabbc1ba83"
+  },
+  {
+    "file": "metrik-brain/research/part1/metrik-brain/company/viktor/evidence.json",
+    "row": 22,
+    "kind": "evidence",
+    "original_id": "VKT-E022",
+    "canonical_id": "VKT-E022",
+    "sha256": "6735398bb7003923e88061310ea45d5e046df2378f14dbcb67c2bcce536fb78d"
+  },
+  {
+    "file": "metrik-brain/research/part1/metrik-brain/company/viktor/evidence.json",
+    "row": 23,
+    "kind": "evidence",
+    "original_id": "VKT-E023",
+    "canonical_id": "VKT-E023",
+    "sha256": "c120ced37b0603a22dfcc4bf85930a9b4eb4ace2ed7a4c61427d27a67c68f5f1"
+  },
+  {
+    "file": "metrik-brain/research/part1/metrik-brain/company/viktor/evidence.json",
+    "row": 24,
+    "kind": "evidence",
+    "original_id": "VKT-E024",
+    "canonical_id": "VKT-E024",
+    "sha256": "3e95c5250f42128dfcc9405d028b4f099c6f8614832f2b6958f12826345c5ce6"
+  },
+  {
+    "file": "metrik-brain/research/part1/metrik-brain/company/viktor/evidence.json",
+    "row": 25,
+    "kind": "evidence",
+    "original_id": "VKT-E025",
+    "canonical_id": "VKT-E025",
+    "sha256": "2012d85e3066ac337d19bcb0ab0dfdb55e90554d7568463a9523e673ab8f86c7"
+  },
+  {
+    "file": "metrik-brain/research/part1/metrik-brain/company/viktor/evidence.json",
+    "row": 26,
+    "kind": "evidence",
+    "original_id": "VKT-E026",
+    "canonical_id": "VKT-E026",
+    "sha256": "e5c7e0e045e7fabf94e7e5384652a17a586ea3e2e8cefedaa211886ecd384f48"
+  },
+  {
+    "file": "metrik-brain/research/part1/metrik-brain/company/viktor/evidence.json",
+    "row": 27,
+    "kind": "evidence",
+    "original_id": "VKT-E027",
+    "canonical_id": "VKT-E027",
+    "sha256": "cde0d01ebf58d2d53b92a1f90f8e182c7ce3202eb851c41af7c1799810619ffe"
+  },
+  {
+    "file": "metrik-brain/research/part1/metrik-brain/company/viktor/evidence.json",
+    "row": 28,
+    "kind": "evidence",
+    "original_id": "VKT-E028",
+    "canonical_id": "VKT-E028",
+    "sha256": "810672e4bc986c0bd3d94311217228b452cd9c52957d1c0a6a9d5531d6990372"
+  },
+  {
+    "file": "metrik-brain/research/part1/metrik-brain/company/viktor/evidence.json",
+    "row": 29,
+    "kind": "evidence",
+    "original_id": "VKT-E029",
+    "canonical_id": "VKT-E029",
+    "sha256": "477e358b87d4fb65d8a7898f40656a29fe09f5c05395ac75b5a5429175c18793"
+  },
+  {
+    "file": "metrik-brain/research/part1/metrik-brain/company/viktor/evidence.json",
+    "row": 30,
+    "kind": "evidence",
+    "original_id": "VKT-E030",
+    "canonical_id": "VKT-E030",
+    "sha256": "3a4ea8e8efffc5151439f010b6a65a5bd50552dc3de26c027e9de73d3938b639"
+  },
+  {
+    "file": "metrik-brain/research/part1/metrik-brain/company/viktor/evidence.json",
+    "row": 31,
+    "kind": "evidence",
+    "original_id": "VKT-E031",
+    "canonical_id": "VKT-E031",
+    "sha256": "4b25aac9d09d36f4accd88abaa8b7102d462bb837924d198a083225123c75bcc"
+  },
+  {
+    "file": "metrik-brain/research/part1/metrik-brain/company/viktor/evidence.json",
+    "row": 32,
+    "kind": "evidence",
+    "original_id": "VKT-E032",
+    "canonical_id": "VKT-E032",
+    "sha256": "12d854a39bb26aa8f5276bd5ac8767b0961696ea677e3062e228598974e467bd"
+  },
+  {
+    "file": "metrik-brain/research/part1/metrik-brain/company/viktor/evidence.json",
+    "row": 33,
+    "kind": "evidence",
+    "original_id": "VKT-E033",
+    "canonical_id": "VKT-E033",
+    "sha256": "c14c6a8e5f0241a48e41849efa3489194710fc7b72295821d26c8fa6ea339b18"
+  },
+  {
+    "file": "metrik-brain/research/part1/metrik-brain/company/viktor/evidence.json",
+    "row": 34,
+    "kind": "evidence",
+    "original_id": "VKT-E034",
+    "canonical_id": "VKT-E034",
+    "sha256": "d10ce4f055eebe40f839594c4fbb67ca945261add8ed2183c6be1f7ce1f1dfbc"
+  },
+  {
+    "file": "metrik-brain/research/part1/metrik-brain/company/viktor/evidence.json",
+    "row": 35,
+    "kind": "evidence",
+    "original_id": "VKT-E035",
+    "canonical_id": "VKT-E035",
+    "sha256": "92679ff673c5f724fd33bc20c5d2cb009734db46d4cdb479085789d42ba16542"
+  },
+  {
+    "file": "metrik-brain/research/part1/metrik-brain/company/viktor/evidence.json",
+    "row": 36,
+    "kind": "evidence",
+    "original_id": "VKT-E036",
+    "canonical_id": "VKT-E036",
+    "sha256": "4d129ce8fb671a12540310925e2487181a6cd51e1e69a05e5484de553f86db97"
+  },
+  {
+    "file": "metrik-brain/research/part1/metrik-brain/company/viktor/evidence.json",
+    "row": 37,
+    "kind": "evidence",
+    "original_id": "VKT-E037",
+    "canonical_id": "VKT-E037",
+    "sha256": "20d5477d2a5fcc8af9494c338420cd5cd22b89fefd0f155838456689930b67fb"
+  },
+  {
+    "file": "metrik-brain/research/part1/metrik-brain/company/viktor/evidence.json",
+    "row": 38,
+    "kind": "evidence",
+    "original_id": "VKT-E038",
+    "canonical_id": "VKT-E038",
+    "sha256": "b47eb33103180a1988f512255bfb8639d6a816077783b3b7a8013b64860d8582"
+  },
+  {
+    "file": "metrik-brain/research/part1/metrik-brain/company/viktor/evidence.json",
+    "row": 39,
+    "kind": "evidence",
+    "original_id": "VKT-E039",
+    "canonical_id": "VKT-E039",
+    "sha256": "b89bf2fee6c4eb8c022983a8d1da8af70bab31192d6efacae22f9d9e93c0f43c"
+  },
+  {
+    "file": "metrik-brain/research/part1/metrik-brain/company/viktor/evidence.json",
+    "row": 40,
+    "kind": "evidence",
+    "original_id": "VKT-E040",
+    "canonical_id": "VKT-E040",
+    "sha256": "1087076481f738c6e7b49635e361ff0bcd345d65d14cd0c7552d688f5bc85442"
+  },
+  {
+    "file": "metrik-brain/research/part1/metrik-brain/company/viktor/evidence.json",
+    "row": 41,
+    "kind": "evidence",
+    "original_id": "VKT-E041",
+    "canonical_id": "VKT-E041",
+    "sha256": "ae89da58fadcd6a01e0130115bc409fd098c61c88a07fee8c70d015059989890"
+  },
+  {
+    "file": "metrik-brain/research/part1/metrik-brain/company/viktor/evidence.json",
+    "row": 42,
+    "kind": "evidence",
+    "original_id": "VKT-E042",
+    "canonical_id": "VKT-E042",
+    "sha256": "2484e21f92e9892e1e5cb1d29ea5e33bb0827651d0210ac367b07ba4ab11e103"
+  },
+  {
+    "file": "metrik-brain/research/part1/metrik-brain/company/viktor/evidence.json",
+    "row": 43,
+    "kind": "evidence",
+    "original_id": "VKT-E043",
+    "canonical_id": "VKT-E043",
+    "sha256": "dca91e041f51a0d816608419e11dbe45fd0ae30662624103787ab0f651a3480e"
+  },
+  {
+    "file": "metrik-brain/research/part1/metrik-brain/company/viktor/evidence.json",
+    "row": 44,
+    "kind": "evidence",
+    "original_id": "VKT-E044",
+    "canonical_id": "VKT-E044",
+    "sha256": "dcd664d18a4e8bcc0fe5034fa3b3dc0004d0274b4db495a9843815605679524a"
+  },
+  {
+    "file": "metrik-brain/research/part1/metrik-brain/company/viktor/evidence.json",
+    "row": 45,
+    "kind": "evidence",
+    "original_id": "VKT-E045",
+    "canonical_id": "VKT-E045",
+    "sha256": "aa806c70f7fbd6781d8d8474d8cffae66e2ed4315197e8e8d549f27ca47337af"
+  },
+  {
+    "file": "metrik-brain/research/part1/metrik-brain/company/viktor/evidence.json",
+    "row": 46,
+    "kind": "evidence",
+    "original_id": "VKT-E046",
+    "canonical_id": "VKT-E046",
+    "sha256": "1ba0ab43e26e54b49366791116d92c1e1aeeae88d2adcedcedbe0d2d9592da28"
+  },
+  {
+    "file": "metrik-brain/research/part1/metrik-brain/company/viktor/evidence.json",
+    "row": 47,
+    "kind": "evidence",
+    "original_id": "VKT-E047",
+    "canonical_id": "VKT-E047",
+    "sha256": "7373fc2b00c11f1bb1a773e3ec906622bdedc181cf04137852958bbf329c614c"
+  },
+  {
+    "file": "metrik-brain/research/part1/metrik-brain/company/viktor/evidence.json",
+    "row": 48,
+    "kind": "evidence",
+    "original_id": "VKT-E048",
+    "canonical_id": "VKT-E048",
+    "sha256": "16e9e7fd2e08e23b1fe2515cfb3e33cc5bdbd656d9db2f080dfd92bc1ce4049d"
+  },
+  {
+    "file": "metrik-brain/research/part1/metrik-brain/company/viktor/evidence.json",
+    "row": 49,
+    "kind": "evidence",
+    "original_id": "VKT-E049",
+    "canonical_id": "VKT-E049",
+    "sha256": "cab3d169989a03b3f438552c18045eac7e4ca6e782b939c0e769e1699e33037c"
+  },
+  {
+    "file": "metrik-brain/research/part1/metrik-brain/company/viktor/evidence.json",
+    "row": 50,
+    "kind": "evidence",
+    "original_id": "VKT-E050",
+    "canonical_id": "VKT-E050",
+    "sha256": "b6864138a326def792b2c68723cee4ddbc0e3a06df5bc5fe6141ba4357b739af"
+  },
+  {
+    "file": "metrik-brain/research/part1/metrik-brain/company/viktor/evidence.json",
+    "row": 51,
+    "kind": "evidence",
+    "original_id": "VKT-E051",
+    "canonical_id": "VKT-E051",
+    "sha256": "1cb6af4a9f74e5063aa4fdddf64f23ba9b8564fe975862322e90d4078cf6d720"
+  },
+  {
+    "file": "metrik-brain/research/part1/metrik-brain/company/viktor/evidence.json",
+    "row": 52,
+    "kind": "evidence",
+    "original_id": "VKT-E052",
+    "canonical_id": "VKT-E052",
+    "sha256": "02cdb362102d9a3bb7b5c1183df53019b394c79c3e58bf9d304658bcd03c4ae8"
+  },
+  {
+    "file": "metrik-brain/research/part1/metrik-brain/company/viktor/evidence.json",
+    "row": 53,
+    "kind": "evidence",
+    "original_id": "VKT-E053",
+    "canonical_id": "VKT-E053",
+    "sha256": "77e373ce55162491970ba39f190a9787efc5b6f45ac89bfc86cf21024abafe0f"
+  },
+  {
+    "file": "metrik-brain/research/part1/metrik-brain/company/viktor/evidence.json",
+    "row": 54,
+    "kind": "evidence",
+    "original_id": "VKT-E054",
+    "canonical_id": "VKT-E054",
+    "sha256": "5c87cecbba88db8a3699e43db37ab39ac7c306c9ede6badae71cddcd34679f99"
+  },
+  {
+    "file": "metrik-brain/research/part1/metrik-brain/company/viktor/evidence.json",
+    "row": 55,
+    "kind": "evidence",
+    "original_id": "VKT-E055",
+    "canonical_id": "VKT-E055",
+    "sha256": "26b45803b362084713681627957da489e24f3de293854077425f9aa23834da90"
+  },
+  {
+    "file": "metrik-brain/research/part1/metrik-brain/company/viktor/evidence.json",
+    "row": 56,
+    "kind": "evidence",
+    "original_id": "VKT-E056",
+    "canonical_id": "VKT-E056",
+    "sha256": "8d7887d295e26f4b3be745c5bdd5ba5509d123ab8633e33ff3b48ed6a55a7215"
+  },
+  {
+    "file": "metrik-brain/research/part1/metrik-brain/company/viktor/evidence.json",
+    "row": 57,
+    "kind": "evidence",
+    "original_id": "VKT-E057",
+    "canonical_id": "VKT-E057",
+    "sha256": "111e0d204d1676c24d37ec0c99b7e944a5280ff639455a0a57eb26834c3b1d5f"
+  },
+  {
+    "file": "metrik-brain/research/part1/metrik-brain/company/viktor/evidence.json",
+    "row": 58,
+    "kind": "evidence",
+    "original_id": "VKT-E058",
+    "canonical_id": "VKT-E058",
+    "sha256": "09932bc613e6b8f3b02651ab1fcf65e7f2ea1bbeeb4cddf17d0b98e9357c9f11"
+  }
+]

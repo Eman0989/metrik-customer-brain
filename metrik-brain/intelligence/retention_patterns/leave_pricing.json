@@ -1,0 +1,27 @@
+{
+  "pattern_id": "leave_pricing",
+  "title": "Pricing and model confusion",
+  "category": "pricing",
+  "direction": "leave",
+  "description": "Initial price shock and uncertainty about model selection coexist with reported benefits.",
+  "supporting_evidence_ids": [
+    "VKT-E039",
+    "VKT-E040"
+  ],
+  "contradicting_evidence_ids": [],
+  "unique_source_count": 1,
+  "evidence_count": 2,
+  "evidence_origin": "public_research",
+  "applicable_customer_characteristics": [
+    "Reporting and support teams"
+  ],
+  "possible_business_implication": "Customers may struggle to explain their bill.",
+  "recommended_investigation": "Compare accepted outputs with credits by workflow.",
+  "limitations": [
+    "Reported themes only. No verified renewal, cancellation or population rate.",
+    "Self-selected reviews; verification not independent outcome audit; dynamic counts."
+  ],
+  "source_urls": [
+    "https://www.g2.com/products/viktor-com/reviews"
+  ]
+}

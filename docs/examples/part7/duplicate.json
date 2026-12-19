@@ -1,0 +1,17 @@
+{
+  "success": false,
+  "data": null,
+  "error": {
+    "code": "conflict",
+    "message": "Ownership, contact policy or approval state prevents this action"
+  },
+  "meta": {
+    "dataset_scope": "preview_v2",
+    "schema_version": "1.0.0",
+    "data_origins": [
+      "synthetic"
+    ],
+    "source_ids": [],
+    "pagination": null
+  }
+}

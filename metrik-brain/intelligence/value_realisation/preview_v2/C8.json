@@ -1,0 +1,103 @@
+{
+  "customer_id": "C8",
+  "dataset_scope": "preview_v2",
+  "value": {
+    "customer_id": "C8",
+    "dataset_scope": "preview_v2",
+    "value_classification": "LOW_VALUE",
+    "value_evidence_type": "REPORTED_VALUE",
+    "positive_indicators": [],
+    "negative_indicators": [
+      "Cancelled over missing integration. New release lists it."
+    ],
+    "achieved_objectives": [],
+    "unmet_objectives": [],
+    "supporting_evidence_ids": [
+      "V7"
+    ],
+    "supporting_measurements": {
+      "task_success_rate": 80,
+      "failure_rate": 20,
+      "acceptance": null,
+      "recurring_workflows": null,
+      "retry_rate": null,
+      "abandonment_rate": null
+    },
+    "measurement_ids": [
+      "C8"
+    ],
+    "missing_information": [
+      "verified business outcome",
+      "output acceptance",
+      "original objectives"
+    ],
+    "confidence": "limited",
+    "explanation": "Friction or unmet needs are present without a demonstrated benefit.",
+    "limitations": [
+      "No financial ROI or renewal is established.",
+      "Usage volume and vendor margin are independent of this assessment."
+    ]
+  },
+  "matrix": {
+    "classification": "MODERATE_OR_MIXED",
+    "consumption_rate": 63.24999999999999,
+    "interpretation": "Review the benefits and remaining friction with the customer."
+  },
+  "time_to_value": {
+    "first_successful_task_days": null,
+    "first_accepted_output_days": null,
+    "first_recurring_workflow_days": null,
+    "first_verified_outcome_days": null,
+    "limitations": [
+      "Elapsed days from timestamped signup. Missing events do not prove inactivity."
+    ]
+  },
+  "diagnosis": {
+    "customer_id": "C8",
+    "dataset_scope": "preview_v2",
+    "classification": "INSUFFICIENT_EVIDENCE",
+    "findings": [
+      "Limited benefit with adverse signals"
+    ],
+    "investigation": "Collect outcome and cost evidence",
+    "corrective_actions": [
+      "Avoid a fit judgement"
+    ],
+    "evidence_ids": [
+      "V7"
+    ],
+    "limitations": [
+      "Diagnostic only. Neither industry nor negative contribution warrants exclusion.",
+      "Two-cost preview basis."
+    ]
+  },
+  "contribution": 16000,
+  "contribution_basis": "preview_two_cost",
+  "currency": "USD",
+  "period": "2026-11",
+  "revenue_basis": "historical",
+  "workflows": [
+    {
+      "use_case_id": "competitor",
+      "recommended_workflow": "Competitor research",
+      "why_it_fits": "Suggested for Retail teams.",
+      "prerequisites": [],
+      "first_practical_step": "Select two competitors and a public information source.",
+      "success_measurement": "Research turnaround and verified findings",
+      "supporting_evidence_ids": [
+        "VKT-E034"
+      ],
+      "source_urls": [
+        "https://viktor.com/case-study/true-classic"
+      ],
+      "limitations": [
+        "Steps, prerequisites and applicability are suggested. The source describes its own experience only.",
+        "Selected case; reported timing not controlled evaluation.",
+        "Confirm need, access and prior implementation before starting."
+      ],
+      "evidence_origin": "public_research",
+      "dataset_scope": "preview_v2",
+      "claim_status": "hypothetical"
+    }
+  ]
+}

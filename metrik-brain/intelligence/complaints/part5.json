@@ -1,0 +1,143 @@
+[
+  {
+    "pattern_id": "leave_credit_spend",
+    "title": "Unexpected credit spend",
+    "category": "credit_spend",
+    "direction": "leave",
+    "description": "Unwanted suggested tasks and apparent unused automations depleted credits.",
+    "supporting_evidence_ids": [
+      "VKT-E041",
+      "VKT-E042"
+    ],
+    "contradicting_evidence_ids": [],
+    "unique_source_count": 2,
+    "evidence_count": 2,
+    "evidence_origin": "public_research",
+    "applicable_customer_characteristics": [
+      "Teams experimenting with routines"
+    ],
+    "possible_business_implication": "Useful work may compete with unwanted runs.",
+    "recommended_investigation": "Audit run logs with the owner before changing plans.",
+    "limitations": [
+      "Reported themes only. No verified renewal, cancellation or population rate.",
+      "Self-selected reviews; verification not independent outcome audit; dynamic counts.",
+      "Accessible open was cached older than search snippet; individual review permalink inaccessible."
+    ],
+    "source_urls": [
+      "https://www.g2.com/products/viktor-com/reviews",
+      "https://www.trustpilot.com/review/viktor.com"
+    ]
+  },
+  {
+    "pattern_id": "leave_pricing",
+    "title": "Pricing and model confusion",
+    "category": "pricing",
+    "direction": "leave",
+    "description": "Initial price shock and uncertainty about model selection coexist with reported benefits.",
+    "supporting_evidence_ids": [
+      "VKT-E039",
+      "VKT-E040"
+    ],
+    "contradicting_evidence_ids": [],
+    "unique_source_count": 1,
+    "evidence_count": 2,
+    "evidence_origin": "public_research",
+    "applicable_customer_characteristics": [
+      "Reporting and support teams"
+    ],
+    "possible_business_implication": "Customers may struggle to explain their bill.",
+    "recommended_investigation": "Compare accepted outputs with credits by workflow.",
+    "limitations": [
+      "Reported themes only. No verified renewal, cancellation or population rate.",
+      "Self-selected reviews; verification not independent outcome audit; dynamic counts."
+    ],
+    "source_urls": [
+      "https://www.g2.com/products/viktor-com/reviews"
+    ]
+  },
+  {
+    "pattern_id": "leave_onboarding",
+    "title": "Activation barriers",
+    "category": "onboarding",
+    "direction": "leave",
+    "description": "Login trouble and requests for beginner tutorials suggest setup obstacles.",
+    "supporting_evidence_ids": [
+      "VKT-E044",
+      "VKT-E045"
+    ],
+    "contradicting_evidence_ids": [],
+    "unique_source_count": 2,
+    "evidence_count": 2,
+    "evidence_origin": "public_research",
+    "applicable_customer_characteristics": [
+      "New or returning users"
+    ],
+    "possible_business_implication": "Access barriers can delay a first useful result.",
+    "recommended_investigation": "Verify permissions and walk through one task.",
+    "limitations": [
+      "Reported themes only. No verified renewal, cancellation or population rate.",
+      "Launch/community bias; older cached page; relative review dates not converted.",
+      "Single anonymous post; no verification or resolution; competitor replies not user evidence."
+    ],
+    "source_urls": [
+      "https://www.producthunt.com/products/viktor/reviews",
+      "https://www.reddit.com/r/AI_Agents/comments/1toph7s/viktor_ai/"
+    ]
+  },
+  {
+    "pattern_id": "leave_integration",
+    "title": "Missing connections",
+    "category": "integration",
+    "direction": "leave",
+    "description": "A reviewer requested additional connectors. A platform summary also reported gaps.",
+    "supporting_evidence_ids": [
+      "VKT-E043",
+      "VKT-E044"
+    ],
+    "contradicting_evidence_ids": [],
+    "unique_source_count": 1,
+    "evidence_count": 2,
+    "evidence_origin": "public_research",
+    "applicable_customer_characteristics": [
+      "Teams depending on connected apps"
+    ],
+    "possible_business_implication": "A missing dependency can interrupt work.",
+    "recommended_investigation": "Check current connector availability and the actual blocker.",
+    "limitations": [
+      "Reported themes only. No verified renewal, cancellation or population rate.",
+      "Launch/community bias; older cached page; relative review dates not converted."
+    ],
+    "source_urls": [
+      "https://www.producthunt.com/products/viktor/reviews"
+    ]
+  },
+  {
+    "pattern_id": "leave_quality",
+    "title": "Unreliable results",
+    "category": "quality",
+    "direction": "leave",
+    "description": "Review summaries mention inaccuracies, disconnects and debugging difficulties.",
+    "supporting_evidence_ids": [
+      "VKT-E038",
+      "VKT-E043"
+    ],
+    "contradicting_evidence_ids": [],
+    "unique_source_count": 2,
+    "evidence_count": 2,
+    "evidence_origin": "public_research",
+    "applicable_customer_characteristics": [
+      "Cross-tool workflows"
+    ],
+    "possible_business_implication": "Manual correction may erode usefulness.",
+    "recommended_investigation": "Inspect rejected work and error logs.",
+    "limitations": [
+      "Reported themes only. No verified renewal, cancellation or population rate.",
+      "Self-selected reviews; verification not independent outcome audit; dynamic counts.",
+      "Launch/community bias; older cached page; relative review dates not converted."
+    ],
+    "source_urls": [
+      "https://www.g2.com/products/viktor-com/reviews",
+      "https://www.producthunt.com/products/viktor/reviews"
+    ]
+  }
+]

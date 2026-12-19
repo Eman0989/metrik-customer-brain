@@ -1,0 +1,3487 @@
+{
+  "success": true,
+  "data": [
+    {
+      "prospect_id": "P7",
+      "company_name": "Canvas & Co",
+      "recipient": "Ari Park",
+      "data_origin": "synthetic",
+      "score": 95,
+      "confidence": 0.86,
+      "components": {
+        "fit": 100,
+        "relationship": 90,
+        "signal": 95,
+        "commercial": 95,
+        "timing": 91
+      },
+      "matched": [
+        "industry",
+        "workflow",
+        "need",
+        "team",
+        "integration",
+        "use_case"
+      ],
+      "missing": [
+        "size"
+      ],
+      "contradictions": [],
+      "segment_id": "cohort_8098b6e35e2b5e9f",
+      "comparable_customer_ids": [
+        "C1",
+        "C6"
+      ],
+      "pattern_ids": [
+        "success_reliable"
+      ],
+      "use_case_id": "reporting",
+      "use_case_title": "Recurring client reporting",
+      "precedent_ids": [
+        "VKT-E040"
+      ],
+      "risk_adjustment": 0,
+      "risks": [],
+      "risk_diagnosis": "INSUFFICIENT_EVIDENCE",
+      "ranked_employees": [
+        {
+          "employee_id": "E3",
+          "name": "Lina",
+          "relationship_id": "link_P7_0",
+          "relationship_context": "Worked together on an operations project.",
+          "score": 90,
+          "eligible": true,
+          "explanation": [
+            "type 25",
+            "collaboration 20",
+            "recency 20",
+            "relevance 15",
+            "introduction 0",
+            "availability 10"
+          ],
+          "missing": [],
+          "blocks": [],
+          "evidence_ids": [
+            "rel_link_P7_0"
+          ]
+        },
+        {
+          "employee_id": "E5",
+          "name": "Nora",
+          "relationship_id": "link_P7_1",
+          "relationship_context": "Professional network connection only.",
+          "score": 15,
+          "eligible": true,
+          "explanation": [
+            "type 5",
+            "collaboration 0",
+            "recency 0",
+            "relevance 0",
+            "introduction 0",
+            "availability 10"
+          ],
+          "missing": [],
+          "blocks": [],
+          "evidence_ids": [
+            "rel_link_P7_1"
+          ]
+        }
+      ],
+      "excluded_employees": [],
+      "recommended_sender": {
+        "employee_id": "E3",
+        "name": "Lina",
+        "relationship_id": "link_P7_0",
+        "relationship_context": "Worked together on an operations project.",
+        "score": 90,
+        "eligible": true,
+        "explanation": [
+          "type 25",
+          "collaboration 20",
+          "recency 20",
+          "relevance 15",
+          "introduction 0",
+          "availability 10"
+        ],
+        "missing": [],
+        "blocks": [],
+        "evidence_ids": [
+          "rel_link_P7_0"
+        ]
+      },
+      "current_signal_ids": [
+        "buy_P7_0",
+        "buy_P7_1"
+      ],
+      "ignored_signal_ids": [],
+      "why_now": "Your team flagged manual reporting as a bottleneck.",
+      "decision": "CONTACT",
+      "reasons": [
+        "Matched industry, workflow, need, team, integration, use_case. Your team flagged manual reporting as a bottleneck. Lina — Worked together on an operations project."
+      ],
+      "evidence_ids": [
+        "profile_P7",
+        "event_buy_P7_0",
+        "event_buy_P7_1",
+        "rel_link_P7_0"
+      ],
+      "recommendation": {
+        "data_origin": "synthetic",
+        "recommendation_id": "out_P7",
+        "customer_id": null,
+        "prospect_id": "P7",
+        "assigned_employee_id": "E3",
+        "action": "CONTACT",
+        "priority": "high",
+        "reasoning": "Matched industry, workflow, need, team, integration, use_case. Your team flagged manual reporting as a bottleneck. Lina — Worked together on an operations project.",
+        "supporting_signal_ids": [
+          "buy_P7_0",
+          "buy_P7_1"
+        ],
+        "evidence_ids": [
+          "profile_P7",
+          "event_buy_P7_0",
+          "event_buy_P7_1",
+          "rel_link_P7_0"
+        ],
+        "confidence": 0.86,
+        "expected_outcome": null,
+        "limitations": [
+          "Synthetic heuristic. Public workflow matches are suggestions. Small cohorts do not establish likelihood."
+        ],
+        "approval_required": true,
+        "approval_status": "pending",
+        "created_at": "2026-12-19T12:00:00.000Z"
+      }
+    },
+    {
+      "prospect_id": "P3",
+      "company_name": "Harbour Advisory",
+      "recipient": "Noa West",
+      "data_origin": "synthetic",
+      "score": 92,
+      "confidence": 0.86,
+      "components": {
+        "fit": 100,
+        "relationship": 90,
+        "signal": 85,
+        "commercial": 85,
+        "timing": 89
+      },
+      "matched": [
+        "industry",
+        "workflow",
+        "need",
+        "team",
+        "integration",
+        "use_case"
+      ],
+      "missing": [
+        "size"
+      ],
+      "contradictions": [],
+      "segment_id": "cohort_eeec19cca0d2e061",
+      "comparable_customer_ids": [
+        "C9"
+      ],
+      "pattern_ids": [
+        "success_reliable"
+      ],
+      "use_case_id": "meeting",
+      "use_case_title": "Client meeting preparation",
+      "precedent_ids": [
+        "VKT-E037"
+      ],
+      "risk_adjustment": 0,
+      "risks": [],
+      "risk_diagnosis": "INSUFFICIENT_EVIDENCE",
+      "ranked_employees": [
+        {
+          "employee_id": "E4",
+          "name": "Omar",
+          "relationship_id": "link_P3_0",
+          "relationship_context": "Worked together on an operations project.",
+          "score": 90,
+          "eligible": true,
+          "explanation": [
+            "type 25",
+            "collaboration 20",
+            "recency 20",
+            "relevance 15",
+            "introduction 0",
+            "availability 10"
+          ],
+          "missing": [],
+          "blocks": [],
+          "evidence_ids": [
+            "rel_link_P3_0"
+          ]
+        },
+        {
+          "employee_id": "E6",
+          "name": "Ben",
+          "relationship_id": "link_P3_1",
+          "relationship_context": "A mutual contact offered an introduction.",
+          "score": 41,
+          "eligible": true,
+          "explanation": [
+            "type 12",
+            "collaboration 0",
+            "recency 0",
+            "relevance 15",
+            "introduction 10",
+            "availability 4"
+          ],
+          "missing": [],
+          "blocks": [],
+          "evidence_ids": [
+            "rel_link_P3_1"
+          ]
+        }
+      ],
+      "excluded_employees": [],
+      "recommended_sender": {
+        "employee_id": "E4",
+        "name": "Omar",
+        "relationship_id": "link_P3_0",
+        "relationship_context": "Worked together on an operations project.",
+        "score": 90,
+        "eligible": true,
+        "explanation": [
+          "type 25",
+          "collaboration 20",
+          "recency 20",
+          "relevance 15",
+          "introduction 0",
+          "availability 10"
+        ],
+        "missing": [],
+        "blocks": [],
+        "evidence_ids": [
+          "rel_link_P3_0"
+        ]
+      },
+      "current_signal_ids": [
+        "buy_P3_0",
+        "buy_P3_1"
+      ],
+      "ignored_signal_ids": [],
+      "why_now": "Your operations team has a new lead.",
+      "decision": "CONTACT",
+      "reasons": [
+        "Matched industry, workflow, need, team, integration, use_case. Your operations team has a new lead. Omar — Worked together on an operations project."
+      ],
+      "evidence_ids": [
+        "profile_P3",
+        "event_buy_P3_0",
+        "event_buy_P3_1",
+        "rel_link_P3_0"
+      ],
+      "recommendation": {
+        "data_origin": "synthetic",
+        "recommendation_id": "out_P3",
+        "customer_id": null,
+        "prospect_id": "P3",
+        "assigned_employee_id": "E4",
+        "action": "CONTACT",
+        "priority": "high",
+        "reasoning": "Matched industry, workflow, need, team, integration, use_case. Your operations team has a new lead. Omar — Worked together on an operations project.",
+        "supporting_signal_ids": [
+          "buy_P3_0",
+          "buy_P3_1"
+        ],
+        "evidence_ids": [
+          "profile_P3",
+          "event_buy_P3_0",
+          "event_buy_P3_1",
+          "rel_link_P3_0"
+        ],
+        "confidence": 0.86,
+        "expected_outcome": null,
+        "limitations": [
+          "Synthetic heuristic. Public workflow matches are suggestions. Small cohorts do not establish likelihood."
+        ],
+        "approval_required": true,
+        "approval_status": "pending",
+        "created_at": "2026-12-19T12:00:00.000Z"
+      }
+    },
+    {
+      "prospect_id": "P2",
+      "company_name": "Juniper Brief",
+      "recipient": "Ira Vale",
+      "data_origin": "synthetic",
+      "score": 91,
+      "confidence": 0.86,
+      "components": {
+        "fit": 100,
+        "relationship": 67,
+        "signal": 100,
+        "commercial": 100,
+        "timing": 91
+      },
+      "matched": [
+        "industry",
+        "workflow",
+        "need",
+        "team",
+        "integration",
+        "use_case"
+      ],
+      "missing": [
+        "size"
+      ],
+      "contradictions": [],
+      "segment_id": "cohort_8098b6e35e2b5e9f",
+      "comparable_customer_ids": [
+        "C1",
+        "C6"
+      ],
+      "pattern_ids": [
+        "success_reliable"
+      ],
+      "use_case_id": "reporting",
+      "use_case_title": "Recurring client reporting",
+      "precedent_ids": [
+        "VKT-E040"
+      ],
+      "risk_adjustment": 0,
+      "risks": [],
+      "risk_diagnosis": "INSUFFICIENT_EVIDENCE",
+      "ranked_employees": [
+        {
+          "employee_id": "E3",
+          "name": "Lina",
+          "relationship_id": "link_P2_0",
+          "relationship_context": "A mutual contact offered an introduction.",
+          "score": 67,
+          "eligible": true,
+          "explanation": [
+            "type 12",
+            "collaboration 0",
+            "recency 20",
+            "relevance 15",
+            "introduction 10",
+            "availability 10"
+          ],
+          "missing": [],
+          "blocks": [],
+          "evidence_ids": [
+            "rel_link_P2_0"
+          ]
+        },
+        {
+          "employee_id": "E5",
+          "name": "Nora",
+          "relationship_id": "link_P2_1",
+          "relationship_context": "Professional network connection only.",
+          "score": 35,
+          "eligible": true,
+          "explanation": [
+            "type 5",
+            "collaboration 0",
+            "recency 20",
+            "relevance 0",
+            "introduction 0",
+            "availability 10"
+          ],
+          "missing": [],
+          "blocks": [],
+          "evidence_ids": [
+            "rel_link_P2_1"
+          ]
+        }
+      ],
+      "excluded_employees": [],
+      "recommended_sender": {
+        "employee_id": "E3",
+        "name": "Lina",
+        "relationship_id": "link_P2_0",
+        "relationship_context": "A mutual contact offered an introduction.",
+        "score": 67,
+        "eligible": true,
+        "explanation": [
+          "type 12",
+          "collaboration 0",
+          "recency 20",
+          "relevance 15",
+          "introduction 10",
+          "availability 10"
+        ],
+        "missing": [],
+        "blocks": [],
+        "evidence_ids": [
+          "rel_link_P2_0"
+        ]
+      },
+      "current_signal_ids": [
+        "buy_P2_0",
+        "buy_P2_1"
+      ],
+      "ignored_signal_ids": [],
+      "why_now": "Your team flagged manual reporting as a bottleneck.",
+      "decision": "CONTACT",
+      "reasons": [
+        "Matched industry, workflow, need, team, integration, use_case. Your team flagged manual reporting as a bottleneck. Lina — A mutual contact offered an introduction."
+      ],
+      "evidence_ids": [
+        "profile_P2",
+        "event_buy_P2_0",
+        "event_buy_P2_1",
+        "rel_link_P2_0"
+      ],
+      "recommendation": {
+        "data_origin": "synthetic",
+        "recommendation_id": "out_P2",
+        "customer_id": null,
+        "prospect_id": "P2",
+        "assigned_employee_id": "E3",
+        "action": "CONTACT",
+        "priority": "high",
+        "reasoning": "Matched industry, workflow, need, team, integration, use_case. Your team flagged manual reporting as a bottleneck. Lina — A mutual contact offered an introduction.",
+        "supporting_signal_ids": [
+          "buy_P2_0",
+          "buy_P2_1"
+        ],
+        "evidence_ids": [
+          "profile_P2",
+          "event_buy_P2_0",
+          "event_buy_P2_1",
+          "rel_link_P2_0"
+        ],
+        "confidence": 0.86,
+        "expected_outcome": null,
+        "limitations": [
+          "Synthetic heuristic. Public workflow matches are suggestions. Small cohorts do not establish likelihood."
+        ],
+        "approval_required": true,
+        "approval_status": "pending",
+        "created_at": "2026-12-19T12:00:00.000Z"
+      }
+    },
+    {
+      "prospect_id": "P8",
+      "company_name": "Delta Logic",
+      "recipient": "Tao Ford",
+      "data_origin": "synthetic",
+      "score": 88,
+      "confidence": 0.71,
+      "components": {
+        "fit": 100,
+        "relationship": 80,
+        "signal": 85,
+        "commercial": 70,
+        "timing": 89
+      },
+      "matched": [
+        "workflow",
+        "need",
+        "team",
+        "integration",
+        "use_case"
+      ],
+      "missing": [
+        "industry",
+        "size"
+      ],
+      "contradictions": [],
+      "segment_id": "cohort_9c250270f14253cf",
+      "comparable_customer_ids": [],
+      "pattern_ids": [],
+      "use_case_id": "alerts",
+      "use_case_title": "Operational alert review",
+      "precedent_ids": [
+        "VKT-E032"
+      ],
+      "risk_adjustment": 0,
+      "risks": [],
+      "risk_diagnosis": "INSUFFICIENT_EVIDENCE",
+      "ranked_employees": [
+        {
+          "employee_id": "E3",
+          "name": "Lina",
+          "relationship_id": "link_P8_1",
+          "relationship_context": "Worked together on an operations project.",
+          "score": 80,
+          "eligible": true,
+          "explanation": [
+            "type 25",
+            "collaboration 20",
+            "recency 10",
+            "relevance 15",
+            "introduction 0",
+            "availability 10"
+          ],
+          "missing": [],
+          "blocks": [],
+          "evidence_ids": [
+            "rel_link_P8_1"
+          ]
+        }
+      ],
+      "excluded_employees": [
+        {
+          "employee_id": "E7",
+          "name": "Elisa",
+          "relationship_id": "link_P8_0",
+          "relationship_context": "Worked together on an operations project.",
+          "score": 80,
+          "eligible": false,
+          "explanation": [
+            "type 25",
+            "collaboration 20",
+            "recency 20",
+            "relevance 15",
+            "introduction 0",
+            "availability 0"
+          ],
+          "missing": [],
+          "blocks": [
+            "Employee unavailable"
+          ],
+          "evidence_ids": [
+            "rel_link_P8_0"
+          ]
+        }
+      ],
+      "recommended_sender": {
+        "employee_id": "E3",
+        "name": "Lina",
+        "relationship_id": "link_P8_1",
+        "relationship_context": "Worked together on an operations project.",
+        "score": 80,
+        "eligible": true,
+        "explanation": [
+          "type 25",
+          "collaboration 20",
+          "recency 10",
+          "relevance 15",
+          "introduction 0",
+          "availability 10"
+        ],
+        "missing": [],
+        "blocks": [],
+        "evidence_ids": [
+          "rel_link_P8_1"
+        ]
+      },
+      "current_signal_ids": [
+        "buy_P8_0",
+        "buy_P8_1"
+      ],
+      "ignored_signal_ids": [],
+      "why_now": "Your team is hiring for operations.",
+      "decision": "CONTACT",
+      "reasons": [
+        "Matched workflow, need, team, integration, use_case. Your team is hiring for operations. Lina — Worked together on an operations project."
+      ],
+      "evidence_ids": [
+        "profile_P8",
+        "event_buy_P8_0",
+        "event_buy_P8_1",
+        "rel_link_P8_1"
+      ],
+      "recommendation": {
+        "data_origin": "synthetic",
+        "recommendation_id": "out_P8",
+        "customer_id": null,
+        "prospect_id": "P8",
+        "assigned_employee_id": "E3",
+        "action": "CONTACT",
+        "priority": "high",
+        "reasoning": "Matched workflow, need, team, integration, use_case. Your team is hiring for operations. Lina — Worked together on an operations project.",
+        "supporting_signal_ids": [
+          "buy_P8_0",
+          "buy_P8_1"
+        ],
+        "evidence_ids": [
+          "profile_P8",
+          "event_buy_P8_0",
+          "event_buy_P8_1",
+          "rel_link_P8_1"
+        ],
+        "confidence": 0.71,
+        "expected_outcome": null,
+        "limitations": [
+          "Synthetic heuristic. Public workflow matches are suggestions. Small cohorts do not establish likelihood."
+        ],
+        "approval_required": true,
+        "approval_status": "pending",
+        "created_at": "2026-12-19T12:00:00.000Z"
+      }
+    },
+    {
+      "prospect_id": "P17",
+      "company_name": "Amber Draft",
+      "recipient": "Kim Dawn",
+      "data_origin": "synthetic",
+      "score": 93,
+      "confidence": 0,
+      "components": {
+        "fit": 100,
+        "relationship": 90,
+        "signal": null,
+        "commercial": 75,
+        "timing": null
+      },
+      "matched": [
+        "workflow",
+        "need",
+        "team",
+        "use_case"
+      ],
+      "missing": [
+        "industry",
+        "size",
+        "integration",
+        "signal",
+        "timing"
+      ],
+      "contradictions": [],
+      "segment_id": "cohort_0e06f8b8967d1bc4",
+      "comparable_customer_ids": [],
+      "pattern_ids": [],
+      "use_case_id": "competitor",
+      "use_case_title": "Competitor research",
+      "precedent_ids": [
+        "VKT-E034"
+      ],
+      "risk_adjustment": 0,
+      "risks": [],
+      "risk_diagnosis": "INSUFFICIENT_EVIDENCE",
+      "ranked_employees": [
+        {
+          "employee_id": "E3",
+          "name": "Lina",
+          "relationship_id": "link_P17_0",
+          "relationship_context": "Worked together on an operations project.",
+          "score": 90,
+          "eligible": true,
+          "explanation": [
+            "type 25",
+            "collaboration 20",
+            "recency 20",
+            "relevance 15",
+            "introduction 0",
+            "availability 10"
+          ],
+          "missing": [],
+          "blocks": [],
+          "evidence_ids": [
+            "rel_link_P17_0"
+          ]
+        }
+      ],
+      "excluded_employees": [
+        {
+          "employee_id": "E8",
+          "name": "Theo",
+          "relationship_id": "link_P17_1",
+          "relationship_context": "Professional network connection only.",
+          "score": 15,
+          "eligible": false,
+          "explanation": [
+            "type 5",
+            "collaboration 0",
+            "recency 0",
+            "relevance 0",
+            "introduction 0",
+            "availability 10"
+          ],
+          "missing": [],
+          "blocks": [
+            "Permission unavailable"
+          ],
+          "evidence_ids": [
+            "rel_link_P17_1"
+          ]
+        }
+      ],
+      "recommended_sender": null,
+      "current_signal_ids": [],
+      "ignored_signal_ids": [
+        "buy_P17_0"
+      ],
+      "why_now": null,
+      "decision": "INVESTIGATE",
+      "reasons": [
+        "Incomplete fit evidence",
+        "No supported current buying signal"
+      ],
+      "evidence_ids": [
+        "profile_P17",
+        "rel_link_P17_0"
+      ],
+      "recommendation": {
+        "data_origin": "synthetic",
+        "recommendation_id": "out_P17",
+        "customer_id": null,
+        "prospect_id": "P17",
+        "assigned_employee_id": null,
+        "action": "INVESTIGATE",
+        "priority": "medium",
+        "reasoning": "Incomplete fit evidence. No supported current buying signal",
+        "supporting_signal_ids": [],
+        "evidence_ids": [
+          "profile_P17",
+          "rel_link_P17_0"
+        ],
+        "confidence": 0,
+        "expected_outcome": null,
+        "limitations": [
+          "Synthetic heuristic. Public workflow matches are suggestions. Small cohorts do not establish likelihood."
+        ],
+        "approval_required": false,
+        "approval_status": "not_required",
+        "created_at": "2026-12-19T12:00:00.000Z"
+      }
+    },
+    {
+      "prospect_id": "P16",
+      "company_name": "Cloudline Partners",
+      "recipient": "Drew March",
+      "data_origin": "synthetic",
+      "score": 91,
+      "confidence": 0,
+      "components": {
+        "fit": 100,
+        "relationship": null,
+        "signal": 85,
+        "commercial": 70,
+        "timing": 93
+      },
+      "matched": [
+        "workflow",
+        "need",
+        "team",
+        "integration",
+        "use_case"
+      ],
+      "missing": [
+        "industry",
+        "size",
+        "relationship"
+      ],
+      "contradictions": [],
+      "segment_id": "cohort_9c250270f14253cf",
+      "comparable_customer_ids": [],
+      "pattern_ids": [],
+      "use_case_id": "alerts",
+      "use_case_title": "Operational alert review",
+      "precedent_ids": [
+        "VKT-E032"
+      ],
+      "risk_adjustment": 0,
+      "risks": [],
+      "risk_diagnosis": "INSUFFICIENT_EVIDENCE",
+      "ranked_employees": [],
+      "excluded_employees": [
+        {
+          "employee_id": "E7",
+          "name": "Elisa",
+          "relationship_id": "link_P16_0",
+          "relationship_context": "Worked together on an operations project.",
+          "score": 80,
+          "eligible": false,
+          "explanation": [
+            "type 25",
+            "collaboration 20",
+            "recency 20",
+            "relevance 15",
+            "introduction 0",
+            "availability 0"
+          ],
+          "missing": [],
+          "blocks": [
+            "Employee unavailable"
+          ],
+          "evidence_ids": [
+            "rel_link_P16_0"
+          ]
+        },
+        {
+          "employee_id": "E4",
+          "name": "Omar",
+          "relationship_id": "link_P16_1",
+          "relationship_context": "Professional network connection only.",
+          "score": 15,
+          "eligible": false,
+          "explanation": [
+            "type 5",
+            "collaboration 0",
+            "recency 0",
+            "relevance 0",
+            "introduction 0",
+            "availability 10"
+          ],
+          "missing": [],
+          "blocks": [
+            "Different existing owner"
+          ],
+          "evidence_ids": [
+            "rel_link_P16_1"
+          ]
+        }
+      ],
+      "recommended_sender": null,
+      "current_signal_ids": [
+        "buy_P16_0"
+      ],
+      "ignored_signal_ids": [],
+      "why_now": "Your team is adding new colleagues.",
+      "decision": "INVESTIGATE",
+      "reasons": [
+        "No sufficiently supported, available sender",
+        "Weak signal evidence"
+      ],
+      "evidence_ids": [
+        "profile_P16",
+        "event_buy_P16_0"
+      ],
+      "recommendation": {
+        "data_origin": "synthetic",
+        "recommendation_id": "out_P16",
+        "customer_id": null,
+        "prospect_id": "P16",
+        "assigned_employee_id": null,
+        "action": "INVESTIGATE",
+        "priority": "medium",
+        "reasoning": "No sufficiently supported, available sender. Weak signal evidence",
+        "supporting_signal_ids": [
+          "buy_P16_0"
+        ],
+        "evidence_ids": [
+          "profile_P16",
+          "event_buy_P16_0"
+        ],
+        "confidence": 0,
+        "expected_outcome": null,
+        "limitations": [
+          "Synthetic heuristic. Public workflow matches are suggestions. Small cohorts do not establish likelihood."
+        ],
+        "approval_required": false,
+        "approval_status": "not_required",
+        "created_at": "2026-12-19T12:00:00.000Z"
+      }
+    },
+    {
+      "prospect_id": "P9",
+      "company_name": "Elm Merchants",
+      "recipient": "Gia Finch",
+      "data_origin": "synthetic",
+      "score": 91,
+      "confidence": 0.57,
+      "components": {
+        "fit": 100,
+        "relationship": 90,
+        "signal": 85,
+        "commercial": 75,
+        "timing": 87
+      },
+      "matched": [
+        "workflow",
+        "need",
+        "team",
+        "use_case"
+      ],
+      "missing": [
+        "industry",
+        "size",
+        "integration"
+      ],
+      "contradictions": [
+        "The team has paused its automation project."
+      ],
+      "segment_id": "cohort_0e06f8b8967d1bc4",
+      "comparable_customer_ids": [],
+      "pattern_ids": [],
+      "use_case_id": "competitor",
+      "use_case_title": "Competitor research",
+      "precedent_ids": [
+        "VKT-E034"
+      ],
+      "risk_adjustment": 0,
+      "risks": [],
+      "risk_diagnosis": "INSUFFICIENT_EVIDENCE",
+      "ranked_employees": [
+        {
+          "employee_id": "E5",
+          "name": "Nora",
+          "relationship_id": "link_P9_0",
+          "relationship_context": "Worked together on an operations project.",
+          "score": 90,
+          "eligible": true,
+          "explanation": [
+            "type 25",
+            "collaboration 20",
+            "recency 20",
+            "relevance 15",
+            "introduction 0",
+            "availability 10"
+          ],
+          "missing": [],
+          "blocks": [],
+          "evidence_ids": [
+            "rel_link_P9_0"
+          ]
+        },
+        {
+          "employee_id": "E2",
+          "name": "Leon",
+          "relationship_id": "link_P9_1",
+          "relationship_context": "Professional network connection only.",
+          "score": 15,
+          "eligible": true,
+          "explanation": [
+            "type 5",
+            "collaboration 0",
+            "recency 0",
+            "relevance 0",
+            "introduction 0",
+            "availability 10"
+          ],
+          "missing": [],
+          "blocks": [],
+          "evidence_ids": [
+            "rel_link_P9_1"
+          ]
+        }
+      ],
+      "excluded_employees": [],
+      "recommended_sender": null,
+      "current_signal_ids": [
+        "buy_P9_0"
+      ],
+      "ignored_signal_ids": [
+        "buy_P9_1"
+      ],
+      "why_now": "Your team is adding new colleagues.",
+      "decision": "INVESTIGATE",
+      "reasons": [
+        "Incomplete fit evidence",
+        "Resolve contradictory evidence",
+        "Weak signal evidence"
+      ],
+      "evidence_ids": [
+        "profile_P9",
+        "event_buy_P9_0",
+        "event_buy_P9_1",
+        "rel_link_P9_0"
+      ],
+      "recommendation": {
+        "data_origin": "synthetic",
+        "recommendation_id": "out_P9",
+        "customer_id": null,
+        "prospect_id": "P9",
+        "assigned_employee_id": null,
+        "action": "INVESTIGATE",
+        "priority": "medium",
+        "reasoning": "Incomplete fit evidence. Resolve contradictory evidence. Weak signal evidence",
+        "supporting_signal_ids": [
+          "buy_P9_0"
+        ],
+        "evidence_ids": [
+          "profile_P9",
+          "event_buy_P9_0",
+          "event_buy_P9_1",
+          "rel_link_P9_0"
+        ],
+        "confidence": 0.57,
+        "expected_outcome": null,
+        "limitations": [
+          "Synthetic heuristic. Public workflow matches are suggestions. Small cohorts do not establish likelihood."
+        ],
+        "approval_required": false,
+        "approval_status": "not_required",
+        "created_at": "2026-12-19T12:00:00.000Z"
+      }
+    },
+    {
+      "prospect_id": "P13",
+      "company_name": "Mosaic Digital",
+      "recipient": "Rae Song",
+      "data_origin": "synthetic",
+      "score": 81,
+      "confidence": 0.57,
+      "components": {
+        "fit": 100,
+        "relationship": 90,
+        "signal": 85,
+        "commercial": 75,
+        "timing": 89
+      },
+      "matched": [
+        "workflow",
+        "need",
+        "team",
+        "use_case"
+      ],
+      "missing": [
+        "industry",
+        "size",
+        "integration"
+      ],
+      "contradictions": [],
+      "segment_id": "cohort_0e06f8b8967d1bc4",
+      "comparable_customer_ids": [],
+      "pattern_ids": [],
+      "use_case_id": "competitor",
+      "use_case_title": "Competitor research",
+      "precedent_ids": [
+        "VKT-E034"
+      ],
+      "risk_adjustment": 10,
+      "risks": [
+        "inefficiency"
+      ],
+      "risk_diagnosis": "INSUFFICIENT_EVIDENCE",
+      "ranked_employees": [
+        {
+          "employee_id": "E4",
+          "name": "Omar",
+          "relationship_id": "link_P13_0",
+          "relationship_context": "Worked together on an operations project.",
+          "score": 90,
+          "eligible": true,
+          "explanation": [
+            "type 25",
+            "collaboration 20",
+            "recency 20",
+            "relevance 15",
+            "introduction 0",
+            "availability 10"
+          ],
+          "missing": [],
+          "blocks": [],
+          "evidence_ids": [
+            "rel_link_P13_0"
+          ]
+        },
+        {
+          "employee_id": "E1",
+          "name": "Maya",
+          "relationship_id": "link_P13_1",
+          "relationship_context": "Professional network connection only.",
+          "score": 15,
+          "eligible": true,
+          "explanation": [
+            "type 5",
+            "collaboration 0",
+            "recency 0",
+            "relevance 0",
+            "introduction 0",
+            "availability 10"
+          ],
+          "missing": [],
+          "blocks": [],
+          "evidence_ids": [
+            "rel_link_P13_1"
+          ]
+        }
+      ],
+      "excluded_employees": [],
+      "recommended_sender": null,
+      "current_signal_ids": [
+        "buy_P13_0"
+      ],
+      "ignored_signal_ids": [],
+      "why_now": "Your team is coordinating more recurring work.",
+      "decision": "INVESTIGATE",
+      "reasons": [
+        "Incomplete fit evidence",
+        "Check expected workload before proposing automation",
+        "Weak signal evidence"
+      ],
+      "evidence_ids": [
+        "profile_P13",
+        "event_buy_P13_0",
+        "rel_link_P13_0"
+      ],
+      "recommendation": {
+        "data_origin": "synthetic",
+        "recommendation_id": "out_P13",
+        "customer_id": null,
+        "prospect_id": "P13",
+        "assigned_employee_id": null,
+        "action": "INVESTIGATE",
+        "priority": "medium",
+        "reasoning": "Incomplete fit evidence. Check expected workload before proposing automation. Weak signal evidence",
+        "supporting_signal_ids": [
+          "buy_P13_0"
+        ],
+        "evidence_ids": [
+          "profile_P13",
+          "event_buy_P13_0",
+          "rel_link_P13_0"
+        ],
+        "confidence": 0.57,
+        "expected_outcome": null,
+        "limitations": [
+          "Synthetic heuristic. Public workflow matches are suggestions. Small cohorts do not establish likelihood."
+        ],
+        "approval_required": false,
+        "approval_status": "not_required",
+        "created_at": "2026-12-19T12:00:00.000Z"
+      }
+    },
+    {
+      "prospect_id": "P12",
+      "company_name": "Vale Partners",
+      "recipient": "Ash Grey",
+      "data_origin": "synthetic",
+      "score": 77,
+      "confidence": 0.54,
+      "components": {
+        "fit": 83,
+        "relationship": 90,
+        "signal": 85,
+        "commercial": 70,
+        "timing": 91
+      },
+      "matched": [
+        "workflow",
+        "need",
+        "integration",
+        "use_case"
+      ],
+      "missing": [
+        "industry",
+        "size"
+      ],
+      "contradictions": [
+        "team mismatch"
+      ],
+      "segment_id": "cohort_9c250270f14253cf",
+      "comparable_customer_ids": [],
+      "pattern_ids": [],
+      "use_case_id": "alerts",
+      "use_case_title": "Operational alert review",
+      "precedent_ids": [
+        "VKT-E032"
+      ],
+      "risk_adjustment": 8,
+      "risks": [
+        "onboarding"
+      ],
+      "risk_diagnosis": "ONBOARDING_PROBLEM",
+      "ranked_employees": [
+        {
+          "employee_id": "E3",
+          "name": "Lina",
+          "relationship_id": "link_P12_0",
+          "relationship_context": "Worked together on an operations project.",
+          "score": 90,
+          "eligible": true,
+          "explanation": [
+            "type 25",
+            "collaboration 20",
+            "recency 20",
+            "relevance 15",
+            "introduction 0",
+            "availability 10"
+          ],
+          "missing": [],
+          "blocks": [],
+          "evidence_ids": [
+            "rel_link_P12_0"
+          ]
+        },
+        {
+          "employee_id": "E5",
+          "name": "Nora",
+          "relationship_id": "link_P12_1",
+          "relationship_context": "Professional network connection only.",
+          "score": 15,
+          "eligible": true,
+          "explanation": [
+            "type 5",
+            "collaboration 0",
+            "recency 0",
+            "relevance 0",
+            "introduction 0",
+            "availability 10"
+          ],
+          "missing": [],
+          "blocks": [],
+          "evidence_ids": [
+            "rel_link_P12_1"
+          ]
+        }
+      ],
+      "excluded_employees": [],
+      "recommended_sender": null,
+      "current_signal_ids": [
+        "buy_P12_0"
+      ],
+      "ignored_signal_ids": [],
+      "why_now": "Your team is adopting new reporting tools.",
+      "decision": "INVESTIGATE",
+      "reasons": [
+        "Resolve contradictory evidence",
+        "Confirm an implementation owner",
+        "Weak signal evidence"
+      ],
+      "evidence_ids": [
+        "profile_P12",
+        "event_buy_P12_0",
+        "rel_link_P12_0"
+      ],
+      "recommendation": {
+        "data_origin": "synthetic",
+        "recommendation_id": "out_P12",
+        "customer_id": null,
+        "prospect_id": "P12",
+        "assigned_employee_id": null,
+        "action": "INVESTIGATE",
+        "priority": "medium",
+        "reasoning": "Resolve contradictory evidence. Confirm an implementation owner. Weak signal evidence",
+        "supporting_signal_ids": [
+          "buy_P12_0"
+        ],
+        "evidence_ids": [
+          "profile_P12",
+          "event_buy_P12_0",
+          "rel_link_P12_0"
+        ],
+        "confidence": 0.54,
+        "expected_outcome": null,
+        "limitations": [
+          "Synthetic heuristic. Public workflow matches are suggestions. Small cohorts do not establish likelihood."
+        ],
+        "approval_required": false,
+        "approval_status": "not_required",
+        "created_at": "2026-12-19T12:00:00.000Z"
+      }
+    },
+    {
+      "prospect_id": "P11",
+      "company_name": "Solace Retail",
+      "recipient": "Kai Moss",
+      "data_origin": "synthetic",
+      "score": 66,
+      "confidence": 0.86,
+      "components": {
+        "fit": 83,
+        "relationship": 90,
+        "signal": 85,
+        "commercial": 85,
+        "timing": 93
+      },
+      "matched": [
+        "industry",
+        "need",
+        "team",
+        "integration",
+        "use_case"
+      ],
+      "missing": [
+        "size"
+      ],
+      "contradictions": [
+        "workflow mismatch"
+      ],
+      "segment_id": "cohort_8098b6e35e2b5e9f",
+      "comparable_customer_ids": [
+        "C1",
+        "C6"
+      ],
+      "pattern_ids": [
+        "success_reliable"
+      ],
+      "use_case_id": "reporting",
+      "use_case_title": "Recurring client reporting",
+      "precedent_ids": [
+        "VKT-E040"
+      ],
+      "risk_adjustment": 20,
+      "risks": [
+        "incompatible"
+      ],
+      "risk_diagnosis": "CUSTOMER_FIT_PROBLEM",
+      "ranked_employees": [
+        {
+          "employee_id": "E2",
+          "name": "Leon",
+          "relationship_id": "link_P11_0",
+          "relationship_context": "Worked together on an operations project.",
+          "score": 90,
+          "eligible": true,
+          "explanation": [
+            "type 25",
+            "collaboration 20",
+            "recency 20",
+            "relevance 15",
+            "introduction 0",
+            "availability 10"
+          ],
+          "missing": [],
+          "blocks": [],
+          "evidence_ids": [
+            "rel_link_P11_0"
+          ]
+        },
+        {
+          "employee_id": "E4",
+          "name": "Omar",
+          "relationship_id": "link_P11_1",
+          "relationship_context": "Professional network connection only.",
+          "score": 15,
+          "eligible": true,
+          "explanation": [
+            "type 5",
+            "collaboration 0",
+            "recency 0",
+            "relevance 0",
+            "introduction 0",
+            "availability 10"
+          ],
+          "missing": [],
+          "blocks": [],
+          "evidence_ids": [
+            "rel_link_P11_1"
+          ]
+        }
+      ],
+      "excluded_employees": [],
+      "recommended_sender": null,
+      "current_signal_ids": [
+        "buy_P11_0"
+      ],
+      "ignored_signal_ids": [],
+      "why_now": "Your team is entering a new market.",
+      "decision": "INVESTIGATE",
+      "reasons": [
+        "Resolve contradictory evidence",
+        "Check mandatory product requirements",
+        "Below contact threshold"
+      ],
+      "evidence_ids": [
+        "profile_P11",
+        "event_buy_P11_0",
+        "rel_link_P11_0"
+      ],
+      "recommendation": {
+        "data_origin": "synthetic",
+        "recommendation_id": "out_P11",
+        "customer_id": null,
+        "prospect_id": "P11",
+        "assigned_employee_id": null,
+        "action": "INVESTIGATE",
+        "priority": "medium",
+        "reasoning": "Resolve contradictory evidence. Check mandatory product requirements. Below contact threshold",
+        "supporting_signal_ids": [
+          "buy_P11_0"
+        ],
+        "evidence_ids": [
+          "profile_P11",
+          "event_buy_P11_0",
+          "rel_link_P11_0"
+        ],
+        "confidence": 0.86,
+        "expected_outcome": null,
+        "limitations": [
+          "Synthetic heuristic. Public workflow matches are suggestions. Small cohorts do not establish likelihood."
+        ],
+        "approval_required": false,
+        "approval_status": "not_required",
+        "created_at": "2026-12-19T12:00:00.000Z"
+      }
+    },
+    {
+      "prospect_id": "P10",
+      "company_name": "Wren Labs",
+      "recipient": "Ava Pike",
+      "data_origin": "synthetic",
+      "score": 38,
+      "confidence": 0.86,
+      "components": {
+        "fit": 89,
+        "relationship": 90,
+        "signal": 85,
+        "commercial": 80,
+        "timing": 96
+      },
+      "matched": [
+        "industry",
+        "workflow",
+        "need",
+        "team",
+        "use_case"
+      ],
+      "missing": [
+        "size"
+      ],
+      "contradictions": [
+        "integration mismatch"
+      ],
+      "segment_id": "cohort_eeec19cca0d2e061",
+      "comparable_customer_ids": [
+        "C9"
+      ],
+      "pattern_ids": [
+        "success_reliable"
+      ],
+      "use_case_id": "meeting",
+      "use_case_title": "Client meeting preparation",
+      "precedent_ids": [
+        "VKT-E037"
+      ],
+      "risk_adjustment": 50,
+      "risks": [
+        "unsupported",
+        "capability"
+      ],
+      "risk_diagnosis": "PRODUCT_FRICTION",
+      "ranked_employees": [
+        {
+          "employee_id": "E1",
+          "name": "Maya",
+          "relationship_id": "link_P10_0",
+          "relationship_context": "Worked together on an operations project.",
+          "score": 90,
+          "eligible": true,
+          "explanation": [
+            "type 25",
+            "collaboration 20",
+            "recency 20",
+            "relevance 15",
+            "introduction 0",
+            "availability 10"
+          ],
+          "missing": [],
+          "blocks": [],
+          "evidence_ids": [
+            "rel_link_P10_0"
+          ]
+        },
+        {
+          "employee_id": "E3",
+          "name": "Lina",
+          "relationship_id": "link_P10_1",
+          "relationship_context": "Professional network connection only.",
+          "score": 15,
+          "eligible": true,
+          "explanation": [
+            "type 5",
+            "collaboration 0",
+            "recency 0",
+            "relevance 0",
+            "introduction 0",
+            "availability 10"
+          ],
+          "missing": [],
+          "blocks": [],
+          "evidence_ids": [
+            "rel_link_P10_1"
+          ]
+        }
+      ],
+      "excluded_employees": [],
+      "recommended_sender": null,
+      "current_signal_ids": [
+        "buy_P10_0",
+        "buy_P10_1"
+      ],
+      "ignored_signal_ids": [],
+      "why_now": "Your operations team has a new lead.",
+      "decision": "INVESTIGATE",
+      "reasons": [
+        "Resolve contradictory evidence",
+        "Check mandatory product requirements",
+        "Below contact threshold"
+      ],
+      "evidence_ids": [
+        "profile_P10",
+        "event_buy_P10_0",
+        "event_buy_P10_1",
+        "rel_link_P10_0"
+      ],
+      "recommendation": {
+        "data_origin": "synthetic",
+        "recommendation_id": "out_P10",
+        "customer_id": null,
+        "prospect_id": "P10",
+        "assigned_employee_id": null,
+        "action": "INVESTIGATE",
+        "priority": "medium",
+        "reasoning": "Resolve contradictory evidence. Check mandatory product requirements. Below contact threshold",
+        "supporting_signal_ids": [
+          "buy_P10_0",
+          "buy_P10_1"
+        ],
+        "evidence_ids": [
+          "profile_P10",
+          "event_buy_P10_0",
+          "event_buy_P10_1",
+          "rel_link_P10_0"
+        ],
+        "confidence": 0.86,
+        "expected_outcome": null,
+        "limitations": [
+          "Synthetic heuristic. Public workflow matches are suggestions. Small cohorts do not establish likelihood."
+        ],
+        "approval_required": false,
+        "approval_status": "not_required",
+        "created_at": "2026-12-19T12:00:00.000Z"
+      }
+    },
+    {
+      "prospect_id": "P14",
+      "company_name": "Tower Software",
+      "recipient": null,
+      "data_origin": "synthetic",
+      "score": null,
+      "confidence": 0,
+      "components": {
+        "fit": null,
+        "relationship": null,
+        "signal": 85,
+        "commercial": null,
+        "timing": 87
+      },
+      "matched": [],
+      "missing": [
+        "industry",
+        "size",
+        "workflow",
+        "need",
+        "team",
+        "integration",
+        "use_case",
+        "fit",
+        "relationship",
+        "commercial"
+      ],
+      "contradictions": [],
+      "segment_id": null,
+      "comparable_customer_ids": [],
+      "pattern_ids": [],
+      "use_case_id": null,
+      "use_case_title": null,
+      "precedent_ids": [],
+      "risk_adjustment": 0,
+      "risks": [],
+      "risk_diagnosis": "INSUFFICIENT_EVIDENCE",
+      "ranked_employees": [],
+      "excluded_employees": [
+        {
+          "employee_id": "E2",
+          "name": "Leon",
+          "relationship_id": "link_P14_1",
+          "relationship_context": "Professional network connection only.",
+          "score": null,
+          "eligible": false,
+          "explanation": [
+            "type 5",
+            "collaboration 0",
+            "recency unknown",
+            "relevance 0",
+            "introduction 0",
+            "availability 10"
+          ],
+          "missing": [
+            "recency"
+          ],
+          "blocks": [
+            "Permission unavailable",
+            "Incomplete relationship evidence"
+          ],
+          "evidence_ids": [
+            "rel_link_P14_1"
+          ]
+        },
+        {
+          "employee_id": "E5",
+          "name": "Nora",
+          "relationship_id": "link_P14_0",
+          "relationship_context": "Worked together on an operations project.",
+          "score": null,
+          "eligible": false,
+          "explanation": [
+            "type 25",
+            "collaboration 20",
+            "recency unknown",
+            "relevance 15",
+            "introduction 0",
+            "availability 10"
+          ],
+          "missing": [
+            "recency"
+          ],
+          "blocks": [
+            "Permission unavailable",
+            "Incomplete relationship evidence"
+          ],
+          "evidence_ids": [
+            "rel_link_P14_0"
+          ]
+        }
+      ],
+      "recommended_sender": null,
+      "current_signal_ids": [
+        "buy_P14_0"
+      ],
+      "ignored_signal_ids": [],
+      "why_now": "Your team flagged manual reporting as a bottleneck.",
+      "decision": "INVESTIGATE",
+      "reasons": [
+        "Verify identity",
+        "Confirm permission and ownership",
+        "Incomplete fit evidence",
+        "No sufficiently supported, available sender",
+        "Weak signal evidence",
+        "Below contact threshold"
+      ],
+      "evidence_ids": [
+        "profile_P14",
+        "event_buy_P14_0"
+      ],
+      "recommendation": {
+        "data_origin": "synthetic",
+        "recommendation_id": "out_P14",
+        "customer_id": null,
+        "prospect_id": "P14",
+        "assigned_employee_id": null,
+        "action": "INVESTIGATE",
+        "priority": "medium",
+        "reasoning": "Verify identity. Confirm permission and ownership. Incomplete fit evidence. No sufficiently supported, available sender. Weak signal evidence. Below contact threshold",
+        "supporting_signal_ids": [
+          "buy_P14_0"
+        ],
+        "evidence_ids": [
+          "profile_P14",
+          "event_buy_P14_0"
+        ],
+        "confidence": 0,
+        "expected_outcome": null,
+        "limitations": [
+          "Synthetic heuristic. Public workflow matches are suggestions. Small cohorts do not establish likelihood."
+        ],
+        "approval_required": false,
+        "approval_status": "not_required",
+        "created_at": "2026-12-19T12:00:00.000Z"
+      }
+    },
+    {
+      "prospect_id": "P6",
+      "company_name": "Arc Consulting",
+      "recipient": "Zoe Parks",
+      "data_origin": "synthetic",
+      "score": 94,
+      "confidence": 0,
+      "components": {
+        "fit": 100,
+        "relationship": 90,
+        "signal": null,
+        "commercial": 80,
+        "timing": null
+      },
+      "matched": [
+        "industry",
+        "workflow",
+        "need",
+        "team",
+        "integration",
+        "use_case"
+      ],
+      "missing": [
+        "size",
+        "signal",
+        "timing"
+      ],
+      "contradictions": [],
+      "segment_id": "cohort_eeec19cca0d2e061",
+      "comparable_customer_ids": [
+        "C9"
+      ],
+      "pattern_ids": [
+        "success_reliable"
+      ],
+      "use_case_id": "meeting",
+      "use_case_title": "Client meeting preparation",
+      "precedent_ids": [
+        "VKT-E037"
+      ],
+      "risk_adjustment": 0,
+      "risks": [],
+      "risk_diagnosis": "INSUFFICIENT_EVIDENCE",
+      "ranked_employees": [
+        {
+          "employee_id": "E2",
+          "name": "Leon",
+          "relationship_id": "link_P6_0",
+          "relationship_context": "Worked together on an operations project.",
+          "score": 90,
+          "eligible": true,
+          "explanation": [
+            "type 25",
+            "collaboration 20",
+            "recency 20",
+            "relevance 15",
+            "introduction 0",
+            "availability 10"
+          ],
+          "missing": [],
+          "blocks": [],
+          "evidence_ids": [
+            "rel_link_P6_0"
+          ]
+        },
+        {
+          "employee_id": "E4",
+          "name": "Omar",
+          "relationship_id": "link_P6_1",
+          "relationship_context": "Professional network connection only.",
+          "score": 15,
+          "eligible": true,
+          "explanation": [
+            "type 5",
+            "collaboration 0",
+            "recency 0",
+            "relevance 0",
+            "introduction 0",
+            "availability 10"
+          ],
+          "missing": [],
+          "blocks": [],
+          "evidence_ids": [
+            "rel_link_P6_1"
+          ]
+        }
+      ],
+      "excluded_employees": [],
+      "recommended_sender": null,
+      "current_signal_ids": [],
+      "ignored_signal_ids": [
+        "buy_P6_0",
+        "buy_P6_1"
+      ],
+      "why_now": null,
+      "decision": "MONITOR",
+      "reasons": [
+        "No supported current buying signal"
+      ],
+      "evidence_ids": [
+        "profile_P6",
+        "rel_link_P6_0"
+      ],
+      "recommendation": {
+        "data_origin": "synthetic",
+        "recommendation_id": "out_P6",
+        "customer_id": null,
+        "prospect_id": "P6",
+        "assigned_employee_id": null,
+        "action": "MONITOR",
+        "priority": "low",
+        "reasoning": "No supported current buying signal",
+        "supporting_signal_ids": [],
+        "evidence_ids": [
+          "profile_P6",
+          "rel_link_P6_0"
+        ],
+        "confidence": 0,
+        "expected_outcome": null,
+        "limitations": [
+          "Synthetic heuristic. Public workflow matches are suggestions. Small cohorts do not establish likelihood."
+        ],
+        "approval_required": false,
+        "approval_status": "not_required",
+        "created_at": "2026-12-19T12:00:00.000Z"
+      }
+    },
+    {
+      "prospect_id": "P15",
+      "company_name": "Poppy Market",
+      "recipient": "Alex Pine",
+      "data_origin": "synthetic",
+      "score": 93,
+      "confidence": 0.86,
+      "components": {
+        "fit": 100,
+        "relationship": 90,
+        "signal": 85,
+        "commercial": 85,
+        "timing": 96
+      },
+      "matched": [
+        "industry",
+        "workflow",
+        "need",
+        "team",
+        "integration",
+        "use_case"
+      ],
+      "missing": [
+        "size"
+      ],
+      "contradictions": [],
+      "segment_id": "cohort_8098b6e35e2b5e9f",
+      "comparable_customer_ids": [
+        "C1",
+        "C6"
+      ],
+      "pattern_ids": [
+        "success_reliable"
+      ],
+      "use_case_id": "reporting",
+      "use_case_title": "Recurring client reporting",
+      "precedent_ids": [
+        "VKT-E040"
+      ],
+      "risk_adjustment": 0,
+      "risks": [],
+      "risk_diagnosis": "INSUFFICIENT_EVIDENCE",
+      "ranked_employees": [
+        {
+          "employee_id": "E1",
+          "name": "Maya",
+          "relationship_id": "link_P15_0",
+          "relationship_context": "Worked together on an operations project.",
+          "score": 90,
+          "eligible": true,
+          "explanation": [
+            "type 25",
+            "collaboration 20",
+            "recency 20",
+            "relevance 15",
+            "introduction 0",
+            "availability 10"
+          ],
+          "missing": [],
+          "blocks": [],
+          "evidence_ids": [
+            "rel_link_P15_0"
+          ]
+        },
+        {
+          "employee_id": "E3",
+          "name": "Lina",
+          "relationship_id": "link_P15_1",
+          "relationship_context": "Professional network connection only.",
+          "score": 15,
+          "eligible": true,
+          "explanation": [
+            "type 5",
+            "collaboration 0",
+            "recency 0",
+            "relevance 0",
+            "introduction 0",
+            "availability 10"
+          ],
+          "missing": [],
+          "blocks": [],
+          "evidence_ids": [
+            "rel_link_P15_1"
+          ]
+        }
+      ],
+      "excluded_employees": [],
+      "recommended_sender": null,
+      "current_signal_ids": [
+        "buy_P15_0"
+      ],
+      "ignored_signal_ids": [],
+      "why_now": "Your team is hiring for operations.",
+      "decision": "DO_NOT_CONTACT",
+      "reasons": [
+        "Existing customer ownership conflict"
+      ],
+      "evidence_ids": [
+        "profile_P15",
+        "event_buy_P15_0",
+        "rel_link_P15_0"
+      ],
+      "recommendation": {
+        "data_origin": "synthetic",
+        "recommendation_id": "out_P15",
+        "customer_id": null,
+        "prospect_id": "P15",
+        "assigned_employee_id": null,
+        "action": "DO_NOT_CONTACT",
+        "priority": "low",
+        "reasoning": "Existing customer ownership conflict",
+        "supporting_signal_ids": [
+          "buy_P15_0"
+        ],
+        "evidence_ids": [
+          "profile_P15",
+          "event_buy_P15_0",
+          "rel_link_P15_0"
+        ],
+        "confidence": 0.86,
+        "expected_outcome": null,
+        "limitations": [
+          "Synthetic heuristic. Public workflow matches are suggestions. Small cohorts do not establish likelihood."
+        ],
+        "approval_required": false,
+        "approval_status": "not_required",
+        "created_at": "2026-12-19T12:00:00.000Z"
+      }
+    },
+    {
+      "prospect_id": "P19",
+      "company_name": "Slate Goods",
+      "recipient": "Jo Storm",
+      "data_origin": "synthetic",
+      "score": 92,
+      "confidence": 0.86,
+      "components": {
+        "fit": 100,
+        "relationship": 90,
+        "signal": 85,
+        "commercial": 85,
+        "timing": 87
+      },
+      "matched": [
+        "industry",
+        "workflow",
+        "need",
+        "team",
+        "integration",
+        "use_case"
+      ],
+      "missing": [
+        "size"
+      ],
+      "contradictions": [],
+      "segment_id": "cohort_8098b6e35e2b5e9f",
+      "comparable_customer_ids": [
+        "C1",
+        "C6"
+      ],
+      "pattern_ids": [
+        "success_reliable"
+      ],
+      "use_case_id": "reporting",
+      "use_case_title": "Recurring client reporting",
+      "precedent_ids": [
+        "VKT-E040"
+      ],
+      "risk_adjustment": 0,
+      "risks": [],
+      "risk_diagnosis": "INSUFFICIENT_EVIDENCE",
+      "ranked_employees": [
+        {
+          "employee_id": "E5",
+          "name": "Nora",
+          "relationship_id": "link_P19_0",
+          "relationship_context": "Worked together on an operations project.",
+          "score": 90,
+          "eligible": true,
+          "explanation": [
+            "type 25",
+            "collaboration 20",
+            "recency 20",
+            "relevance 15",
+            "introduction 0",
+            "availability 10"
+          ],
+          "missing": [],
+          "blocks": [],
+          "evidence_ids": [
+            "rel_link_P19_0"
+          ]
+        },
+        {
+          "employee_id": "E2",
+          "name": "Leon",
+          "relationship_id": "link_P19_1",
+          "relationship_context": "Professional network connection only.",
+          "score": 15,
+          "eligible": true,
+          "explanation": [
+            "type 5",
+            "collaboration 0",
+            "recency 0",
+            "relevance 0",
+            "introduction 0",
+            "availability 10"
+          ],
+          "missing": [],
+          "blocks": [],
+          "evidence_ids": [
+            "rel_link_P19_1"
+          ]
+        }
+      ],
+      "excluded_employees": [],
+      "recommended_sender": null,
+      "current_signal_ids": [
+        "buy_P19_0"
+      ],
+      "ignored_signal_ids": [],
+      "why_now": "Your team is adopting new reporting tools.",
+      "decision": "DO_NOT_CONTACT",
+      "reasons": [
+        "Already contacted"
+      ],
+      "evidence_ids": [
+        "profile_P19",
+        "event_buy_P19_0",
+        "rel_link_P19_0"
+      ],
+      "recommendation": {
+        "data_origin": "synthetic",
+        "recommendation_id": "out_P19",
+        "customer_id": null,
+        "prospect_id": "P19",
+        "assigned_employee_id": null,
+        "action": "DO_NOT_CONTACT",
+        "priority": "low",
+        "reasoning": "Already contacted",
+        "supporting_signal_ids": [
+          "buy_P19_0"
+        ],
+        "evidence_ids": [
+          "profile_P19",
+          "event_buy_P19_0",
+          "rel_link_P19_0"
+        ],
+        "confidence": 0.86,
+        "expected_outcome": null,
+        "limitations": [
+          "Synthetic heuristic. Public workflow matches are suggestions. Small cohorts do not establish likelihood."
+        ],
+        "approval_required": false,
+        "approval_status": "not_required",
+        "created_at": "2026-12-19T12:00:00.000Z"
+      }
+    },
+    {
+      "prospect_id": "P22",
+      "company_name": "Aspen Tools",
+      "recipient": "Eva Nash",
+      "data_origin": "synthetic",
+      "score": 92,
+      "confidence": 0.86,
+      "components": {
+        "fit": 100,
+        "relationship": 90,
+        "signal": 85,
+        "commercial": 80,
+        "timing": 91
+      },
+      "matched": [
+        "industry",
+        "workflow",
+        "need",
+        "team",
+        "integration",
+        "use_case"
+      ],
+      "missing": [
+        "size"
+      ],
+      "contradictions": [],
+      "segment_id": "cohort_eeec19cca0d2e061",
+      "comparable_customer_ids": [
+        "C9"
+      ],
+      "pattern_ids": [
+        "success_reliable"
+      ],
+      "use_case_id": "meeting",
+      "use_case_title": "Client meeting preparation",
+      "precedent_ids": [
+        "VKT-E037"
+      ],
+      "risk_adjustment": 0,
+      "risks": [],
+      "risk_diagnosis": "INSUFFICIENT_EVIDENCE",
+      "ranked_employees": [
+        {
+          "employee_id": "E3",
+          "name": "Lina",
+          "relationship_id": "link_P22_0",
+          "relationship_context": "Worked together on an operations project.",
+          "score": 90,
+          "eligible": true,
+          "explanation": [
+            "type 25",
+            "collaboration 20",
+            "recency 20",
+            "relevance 15",
+            "introduction 0",
+            "availability 10"
+          ],
+          "missing": [],
+          "blocks": [],
+          "evidence_ids": [
+            "rel_link_P22_0"
+          ]
+        },
+        {
+          "employee_id": "E5",
+          "name": "Nora",
+          "relationship_id": "link_P22_1",
+          "relationship_context": "Professional network connection only.",
+          "score": 15,
+          "eligible": true,
+          "explanation": [
+            "type 5",
+            "collaboration 0",
+            "recency 0",
+            "relevance 0",
+            "introduction 0",
+            "availability 10"
+          ],
+          "missing": [],
+          "blocks": [],
+          "evidence_ids": [
+            "rel_link_P22_1"
+          ]
+        }
+      ],
+      "excluded_employees": [],
+      "recommended_sender": null,
+      "current_signal_ids": [
+        "buy_P22_0"
+      ],
+      "ignored_signal_ids": [],
+      "why_now": "Your team is hiring for operations.",
+      "decision": "DO_NOT_CONTACT",
+      "reasons": [
+        "Already contacted"
+      ],
+      "evidence_ids": [
+        "profile_P22",
+        "event_buy_P22_0",
+        "rel_link_P22_0"
+      ],
+      "recommendation": {
+        "data_origin": "synthetic",
+        "recommendation_id": "out_P22",
+        "customer_id": null,
+        "prospect_id": "P22",
+        "assigned_employee_id": null,
+        "action": "DO_NOT_CONTACT",
+        "priority": "low",
+        "reasoning": "Already contacted",
+        "supporting_signal_ids": [
+          "buy_P22_0"
+        ],
+        "evidence_ids": [
+          "profile_P22",
+          "event_buy_P22_0",
+          "rel_link_P22_0"
+        ],
+        "confidence": 0.86,
+        "expected_outcome": null,
+        "limitations": [
+          "Synthetic heuristic. Public workflow matches are suggestions. Small cohorts do not establish likelihood."
+        ],
+        "approval_required": false,
+        "approval_status": "not_required",
+        "created_at": "2026-12-19T12:00:00.000Z"
+      }
+    },
+    {
+      "prospect_id": "P23",
+      "company_name": "Bay Retail",
+      "recipient": "Vic Reed",
+      "data_origin": "synthetic",
+      "score": 92,
+      "confidence": 0.86,
+      "components": {
+        "fit": 100,
+        "relationship": 90,
+        "signal": 85,
+        "commercial": 85,
+        "timing": 89
+      },
+      "matched": [
+        "industry",
+        "workflow",
+        "need",
+        "team",
+        "integration",
+        "use_case"
+      ],
+      "missing": [
+        "size"
+      ],
+      "contradictions": [],
+      "segment_id": "cohort_8098b6e35e2b5e9f",
+      "comparable_customer_ids": [
+        "C1",
+        "C6"
+      ],
+      "pattern_ids": [
+        "success_reliable"
+      ],
+      "use_case_id": "reporting",
+      "use_case_title": "Recurring client reporting",
+      "precedent_ids": [
+        "VKT-E040"
+      ],
+      "risk_adjustment": 0,
+      "risks": [],
+      "risk_diagnosis": "INSUFFICIENT_EVIDENCE",
+      "ranked_employees": [
+        {
+          "employee_id": "E4",
+          "name": "Omar",
+          "relationship_id": "link_P23_0",
+          "relationship_context": "Worked together on an operations project.",
+          "score": 90,
+          "eligible": true,
+          "explanation": [
+            "type 25",
+            "collaboration 20",
+            "recency 20",
+            "relevance 15",
+            "introduction 0",
+            "availability 10"
+          ],
+          "missing": [],
+          "blocks": [],
+          "evidence_ids": [
+            "rel_link_P23_0"
+          ]
+        },
+        {
+          "employee_id": "E1",
+          "name": "Maya",
+          "relationship_id": "link_P23_1",
+          "relationship_context": "Professional network connection only.",
+          "score": 15,
+          "eligible": true,
+          "explanation": [
+            "type 5",
+            "collaboration 0",
+            "recency 0",
+            "relevance 0",
+            "introduction 0",
+            "availability 10"
+          ],
+          "missing": [],
+          "blocks": [],
+          "evidence_ids": [
+            "rel_link_P23_1"
+          ]
+        }
+      ],
+      "excluded_employees": [],
+      "recommended_sender": null,
+      "current_signal_ids": [
+        "buy_P23_0"
+      ],
+      "ignored_signal_ids": [],
+      "why_now": "Your team is adding new colleagues.",
+      "decision": "DO_NOT_CONTACT",
+      "reasons": [
+        "Already contacted"
+      ],
+      "evidence_ids": [
+        "profile_P23",
+        "event_buy_P23_0",
+        "rel_link_P23_0"
+      ],
+      "recommendation": {
+        "data_origin": "synthetic",
+        "recommendation_id": "out_P23",
+        "customer_id": null,
+        "prospect_id": "P23",
+        "assigned_employee_id": null,
+        "action": "DO_NOT_CONTACT",
+        "priority": "low",
+        "reasoning": "Already contacted",
+        "supporting_signal_ids": [
+          "buy_P23_0"
+        ],
+        "evidence_ids": [
+          "profile_P23",
+          "event_buy_P23_0",
+          "rel_link_P23_0"
+        ],
+        "confidence": 0.86,
+        "expected_outcome": null,
+        "limitations": [
+          "Synthetic heuristic. Public workflow matches are suggestions. Small cohorts do not establish likelihood."
+        ],
+        "approval_required": false,
+        "approval_status": "not_required",
+        "created_at": "2026-12-19T12:00:00.000Z"
+      }
+    },
+    {
+      "prospect_id": "P25",
+      "company_name": "Lark Creative",
+      "recipient": "Uma Rain",
+      "data_origin": "synthetic",
+      "score": 92,
+      "confidence": 0.57,
+      "components": {
+        "fit": 100,
+        "relationship": 90,
+        "signal": 85,
+        "commercial": 75,
+        "timing": 96
+      },
+      "matched": [
+        "workflow",
+        "need",
+        "team",
+        "use_case"
+      ],
+      "missing": [
+        "industry",
+        "size",
+        "integration"
+      ],
+      "contradictions": [],
+      "segment_id": "cohort_0e06f8b8967d1bc4",
+      "comparable_customer_ids": [],
+      "pattern_ids": [],
+      "use_case_id": "competitor",
+      "use_case_title": "Competitor research",
+      "precedent_ids": [
+        "VKT-E034"
+      ],
+      "risk_adjustment": 0,
+      "risks": [],
+      "risk_diagnosis": "INSUFFICIENT_EVIDENCE",
+      "ranked_employees": [
+        {
+          "employee_id": "E1",
+          "name": "Maya",
+          "relationship_id": "link_P25_0",
+          "relationship_context": "Worked together on an operations project.",
+          "score": 90,
+          "eligible": true,
+          "explanation": [
+            "type 25",
+            "collaboration 20",
+            "recency 20",
+            "relevance 15",
+            "introduction 0",
+            "availability 10"
+          ],
+          "missing": [],
+          "blocks": [],
+          "evidence_ids": [
+            "rel_link_P25_0"
+          ]
+        },
+        {
+          "employee_id": "E3",
+          "name": "Lina",
+          "relationship_id": "link_P25_1",
+          "relationship_context": "Professional network connection only.",
+          "score": 15,
+          "eligible": true,
+          "explanation": [
+            "type 5",
+            "collaboration 0",
+            "recency 0",
+            "relevance 0",
+            "introduction 0",
+            "availability 10"
+          ],
+          "missing": [],
+          "blocks": [],
+          "evidence_ids": [
+            "rel_link_P25_1"
+          ]
+        }
+      ],
+      "excluded_employees": [],
+      "recommended_sender": null,
+      "current_signal_ids": [
+        "buy_P25_0"
+      ],
+      "ignored_signal_ids": [],
+      "why_now": "Your team is entering a new market.",
+      "decision": "DO_NOT_CONTACT",
+      "reasons": [
+        "Already contacted",
+        "Incomplete fit evidence",
+        "Weak signal evidence"
+      ],
+      "evidence_ids": [
+        "profile_P25",
+        "event_buy_P25_0",
+        "rel_link_P25_0"
+      ],
+      "recommendation": {
+        "data_origin": "synthetic",
+        "recommendation_id": "out_P25",
+        "customer_id": null,
+        "prospect_id": "P25",
+        "assigned_employee_id": null,
+        "action": "DO_NOT_CONTACT",
+        "priority": "low",
+        "reasoning": "Already contacted. Incomplete fit evidence. Weak signal evidence",
+        "supporting_signal_ids": [
+          "buy_P25_0"
+        ],
+        "evidence_ids": [
+          "profile_P25",
+          "event_buy_P25_0",
+          "rel_link_P25_0"
+        ],
+        "confidence": 0.57,
+        "expected_outcome": null,
+        "limitations": [
+          "Synthetic heuristic. Public workflow matches are suggestions. Small cohorts do not establish likelihood."
+        ],
+        "approval_required": false,
+        "approval_status": "not_required",
+        "created_at": "2026-12-19T12:00:00.000Z"
+      }
+    },
+    {
+      "prospect_id": "P26",
+      "company_name": "Lumen Apps",
+      "recipient": "Nat Stone",
+      "data_origin": "synthetic",
+      "score": 92,
+      "confidence": 0.86,
+      "components": {
+        "fit": 100,
+        "relationship": 90,
+        "signal": 85,
+        "commercial": 80,
+        "timing": 93
+      },
+      "matched": [
+        "industry",
+        "workflow",
+        "need",
+        "team",
+        "integration",
+        "use_case"
+      ],
+      "missing": [
+        "size"
+      ],
+      "contradictions": [],
+      "segment_id": "cohort_eeec19cca0d2e061",
+      "comparable_customer_ids": [
+        "C9"
+      ],
+      "pattern_ids": [
+        "success_reliable"
+      ],
+      "use_case_id": "meeting",
+      "use_case_title": "Client meeting preparation",
+      "precedent_ids": [
+        "VKT-E037"
+      ],
+      "risk_adjustment": 0,
+      "risks": [],
+      "risk_diagnosis": "INSUFFICIENT_EVIDENCE",
+      "ranked_employees": [
+        {
+          "employee_id": "E2",
+          "name": "Leon",
+          "relationship_id": "link_P26_0",
+          "relationship_context": "Worked together on an operations project.",
+          "score": 90,
+          "eligible": true,
+          "explanation": [
+            "type 25",
+            "collaboration 20",
+            "recency 20",
+            "relevance 15",
+            "introduction 0",
+            "availability 10"
+          ],
+          "missing": [],
+          "blocks": [],
+          "evidence_ids": [
+            "rel_link_P26_0"
+          ]
+        },
+        {
+          "employee_id": "E4",
+          "name": "Omar",
+          "relationship_id": "link_P26_1",
+          "relationship_context": "Professional network connection only.",
+          "score": 15,
+          "eligible": true,
+          "explanation": [
+            "type 5",
+            "collaboration 0",
+            "recency 0",
+            "relevance 0",
+            "introduction 0",
+            "availability 10"
+          ],
+          "missing": [],
+          "blocks": [],
+          "evidence_ids": [
+            "rel_link_P26_1"
+          ]
+        }
+      ],
+      "excluded_employees": [],
+      "recommended_sender": null,
+      "current_signal_ids": [
+        "buy_P26_0"
+      ],
+      "ignored_signal_ids": [],
+      "why_now": "Your team is adopting new reporting tools.",
+      "decision": "DO_NOT_CONTACT",
+      "reasons": [
+        "Already contacted"
+      ],
+      "evidence_ids": [
+        "profile_P26",
+        "event_buy_P26_0",
+        "rel_link_P26_0"
+      ],
+      "recommendation": {
+        "data_origin": "synthetic",
+        "recommendation_id": "out_P26",
+        "customer_id": null,
+        "prospect_id": "P26",
+        "assigned_employee_id": null,
+        "action": "DO_NOT_CONTACT",
+        "priority": "low",
+        "reasoning": "Already contacted",
+        "supporting_signal_ids": [
+          "buy_P26_0"
+        ],
+        "evidence_ids": [
+          "profile_P26",
+          "event_buy_P26_0",
+          "rel_link_P26_0"
+        ],
+        "confidence": 0.86,
+        "expected_outcome": null,
+        "limitations": [
+          "Synthetic heuristic. Public workflow matches are suggestions. Small cohorts do not establish likelihood."
+        ],
+        "approval_required": false,
+        "approval_status": "not_required",
+        "created_at": "2026-12-19T12:00:00.000Z"
+      }
+    },
+    {
+      "prospect_id": "P5",
+      "company_name": "Beacon Collective",
+      "recipient": "Em Chen",
+      "data_origin": "synthetic",
+      "score": 92,
+      "confidence": 0,
+      "components": {
+        "fit": 100,
+        "relationship": null,
+        "signal": 85,
+        "commercial": 75,
+        "timing": 96
+      },
+      "matched": [
+        "industry",
+        "workflow",
+        "need",
+        "team",
+        "integration",
+        "use_case"
+      ],
+      "missing": [
+        "size",
+        "relationship"
+      ],
+      "contradictions": [],
+      "segment_id": "cohort_8098b6e35e2b5e9f",
+      "comparable_customer_ids": [
+        "C1",
+        "C6"
+      ],
+      "pattern_ids": [
+        "success_reliable"
+      ],
+      "use_case_id": "reporting",
+      "use_case_title": "Recurring client reporting",
+      "precedent_ids": [
+        "VKT-E040"
+      ],
+      "risk_adjustment": 0,
+      "risks": [],
+      "risk_diagnosis": "INSUFFICIENT_EVIDENCE",
+      "ranked_employees": [],
+      "excluded_employees": [
+        {
+          "employee_id": "E1",
+          "name": "Maya",
+          "relationship_id": "link_P5_0",
+          "relationship_context": "Worked together on an operations project.",
+          "score": 90,
+          "eligible": false,
+          "explanation": [
+            "type 25",
+            "collaboration 20",
+            "recency 20",
+            "relevance 15",
+            "introduction 0",
+            "availability 10"
+          ],
+          "missing": [],
+          "blocks": [
+            "Permission unavailable"
+          ],
+          "evidence_ids": [
+            "rel_link_P5_0"
+          ]
+        },
+        {
+          "employee_id": "E3",
+          "name": "Lina",
+          "relationship_id": "link_P5_1",
+          "relationship_context": "Professional network connection only.",
+          "score": 15,
+          "eligible": false,
+          "explanation": [
+            "type 5",
+            "collaboration 0",
+            "recency 0",
+            "relevance 0",
+            "introduction 0",
+            "availability 10"
+          ],
+          "missing": [],
+          "blocks": [
+            "Permission unavailable"
+          ],
+          "evidence_ids": [
+            "rel_link_P5_1"
+          ]
+        }
+      ],
+      "recommended_sender": null,
+      "current_signal_ids": [
+        "buy_P5_0",
+        "buy_P5_1"
+      ],
+      "ignored_signal_ids": [],
+      "why_now": "Your team is adopting new reporting tools.",
+      "decision": "DO_NOT_CONTACT",
+      "reasons": [
+        "Explicit contact restriction",
+        "No sufficiently supported, available sender",
+        "Weak signal evidence"
+      ],
+      "evidence_ids": [
+        "profile_P5",
+        "event_buy_P5_0",
+        "event_buy_P5_1"
+      ],
+      "recommendation": {
+        "data_origin": "synthetic",
+        "recommendation_id": "out_P5",
+        "customer_id": null,
+        "prospect_id": "P5",
+        "assigned_employee_id": null,
+        "action": "DO_NOT_CONTACT",
+        "priority": "low",
+        "reasoning": "Explicit contact restriction. No sufficiently supported, available sender. Weak signal evidence",
+        "supporting_signal_ids": [
+          "buy_P5_0",
+          "buy_P5_1"
+        ],
+        "evidence_ids": [
+          "profile_P5",
+          "event_buy_P5_0",
+          "event_buy_P5_1"
+        ],
+        "confidence": 0,
+        "expected_outcome": null,
+        "limitations": [
+          "Synthetic heuristic. Public workflow matches are suggestions. Small cohorts do not establish likelihood."
+        ],
+        "approval_required": false,
+        "approval_status": "not_required",
+        "created_at": "2026-12-19T12:00:00.000Z"
+      }
+    },
+    {
+      "prospect_id": "P1",
+      "company_name": "River Studio",
+      "recipient": "Sam Lee",
+      "data_origin": "synthetic",
+      "score": 91,
+      "confidence": 0.86,
+      "components": {
+        "fit": 100,
+        "relationship": 90,
+        "signal": 85,
+        "commercial": 75,
+        "timing": 93
+      },
+      "matched": [
+        "industry",
+        "workflow",
+        "need",
+        "team",
+        "integration",
+        "use_case"
+      ],
+      "missing": [
+        "size"
+      ],
+      "contradictions": [],
+      "segment_id": "cohort_8098b6e35e2b5e9f",
+      "comparable_customer_ids": [
+        "C1",
+        "C6"
+      ],
+      "pattern_ids": [
+        "success_reliable"
+      ],
+      "use_case_id": "reporting",
+      "use_case_title": "Recurring client reporting",
+      "precedent_ids": [
+        "VKT-E040"
+      ],
+      "risk_adjustment": 0,
+      "risks": [],
+      "risk_diagnosis": "INSUFFICIENT_EVIDENCE",
+      "ranked_employees": [
+        {
+          "employee_id": "E1",
+          "name": "Maya",
+          "relationship_id": "L0",
+          "relationship_context": "Worked together on an operations project.",
+          "score": 90,
+          "eligible": true,
+          "explanation": [
+            "type 25",
+            "collaboration 20",
+            "recency 20",
+            "relevance 15",
+            "introduction 0",
+            "availability 10"
+          ],
+          "missing": [],
+          "blocks": [],
+          "evidence_ids": [
+            "rel_L0"
+          ]
+        }
+      ],
+      "excluded_employees": [
+        {
+          "employee_id": "E2",
+          "name": "Leon",
+          "relationship_id": "L1",
+          "relationship_context": "Shared education only.",
+          "score": 16,
+          "eligible": false,
+          "explanation": [
+            "type 6",
+            "collaboration 0",
+            "recency 0",
+            "relevance 0",
+            "introduction 0",
+            "availability 10"
+          ],
+          "missing": [],
+          "blocks": [
+            "Different existing owner"
+          ],
+          "evidence_ids": [
+            "rel_L1"
+          ]
+        }
+      ],
+      "recommended_sender": null,
+      "current_signal_ids": [
+        "buy_P1_0",
+        "buy_P1_1"
+      ],
+      "ignored_signal_ids": [],
+      "why_now": "Your team is hiring for operations.",
+      "decision": "DO_NOT_CONTACT",
+      "reasons": [
+        "Existing outreach is active"
+      ],
+      "evidence_ids": [
+        "profile_P1",
+        "event_buy_P1_0",
+        "event_buy_P1_1",
+        "rel_L0"
+      ],
+      "recommendation": {
+        "data_origin": "synthetic",
+        "recommendation_id": "out_P1",
+        "customer_id": null,
+        "prospect_id": "P1",
+        "assigned_employee_id": null,
+        "action": "DO_NOT_CONTACT",
+        "priority": "low",
+        "reasoning": "Existing outreach is active",
+        "supporting_signal_ids": [
+          "buy_P1_0",
+          "buy_P1_1"
+        ],
+        "evidence_ids": [
+          "profile_P1",
+          "event_buy_P1_0",
+          "event_buy_P1_1",
+          "rel_L0"
+        ],
+        "confidence": 0.86,
+        "expected_outcome": null,
+        "limitations": [
+          "Synthetic heuristic. Public workflow matches are suggestions. Small cohorts do not establish likelihood."
+        ],
+        "approval_required": false,
+        "approval_status": "not_required",
+        "created_at": "2026-12-19T12:00:00.000Z"
+      }
+    },
+    {
+      "prospect_id": "P18",
+      "company_name": "Rain Software",
+      "recipient": "Sky Fox",
+      "data_origin": "synthetic",
+      "score": 91,
+      "confidence": 0.86,
+      "components": {
+        "fit": 100,
+        "relationship": 90,
+        "signal": 85,
+        "commercial": 80,
+        "timing": 89
+      },
+      "matched": [
+        "industry",
+        "workflow",
+        "need",
+        "team",
+        "integration",
+        "use_case"
+      ],
+      "missing": [
+        "size"
+      ],
+      "contradictions": [],
+      "segment_id": "cohort_eeec19cca0d2e061",
+      "comparable_customer_ids": [
+        "C9"
+      ],
+      "pattern_ids": [
+        "success_reliable"
+      ],
+      "use_case_id": "meeting",
+      "use_case_title": "Client meeting preparation",
+      "precedent_ids": [
+        "VKT-E037"
+      ],
+      "risk_adjustment": 0,
+      "risks": [],
+      "risk_diagnosis": "INSUFFICIENT_EVIDENCE",
+      "ranked_employees": [
+        {
+          "employee_id": "E4",
+          "name": "Omar",
+          "relationship_id": "link_P18_0",
+          "relationship_context": "Worked together on an operations project.",
+          "score": 90,
+          "eligible": true,
+          "explanation": [
+            "type 25",
+            "collaboration 20",
+            "recency 20",
+            "relevance 15",
+            "introduction 0",
+            "availability 10"
+          ],
+          "missing": [],
+          "blocks": [],
+          "evidence_ids": [
+            "rel_link_P18_0"
+          ]
+        },
+        {
+          "employee_id": "E1",
+          "name": "Maya",
+          "relationship_id": "link_P18_1",
+          "relationship_context": "Professional network connection only.",
+          "score": 15,
+          "eligible": true,
+          "explanation": [
+            "type 5",
+            "collaboration 0",
+            "recency 0",
+            "relevance 0",
+            "introduction 0",
+            "availability 10"
+          ],
+          "missing": [],
+          "blocks": [],
+          "evidence_ids": [
+            "rel_link_P18_1"
+          ]
+        }
+      ],
+      "excluded_employees": [],
+      "recommended_sender": null,
+      "current_signal_ids": [
+        "buy_P18_0"
+      ],
+      "ignored_signal_ids": [],
+      "why_now": "Your team is entering a new market.",
+      "decision": "DO_NOT_CONTACT",
+      "reasons": [
+        "Already contacted"
+      ],
+      "evidence_ids": [
+        "profile_P18",
+        "event_buy_P18_0",
+        "rel_link_P18_0"
+      ],
+      "recommendation": {
+        "data_origin": "synthetic",
+        "recommendation_id": "out_P18",
+        "customer_id": null,
+        "prospect_id": "P18",
+        "assigned_employee_id": null,
+        "action": "DO_NOT_CONTACT",
+        "priority": "low",
+        "reasoning": "Already contacted",
+        "supporting_signal_ids": [
+          "buy_P18_0"
+        ],
+        "evidence_ids": [
+          "profile_P18",
+          "event_buy_P18_0",
+          "rel_link_P18_0"
+        ],
+        "confidence": 0.86,
+        "expected_outcome": null,
+        "limitations": [
+          "Synthetic heuristic. Public workflow matches are suggestions. Small cohorts do not establish likelihood."
+        ],
+        "approval_required": false,
+        "approval_status": "not_required",
+        "created_at": "2026-12-19T12:00:00.000Z"
+      }
+    },
+    {
+      "prospect_id": "P20",
+      "company_name": "Loom Advisors",
+      "recipient": "Toni Quinn",
+      "data_origin": "synthetic",
+      "score": 91,
+      "confidence": 0.54,
+      "components": {
+        "fit": 100,
+        "relationship": 90,
+        "signal": 85,
+        "commercial": 70,
+        "timing": 96
+      },
+      "matched": [
+        "workflow",
+        "need",
+        "team",
+        "integration",
+        "use_case"
+      ],
+      "missing": [
+        "industry",
+        "size"
+      ],
+      "contradictions": [],
+      "segment_id": "cohort_9c250270f14253cf",
+      "comparable_customer_ids": [],
+      "pattern_ids": [],
+      "use_case_id": "alerts",
+      "use_case_title": "Operational alert review",
+      "precedent_ids": [
+        "VKT-E032"
+      ],
+      "risk_adjustment": 0,
+      "risks": [],
+      "risk_diagnosis": "INSUFFICIENT_EVIDENCE",
+      "ranked_employees": [
+        {
+          "employee_id": "E1",
+          "name": "Maya",
+          "relationship_id": "link_P20_0",
+          "relationship_context": "Worked together on an operations project.",
+          "score": 90,
+          "eligible": true,
+          "explanation": [
+            "type 25",
+            "collaboration 20",
+            "recency 20",
+            "relevance 15",
+            "introduction 0",
+            "availability 10"
+          ],
+          "missing": [],
+          "blocks": [],
+          "evidence_ids": [
+            "rel_link_P20_0"
+          ]
+        },
+        {
+          "employee_id": "E3",
+          "name": "Lina",
+          "relationship_id": "link_P20_1",
+          "relationship_context": "Professional network connection only.",
+          "score": 15,
+          "eligible": true,
+          "explanation": [
+            "type 5",
+            "collaboration 0",
+            "recency 0",
+            "relevance 0",
+            "introduction 0",
+            "availability 10"
+          ],
+          "missing": [],
+          "blocks": [],
+          "evidence_ids": [
+            "rel_link_P20_1"
+          ]
+        }
+      ],
+      "excluded_employees": [],
+      "recommended_sender": null,
+      "current_signal_ids": [
+        "buy_P20_0"
+      ],
+      "ignored_signal_ids": [],
+      "why_now": "Your team is coordinating more recurring work.",
+      "decision": "DO_NOT_CONTACT",
+      "reasons": [
+        "Already contacted",
+        "Weak signal evidence"
+      ],
+      "evidence_ids": [
+        "profile_P20",
+        "event_buy_P20_0",
+        "rel_link_P20_0"
+      ],
+      "recommendation": {
+        "data_origin": "synthetic",
+        "recommendation_id": "out_P20",
+        "customer_id": null,
+        "prospect_id": "P20",
+        "assigned_employee_id": null,
+        "action": "DO_NOT_CONTACT",
+        "priority": "low",
+        "reasoning": "Already contacted. Weak signal evidence",
+        "supporting_signal_ids": [
+          "buy_P20_0"
+        ],
+        "evidence_ids": [
+          "profile_P20",
+          "event_buy_P20_0",
+          "rel_link_P20_0"
+        ],
+        "confidence": 0.54,
+        "expected_outcome": null,
+        "limitations": [
+          "Synthetic heuristic. Public workflow matches are suggestions. Small cohorts do not establish likelihood."
+        ],
+        "approval_required": false,
+        "approval_status": "not_required",
+        "created_at": "2026-12-19T12:00:00.000Z"
+      }
+    },
+    {
+      "prospect_id": "P21",
+      "company_name": "Field Agency",
+      "recipient": "Wes King",
+      "data_origin": "synthetic",
+      "score": 91,
+      "confidence": 0.57,
+      "components": {
+        "fit": 100,
+        "relationship": 90,
+        "signal": 85,
+        "commercial": 75,
+        "timing": 93
+      },
+      "matched": [
+        "workflow",
+        "need",
+        "team",
+        "use_case"
+      ],
+      "missing": [
+        "industry",
+        "size",
+        "integration"
+      ],
+      "contradictions": [],
+      "segment_id": "cohort_0e06f8b8967d1bc4",
+      "comparable_customer_ids": [],
+      "pattern_ids": [],
+      "use_case_id": "competitor",
+      "use_case_title": "Competitor research",
+      "precedent_ids": [
+        "VKT-E034"
+      ],
+      "risk_adjustment": 0,
+      "risks": [],
+      "risk_diagnosis": "INSUFFICIENT_EVIDENCE",
+      "ranked_employees": [
+        {
+          "employee_id": "E2",
+          "name": "Leon",
+          "relationship_id": "link_P21_0",
+          "relationship_context": "Worked together on an operations project.",
+          "score": 90,
+          "eligible": true,
+          "explanation": [
+            "type 25",
+            "collaboration 20",
+            "recency 20",
+            "relevance 15",
+            "introduction 0",
+            "availability 10"
+          ],
+          "missing": [],
+          "blocks": [],
+          "evidence_ids": [
+            "rel_link_P21_0"
+          ]
+        },
+        {
+          "employee_id": "E4",
+          "name": "Omar",
+          "relationship_id": "link_P21_1",
+          "relationship_context": "Professional network connection only.",
+          "score": 15,
+          "eligible": true,
+          "explanation": [
+            "type 5",
+            "collaboration 0",
+            "recency 0",
+            "relevance 0",
+            "introduction 0",
+            "availability 10"
+          ],
+          "missing": [],
+          "blocks": [],
+          "evidence_ids": [
+            "rel_link_P21_1"
+          ]
+        }
+      ],
+      "excluded_employees": [],
+      "recommended_sender": null,
+      "current_signal_ids": [
+        "buy_P21_0"
+      ],
+      "ignored_signal_ids": [],
+      "why_now": "Your team flagged manual reporting as a bottleneck.",
+      "decision": "DO_NOT_CONTACT",
+      "reasons": [
+        "Already contacted",
+        "Incomplete fit evidence",
+        "Weak signal evidence"
+      ],
+      "evidence_ids": [
+        "profile_P21",
+        "event_buy_P21_0",
+        "rel_link_P21_0"
+      ],
+      "recommendation": {
+        "data_origin": "synthetic",
+        "recommendation_id": "out_P21",
+        "customer_id": null,
+        "prospect_id": "P21",
+        "assigned_employee_id": null,
+        "action": "DO_NOT_CONTACT",
+        "priority": "low",
+        "reasoning": "Already contacted. Incomplete fit evidence. Weak signal evidence",
+        "supporting_signal_ids": [
+          "buy_P21_0"
+        ],
+        "evidence_ids": [
+          "profile_P21",
+          "event_buy_P21_0",
+          "rel_link_P21_0"
+        ],
+        "confidence": 0.57,
+        "expected_outcome": null,
+        "limitations": [
+          "Synthetic heuristic. Public workflow matches are suggestions. Small cohorts do not establish likelihood."
+        ],
+        "approval_required": false,
+        "approval_status": "not_required",
+        "created_at": "2026-12-19T12:00:00.000Z"
+      }
+    },
+    {
+      "prospect_id": "P24",
+      "company_name": "Ridge Partners",
+      "recipient": "Lou Wood",
+      "data_origin": "synthetic",
+      "score": 90,
+      "confidence": 0.54,
+      "components": {
+        "fit": 100,
+        "relationship": 90,
+        "signal": 85,
+        "commercial": 70,
+        "timing": 87
+      },
+      "matched": [
+        "workflow",
+        "need",
+        "team",
+        "integration",
+        "use_case"
+      ],
+      "missing": [
+        "industry",
+        "size"
+      ],
+      "contradictions": [],
+      "segment_id": "cohort_9c250270f14253cf",
+      "comparable_customer_ids": [],
+      "pattern_ids": [],
+      "use_case_id": "alerts",
+      "use_case_title": "Operational alert review",
+      "precedent_ids": [
+        "VKT-E032"
+      ],
+      "risk_adjustment": 0,
+      "risks": [],
+      "risk_diagnosis": "INSUFFICIENT_EVIDENCE",
+      "ranked_employees": [
+        {
+          "employee_id": "E5",
+          "name": "Nora",
+          "relationship_id": "link_P24_0",
+          "relationship_context": "Worked together on an operations project.",
+          "score": 90,
+          "eligible": true,
+          "explanation": [
+            "type 25",
+            "collaboration 20",
+            "recency 20",
+            "relevance 15",
+            "introduction 0",
+            "availability 10"
+          ],
+          "missing": [],
+          "blocks": [],
+          "evidence_ids": [
+            "rel_link_P24_0"
+          ]
+        },
+        {
+          "employee_id": "E2",
+          "name": "Leon",
+          "relationship_id": "link_P24_1",
+          "relationship_context": "Professional network connection only.",
+          "score": 15,
+          "eligible": true,
+          "explanation": [
+            "type 5",
+            "collaboration 0",
+            "recency 0",
+            "relevance 0",
+            "introduction 0",
+            "availability 10"
+          ],
+          "missing": [],
+          "blocks": [],
+          "evidence_ids": [
+            "rel_link_P24_1"
+          ]
+        }
+      ],
+      "excluded_employees": [],
+      "recommended_sender": null,
+      "current_signal_ids": [
+        "buy_P24_0"
+      ],
+      "ignored_signal_ids": [],
+      "why_now": "Your operations team has a new lead.",
+      "decision": "DO_NOT_CONTACT",
+      "reasons": [
+        "Already contacted",
+        "Weak signal evidence"
+      ],
+      "evidence_ids": [
+        "profile_P24",
+        "event_buy_P24_0",
+        "rel_link_P24_0"
+      ],
+      "recommendation": {
+        "data_origin": "synthetic",
+        "recommendation_id": "out_P24",
+        "customer_id": null,
+        "prospect_id": "P24",
+        "assigned_employee_id": null,
+        "action": "DO_NOT_CONTACT",
+        "priority": "low",
+        "reasoning": "Already contacted. Weak signal evidence",
+        "supporting_signal_ids": [
+          "buy_P24_0"
+        ],
+        "evidence_ids": [
+          "profile_P24",
+          "event_buy_P24_0",
+          "rel_link_P24_0"
+        ],
+        "confidence": 0.54,
+        "expected_outcome": null,
+        "limitations": [
+          "Synthetic heuristic. Public workflow matches are suggestions. Small cohorts do not establish likelihood."
+        ],
+        "approval_required": false,
+        "approval_status": "not_required",
+        "created_at": "2026-12-19T12:00:00.000Z"
+      }
+    },
+    {
+      "prospect_id": "P4",
+      "company_name": "Orchid Agency",
+      "recipient": "Jay Ellison",
+      "data_origin": "synthetic",
+      "score": 90,
+      "confidence": 0.64,
+      "components": {
+        "fit": 100,
+        "relationship": 90,
+        "signal": 85,
+        "commercial": 70,
+        "timing": 87
+      },
+      "matched": [
+        "industry",
+        "workflow",
+        "need",
+        "team",
+        "integration",
+        "use_case"
+      ],
+      "missing": [
+        "size"
+      ],
+      "contradictions": [],
+      "segment_id": "cohort_8098b6e35e2b5e9f",
+      "comparable_customer_ids": [
+        "C1",
+        "C6"
+      ],
+      "pattern_ids": [
+        "success_reliable"
+      ],
+      "use_case_id": "reporting",
+      "use_case_title": "Recurring client reporting",
+      "precedent_ids": [
+        "VKT-E040"
+      ],
+      "risk_adjustment": 0,
+      "risks": [],
+      "risk_diagnosis": "INSUFFICIENT_EVIDENCE",
+      "ranked_employees": [
+        {
+          "employee_id": "E5",
+          "name": "Nora",
+          "relationship_id": "link_P4_0",
+          "relationship_context": "Worked together on an operations project.",
+          "score": 90,
+          "eligible": true,
+          "explanation": [
+            "type 25",
+            "collaboration 20",
+            "recency 20",
+            "relevance 15",
+            "introduction 0",
+            "availability 10"
+          ],
+          "missing": [],
+          "blocks": [],
+          "evidence_ids": [
+            "rel_link_P4_0"
+          ]
+        },
+        {
+          "employee_id": "E2",
+          "name": "Leon",
+          "relationship_id": "link_P4_1",
+          "relationship_context": "Professional network connection only.",
+          "score": 15,
+          "eligible": true,
+          "explanation": [
+            "type 5",
+            "collaboration 0",
+            "recency 0",
+            "relevance 0",
+            "introduction 0",
+            "availability 10"
+          ],
+          "missing": [],
+          "blocks": [],
+          "evidence_ids": [
+            "rel_link_P4_1"
+          ]
+        }
+      ],
+      "excluded_employees": [],
+      "recommended_sender": null,
+      "current_signal_ids": [
+        "buy_P4_0",
+        "buy_P4_1"
+      ],
+      "ignored_signal_ids": [],
+      "why_now": "Your team is entering a new market.",
+      "decision": "DO_NOT_CONTACT",
+      "reasons": [
+        "Already contacted"
+      ],
+      "evidence_ids": [
+        "profile_P4",
+        "event_buy_P4_0",
+        "event_buy_P4_1",
+        "rel_link_P4_0"
+      ],
+      "recommendation": {
+        "data_origin": "synthetic",
+        "recommendation_id": "out_P4",
+        "customer_id": null,
+        "prospect_id": "P4",
+        "assigned_employee_id": null,
+        "action": "DO_NOT_CONTACT",
+        "priority": "low",
+        "reasoning": "Already contacted",
+        "supporting_signal_ids": [
+          "buy_P4_0",
+          "buy_P4_1"
+        ],
+        "evidence_ids": [
+          "profile_P4",
+          "event_buy_P4_0",
+          "event_buy_P4_1",
+          "rel_link_P4_0"
+        ],
+        "confidence": 0.64,
+        "expected_outcome": null,
+        "limitations": [
+          "Synthetic heuristic. Public workflow matches are suggestions. Small cohorts do not establish likelihood."
+        ],
+        "approval_required": false,
+        "approval_status": "not_required",
+        "created_at": "2026-12-19T12:00:00.000Z"
+      }
+    }
+  ],
+  "error": null,
+  "meta": {
+    "dataset_scope": "preview_v2",
+    "schema_version": "1.0.0",
+    "data_origins": [
+      "synthetic"
+    ],
+    "source_ids": [],
+    "pagination": {
+      "page": 1,
+      "page_size": 50,
+      "total": 26
+    }
+  }
+}

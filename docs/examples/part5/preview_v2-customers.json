@@ -1,0 +1,139 @@
+{
+  "success": true,
+  "data": [
+    {
+      "customer_id": "C1",
+      "display_name": "Cedar Studio",
+      "industry": "Agency",
+      "customer_status": "active"
+    },
+    {
+      "customer_id": "C2",
+      "display_name": "Atlas Works",
+      "industry": "Software",
+      "customer_status": "active"
+    },
+    {
+      "customer_id": "C3",
+      "display_name": "North Labs",
+      "industry": "Software",
+      "customer_status": "active"
+    },
+    {
+      "customer_id": "C4",
+      "display_name": "Pine Media",
+      "industry": "Agency",
+      "customer_status": "cancelled"
+    },
+    {
+      "customer_id": "C5",
+      "display_name": "Amber Cloud",
+      "industry": "Software",
+      "customer_status": "active"
+    },
+    {
+      "customer_id": "C6",
+      "display_name": "Birch Creative",
+      "industry": "Agency",
+      "customer_status": "active"
+    },
+    {
+      "customer_id": "C7",
+      "display_name": "Coral Systems",
+      "industry": "Software",
+      "customer_status": "active"
+    },
+    {
+      "customer_id": "C8",
+      "display_name": "Delta Store",
+      "industry": "Retail",
+      "customer_status": "cancelled"
+    },
+    {
+      "customer_id": "C9",
+      "display_name": "Elm Advisory",
+      "industry": "Consulting",
+      "customer_status": "active"
+    },
+    {
+      "customer_id": "C10",
+      "display_name": "Flint Cloud",
+      "industry": "Software",
+      "customer_status": "active"
+    },
+    {
+      "customer_id": "C11",
+      "display_name": "Grove Creative",
+      "industry": "Agency",
+      "customer_status": "active"
+    },
+    {
+      "customer_id": "C12",
+      "display_name": "Haven Systems",
+      "industry": "Software",
+      "customer_status": "active"
+    },
+    {
+      "customer_id": "C13",
+      "display_name": "Indigo Store",
+      "industry": "Retail",
+      "customer_status": "cancelled"
+    },
+    {
+      "customer_id": "C14",
+      "display_name": "Jade Advisory",
+      "industry": "Consulting",
+      "customer_status": "active"
+    },
+    {
+      "customer_id": "C15",
+      "display_name": "Kite Cloud",
+      "industry": "Software",
+      "customer_status": "active"
+    },
+    {
+      "customer_id": "C16",
+      "display_name": "Linden Creative",
+      "industry": "Agency",
+      "customer_status": "active"
+    },
+    {
+      "customer_id": "C17",
+      "display_name": "Mist Systems",
+      "industry": "Software",
+      "customer_status": "active"
+    },
+    {
+      "customer_id": "C18",
+      "display_name": "Nova Store",
+      "industry": "Retail",
+      "customer_status": "cancelled"
+    },
+    {
+      "customer_id": "C19",
+      "display_name": "Olive Advisory",
+      "industry": "Consulting",
+      "customer_status": "active"
+    },
+    {
+      "customer_id": "C20",
+      "display_name": "Pearl Cloud",
+      "industry": "Software",
+      "customer_status": "active"
+    }
+  ],
+  "error": null,
+  "meta": {
+    "dataset_scope": "preview_v2",
+    "schema_version": "1.0.0",
+    "data_origins": [
+      "synthetic"
+    ],
+    "source_ids": [],
+    "pagination": {
+      "page": 1,
+      "page_size": 20,
+      "total": 24
+    }
+  }
+}

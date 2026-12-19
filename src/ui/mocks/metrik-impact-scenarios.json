@@ -1,0 +1,99 @@
+{
+  "status": "hypothetical",
+  "currency": "USD",
+  "data_origin": "synthetic",
+  "assumptions": {
+    "infrastructure_reduction": 0.2,
+    "expanded_price_cents": 45000,
+    "recovery_probability": 0.25,
+    "monthly_reviews": 1000,
+    "manual_minutes": 30,
+    "assisted_minutes": 10,
+    "hourly_cents": 4000
+  },
+  "accounts": [
+    {
+      "customer_id": "C2",
+      "customer_status": "active",
+      "currency": "USD",
+      "subscription_revenue": 30000,
+      "contribution": -3000,
+      "infrastructure": 31000,
+      "action": "OPTIMISE",
+      "evidence_ids": [
+        "V1"
+      ],
+      "support_cost": 2000
+    },
+    {
+      "customer_id": "C1",
+      "customer_status": "active",
+      "currency": "USD",
+      "subscription_revenue": 30000,
+      "contribution": 21000,
+      "infrastructure": 7000,
+      "action": "EXPAND",
+      "evidence_ids": [
+        "V0"
+      ],
+      "support_cost": 2000
+    },
+    {
+      "customer_id": "C4",
+      "customer_status": "cancelled",
+      "currency": "USD",
+      "subscription_revenue": 30000,
+      "contribution": 19000,
+      "infrastructure": 9000,
+      "action": "RECOVER",
+      "evidence_ids": [
+        "V3"
+      ],
+      "support_cost": 2000
+    }
+  ],
+  "cases": [
+    {
+      "customer_id": "C2",
+      "evidence_ids": [
+        "V1"
+      ],
+      "kind": "PROTECT",
+      "exposure_cents": 30000,
+      "current_contribution_cents": -3000,
+      "projected_infrastructure_cents": 24800,
+      "projected_contribution_cents": 3200,
+      "projected_margin_pct": 10.666666666666668,
+      "monthly_improvement_cents": 6200,
+      "annual_improvement_cents": 74400
+    },
+    {
+      "customer_id": "C1",
+      "evidence_ids": [
+        "V0"
+      ],
+      "kind": "GROW",
+      "current_monthly_cents": 30000,
+      "expanded_monthly_cents": 45000,
+      "incremental_monthly_cents": 15000,
+      "annual_incremental_cents": 180000
+    },
+    {
+      "customer_id": "C4",
+      "evidence_ids": [
+        "V3"
+      ],
+      "kind": "RECOVER",
+      "historical_monthly_cents": 30000,
+      "eligibility": "requires_verification",
+      "weighted_monthly_if_eligible_cents": 7500
+    }
+  ],
+  "operations": {
+    "status": "hypothetical",
+    "hours_saved": 333.3333333333333,
+    "capacity_value_cents": 1333333,
+    "annual_capacity_value_cents": 16000000
+  },
+  "realised": null
+}

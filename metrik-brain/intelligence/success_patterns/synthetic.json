@@ -1,0 +1,107 @@
+[
+  {
+    "pattern_id": "success_reliable",
+    "pattern_name": "Task success at or above 90%",
+    "behaviour": "Task success at or above 90%",
+    "dataset_scope": "synthetic",
+    "eligible_sample_size": 1,
+    "successful_group_size": 1,
+    "comparison_group_size": 0,
+    "supporting_customer_count": 0,
+    "observed_frequency": null,
+    "comparison_frequency": null,
+    "percentage_point_difference": null,
+    "supporting_evidence_ids": [],
+    "example_customer_ids": [],
+    "applicability": "INSUFFICIENT_EVIDENCE",
+    "limitations": [
+      "Synthetic active accounts. Positive versus nonpositive contribution, not customer value or retention.",
+      "At least two accounts per group required. Unadjusted industry mix. No causal inference.",
+      "Full contribution only."
+    ]
+  },
+  {
+    "pattern_id": "success_recurring",
+    "pattern_name": "Recurring workflows",
+    "behaviour": "Recurring workflows",
+    "dataset_scope": "synthetic",
+    "eligible_sample_size": 0,
+    "successful_group_size": 0,
+    "comparison_group_size": 0,
+    "supporting_customer_count": 0,
+    "observed_frequency": null,
+    "comparison_frequency": null,
+    "percentage_point_difference": null,
+    "supporting_evidence_ids": [],
+    "example_customer_ids": [],
+    "applicability": "INSUFFICIENT_EVIDENCE",
+    "limitations": [
+      "Synthetic active accounts. Positive versus nonpositive contribution, not customer value or retention.",
+      "At least two accounts per group required. Unadjusted industry mix. No causal inference.",
+      "Full contribution only."
+    ]
+  },
+  {
+    "pattern_id": "success_integrated",
+    "pattern_name": "Connected tools",
+    "behaviour": "Connected tools",
+    "dataset_scope": "synthetic",
+    "eligible_sample_size": 0,
+    "successful_group_size": 0,
+    "comparison_group_size": 0,
+    "supporting_customer_count": 0,
+    "observed_frequency": null,
+    "comparison_frequency": null,
+    "percentage_point_difference": null,
+    "supporting_evidence_ids": [],
+    "example_customer_ids": [],
+    "applicability": "INSUFFICIENT_EVIDENCE",
+    "limitations": [
+      "Synthetic active accounts. Positive versus nonpositive contribution, not customer value or retention.",
+      "At least two accounts per group required. Unadjusted industry mix. No causal inference.",
+      "Full contribution only."
+    ]
+  },
+  {
+    "pattern_id": "success_accepted",
+    "pattern_name": "Output acceptance at or above 80%",
+    "behaviour": "Output acceptance at or above 80%",
+    "dataset_scope": "synthetic",
+    "eligible_sample_size": 0,
+    "successful_group_size": 0,
+    "comparison_group_size": 0,
+    "supporting_customer_count": 0,
+    "observed_frequency": null,
+    "comparison_frequency": null,
+    "percentage_point_difference": null,
+    "supporting_evidence_ids": [],
+    "example_customer_ids": [],
+    "applicability": "INSUFFICIENT_EVIDENCE",
+    "limitations": [
+      "Synthetic active accounts. Positive versus nonpositive contribution, not customer value or retention.",
+      "At least two accounts per group required. Unadjusted industry mix. No causal inference.",
+      "Full contribution only."
+    ]
+  },
+  {
+    "pattern_id": "success_departments",
+    "pattern_name": "Multiple active departments",
+    "behaviour": "Multiple active departments",
+    "dataset_scope": "synthetic",
+    "eligible_sample_size": 0,
+    "successful_group_size": 0,
+    "comparison_group_size": 0,
+    "supporting_customer_count": 0,
+    "observed_frequency": null,
+    "comparison_frequency": null,
+    "percentage_point_difference": null,
+    "supporting_evidence_ids": [],
+    "example_customer_ids": [],
+    "applicability": "INSUFFICIENT_EVIDENCE",
+    "limitations": [
+      "Synthetic active accounts. Positive versus nonpositive contribution, not customer value or retention.",
+      "At least two accounts per group required. Unadjusted industry mix. No causal inference.",
+      "Full contribution only."
+    ]
+  }
+]

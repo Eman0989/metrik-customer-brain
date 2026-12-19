@@ -1,0 +1,43 @@
+{
+  "success": true,
+  "data": [
+    {
+      "customer_id": "C1",
+      "date": "2026-11-01",
+      "type": "discovery",
+      "description": "Planned rollout for 20 users."
+    },
+    {
+      "customer_id": "C1",
+      "date": "2026-11-18",
+      "type": "usage",
+      "description": "5 active users consumed 28,000 credits."
+    },
+    {
+      "customer_id": "C1",
+      "date": "2026-11-24",
+      "type": "evidence",
+      "description": "Five of 20 planned users consumed 70% of credits with 96 successful tasks."
+    },
+    {
+      "customer_id": "C1",
+      "date": "2026-11-29",
+      "type": "recommendation",
+      "description": "Confirm rollout plans with the remaining 15 users."
+    }
+  ],
+  "error": null,
+  "meta": {
+    "dataset_scope": "preview_v2",
+    "schema_version": "1.0.0",
+    "data_origins": [
+      "synthetic"
+    ],
+    "source_ids": [],
+    "pagination": {
+      "page": 1,
+      "page_size": 20,
+      "total": 4
+    }
+  }
+}

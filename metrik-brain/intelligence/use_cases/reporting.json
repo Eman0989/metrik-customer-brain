@@ -1,0 +1,38 @@
+{
+  "use_case_id": "reporting",
+  "title": "Recurring client reporting",
+  "plain_language_description": "Draft a monthly report using an approved dashboard.",
+  "applicable_industries": [
+    "Agency",
+    "Consulting"
+  ],
+  "applicable_departments": [
+    "Marketing",
+    "Client services"
+  ],
+  "business_problem": "Manual reporting repeats each month.",
+  "suggested_workflow": "Draft a monthly report using an approved dashboard.",
+  "implementation_steps": [
+    "Choose a client report and agree on three metrics.",
+    "Run one supervised example.",
+    "Review the result against the baseline."
+  ],
+  "required_integrations": [
+    "Reporting dashboard"
+  ],
+  "expected_business_outcome": "Reduce manual effort while maintaining reviewed quality.",
+  "reported_business_outcome": "A PR agency partner reports daily dashboards and monthly reporting; finds model-level selection and credit optimization unclear despite perceived value.",
+  "success_measurement": "Preparation time and accepted reports",
+  "supporting_evidence_ids": [
+    "VKT-E040"
+  ],
+  "source_urls": [
+    "https://www.g2.com/products/viktor-com/reviews"
+  ],
+  "evidence_type": "self_report",
+  "limitations": [
+    "Steps, prerequisites and applicability are suggested. The source describes its own experience only.",
+    "Self-selected reviews; verification not independent outcome audit; dynamic counts."
+  ],
+  "evidence_origin": "public_research"
+}

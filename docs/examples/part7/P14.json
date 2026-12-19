@@ -1,0 +1,277 @@
+{
+  "success": true,
+  "data": {
+    "prospect": {
+      "prospect_id": "P14",
+      "company_id": "org_P14",
+      "display_name": null,
+      "job_title": null,
+      "industry": null,
+      "company_size": null,
+      "professional_profile_url": null,
+      "relevant_use_cases": null,
+      "external_signal_ids": [
+        "buy_P14_0"
+      ],
+      "matched_segment_ids": [],
+      "contact_status": "uncontacted",
+      "evidence_ids": [
+        "profile_P14"
+      ],
+      "data_origin": "synthetic",
+      "company_name": "Tower Software",
+      "identity_verified": false,
+      "permission": null,
+      "owner_id": null,
+      "customer_conflict": false,
+      "workflow": null,
+      "need": null,
+      "team": null,
+      "integrations": null,
+      "potential": null,
+      "risks": []
+    },
+    "opportunity": {
+      "prospect_id": "P14",
+      "company_name": "Tower Software",
+      "recipient": null,
+      "data_origin": "synthetic",
+      "score": null,
+      "confidence": 0,
+      "components": {
+        "fit": null,
+        "relationship": null,
+        "signal": 85,
+        "commercial": null,
+        "timing": 87
+      },
+      "matched": [],
+      "missing": [
+        "industry",
+        "size",
+        "workflow",
+        "need",
+        "team",
+        "integration",
+        "use_case",
+        "fit",
+        "relationship",
+        "commercial"
+      ],
+      "contradictions": [],
+      "segment_id": null,
+      "comparable_customer_ids": [],
+      "pattern_ids": [],
+      "use_case_id": null,
+      "use_case_title": null,
+      "precedent_ids": [],
+      "risk_adjustment": 0,
+      "risks": [],
+      "risk_diagnosis": "INSUFFICIENT_EVIDENCE",
+      "ranked_employees": [],
+      "excluded_employees": [
+        {
+          "employee_id": "E2",
+          "name": "Leon",
+          "relationship_id": "link_P14_1",
+          "relationship_context": "Professional network connection only.",
+          "score": null,
+          "eligible": false,
+          "explanation": [
+            "type 5",
+            "collaboration 0",
+            "recency unknown",
+            "relevance 0",
+            "introduction 0",
+            "availability 10"
+          ],
+          "missing": [
+            "recency"
+          ],
+          "blocks": [
+            "Permission unavailable",
+            "Incomplete relationship evidence"
+          ],
+          "evidence_ids": [
+            "rel_link_P14_1"
+          ]
+        },
+        {
+          "employee_id": "E5",
+          "name": "Nora",
+          "relationship_id": "link_P14_0",
+          "relationship_context": "Worked together on an operations project.",
+          "score": null,
+          "eligible": false,
+          "explanation": [
+            "type 25",
+            "collaboration 20",
+            "recency unknown",
+            "relevance 15",
+            "introduction 0",
+            "availability 10"
+          ],
+          "missing": [
+            "recency"
+          ],
+          "blocks": [
+            "Permission unavailable",
+            "Incomplete relationship evidence"
+          ],
+          "evidence_ids": [
+            "rel_link_P14_0"
+          ]
+        }
+      ],
+      "recommended_sender": null,
+      "current_signal_ids": [
+        "buy_P14_0"
+      ],
+      "ignored_signal_ids": [],
+      "why_now": "Your team flagged manual reporting as a bottleneck.",
+      "decision": "INVESTIGATE",
+      "reasons": [
+        "Verify identity",
+        "Confirm permission and ownership",
+        "Incomplete fit evidence",
+        "No sufficiently supported, available sender",
+        "Weak signal evidence",
+        "Below contact threshold"
+      ],
+      "evidence_ids": [
+        "profile_P14",
+        "event_buy_P14_0"
+      ],
+      "recommendation": {
+        "data_origin": "synthetic",
+        "recommendation_id": "out_P14",
+        "customer_id": null,
+        "prospect_id": "P14",
+        "assigned_employee_id": null,
+        "action": "INVESTIGATE",
+        "priority": "medium",
+        "reasoning": "Verify identity. Confirm permission and ownership. Incomplete fit evidence. No sufficiently supported, available sender. Weak signal evidence. Below contact threshold",
+        "supporting_signal_ids": [
+          "buy_P14_0"
+        ],
+        "evidence_ids": [
+          "profile_P14",
+          "event_buy_P14_0"
+        ],
+        "confidence": 0,
+        "expected_outcome": null,
+        "limitations": [
+          "Synthetic heuristic. Public workflow matches are suggestions. Small cohorts do not establish likelihood."
+        ],
+        "approval_required": false,
+        "approval_status": "not_required",
+        "created_at": "2026-12-19T12:00:00.000Z"
+      }
+    },
+    "relationships": [
+      {
+        "relationship_id": "link_P14_0",
+        "employee_id": "E5",
+        "prospect_id": "P14",
+        "relationship_type": "former_colleague",
+        "relationship_context": "Worked together on an operations project.",
+        "last_interaction": null,
+        "relationship_strength": null,
+        "evidence_ids": [
+          "rel_link_P14_0"
+        ],
+        "data_origin": "synthetic",
+        "collaborated": true,
+        "relevant": true,
+        "introduction": false,
+        "permitted": false
+      },
+      {
+        "relationship_id": "link_P14_1",
+        "employee_id": "E2",
+        "prospect_id": "P14",
+        "relationship_type": "existing_connection",
+        "relationship_context": "Professional network connection only.",
+        "last_interaction": null,
+        "relationship_strength": null,
+        "evidence_ids": [
+          "rel_link_P14_1"
+        ],
+        "data_origin": "synthetic",
+        "collaborated": false,
+        "relevant": false,
+        "introduction": false,
+        "permitted": false
+      }
+    ],
+    "buying_signals": [
+      {
+        "signal_id": "buy_P14_0",
+        "customer_id": null,
+        "prospect_id": "P14",
+        "signal_type": "workflow_problem",
+        "signal_category": "buying_intent",
+        "description": "Your team flagged manual reporting as a bottleneck.",
+        "severity": null,
+        "confidence": null,
+        "claim_status": "reported",
+        "detected_at": "2026-12-13T12:00:00.000Z",
+        "expires_at": "2027-01-27T12:00:00.000Z",
+        "evidence_ids": [
+          "event_buy_P14_0"
+        ],
+        "data_origin": "synthetic",
+        "source": "Synthetic event register",
+        "observed_at": "2026-12-13T12:00:00.000Z",
+        "relevance": 85,
+        "evidence_quality": "high",
+        "conflicting": false
+      }
+    ],
+    "evidence": [
+      {
+        "evidence_id": "profile_P14",
+        "prospect_id": "P14",
+        "source": "Synthetic scenario P14",
+        "claim": "Tower Software. Potential rubric unknown. Permission null. Owner none. Account conflict false",
+        "observed_at": "2026-12-07T12:00:00.000Z",
+        "data_origin": "synthetic"
+      },
+      {
+        "evidence_id": "event_buy_P14_0",
+        "prospect_id": "P14",
+        "source": "Synthetic scenario P14",
+        "claim": "Your team flagged manual reporting as a bottleneck.",
+        "observed_at": "2026-12-13T12:00:00.000Z",
+        "data_origin": "synthetic"
+      },
+      {
+        "evidence_id": "rel_link_P14_0",
+        "prospect_id": "P14",
+        "source": "Synthetic scenario P14",
+        "claim": "E5 Worked together on an operations project.",
+        "observed_at": "2026-12-03T12:00:00.000Z",
+        "data_origin": "synthetic"
+      },
+      {
+        "evidence_id": "rel_link_P14_1",
+        "prospect_id": "P14",
+        "source": "Synthetic scenario P14",
+        "claim": "E2 Professional network connection only.",
+        "observed_at": "2026-03-04T12:00:00.000Z",
+        "data_origin": "synthetic"
+      }
+    ],
+    "outreach": []
+  },
+  "error": null,
+  "meta": {
+    "dataset_scope": "preview_v2",
+    "schema_version": "1.0.0",
+    "data_origins": [
+      "synthetic"
+    ],
+    "source_ids": [],
+    "pagination": null
+  }
+}

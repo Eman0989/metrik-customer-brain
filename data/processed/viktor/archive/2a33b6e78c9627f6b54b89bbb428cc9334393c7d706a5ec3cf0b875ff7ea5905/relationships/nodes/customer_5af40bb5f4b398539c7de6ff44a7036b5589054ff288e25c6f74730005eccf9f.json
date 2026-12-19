@@ -1,0 +1,11 @@
+{
+  "node_id": "customer_5af40bb5f4b398539c7de6ff44a7036b5589054ff288e25c6f74730005eccf9f",
+  "node_type": "customer",
+  "label": "Demo expansion",
+  "summary": null,
+  "relative_file_path": "customers/5af40bb5f4b398539c7de6ff44a7036b5589054ff288e25c6f74730005eccf9f.json",
+  "evidence_ids": [
+    "ev_3"
+  ],
+  "updated_at": "2026-12-19T11:34:47.055Z"
+}

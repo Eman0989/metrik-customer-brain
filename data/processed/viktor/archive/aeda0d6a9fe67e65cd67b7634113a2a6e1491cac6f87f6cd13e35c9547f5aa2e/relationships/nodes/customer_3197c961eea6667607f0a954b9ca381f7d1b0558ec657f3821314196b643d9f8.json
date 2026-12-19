@@ -1,0 +1,11 @@
+{
+  "node_id": "customer_3197c961eea6667607f0a954b9ca381f7d1b0558ec657f3821314196b643d9f8",
+  "node_type": "customer",
+  "label": "Demo frustrated",
+  "summary": null,
+  "relative_file_path": "customers/3197c961eea6667607f0a954b9ca381f7d1b0558ec657f3821314196b643d9f8.json",
+  "evidence_ids": [
+    "ev_2"
+  ],
+  "updated_at": "2026-12-19T11:34:47.055Z"
+}

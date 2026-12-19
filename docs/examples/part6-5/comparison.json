@@ -1,0 +1,144 @@
+{
+  "request": {
+    "mode": "internal_analyst",
+    "dataset_scope": "preview_v2",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Compare Cedar Studio and Atlas Works on credit usage, active users and task success. Give percentages and a concise next step."
+      }
+    ]
+  },
+  "http_status": 200,
+  "events": [
+    {
+      "type": "start",
+      "messageId": "ef9da24f-f0cc-4e42-96a2-a9c41e251ded"
+    },
+    {
+      "type": "data-trace",
+      "data": {
+        "trace_id": "ef9da24f-f0cc-4e42-96a2-a9c41e251ded",
+        "conversation_id": "ef9da24f-f0cc-4e42-96a2-a9c41e251ded",
+        "dataset_scope": "preview_v2"
+      }
+    },
+    {
+      "type": "data-activity",
+      "id": "e87622dc-9c0b-4a8b-b89f-f72a8408efb4",
+      "data": {
+        "event_id": "e87622dc-9c0b-4a8b-b89f-f72a8408efb4",
+        "tool_name": "accounts",
+        "display_label": "Read compare",
+        "status": "running",
+        "started_at": "2026-12-19T13:01:37.112Z",
+        "duration_ms": null,
+        "completed_at": null,
+        "result_count": null,
+        "dataset_scope": "preview_v2",
+        "evidence_ids": []
+      }
+    },
+    {
+      "type": "data-activity",
+      "id": "e87622dc-9c0b-4a8b-b89f-f72a8408efb4",
+      "data": {
+        "event_id": "e87622dc-9c0b-4a8b-b89f-f72a8408efb4",
+        "tool_name": "accounts",
+        "display_label": "Read compare",
+        "status": "completed",
+        "started_at": "2026-12-19T13:01:37.112Z",
+        "duration_ms": 4,
+        "completed_at": "2026-12-19T13:01:37.116Z",
+        "result_count": 2,
+        "dataset_scope": "preview_v2",
+        "evidence_ids": []
+      }
+    },
+    {
+      "type": "text-start",
+      "id": "ef9da24f-f0cc-4e42-96a2-a9c41e251ded"
+    },
+    {
+      "type": "text-delta",
+      "id": "ef9da24f-f0cc-4e42-96a2-a9c41e251ded",
+      "delta": "Cedar Studio and Atlas Works are identical on usage, but very different on task success.\n"
+    },
+    {
+      "type": "text-delta",
+      "id": "ef9da24f-f0cc-4e42-96a2-a9c41e251ded",
+      "delta": "- Credit usage: both are at 70% consumed of 40,000 allocated.\n"
+    },
+    {
+      "type": "text-delta",
+      "id": "ef9da24f-f0cc-4e42-96a2-a9c41e251ded",
+      "delta": "- Active users: both have 5 active users out of 20 expected, so 25% adoption.\n"
+    },
+    {
+      "type": "text-delta",
+      "id": "ef9da24f-f0cc-4e42-96a2-a9c41e251ded",
+      "delta": "- Task success: Cedar Studio is at 96%, while Atlas Works is at 32%.\n"
+    },
+    {
+      "type": "text-delta",
+      "id": "ef9da24f-f0cc-4e42-96a2-a9c41e251ded",
+      "delta": "Why it matters: the shared usage pattern suggests similar engagement, but Atlas Works has a major execution problem, while Cedar Studio is getting strong outcomes from the same level of adoption.\n"
+    },
+    {
+      "type": "text-delta",
+      "id": "ef9da24f-f0cc-4e42-96a2-a9c41e251ded",
+      "delta": "Next step: keep Cedar Studio on a retention path and investigate Atlas Works’ workflow failures before pushing expansion.\n"
+    },
+    {
+      "type": "data-citation",
+      "data": {
+        "citation_id": "ref-1",
+        "record_ref": "C1",
+        "title": "Cedar Studio",
+        "source_type": "usage",
+        "dataset_scope": "preview_v2",
+        "data_origin": "synthetic",
+        "explanation": "Usage comparison",
+        "customer_id": "C1"
+      }
+    },
+    {
+      "type": "data-citation",
+      "data": {
+        "citation_id": "ref-2",
+        "record_ref": "C2",
+        "title": "Atlas Works",
+        "source_type": "usage",
+        "dataset_scope": "preview_v2",
+        "data_origin": "synthetic",
+        "explanation": "Usage comparison",
+        "customer_id": "C2"
+      }
+    },
+    {
+      "type": "data-action",
+      "data": {
+        "type": "COMPARE_CUSTOMERS",
+        "label": "Compare customers",
+        "refs": [
+          "C1",
+          "C2"
+        ],
+        "dataset_scope": "preview_v2"
+      }
+    },
+    {
+      "type": "data-status",
+      "data": {
+        "mode": "live_ai"
+      }
+    },
+    {
+      "type": "text-end",
+      "id": "ef9da24f-f0cc-4e42-96a2-a9c41e251ded"
+    },
+    {
+      "type": "finish"
+    }
+  ]
+}

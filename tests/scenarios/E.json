@@ -1,0 +1,41 @@
+{
+  "data_origin": "synthetic",
+  "customer": {
+    "customer_id": "demo_E",
+    "evidence_ids": [],
+    "data_origin": "synthetic",
+    "company_id": null,
+    "display_name": "Synthetic E",
+    "customer_type": null,
+    "industry": null,
+    "company_size": null,
+    "country": null,
+    "acquisition_channel": null,
+    "subscription_plan": null,
+    "customer_status": "active",
+    "signup_date": null,
+    "cancellation_date": null,
+    "reported_cancellation_reason": null,
+    "primary_use_cases": null,
+    "created_at": "2026-02-01T00:00:00Z",
+    "updated_at": "2026-03-01T00:00:00Z"
+  },
+  "profitability": [
+    {
+      "profitability_id": "costs_E",
+      "customer_id": "demo_E",
+      "evidence_ids": [],
+      "data_origin": "synthetic",
+      "period_start": "2026-02-01T00:00:00Z",
+      "period_end": "2026-03-01T00:00:00Z",
+      "currency": "USD",
+      "subscription_revenue": 1000000,
+      "additional_revenue": 0,
+      "infrastructure_cost": 1100000,
+      "support_cost": 2000,
+      "other_variable_cost": 1000,
+      "contribution_amount": null,
+      "contribution_margin": null
+    }
+  ]
+}

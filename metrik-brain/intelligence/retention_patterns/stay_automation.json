@@ -1,0 +1,35 @@
+{
+  "pattern_id": "stay_automation",
+  "title": "Recurring work embedded in processes",
+  "category": "automation",
+  "direction": "stay",
+  "description": "Teams describe recurring alerts, reports and meeting preparation.",
+  "supporting_evidence_ids": [
+    "VKT-E032",
+    "VKT-E033",
+    "VKT-E037",
+    "VKT-E040"
+  ],
+  "contradicting_evidence_ids": [],
+  "unique_source_count": 4,
+  "evidence_count": 4,
+  "evidence_origin": "public_research",
+  "applicable_customer_characteristics": [
+    "Reporting and client operations"
+  ],
+  "possible_business_implication": "Repeatable work may support continued use.",
+  "recommended_investigation": "Check run history, reuse and output acceptance.",
+  "limitations": [
+    "Reported themes only. No verified renewal, cancellation or population rate.",
+    "Featured Builder received credits; hiring savings are customer estimates.",
+    "Vendor-authored case; cached page; month precision only.",
+    "Vendor-authored case; specific customer-reported experience.",
+    "Self-selected reviews; verification not independent outcome audit; dynamic counts."
+  ],
+  "source_urls": [
+    "https://viktor.com/case-study/hellobill",
+    "https://viktor.com/case-study/twl",
+    "https://viktor.com/case-study/o8",
+    "https://www.g2.com/products/viktor-com/reviews"
+  ]
+}

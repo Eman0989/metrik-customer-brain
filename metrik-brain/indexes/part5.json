@@ -1,0 +1,27 @@
+{
+  "use_cases": [
+    "meeting",
+    "reporting",
+    "competitor",
+    "hr",
+    "inbox",
+    "prospecting",
+    "dashboard",
+    "alerts",
+    "operations"
+  ],
+  "stay": [
+    "stay_time",
+    "stay_automation",
+    "stay_cross_team",
+    "stay_support",
+    "stay_trial"
+  ],
+  "leave": [
+    "leave_credit_spend",
+    "leave_pricing",
+    "leave_onboarding",
+    "leave_integration",
+    "leave_quality"
+  ]
+}

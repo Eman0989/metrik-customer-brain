@@ -1,0 +1,27 @@
+{
+  "pattern_id": "leave_integration",
+  "title": "Missing connections",
+  "category": "integration",
+  "direction": "leave",
+  "description": "A reviewer requested additional connectors. A platform summary also reported gaps.",
+  "supporting_evidence_ids": [
+    "VKT-E043",
+    "VKT-E044"
+  ],
+  "contradicting_evidence_ids": [],
+  "unique_source_count": 1,
+  "evidence_count": 2,
+  "evidence_origin": "public_research",
+  "applicable_customer_characteristics": [
+    "Teams depending on connected apps"
+  ],
+  "possible_business_implication": "A missing dependency can interrupt work.",
+  "recommended_investigation": "Check current connector availability and the actual blocker.",
+  "limitations": [
+    "Reported themes only. No verified renewal, cancellation or population rate.",
+    "Launch/community bias; older cached page; relative review dates not converted."
+  ],
+  "source_urls": [
+    "https://www.producthunt.com/products/viktor/reviews"
+  ]
+}

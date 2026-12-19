@@ -1,0 +1,28 @@
+{
+  "evidence_id": "VKT-E010",
+  "source_id": "VKT-S003",
+  "customer_id": null,
+  "claim": "Chat can inspect balances and usage but has no ready-made runout forecast; changing billing requires the billing interface.",
+  "supporting_excerpt": null,
+  "claim_status": "reported",
+  "sentiment": "neutral",
+  "topic_tags": [
+    "limitations"
+  ],
+  "evidence_quality": null,
+  "observed_at": null,
+  "extracted_at": null,
+  "research": {
+    "source_url": "https://viktor.com/docs/check-usage",
+    "publication_date": null,
+    "retrieval_date": "2026-12-19",
+    "evidence_type": "vendor_documented",
+    "source_locator": "Ask Viktor in chat",
+    "conflict_group": null,
+    "review_reference": null,
+    "confirmed_churn": null,
+    "synthetic": false
+  },
+  "contradicting_evidence_ids": [],
+  "data_origin": "public_research"
+}

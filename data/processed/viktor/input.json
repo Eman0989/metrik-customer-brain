@@ -1,0 +1,3175 @@
+[
+  {
+    "file": "metrik-brain/research/part1/metrik-brain/company/viktor/source_inventory.json",
+    "sha256": "522f8e4057f3963536959135dabb0bd62192e9237d4c8768ebc62978d892fb9d",
+    "rows": [
+      {
+        "kind": "source",
+        "raw": {
+          "source_id": "VKT-S001",
+          "source_type": "official_documentation",
+          "title": "Pricing",
+          "url": "https://viktor.com/pricing",
+          "publication_date": null,
+          "publication_date_precision": null,
+          "retrieval_date": "2026-12-19",
+          "relevance": "Public plan cards and examples",
+          "limitations": [
+            "Dynamic selector shows $200/80k as well as $100/40k; examples are not telemetry; taxes excluded."
+          ],
+          "access_status": "public_content_retrieved",
+          "data_origin": "public_research",
+          "research_source": {
+            "source_type": "official",
+            "publication_date_precision": null,
+            "access_status": "public_content_retrieved"
+          }
+        }
+      },
+      {
+        "kind": "source",
+        "raw": {
+          "source_id": "VKT-S002",
+          "source_type": "official_documentation",
+          "title": "Plans and credits",
+          "url": "https://viktor.com/docs/plans-and-credits",
+          "publication_date": null,
+          "publication_date_precision": null,
+          "retrieval_date": "2026-12-19",
+          "relevance": "Billing rules and rate limits",
+          "limitations": [
+            "Workspace-specific plan picker may differ; no underlying model costs."
+          ],
+          "access_status": "public_content_retrieved",
+          "data_origin": "public_research",
+          "research_source": {
+            "source_type": "official",
+            "publication_date_precision": null,
+            "access_status": "public_content_retrieved"
+          }
+        }
+      },
+      {
+        "kind": "source",
+        "raw": {
+          "source_id": "VKT-S003",
+          "source_type": "official_documentation",
+          "title": "Check your usage",
+          "url": "https://viktor.com/docs/check-usage",
+          "publication_date": null,
+          "publication_date_precision": null,
+          "retrieval_date": "2026-12-19",
+          "relevance": "Documented telemetry and alerts",
+          "limitations": [
+            "Admin access required; not an external data export guarantee."
+          ],
+          "access_status": "public_content_retrieved",
+          "data_origin": "public_research",
+          "research_source": {
+            "source_type": "official",
+            "publication_date_precision": null,
+            "access_status": "public_content_retrieved"
+          }
+        }
+      },
+      {
+        "kind": "source",
+        "raw": {
+          "source_id": "VKT-S004",
+          "source_type": "official_documentation",
+          "title": "What Viktor can do",
+          "url": "https://viktor.com/docs/what-viktor-can-do",
+          "publication_date": null,
+          "publication_date_precision": null,
+          "retrieval_date": "2026-12-19",
+          "relevance": "Capabilities and boundaries",
+          "limitations": [
+            "Descriptions, not measured success rates."
+          ],
+          "access_status": "public_content_retrieved",
+          "data_origin": "public_research",
+          "research_source": {
+            "source_type": "official",
+            "publication_date_precision": null,
+            "access_status": "public_content_retrieved"
+          }
+        }
+      },
+      {
+        "kind": "source",
+        "raw": {
+          "source_id": "VKT-S005",
+          "source_type": "official_documentation",
+          "title": "How to reduce Viktor credit costs",
+          "url": "https://viktor.com/blog/how-to-optimize-viktor-credits",
+          "publication_date": null,
+          "publication_date_precision": null,
+          "retrieval_date": "2026-12-19",
+          "relevance": "Credit diagnosis and optimization",
+          "limitations": [
+            "Vendor advice and illustrative scenarios; not real customer runs."
+          ],
+          "access_status": "public_content_retrieved",
+          "data_origin": "public_research",
+          "research_source": {
+            "source_type": "official",
+            "publication_date_precision": null,
+            "access_status": "public_content_retrieved"
+          }
+        }
+      },
+      {
+        "kind": "source",
+        "raw": {
+          "source_id": "VKT-S006",
+          "source_type": "official_documentation",
+          "title": "Enterprise",
+          "url": "https://viktor.com/enterprise",
+          "publication_date": null,
+          "publication_date_precision": null,
+          "retrieval_date": "2026-12-19",
+          "relevance": "Controls, data handling and reporting",
+          "limitations": [
+            "Vendor claims; contractual arrangements must be verified."
+          ],
+          "access_status": "public_content_retrieved",
+          "data_origin": "public_research",
+          "research_source": {
+            "source_type": "official",
+            "publication_date_precision": null,
+            "access_status": "public_content_retrieved"
+          }
+        }
+      },
+      {
+        "kind": "source",
+        "raw": {
+          "source_id": "VKT-S007",
+          "source_type": "official_documentation",
+          "title": "Approvals",
+          "url": "https://viktor.com/docs/approvals",
+          "publication_date": null,
+          "publication_date_precision": null,
+          "retrieval_date": "2026-12-19",
+          "relevance": "Approval workflow and policies",
+          "limitations": [
+            "Per-tool settings affect actual behavior."
+          ],
+          "access_status": "public_content_retrieved",
+          "data_origin": "public_research",
+          "research_source": {
+            "source_type": "official",
+            "publication_date_precision": null,
+            "access_status": "public_content_retrieved"
+          }
+        }
+      },
+      {
+        "kind": "source",
+        "raw": {
+          "source_id": "VKT-S008",
+          "source_type": "official_documentation",
+          "title": "Connect your tools",
+          "url": "https://viktor.com/docs/connect-your-tools",
+          "publication_date": null,
+          "publication_date_precision": null,
+          "retrieval_date": "2026-12-19",
+          "relevance": "Integration installation and permissions",
+          "limitations": [
+            "Permissions differ by app/account."
+          ],
+          "access_status": "public_content_retrieved",
+          "data_origin": "public_research",
+          "research_source": {
+            "source_type": "official",
+            "publication_date_precision": null,
+            "access_status": "public_content_retrieved"
+          }
+        }
+      },
+      {
+        "kind": "source",
+        "raw": {
+          "source_id": "VKT-S009",
+          "source_type": "official_documentation",
+          "title": "Integration directory",
+          "url": "https://viktor.com/integrations",
+          "publication_date": null,
+          "publication_date_precision": null,
+          "retrieval_date": "2026-12-19",
+          "relevance": "Available integration categories",
+          "limitations": [
+            "Advertised 9,800+ includes managed connectors; not all listed individually or tested."
+          ],
+          "access_status": "public_content_retrieved",
+          "data_origin": "public_research",
+          "research_source": {
+            "source_type": "official",
+            "publication_date_precision": null,
+            "access_status": "public_content_retrieved"
+          }
+        }
+      },
+      {
+        "kind": "source",
+        "raw": {
+          "source_id": "VKT-S010",
+          "source_type": "official_documentation",
+          "title": "Viktor homepage",
+          "url": "https://viktor.com/",
+          "publication_date": null,
+          "publication_date_precision": null,
+          "retrieval_date": "2026-12-19",
+          "relevance": "Shared worker positioning and supported surfaces",
+          "limitations": [
+            "Marketing claims; not verified execution success."
+          ],
+          "access_status": "public_content_retrieved",
+          "data_origin": "public_research",
+          "research_source": {
+            "source_type": "official",
+            "publication_date_precision": null,
+            "access_status": "public_content_retrieved"
+          }
+        }
+      },
+      {
+        "kind": "source",
+        "raw": {
+          "source_id": "VKT-S011",
+          "source_type": "official_documentation",
+          "title": "Viktor for business",
+          "url": "https://viktor.com/business",
+          "publication_date": null,
+          "publication_date_precision": null,
+          "retrieval_date": "2026-12-19",
+          "relevance": "Small teams and onboarding",
+          "limitations": [
+            "Vendor positioning; not customer demographics."
+          ],
+          "access_status": "public_content_retrieved",
+          "data_origin": "public_research",
+          "research_source": {
+            "source_type": "official",
+            "publication_date_precision": null,
+            "access_status": "public_content_retrieved"
+          }
+        }
+      },
+      {
+        "kind": "source",
+        "raw": {
+          "source_id": "VKT-S012",
+          "source_type": "official_documentation",
+          "title": "Founder on Series B and Viktor Jobs",
+          "url": "https://viktor.com/blog/viktor-series-b",
+          "publication_date": "2026-12-07",
+          "publication_date_precision": "day",
+          "retrieval_date": "2026-12-19",
+          "relevance": "Origin story, self-reported traction, product strategy",
+          "limitations": [
+            "Founder account; earlier product economics not Viktor margins."
+          ],
+          "access_status": "public_content_retrieved",
+          "data_origin": "public_research",
+          "research_source": {
+            "source_type": "official",
+            "publication_date_precision": "day",
+            "access_status": "public_content_retrieved"
+          }
+        }
+      },
+      {
+        "kind": "source",
+        "raw": {
+          "source_id": "VKT-S013",
+          "source_type": "official_documentation",
+          "title": "Changelog",
+          "url": "https://viktor.com/changelog",
+          "publication_date": null,
+          "publication_date_precision": null,
+          "retrieval_date": "2026-12-19",
+          "relevance": "Recent releases and potential resolution monitoring",
+          "limitations": [
+            "Changes over time; release does not prove a specific customer's blocker resolved."
+          ],
+          "access_status": "public_content_retrieved",
+          "data_origin": "public_research",
+          "research_source": {
+            "source_type": "official",
+            "publication_date_precision": null,
+            "access_status": "public_content_retrieved"
+          }
+        }
+      },
+      {
+        "kind": "source",
+        "raw": {
+          "source_id": "VKT-S014",
+          "source_type": "official_documentation",
+          "title": "Viktor Slack marketplace listing",
+          "url": "https://v2.slack.com/marketplace/A0A2VN5TR5K-viktor",
+          "publication_date": null,
+          "publication_date_precision": null,
+          "retrieval_date": "2026-12-19",
+          "relevance": "Slack permissions, shared context, older pricing",
+          "limitations": [
+            "Vendor-provided listing; older connector count and price floor."
+          ],
+          "access_status": "public_indexed_excerpt",
+          "data_origin": "public_research",
+          "research_source": {
+            "source_type": "official",
+            "publication_date_precision": null,
+            "access_status": "public_indexed_excerpt"
+          }
+        }
+      },
+      {
+        "kind": "source",
+        "raw": {
+          "source_id": "VKT-S015",
+          "source_type": "case_study",
+          "title": "Case study catalogue",
+          "url": "https://viktor.com/case-study",
+          "publication_date": null,
+          "publication_date_precision": null,
+          "retrieval_date": "2026-12-19",
+          "relevance": "13 published stories and segments in retrieved index",
+          "limitations": [
+            "Vendor-selected successes; not representative, no retention denominator."
+          ],
+          "access_status": "public_content_retrieved",
+          "data_origin": "public_research",
+          "research_source": {
+            "source_type": "case_studies",
+            "publication_date_precision": null,
+            "access_status": "public_content_retrieved"
+          }
+        }
+      },
+      {
+        "kind": "source",
+        "raw": {
+          "source_id": "VKT-S016",
+          "source_type": "case_study",
+          "title": "Element Turf: 62 workflows in two weeks",
+          "url": "https://viktor.com/case-study/element-turf",
+          "publication_date": null,
+          "publication_date_precision": null,
+          "retrieval_date": "2026-12-19",
+          "relevance": "Operations, multi-tool workflow adoption",
+          "limitations": [
+            "Reported by vendor/customer; no verified cost or current retention."
+          ],
+          "access_status": "public_content_retrieved",
+          "data_origin": "public_research",
+          "research_source": {
+            "source_type": "case_studies",
+            "publication_date_precision": null,
+            "access_status": "public_content_retrieved"
+          }
+        }
+      },
+      {
+        "kind": "source",
+        "raw": {
+          "source_id": "VKT-S017",
+          "source_type": "case_study",
+          "title": "helloBill daily operations",
+          "url": "https://viktor.com/case-study/hellobill",
+          "publication_date": null,
+          "publication_date_precision": null,
+          "retrieval_date": "2026-12-19",
+          "relevance": "Engineering alert triage and operations",
+          "limitations": [
+            "Featured Builder received credits; hiring savings are customer estimates."
+          ],
+          "access_status": "public_content_retrieved",
+          "data_origin": "public_research",
+          "research_source": {
+            "source_type": "case_studies",
+            "publication_date_precision": null,
+            "access_status": "public_content_retrieved"
+          }
+        }
+      },
+      {
+        "kind": "source",
+        "raw": {
+          "source_id": "VKT-S018",
+          "source_type": "case_study",
+          "title": "TWL scheduled workflows",
+          "url": "https://viktor.com/case-study/twl",
+          "publication_date": "2026-05",
+          "publication_date_precision": "month",
+          "retrieval_date": "2026-12-19",
+          "relevance": "Ecommerce and recurring reporting",
+          "limitations": [
+            "Vendor-authored case; cached page; month precision only."
+          ],
+          "access_status": "public_content_retrieved",
+          "data_origin": "public_research",
+          "research_source": {
+            "source_type": "case_studies",
+            "publication_date_precision": "month",
+            "access_status": "public_content_retrieved"
+          }
+        }
+      },
+      {
+        "kind": "source",
+        "raw": {
+          "source_id": "VKT-S019",
+          "source_type": "case_study",
+          "title": "True Classic five functions",
+          "url": "https://viktor.com/case-study/true-classic",
+          "publication_date": null,
+          "publication_date_precision": null,
+          "retrieval_date": "2026-12-19",
+          "relevance": "Retail multi-department adoption",
+          "limitations": [
+            "Selected case; reported timing not controlled evaluation."
+          ],
+          "access_status": "public_content_retrieved",
+          "data_origin": "public_research",
+          "research_source": {
+            "source_type": "case_studies",
+            "publication_date_precision": null,
+            "access_status": "public_content_retrieved"
+          }
+        }
+      },
+      {
+        "kind": "source",
+        "raw": {
+          "source_id": "VKT-S020",
+          "source_type": "case_study",
+          "title": "Hampton operational adoption",
+          "url": "https://viktor.com/case-study/hampton",
+          "publication_date": "2026-05",
+          "publication_date_precision": "month",
+          "retrieval_date": "2026-12-19",
+          "relevance": "Cross-team adoption and dashboards",
+          "limitations": [
+            "May date from older accessible version; budgeted hires avoided not realized audited savings."
+          ],
+          "access_status": "public_content_retrieved",
+          "data_origin": "public_research",
+          "research_source": {
+            "source_type": "case_studies",
+            "publication_date_precision": "month",
+            "access_status": "public_content_retrieved"
+          }
+        }
+      },
+      {
+        "kind": "source",
+        "raw": {
+          "source_id": "VKT-S021",
+          "source_type": "case_study",
+          "title": "AlphaSignal",
+          "url": "https://viktor.com/case-study/alpha-signal",
+          "publication_date": "2026-05",
+          "publication_date_precision": "month",
+          "retrieval_date": "2026-12-19",
+          "relevance": "Newsletter prospect research and adoption",
+          "limitations": [
+            "Selected case; cached version; no billing evidence."
+          ],
+          "access_status": "public_content_retrieved",
+          "data_origin": "public_research",
+          "research_source": {
+            "source_type": "case_studies",
+            "publication_date_precision": "month",
+            "access_status": "public_content_retrieved"
+          }
+        }
+      },
+      {
+        "kind": "source",
+        "raw": {
+          "source_id": "VKT-S022",
+          "source_type": "case_study",
+          "title": "O8 agency",
+          "url": "https://viktor.com/case-study/o8",
+          "publication_date": null,
+          "publication_date_precision": null,
+          "retrieval_date": "2026-12-19",
+          "relevance": "Client reporting and multi-team routines",
+          "limitations": [
+            "Vendor-authored case; specific customer-reported experience."
+          ],
+          "access_status": "public_content_retrieved",
+          "data_origin": "public_research",
+          "research_source": {
+            "source_type": "case_studies",
+            "publication_date_precision": null,
+            "access_status": "public_content_retrieved"
+          }
+        }
+      },
+      {
+        "kind": "source",
+        "raw": {
+          "source_id": "VKT-S023",
+          "source_type": "g2",
+          "title": "Viktor product reviews",
+          "url": "https://www.g2.com/products/viktor-com/reviews",
+          "publication_date": null,
+          "publication_date_precision": null,
+          "retrieval_date": "2026-12-19",
+          "relevance": "Verified-platform user experiences and aggregate themes",
+          "limitations": [
+            "Self-selected reviews; verification not independent outcome audit; dynamic counts."
+          ],
+          "access_status": "public_content_retrieved",
+          "data_origin": "public_research",
+          "research_source": {
+            "source_type": "g2",
+            "publication_date_precision": null,
+            "access_status": "public_content_retrieved"
+          }
+        }
+      },
+      {
+        "kind": "source",
+        "raw": {
+          "source_id": "VKT-S024",
+          "source_type": "trustpilot",
+          "title": "Viktor reviews",
+          "url": "https://www.trustpilot.com/review/viktor.com",
+          "publication_date": null,
+          "publication_date_precision": null,
+          "retrieval_date": "2026-12-19",
+          "relevance": "Complaints, resolution and satisfaction",
+          "limitations": [
+            "Accessible open was cached older than search snippet; individual review permalink inaccessible."
+          ],
+          "access_status": "public_content_retrieved",
+          "data_origin": "public_research",
+          "research_source": {
+            "source_type": "trustpilot",
+            "publication_date_precision": null,
+            "access_status": "public_content_retrieved"
+          }
+        }
+      },
+      {
+        "kind": "source",
+        "raw": {
+          "source_id": "VKT-S025",
+          "source_type": "producthunt",
+          "title": "Viktor reviews",
+          "url": "https://www.producthunt.com/products/viktor/reviews",
+          "publication_date": null,
+          "publication_date_precision": null,
+          "retrieval_date": "2026-12-19",
+          "relevance": "Product feedback and onboarding",
+          "limitations": [
+            "Launch/community bias; older cached page; relative review dates not converted."
+          ],
+          "access_status": "public_content_retrieved",
+          "data_origin": "public_research",
+          "research_source": {
+            "source_type": "producthunt",
+            "publication_date_precision": null,
+            "access_status": "public_content_retrieved"
+          }
+        }
+      },
+      {
+        "kind": "source",
+        "raw": {
+          "source_id": "VKT-S026",
+          "source_type": "reddit",
+          "title": "Viktor AI login issue",
+          "url": "https://www.reddit.com/r/AI_Agents/comments/1toph7s/viktor_ai/",
+          "publication_date": "2026-05-27",
+          "publication_date_precision": "day",
+          "retrieval_date": "2026-12-19",
+          "relevance": "Unauthenticated user report of Slack login issue",
+          "limitations": [
+            "Single anonymous post; no verification or resolution; competitor replies not user evidence."
+          ],
+          "access_status": "public_indexed_post",
+          "data_origin": "public_research",
+          "research_source": {
+            "source_type": "reddit",
+            "publication_date_precision": "day",
+            "access_status": "public_indexed_post"
+          }
+        }
+      },
+      {
+        "kind": "source",
+        "raw": {
+          "source_id": "VKT-S027",
+          "source_type": "linkedin",
+          "title": "Grzegorz Berezowski public test of Viktor",
+          "url": "https://pl.linkedin.com/posts/grzegorzberezowski_jestem-troch%C4%99-w-pozytywnym-ai-szoku-postanowi%C5%82em-activity-7498444314776068096-BSTY",
+          "publication_date": null,
+          "publication_date_precision": null,
+          "retrieval_date": "2026-12-19",
+          "relevance": "First-person setup and proactivity",
+          "limitations": [
+            "Author states organic; no independent confirmation; relative date not converted."
+          ],
+          "access_status": "public_content_retrieved",
+          "data_origin": "public_research",
+          "research_source": {
+            "source_type": "linkedin",
+            "publication_date_precision": null,
+            "access_status": "public_content_retrieved"
+          }
+        }
+      },
+      {
+        "kind": "source",
+        "raw": {
+          "source_id": "VKT-S028",
+          "source_type": "linkedin",
+          "title": "Viktor ships 11 improvements",
+          "url": "https://www.linkedin.com/posts/viktor_com_today-were-sharing-our-most-significant-activity-7487866494249287680-dM0O",
+          "publication_date": null,
+          "publication_date_precision": null,
+          "retrieval_date": "2026-12-19",
+          "relevance": "Vendor release announcement",
+          "limitations": [
+            "Company-authored and not customer feedback; no exact publication date exposed."
+          ],
+          "access_status": "public_indexed_excerpt",
+          "data_origin": "public_research",
+          "research_source": {
+            "source_type": "linkedin",
+            "publication_date_precision": null,
+            "access_status": "public_indexed_excerpt"
+          }
+        }
+      },
+      {
+        "kind": "source",
+        "raw": {
+          "source_id": "VKT-S029",
+          "source_type": "linkedin",
+          "title": "Georgia Sarjeant paid partnership",
+          "url": "https://www.linkedin.com/posts/georgia-sarjeant_aiemployee-activity-7496163072391188482-B_Ej",
+          "publication_date": null,
+          "publication_date_precision": null,
+          "retrieval_date": "2026-12-19",
+          "relevance": "Workflow example from creator",
+          "limitations": [
+            "Explicit paid partnership; do not treat as organic."
+          ],
+          "access_status": "public_indexed_excerpt",
+          "data_origin": "public_research",
+          "research_source": {
+            "source_type": "linkedin",
+            "publication_date_precision": null,
+            "access_status": "public_indexed_excerpt"
+          }
+        }
+      },
+      {
+        "kind": "source",
+        "raw": {
+          "source_id": "VKT-S030",
+          "source_type": "other",
+          "title": "Moe Lueker hands-on project management review",
+          "url": "https://moelueker.com/blog/viktor-ai-review",
+          "publication_date": "2026-10-14",
+          "publication_date_precision": "day",
+          "retrieval_date": "2026-12-19",
+          "relevance": "Hands-on meeting notes and tracker test",
+          "limitations": [
+            "Sponsored video and affiliate links explicitly disclosed; not independent validation."
+          ],
+          "access_status": "public_content_retrieved",
+          "data_origin": "public_research",
+          "research_source": {
+            "source_type": "independent",
+            "publication_date_precision": "day",
+            "access_status": "public_content_retrieved"
+          }
+        }
+      },
+      {
+        "kind": "source",
+        "raw": {
+          "source_id": "VKT-S031",
+          "source_type": "interview",
+          "title": "Scaling Europe interview with Viktor CEO",
+          "url": "https://www.youtube.com/watch?v=HHrtTZ-YqIA",
+          "publication_date": "2026-12-08",
+          "publication_date_precision": "day",
+          "retrieval_date": "2026-12-19",
+          "relevance": "Public interview and timestamped topic index",
+          "limitations": [
+            "Description only inspected, not full audio/transcript; self-reported numbers."
+          ],
+          "access_status": "description_only",
+          "data_origin": "public_research",
+          "research_source": {
+            "source_type": "interviews",
+            "publication_date_precision": "day",
+            "access_status": "description_only"
+          }
+        }
+      },
+      {
+        "kind": "source",
+        "raw": {
+          "source_id": "VKT-S032",
+          "source_type": "interview",
+          "title": "Dealroom summary of Scaling Europe interview",
+          "url": "https://dealroom.co/news/talk-HHrtTZ-YqIA-viktors-ai-employee-hits-a-50m-run-rate-in-seven-months-from-warsaw/",
+          "publication_date": "2026-12-09",
+          "publication_date_precision": "day",
+          "retrieval_date": "2026-12-19",
+          "relevance": "Segment and adoption context",
+          "limitations": [
+            "Secondary summary incorrectly conflicts with official workspace pricing; no audited metrics."
+          ],
+          "access_status": "public_content_retrieved",
+          "data_origin": "public_research",
+          "research_source": {
+            "source_type": "interviews",
+            "publication_date_precision": "day",
+            "access_status": "public_content_retrieved"
+          }
+        }
+      },
+      {
+        "kind": "source",
+        "raw": {
+          "source_id": "VKT-S033",
+          "source_type": "interview",
+          "title": "Puls Biznesu founder interview",
+          "url": "https://www.pb.pl/viktor-com-automatyzuje-prace-umyslowa-i-ma-znanych-inwestorow-z-branzy-ai-otworzyl-biuro-w-nowym-jorku-1261427",
+          "publication_date": null,
+          "publication_date_precision": null,
+          "retrieval_date": "2026-12-19",
+          "relevance": "Founder describes typical customer sectors",
+          "limitations": [
+            "Accessible search excerpt; publication exact date not confirmed."
+          ],
+          "access_status": "public_indexed_excerpt",
+          "data_origin": "public_research",
+          "research_source": {
+            "source_type": "interviews",
+            "publication_date_precision": null,
+            "access_status": "public_indexed_excerpt"
+          }
+        }
+      },
+      {
+        "kind": "source",
+        "raw": {
+          "source_id": "VKT-S034",
+          "source_type": "other",
+          "title": "Viktor comparisons",
+          "url": "https://viktor.com/compare",
+          "publication_date": null,
+          "publication_date_precision": null,
+          "retrieval_date": "2026-12-19",
+          "relevance": "Vendor positioning and comparisons",
+          "limitations": [
+            "Commercial bias; not controlled benchmark."
+          ],
+          "access_status": "public_content_retrieved",
+          "data_origin": "public_research",
+          "research_source": {
+            "source_type": "competitors",
+            "publication_date_precision": null,
+            "access_status": "public_content_retrieved"
+          }
+        }
+      },
+      {
+        "kind": "source",
+        "raw": {
+          "source_id": "VKT-S035",
+          "source_type": "other",
+          "title": "Tasklet pricing",
+          "url": "https://tasklet.ai/pricing?refer=similarlabs_agent-builders_tasklet",
+          "publication_date": null,
+          "publication_date_precision": null,
+          "retrieval_date": "2026-12-19",
+          "relevance": "Alternative organization-credit model",
+          "limitations": [
+            "Vendor pricing snapshot; credit units are not comparable."
+          ],
+          "access_status": "public_content_retrieved",
+          "data_origin": "public_research",
+          "research_source": {
+            "source_type": "competitors",
+            "publication_date_precision": null,
+            "access_status": "public_content_retrieved"
+          }
+        }
+      },
+      {
+        "kind": "source",
+        "raw": {
+          "source_id": "VKT-S036",
+          "source_type": "other",
+          "title": "ChatGPT Business overview",
+          "url": "https://help.openai.com/en/articles/8792828-chatgpt-business-overview",
+          "publication_date": null,
+          "publication_date_precision": null,
+          "retrieval_date": "2026-12-19",
+          "relevance": "Seat pricing and optional workspace credits",
+          "limitations": [
+            "Different product/allowance; not a like-for-like output comparison."
+          ],
+          "access_status": "public_content_retrieved",
+          "data_origin": "public_research",
+          "research_source": {
+            "source_type": "competitors",
+            "publication_date_precision": null,
+            "access_status": "public_content_retrieved"
+          }
+        }
+      },
+      {
+        "kind": "source",
+        "raw": {
+          "source_id": "VKT-S037",
+          "source_type": "other",
+          "title": "Tech.eu Series B report",
+          "url": "https://tech.eu/2026/12/07/polish-ai-startup-viktor-raises-100m-at-2bn-valuation/",
+          "publication_date": "2026-12-07",
+          "publication_date_precision": "day",
+          "retrieval_date": "2026-12-19",
+          "relevance": "Independent news coverage of company",
+          "limitations": [
+            "Funding report, not independent product evaluation."
+          ],
+          "access_status": "public_indexed_excerpt",
+          "data_origin": "public_research",
+          "research_source": {
+            "source_type": "independent",
+            "publication_date_precision": "day",
+            "access_status": "public_indexed_excerpt"
+          }
+        }
+      },
+      {
+        "kind": "source",
+        "raw": {
+          "source_id": "VKT-S038",
+          "source_type": "other",
+          "title": "Passionfroot partner story",
+          "url": "https://www.passionfroot.me/partner-story/viktor",
+          "publication_date": null,
+          "publication_date_precision": null,
+          "retrieval_date": "2026-12-19",
+          "relevance": "Viktor's own internal creator workflow",
+          "limitations": [
+            "Partner marketing, not an external Viktor customer case."
+          ],
+          "access_status": "public_indexed_excerpt",
+          "data_origin": "public_research",
+          "research_source": {
+            "source_type": "independent",
+            "publication_date_precision": null,
+            "access_status": "public_indexed_excerpt"
+          }
+        }
+      },
+      {
+        "kind": "source",
+        "raw": {
+          "source_id": "VKT-S039",
+          "source_type": "other",
+          "title": "Sifted CEO interview",
+          "url": "https://sifted.eu/articles/ai-agent-viktor-startup-saas-funding-round-interview",
+          "publication_date": "2026-12-17",
+          "publication_date_precision": "day",
+          "retrieval_date": "2026-12-19",
+          "relevance": "Recent public interview discovery",
+          "limitations": [
+            "Only headline and opening accessible; article body paywalled/garbled; no substantive claims extracted."
+          ],
+          "access_status": "limited_headline_only",
+          "data_origin": "public_research",
+          "research_source": {
+            "source_type": "independent",
+            "publication_date_precision": "day",
+            "access_status": "limited_headline_only"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "file": "metrik-brain/research/part1/metrik-brain/company/viktor/evidence.json",
+    "sha256": "7e4eefc4693916cc10f3d51fce7af7f2a7086621fbc579b52f2a9b3234bf8159",
+    "rows": [
+      {
+        "kind": "evidence",
+        "raw": {
+          "evidence_id": "VKT-E001",
+          "source_id": "VKT-S001",
+          "source_url": "https://viktor.com/pricing",
+          "publication_date": null,
+          "retrieval_date": "2026-12-19",
+          "topic": "pricing",
+          "sentiment": "neutral",
+          "evidence_type": "vendor_documented",
+          "observation": "Team card: $100 monthly includes 40,000 workspace credits; selector also displays $200 and 80,000.",
+          "source_locator": "Plan cards and selector",
+          "conflict_group": "pricing_selector_conflict",
+          "review_reference": null,
+          "confirmed_churn": null,
+          "synthetic": false,
+          "claim": "Team card: $100 monthly includes 40,000 workspace credits; selector also displays $200 and 80,000.",
+          "topic_tags": [
+            "pricing"
+          ],
+          "claim_status": "reported",
+          "data_origin": "public_research",
+          "customer_id": null,
+          "extracted_at": null,
+          "research": {
+            "source_url": "https://viktor.com/pricing",
+            "publication_date": null,
+            "retrieval_date": "2026-12-19",
+            "evidence_type": "vendor_documented",
+            "source_locator": "Plan cards and selector",
+            "conflict_group": "pricing_selector_conflict",
+            "review_reference": null,
+            "confirmed_churn": null,
+            "synthetic": false
+          },
+          "contradicting_evidence_ids": []
+        }
+      },
+      {
+        "kind": "evidence",
+        "raw": {
+          "evidence_id": "VKT-E002",
+          "source_id": "VKT-S001",
+          "source_url": "https://viktor.com/pricing",
+          "publication_date": null,
+          "retrieval_date": "2026-12-19",
+          "topic": "pricing",
+          "sentiment": "neutral",
+          "evidence_type": "vendor_documented",
+          "observation": "Free offer advertises up to $100 in starter credits; enterprise terms are bespoke.",
+          "source_locator": "Free and Enterprise cards",
+          "conflict_group": null,
+          "review_reference": null,
+          "confirmed_churn": null,
+          "synthetic": false,
+          "claim": "Free offer advertises up to $100 in starter credits; enterprise terms are bespoke.",
+          "topic_tags": [
+            "pricing"
+          ],
+          "claim_status": "reported",
+          "data_origin": "public_research",
+          "customer_id": null,
+          "extracted_at": null,
+          "research": {
+            "source_url": "https://viktor.com/pricing",
+            "publication_date": null,
+            "retrieval_date": "2026-12-19",
+            "evidence_type": "vendor_documented",
+            "source_locator": "Free and Enterprise cards",
+            "conflict_group": null,
+            "review_reference": null,
+            "confirmed_churn": null,
+            "synthetic": false
+          },
+          "contradicting_evidence_ids": []
+        }
+      },
+      {
+        "kind": "evidence",
+        "raw": {
+          "evidence_id": "VKT-E003",
+          "source_id": "VKT-S001",
+          "source_url": "https://viktor.com/pricing",
+          "publication_date": null,
+          "retrieval_date": "2026-12-19",
+          "topic": "pricing",
+          "sentiment": "neutral",
+          "evidence_type": "vendor_documented",
+          "observation": "Advertised examples range from 100–300 credits for quick work, 500–1,500 for complex flows, and 2,000–5,000 for full projects; FAQ separately estimates 50–100 for a simple question.",
+          "source_locator": "Example cards and FAQ",
+          "conflict_group": null,
+          "review_reference": null,
+          "confirmed_churn": null,
+          "synthetic": false,
+          "claim": "Advertised examples range from 100–300 credits for quick work, 500–1,500 for complex flows, and 2,000–5,000 for full projects; FAQ separately estimates 50–100 for a simple question.",
+          "topic_tags": [
+            "pricing"
+          ],
+          "claim_status": "reported",
+          "data_origin": "public_research",
+          "customer_id": null,
+          "extracted_at": null,
+          "research": {
+            "source_url": "https://viktor.com/pricing",
+            "publication_date": null,
+            "retrieval_date": "2026-12-19",
+            "evidence_type": "vendor_documented",
+            "source_locator": "Example cards and FAQ",
+            "conflict_group": null,
+            "review_reference": null,
+            "confirmed_churn": null,
+            "synthetic": false
+          },
+          "contradicting_evidence_ids": []
+        }
+      },
+      {
+        "kind": "evidence",
+        "raw": {
+          "evidence_id": "VKT-E004",
+          "source_id": "VKT-S001",
+          "source_url": "https://viktor.com/pricing",
+          "publication_date": null,
+          "retrieval_date": "2026-12-19",
+          "topic": "pricing",
+          "sentiment": "neutral",
+          "evidence_type": "vendor_documented",
+          "observation": "Workspace credits replace per-seat charging; listed prices exclude VAT; caching can lower repeated-work consumption.",
+          "source_locator": "How credits work and FAQ",
+          "conflict_group": null,
+          "review_reference": null,
+          "confirmed_churn": null,
+          "synthetic": false,
+          "claim": "Workspace credits replace per-seat charging; listed prices exclude VAT; caching can lower repeated-work consumption.",
+          "topic_tags": [
+            "pricing"
+          ],
+          "claim_status": "reported",
+          "data_origin": "public_research",
+          "customer_id": null,
+          "extracted_at": null,
+          "research": {
+            "source_url": "https://viktor.com/pricing",
+            "publication_date": null,
+            "retrieval_date": "2026-12-19",
+            "evidence_type": "vendor_documented",
+            "source_locator": "How credits work and FAQ",
+            "conflict_group": null,
+            "review_reference": null,
+            "confirmed_churn": null,
+            "synthetic": false
+          },
+          "contradicting_evidence_ids": []
+        }
+      },
+      {
+        "kind": "evidence",
+        "raw": {
+          "evidence_id": "VKT-E005",
+          "source_id": "VKT-S002",
+          "source_url": "https://viktor.com/docs/plans-and-credits",
+          "publication_date": null,
+          "retrieval_date": "2026-12-19",
+          "topic": "pricing",
+          "sentiment": "neutral",
+          "evidence_type": "vendor_documented",
+          "observation": "Starter allowance varies by signup route; work pauses on depletion and starter cannot buy top-ups or roll over.",
+          "source_locator": "Starter credits",
+          "conflict_group": null,
+          "review_reference": null,
+          "confirmed_churn": null,
+          "synthetic": false,
+          "claim": "Starter allowance varies by signup route; work pauses on depletion and starter cannot buy top-ups or roll over.",
+          "topic_tags": [
+            "pricing"
+          ],
+          "claim_status": "reported",
+          "data_origin": "public_research",
+          "customer_id": null,
+          "extracted_at": null,
+          "research": {
+            "source_url": "https://viktor.com/docs/plans-and-credits",
+            "publication_date": null,
+            "retrieval_date": "2026-12-19",
+            "evidence_type": "vendor_documented",
+            "source_locator": "Starter credits",
+            "conflict_group": null,
+            "review_reference": null,
+            "confirmed_churn": null,
+            "synthetic": false
+          },
+          "contradicting_evidence_ids": []
+        }
+      },
+      {
+        "kind": "evidence",
+        "raw": {
+          "evidence_id": "VKT-E006",
+          "source_id": "VKT-S002",
+          "source_url": "https://viktor.com/docs/plans-and-credits",
+          "publication_date": null,
+          "retrieval_date": "2026-12-19",
+          "topic": "pricing",
+          "sentiment": "neutral",
+          "evidence_type": "vendor_documented",
+          "observation": "Credit spend order is rollover, current plan, purchased top-ups, then rewards. Rollover expires after one further billing period; purchased/reward credits do not expire.",
+          "source_locator": "Credit types and rollover",
+          "conflict_group": null,
+          "review_reference": null,
+          "confirmed_churn": null,
+          "synthetic": false,
+          "claim": "Credit spend order is rollover, current plan, purchased top-ups, then rewards. Rollover expires after one further billing period; purchased/reward credits do not expire.",
+          "topic_tags": [
+            "pricing"
+          ],
+          "claim_status": "reported",
+          "data_origin": "public_research",
+          "customer_id": null,
+          "extracted_at": null,
+          "research": {
+            "source_url": "https://viktor.com/docs/plans-and-credits",
+            "publication_date": null,
+            "retrieval_date": "2026-12-19",
+            "evidence_type": "vendor_documented",
+            "source_locator": "Credit types and rollover",
+            "conflict_group": null,
+            "review_reference": null,
+            "confirmed_churn": null,
+            "synthetic": false
+          },
+          "contradicting_evidence_ids": []
+        }
+      },
+      {
+        "kind": "evidence",
+        "raw": {
+          "evidence_id": "VKT-E007",
+          "source_id": "VKT-S002",
+          "source_url": "https://viktor.com/docs/plans-and-credits",
+          "publication_date": null,
+          "retrieval_date": "2026-12-19",
+          "topic": "limitations",
+          "sentiment": "neutral",
+          "evidence_type": "vendor_documented",
+          "observation": "Tool/API rate multipliers relative to entry are 0.5x free, 1x entry below 80k monthly credits, 2x at 80k–<300k, 4x at ≥300k, 8x enterprise.",
+          "source_locator": "Rate limits",
+          "conflict_group": null,
+          "review_reference": null,
+          "confirmed_churn": null,
+          "synthetic": false,
+          "claim": "Tool/API rate multipliers relative to entry are 0.5x free, 1x entry below 80k monthly credits, 2x at 80k–<300k, 4x at ≥300k, 8x enterprise.",
+          "topic_tags": [
+            "limitations"
+          ],
+          "claim_status": "reported",
+          "data_origin": "public_research",
+          "customer_id": null,
+          "extracted_at": null,
+          "research": {
+            "source_url": "https://viktor.com/docs/plans-and-credits",
+            "publication_date": null,
+            "retrieval_date": "2026-12-19",
+            "evidence_type": "vendor_documented",
+            "source_locator": "Rate limits",
+            "conflict_group": null,
+            "review_reference": null,
+            "confirmed_churn": null,
+            "synthetic": false
+          },
+          "contradicting_evidence_ids": []
+        }
+      },
+      {
+        "kind": "evidence",
+        "raw": {
+          "evidence_id": "VKT-E008",
+          "source_id": "VKT-S003",
+          "source_url": "https://viktor.com/docs/check-usage",
+          "publication_date": null,
+          "retrieval_date": "2026-12-19",
+          "topic": "telemetry",
+          "sentiment": "neutral",
+          "evidence_type": "vendor_documented",
+          "observation": "Member profile exposes credits used, threads, routine runs, active days and model information; admins can inspect workplace spend by period and may see teammate, routine and Space breakdowns.",
+          "source_locator": "Usage sections",
+          "conflict_group": null,
+          "review_reference": null,
+          "confirmed_churn": null,
+          "synthetic": false,
+          "claim": "Member profile exposes credits used, threads, routine runs, active days and model information; admins can inspect workplace spend by period and may see teammate, routine and Space breakdowns.",
+          "topic_tags": [
+            "telemetry"
+          ],
+          "claim_status": "reported",
+          "data_origin": "public_research",
+          "customer_id": null,
+          "extracted_at": null,
+          "research": {
+            "source_url": "https://viktor.com/docs/check-usage",
+            "publication_date": null,
+            "retrieval_date": "2026-12-19",
+            "evidence_type": "vendor_documented",
+            "source_locator": "Usage sections",
+            "conflict_group": null,
+            "review_reference": null,
+            "confirmed_churn": null,
+            "synthetic": false
+          },
+          "contradicting_evidence_ids": []
+        }
+      },
+      {
+        "kind": "evidence",
+        "raw": {
+          "evidence_id": "VKT-E009",
+          "source_id": "VKT-S003",
+          "source_url": "https://viktor.com/docs/check-usage",
+          "publication_date": null,
+          "retrieval_date": "2026-12-19",
+          "topic": "telemetry",
+          "sentiment": "neutral",
+          "evidence_type": "vendor_documented",
+          "observation": "Usage alerts trigger at 70% and 90% for payer/admin; auto-top-up workspaces do not receive them.",
+          "source_locator": "Usage alerts",
+          "conflict_group": null,
+          "review_reference": null,
+          "confirmed_churn": null,
+          "synthetic": false,
+          "claim": "Usage alerts trigger at 70% and 90% for payer/admin; auto-top-up workspaces do not receive them.",
+          "topic_tags": [
+            "telemetry"
+          ],
+          "claim_status": "reported",
+          "data_origin": "public_research",
+          "customer_id": null,
+          "extracted_at": null,
+          "research": {
+            "source_url": "https://viktor.com/docs/check-usage",
+            "publication_date": null,
+            "retrieval_date": "2026-12-19",
+            "evidence_type": "vendor_documented",
+            "source_locator": "Usage alerts",
+            "conflict_group": null,
+            "review_reference": null,
+            "confirmed_churn": null,
+            "synthetic": false
+          },
+          "contradicting_evidence_ids": []
+        }
+      },
+      {
+        "kind": "evidence",
+        "raw": {
+          "evidence_id": "VKT-E010",
+          "source_id": "VKT-S003",
+          "source_url": "https://viktor.com/docs/check-usage",
+          "publication_date": null,
+          "retrieval_date": "2026-12-19",
+          "topic": "limitations",
+          "sentiment": "neutral",
+          "evidence_type": "vendor_documented",
+          "observation": "Chat can inspect balances and usage but has no ready-made runout forecast; changing billing requires the billing interface.",
+          "source_locator": "Ask Viktor in chat",
+          "conflict_group": null,
+          "review_reference": null,
+          "confirmed_churn": null,
+          "synthetic": false,
+          "claim": "Chat can inspect balances and usage but has no ready-made runout forecast; changing billing requires the billing interface.",
+          "topic_tags": [
+            "limitations"
+          ],
+          "claim_status": "reported",
+          "data_origin": "public_research",
+          "customer_id": null,
+          "extracted_at": null,
+          "research": {
+            "source_url": "https://viktor.com/docs/check-usage",
+            "publication_date": null,
+            "retrieval_date": "2026-12-19",
+            "evidence_type": "vendor_documented",
+            "source_locator": "Ask Viktor in chat",
+            "conflict_group": null,
+            "review_reference": null,
+            "confirmed_churn": null,
+            "synthetic": false
+          },
+          "contradicting_evidence_ids": []
+        }
+      },
+      {
+        "kind": "evidence",
+        "raw": {
+          "evidence_id": "VKT-E011",
+          "source_id": "VKT-S004",
+          "source_url": "https://viktor.com/docs/what-viktor-can-do",
+          "publication_date": null,
+          "retrieval_date": "2026-12-19",
+          "topic": "product",
+          "sentiment": "neutral",
+          "evidence_type": "vendor_documented",
+          "observation": "Viktor can create reports and decks, generate media, transcribe, browse sites without integrations, and propose GitHub changes via pull requests.",
+          "source_locator": "Capabilities",
+          "conflict_group": null,
+          "review_reference": null,
+          "confirmed_churn": null,
+          "synthetic": false,
+          "claim": "Viktor can create reports and decks, generate media, transcribe, browse sites without integrations, and propose GitHub changes via pull requests.",
+          "topic_tags": [
+            "product"
+          ],
+          "claim_status": "reported",
+          "data_origin": "public_research",
+          "customer_id": null,
+          "extracted_at": null,
+          "research": {
+            "source_url": "https://viktor.com/docs/what-viktor-can-do",
+            "publication_date": null,
+            "retrieval_date": "2026-12-19",
+            "evidence_type": "vendor_documented",
+            "source_locator": "Capabilities",
+            "conflict_group": null,
+            "review_reference": null,
+            "confirmed_churn": null,
+            "synthetic": false
+          },
+          "contradicting_evidence_ids": []
+        }
+      },
+      {
+        "kind": "evidence",
+        "raw": {
+          "evidence_id": "VKT-E012",
+          "source_id": "VKT-S004",
+          "source_url": "https://viktor.com/docs/what-viktor-can-do",
+          "publication_date": null,
+          "retrieval_date": "2026-12-19",
+          "topic": "limitations",
+          "sentiment": "neutral",
+          "evidence_type": "vendor_documented",
+          "observation": "GitHub work is constrained by authorized repository access; drawn PDF signatures are not certified digital signatures; helpers are normally read/research only.",
+          "source_locator": "Limits and common problems",
+          "conflict_group": null,
+          "review_reference": null,
+          "confirmed_churn": null,
+          "synthetic": false,
+          "claim": "GitHub work is constrained by authorized repository access; drawn PDF signatures are not certified digital signatures; helpers are normally read/research only.",
+          "topic_tags": [
+            "limitations"
+          ],
+          "claim_status": "reported",
+          "data_origin": "public_research",
+          "customer_id": null,
+          "extracted_at": null,
+          "research": {
+            "source_url": "https://viktor.com/docs/what-viktor-can-do",
+            "publication_date": null,
+            "retrieval_date": "2026-12-19",
+            "evidence_type": "vendor_documented",
+            "source_locator": "Limits and common problems",
+            "conflict_group": null,
+            "review_reference": null,
+            "confirmed_churn": null,
+            "synthetic": false
+          },
+          "contradicting_evidence_ids": []
+        }
+      },
+      {
+        "kind": "evidence",
+        "raw": {
+          "evidence_id": "VKT-E013",
+          "source_id": "VKT-S005",
+          "source_url": "https://viktor.com/blog/how-to-optimize-viktor-credits",
+          "publication_date": null,
+          "retrieval_date": "2026-12-19",
+          "topic": "telemetry",
+          "sentiment": "neutral",
+          "evidence_type": "vendor_documented",
+          "observation": "Usage views support drilldown into conversations, scheduled runs, and daily integration charges; parent totals include helper costs, so summing both doubles expenditure.",
+          "source_locator": "Find what used credits",
+          "conflict_group": null,
+          "review_reference": null,
+          "confirmed_churn": null,
+          "synthetic": false,
+          "claim": "Usage views support drilldown into conversations, scheduled runs, and daily integration charges; parent totals include helper costs, so summing both doubles expenditure.",
+          "topic_tags": [
+            "telemetry"
+          ],
+          "claim_status": "reported",
+          "data_origin": "public_research",
+          "customer_id": null,
+          "extracted_at": null,
+          "research": {
+            "source_url": "https://viktor.com/blog/how-to-optimize-viktor-credits",
+            "publication_date": null,
+            "retrieval_date": "2026-12-19",
+            "evidence_type": "vendor_documented",
+            "source_locator": "Find what used credits",
+            "conflict_group": null,
+            "review_reference": null,
+            "confirmed_churn": null,
+            "synthetic": false
+          },
+          "contradicting_evidence_ids": []
+        }
+      },
+      {
+        "kind": "evidence",
+        "raw": {
+          "evidence_id": "VKT-E014",
+          "source_id": "VKT-S005",
+          "source_url": "https://viktor.com/blog/how-to-optimize-viktor-credits",
+          "publication_date": null,
+          "retrieval_date": "2026-12-19",
+          "topic": "limitations",
+          "sentiment": "neutral",
+          "evidence_type": "vendor_documented",
+          "observation": "Routine transcripts are limited to creators even if another user is admin; charged integrations may be aggregated daily.",
+          "source_locator": "Usage investigation",
+          "conflict_group": null,
+          "review_reference": null,
+          "confirmed_churn": null,
+          "synthetic": false,
+          "claim": "Routine transcripts are limited to creators even if another user is admin; charged integrations may be aggregated daily.",
+          "topic_tags": [
+            "limitations"
+          ],
+          "claim_status": "reported",
+          "data_origin": "public_research",
+          "customer_id": null,
+          "extracted_at": null,
+          "research": {
+            "source_url": "https://viktor.com/blog/how-to-optimize-viktor-credits",
+            "publication_date": null,
+            "retrieval_date": "2026-12-19",
+            "evidence_type": "vendor_documented",
+            "source_locator": "Usage investigation",
+            "conflict_group": null,
+            "review_reference": null,
+            "confirmed_churn": null,
+            "synthetic": false
+          },
+          "contradicting_evidence_ids": []
+        }
+      },
+      {
+        "kind": "evidence",
+        "raw": {
+          "evidence_id": "VKT-E015",
+          "source_id": "VKT-S005",
+          "source_url": "https://viktor.com/blog/how-to-optimize-viktor-credits",
+          "publication_date": null,
+          "retrieval_date": "2026-12-19",
+          "topic": "workflows",
+          "sentiment": "neutral",
+          "evidence_type": "vendor_documented",
+          "observation": "Vendor suggests comparing equally scoped run periods, reducing excessive frequency, checking output usefulness, and testing cheaper models; inexpensive runs needing repair may be inefficient.",
+          "source_locator": "Scheduled report example and optimization guidance",
+          "conflict_group": null,
+          "review_reference": null,
+          "confirmed_churn": null,
+          "synthetic": false,
+          "claim": "Vendor suggests comparing equally scoped run periods, reducing excessive frequency, checking output usefulness, and testing cheaper models; inexpensive runs needing repair may be inefficient.",
+          "topic_tags": [
+            "workflows"
+          ],
+          "claim_status": "reported",
+          "data_origin": "public_research",
+          "customer_id": null,
+          "extracted_at": null,
+          "research": {
+            "source_url": "https://viktor.com/blog/how-to-optimize-viktor-credits",
+            "publication_date": null,
+            "retrieval_date": "2026-12-19",
+            "evidence_type": "vendor_documented",
+            "source_locator": "Scheduled report example and optimization guidance",
+            "conflict_group": null,
+            "review_reference": null,
+            "confirmed_churn": null,
+            "synthetic": false
+          },
+          "contradicting_evidence_ids": []
+        }
+      },
+      {
+        "kind": "evidence",
+        "raw": {
+          "evidence_id": "VKT-E016",
+          "source_id": "VKT-S005",
+          "source_url": "https://viktor.com/blog/how-to-optimize-viktor-credits",
+          "publication_date": null,
+          "retrieval_date": "2026-12-19",
+          "topic": "limitations",
+          "sentiment": "neutral",
+          "evidence_type": "vendor_documented",
+          "observation": "Failed-run review can be requested; dissatisfaction or unclear prompting alone does not establish a refund. Auto-top-up cap is not a cap on all workspace charges.",
+          "source_locator": "Refund/controls sections",
+          "conflict_group": null,
+          "review_reference": null,
+          "confirmed_churn": null,
+          "synthetic": false,
+          "claim": "Failed-run review can be requested; dissatisfaction or unclear prompting alone does not establish a refund. Auto-top-up cap is not a cap on all workspace charges.",
+          "topic_tags": [
+            "limitations"
+          ],
+          "claim_status": "reported",
+          "data_origin": "public_research",
+          "customer_id": null,
+          "extracted_at": null,
+          "research": {
+            "source_url": "https://viktor.com/blog/how-to-optimize-viktor-credits",
+            "publication_date": null,
+            "retrieval_date": "2026-12-19",
+            "evidence_type": "vendor_documented",
+            "source_locator": "Refund/controls sections",
+            "conflict_group": null,
+            "review_reference": null,
+            "confirmed_churn": null,
+            "synthetic": false
+          },
+          "contradicting_evidence_ids": []
+        }
+      },
+      {
+        "kind": "evidence",
+        "raw": {
+          "evidence_id": "VKT-E017",
+          "source_id": "VKT-S006",
+          "source_url": "https://viktor.com/enterprise",
+          "publication_date": null,
+          "retrieval_date": "2026-12-19",
+          "topic": "limitations",
+          "sentiment": "neutral",
+          "evidence_type": "vendor_documented",
+          "observation": "Configurable retention is not currently offered on enterprise page; discuss specific data location requirements with sales.",
+          "source_locator": "Retention roadmap",
+          "conflict_group": null,
+          "review_reference": null,
+          "confirmed_churn": null,
+          "synthetic": false,
+          "claim": "Configurable retention is not currently offered on enterprise page; discuss specific data location requirements with sales.",
+          "topic_tags": [
+            "limitations"
+          ],
+          "claim_status": "reported",
+          "data_origin": "public_research",
+          "customer_id": null,
+          "extracted_at": null,
+          "research": {
+            "source_url": "https://viktor.com/enterprise",
+            "publication_date": null,
+            "retrieval_date": "2026-12-19",
+            "evidence_type": "vendor_documented",
+            "source_locator": "Retention roadmap",
+            "conflict_group": null,
+            "review_reference": null,
+            "confirmed_churn": null,
+            "synthetic": false
+          },
+          "contradicting_evidence_ids": []
+        }
+      },
+      {
+        "kind": "evidence",
+        "raw": {
+          "evidence_id": "VKT-E018",
+          "source_id": "VKT-S006",
+          "source_url": "https://viktor.com/enterprise",
+          "publication_date": null,
+          "retrieval_date": "2026-12-19",
+          "topic": "telemetry",
+          "sentiment": "neutral",
+          "evidence_type": "vendor_documented",
+          "observation": "Viktor says its team can prepare usage reports from admin data for procurement and adoption reviews.",
+          "source_locator": "Usage reporting",
+          "conflict_group": null,
+          "review_reference": null,
+          "confirmed_churn": null,
+          "synthetic": false,
+          "claim": "Viktor says its team can prepare usage reports from admin data for procurement and adoption reviews.",
+          "topic_tags": [
+            "telemetry"
+          ],
+          "claim_status": "reported",
+          "data_origin": "public_research",
+          "customer_id": null,
+          "extracted_at": null,
+          "research": {
+            "source_url": "https://viktor.com/enterprise",
+            "publication_date": null,
+            "retrieval_date": "2026-12-19",
+            "evidence_type": "vendor_documented",
+            "source_locator": "Usage reporting",
+            "conflict_group": null,
+            "review_reference": null,
+            "confirmed_churn": null,
+            "synthetic": false
+          },
+          "contradicting_evidence_ids": []
+        }
+      },
+      {
+        "kind": "evidence",
+        "raw": {
+          "evidence_id": "VKT-E019",
+          "source_id": "VKT-S007",
+          "source_url": "https://viktor.com/docs/approvals",
+          "publication_date": null,
+          "retrieval_date": "2026-12-19",
+          "topic": "product",
+          "sentiment": "neutral",
+          "evidence_type": "vendor_documented",
+          "observation": "Certain workspace actions always require approval; integration-specific requirements can be configured, including persistent approval where permitted.",
+          "source_locator": "Which actions need approval",
+          "conflict_group": null,
+          "review_reference": null,
+          "confirmed_churn": null,
+          "synthetic": false,
+          "claim": "Certain workspace actions always require approval; integration-specific requirements can be configured, including persistent approval where permitted.",
+          "topic_tags": [
+            "product"
+          ],
+          "claim_status": "reported",
+          "data_origin": "public_research",
+          "customer_id": null,
+          "extracted_at": null,
+          "research": {
+            "source_url": "https://viktor.com/docs/approvals",
+            "publication_date": null,
+            "retrieval_date": "2026-12-19",
+            "evidence_type": "vendor_documented",
+            "source_locator": "Which actions need approval",
+            "conflict_group": null,
+            "review_reference": null,
+            "confirmed_churn": null,
+            "synthetic": false
+          },
+          "contradicting_evidence_ids": []
+        }
+      },
+      {
+        "kind": "evidence",
+        "raw": {
+          "evidence_id": "VKT-E020",
+          "source_id": "VKT-S008",
+          "source_url": "https://viktor.com/docs/connect-your-tools",
+          "publication_date": null,
+          "retrieval_date": "2026-12-19",
+          "topic": "integrations",
+          "sentiment": "neutral",
+          "evidence_type": "vendor_documented",
+          "observation": "Tools are connected through app sign-in, with access choices for personal or shared connections; defaults vary across apps and workspace types.",
+          "source_locator": "Connect and access",
+          "conflict_group": null,
+          "review_reference": null,
+          "confirmed_churn": null,
+          "synthetic": false,
+          "claim": "Tools are connected through app sign-in, with access choices for personal or shared connections; defaults vary across apps and workspace types.",
+          "topic_tags": [
+            "integrations"
+          ],
+          "claim_status": "reported",
+          "data_origin": "public_research",
+          "customer_id": null,
+          "extracted_at": null,
+          "research": {
+            "source_url": "https://viktor.com/docs/connect-your-tools",
+            "publication_date": null,
+            "retrieval_date": "2026-12-19",
+            "evidence_type": "vendor_documented",
+            "source_locator": "Connect and access",
+            "conflict_group": null,
+            "review_reference": null,
+            "confirmed_churn": null,
+            "synthetic": false
+          },
+          "contradicting_evidence_ids": []
+        }
+      },
+      {
+        "kind": "evidence",
+        "raw": {
+          "evidence_id": "VKT-E021",
+          "source_id": "VKT-S009",
+          "source_url": "https://viktor.com/integrations",
+          "publication_date": null,
+          "retrieval_date": "2026-12-19",
+          "topic": "integrations",
+          "sentiment": "neutral",
+          "evidence_type": "vendor_documented",
+          "observation": "Advertises 9,800+ tools via managed connectors and custom connections; directory includes CRM, marketing, productivity, payments, HR, engineering, ecommerce and support.",
+          "source_locator": "Directory",
+          "conflict_group": "integration_count_versions",
+          "review_reference": null,
+          "confirmed_churn": null,
+          "synthetic": false,
+          "claim": "Advertises 9,800+ tools via managed connectors and custom connections; directory includes CRM, marketing, productivity, payments, HR, engineering, ecommerce and support.",
+          "topic_tags": [
+            "integrations"
+          ],
+          "claim_status": "reported",
+          "data_origin": "public_research",
+          "customer_id": null,
+          "extracted_at": null,
+          "research": {
+            "source_url": "https://viktor.com/integrations",
+            "publication_date": null,
+            "retrieval_date": "2026-12-19",
+            "evidence_type": "vendor_documented",
+            "source_locator": "Directory",
+            "conflict_group": "integration_count_versions",
+            "review_reference": null,
+            "confirmed_churn": null,
+            "synthetic": false
+          },
+          "contradicting_evidence_ids": []
+        }
+      },
+      {
+        "kind": "evidence",
+        "raw": {
+          "evidence_id": "VKT-E022",
+          "source_id": "VKT-S010",
+          "source_url": "https://viktor.com/",
+          "publication_date": null,
+          "retrieval_date": "2026-12-19",
+          "topic": "product",
+          "sentiment": "neutral",
+          "evidence_type": "vendor_documented",
+          "observation": "Positioned as a shared workspace AI employee with cloud execution, chat interfaces, email and standalone apps; also advertises Jobs and Code.",
+          "source_locator": "Homepage FAQ",
+          "conflict_group": null,
+          "review_reference": null,
+          "confirmed_churn": null,
+          "synthetic": false,
+          "claim": "Positioned as a shared workspace AI employee with cloud execution, chat interfaces, email and standalone apps; also advertises Jobs and Code.",
+          "topic_tags": [
+            "product"
+          ],
+          "claim_status": "reported",
+          "data_origin": "public_research",
+          "customer_id": null,
+          "extracted_at": null,
+          "research": {
+            "source_url": "https://viktor.com/",
+            "publication_date": null,
+            "retrieval_date": "2026-12-19",
+            "evidence_type": "vendor_documented",
+            "source_locator": "Homepage FAQ",
+            "conflict_group": null,
+            "review_reference": null,
+            "confirmed_churn": null,
+            "synthetic": false
+          },
+          "contradicting_evidence_ids": []
+        }
+      },
+      {
+        "kind": "evidence",
+        "raw": {
+          "evidence_id": "VKT-E023",
+          "source_id": "VKT-S010",
+          "source_url": "https://viktor.com/",
+          "publication_date": null,
+          "retrieval_date": "2026-12-19",
+          "topic": "integrations",
+          "sentiment": "neutral",
+          "evidence_type": "vendor_documented",
+          "observation": "Examples named include Salesforce, HubSpot, Notion, Jira, Linear, Stripe, GitHub and Google Drive.",
+          "source_locator": "Homepage FAQ",
+          "conflict_group": null,
+          "review_reference": null,
+          "confirmed_churn": null,
+          "synthetic": false,
+          "claim": "Examples named include Salesforce, HubSpot, Notion, Jira, Linear, Stripe, GitHub and Google Drive.",
+          "topic_tags": [
+            "integrations"
+          ],
+          "claim_status": "reported",
+          "data_origin": "public_research",
+          "customer_id": null,
+          "extracted_at": null,
+          "research": {
+            "source_url": "https://viktor.com/",
+            "publication_date": null,
+            "retrieval_date": "2026-12-19",
+            "evidence_type": "vendor_documented",
+            "source_locator": "Homepage FAQ",
+            "conflict_group": null,
+            "review_reference": null,
+            "confirmed_churn": null,
+            "synthetic": false
+          },
+          "contradicting_evidence_ids": []
+        }
+      },
+      {
+        "kind": "evidence",
+        "raw": {
+          "evidence_id": "VKT-E024",
+          "source_id": "VKT-S011",
+          "source_url": "https://viktor.com/business",
+          "publication_date": null,
+          "retrieval_date": "2026-12-19",
+          "topic": "segments",
+          "sentiment": "neutral",
+          "evidence_type": "vendor_documented",
+          "observation": "Small and growing businesses can start without minimum seat count and gradually add colleagues and tools.",
+          "source_locator": "FAQ",
+          "conflict_group": null,
+          "review_reference": null,
+          "confirmed_churn": null,
+          "synthetic": false,
+          "claim": "Small and growing businesses can start without minimum seat count and gradually add colleagues and tools.",
+          "topic_tags": [
+            "segments"
+          ],
+          "claim_status": "reported",
+          "data_origin": "public_research",
+          "customer_id": null,
+          "extracted_at": null,
+          "research": {
+            "source_url": "https://viktor.com/business",
+            "publication_date": null,
+            "retrieval_date": "2026-12-19",
+            "evidence_type": "vendor_documented",
+            "source_locator": "FAQ",
+            "conflict_group": null,
+            "review_reference": null,
+            "confirmed_churn": null,
+            "synthetic": false
+          },
+          "contradicting_evidence_ids": []
+        }
+      },
+      {
+        "kind": "evidence",
+        "raw": {
+          "evidence_id": "VKT-E025",
+          "source_id": "VKT-S012",
+          "source_url": "https://viktor.com/blog/viktor-series-b",
+          "publication_date": "2026-12-07",
+          "retrieval_date": "2026-12-19",
+          "topic": "business",
+          "sentiment": "neutral",
+          "evidence_type": "vendor_claim",
+          "observation": "Founder reports 80,000+ signed-up teams by Dec 7 and $100m Series B at $2bn valuation; signed-up teams are not paying accounts.",
+          "source_locator": "Founder post",
+          "conflict_group": null,
+          "review_reference": null,
+          "confirmed_churn": null,
+          "synthetic": false,
+          "claim": "Founder reports 80,000+ signed-up teams by Dec 7 and $100m Series B at $2bn valuation; signed-up teams are not paying accounts.",
+          "topic_tags": [
+            "business"
+          ],
+          "claim_status": "reported",
+          "data_origin": "public_research",
+          "customer_id": null,
+          "extracted_at": null,
+          "research": {
+            "source_url": "https://viktor.com/blog/viktor-series-b",
+            "publication_date": "2026-12-07",
+            "retrieval_date": "2026-12-19",
+            "evidence_type": "vendor_claim",
+            "source_locator": "Founder post",
+            "conflict_group": null,
+            "review_reference": null,
+            "confirmed_churn": null,
+            "synthetic": false
+          },
+          "contradicting_evidence_ids": []
+        }
+      },
+      {
+        "kind": "evidence",
+        "raw": {
+          "evidence_id": "VKT-E026",
+          "source_id": "VKT-S012",
+          "source_url": "https://viktor.com/blog/viktor-series-b",
+          "publication_date": "2026-12-07",
+          "retrieval_date": "2026-12-19",
+          "topic": "business",
+          "sentiment": "negative",
+          "evidence_type": "vendor_claim",
+          "observation": "Predecessor email agent Jace had uneconomic cost growth because it ran on every incoming email; this is historical and not a claim about Viktor margins.",
+          "source_locator": "Origin story",
+          "conflict_group": null,
+          "review_reference": null,
+          "confirmed_churn": null,
+          "synthetic": false,
+          "claim": "Predecessor email agent Jace had uneconomic cost growth because it ran on every incoming email; this is historical and not a claim about Viktor margins.",
+          "topic_tags": [
+            "business"
+          ],
+          "claim_status": "reported",
+          "data_origin": "public_research",
+          "customer_id": null,
+          "extracted_at": null,
+          "research": {
+            "source_url": "https://viktor.com/blog/viktor-series-b",
+            "publication_date": "2026-12-07",
+            "retrieval_date": "2026-12-19",
+            "evidence_type": "vendor_claim",
+            "source_locator": "Origin story",
+            "conflict_group": null,
+            "review_reference": null,
+            "confirmed_churn": null,
+            "synthetic": false
+          },
+          "contradicting_evidence_ids": []
+        }
+      },
+      {
+        "kind": "evidence",
+        "raw": {
+          "evidence_id": "VKT-E027",
+          "source_id": "VKT-S012",
+          "source_url": "https://viktor.com/blog/viktor-series-b",
+          "publication_date": "2026-12-07",
+          "retrieval_date": "2026-12-19",
+          "topic": "product",
+          "sentiment": "neutral",
+          "evidence_type": "vendor_claim",
+          "observation": "New Jobs feature is framed as delegating sustained business outcomes rather than isolated tasks.",
+          "source_locator": "What comes next",
+          "conflict_group": null,
+          "review_reference": null,
+          "confirmed_churn": null,
+          "synthetic": false,
+          "claim": "New Jobs feature is framed as delegating sustained business outcomes rather than isolated tasks.",
+          "topic_tags": [
+            "product"
+          ],
+          "claim_status": "reported",
+          "data_origin": "public_research",
+          "customer_id": null,
+          "extracted_at": null,
+          "research": {
+            "source_url": "https://viktor.com/blog/viktor-series-b",
+            "publication_date": "2026-12-07",
+            "retrieval_date": "2026-12-19",
+            "evidence_type": "vendor_claim",
+            "source_locator": "What comes next",
+            "conflict_group": null,
+            "review_reference": null,
+            "confirmed_churn": null,
+            "synthetic": false
+          },
+          "contradicting_evidence_ids": []
+        }
+      },
+      {
+        "kind": "evidence",
+        "raw": {
+          "evidence_id": "VKT-E028",
+          "source_id": "VKT-S013",
+          "source_url": "https://viktor.com/changelog",
+          "publication_date": null,
+          "retrieval_date": "2026-12-19",
+          "topic": "changelog",
+          "sentiment": "neutral",
+          "evidence_type": "vendor_documented",
+          "observation": "Dec 7–13 changelog introduces an option to require approval for Gmail/Outlook sends and renames Scheduled tasks to Routines.",
+          "source_locator": "Dec 7–13 release",
+          "conflict_group": null,
+          "review_reference": null,
+          "confirmed_churn": null,
+          "synthetic": false,
+          "claim": "Dec 7–13 changelog introduces an option to require approval for Gmail/Outlook sends and renames Scheduled tasks to Routines.",
+          "topic_tags": [
+            "changelog"
+          ],
+          "claim_status": "reported",
+          "data_origin": "public_research",
+          "customer_id": null,
+          "extracted_at": null,
+          "research": {
+            "source_url": "https://viktor.com/changelog",
+            "publication_date": null,
+            "retrieval_date": "2026-12-19",
+            "evidence_type": "vendor_documented",
+            "source_locator": "Dec 7–13 release",
+            "conflict_group": null,
+            "review_reference": null,
+            "confirmed_churn": null,
+            "synthetic": false
+          },
+          "contradicting_evidence_ids": []
+        }
+      },
+      {
+        "kind": "evidence",
+        "raw": {
+          "evidence_id": "VKT-E029",
+          "source_id": "VKT-S014",
+          "source_url": "https://v2.slack.com/marketplace/A0A2VN5TR5K-viktor",
+          "publication_date": null,
+          "retrieval_date": "2026-12-19",
+          "topic": "integrations",
+          "sentiment": "neutral",
+          "evidence_type": "vendor_claim",
+          "observation": "Slack marketplace text describes over 3,200 tools, paid plans beginning at $50, shared channel context and permission boundaries.",
+          "source_locator": "Listing description",
+          "conflict_group": "integration_count_versions",
+          "review_reference": null,
+          "confirmed_churn": null,
+          "synthetic": false,
+          "claim": "Slack marketplace text describes over 3,200 tools, paid plans beginning at $50, shared channel context and permission boundaries.",
+          "topic_tags": [
+            "integrations"
+          ],
+          "claim_status": "reported",
+          "data_origin": "public_research",
+          "customer_id": null,
+          "extracted_at": null,
+          "research": {
+            "source_url": "https://v2.slack.com/marketplace/A0A2VN5TR5K-viktor",
+            "publication_date": null,
+            "retrieval_date": "2026-12-19",
+            "evidence_type": "vendor_claim",
+            "source_locator": "Listing description",
+            "conflict_group": "integration_count_versions",
+            "review_reference": null,
+            "confirmed_churn": null,
+            "synthetic": false
+          },
+          "contradicting_evidence_ids": []
+        }
+      },
+      {
+        "kind": "evidence",
+        "raw": {
+          "evidence_id": "VKT-E030",
+          "source_id": "VKT-S015",
+          "source_url": "https://viktor.com/case-study",
+          "publication_date": null,
+          "retrieval_date": "2026-12-19",
+          "topic": "case_studies",
+          "sentiment": "positive",
+          "evidence_type": "vendor_selected_case",
+          "observation": "Retrieved catalogue lists 13 stories covering ecommerce, operations, media/content, founders and power users.",
+          "source_locator": "All customer stories",
+          "conflict_group": null,
+          "review_reference": null,
+          "confirmed_churn": null,
+          "synthetic": false,
+          "claim": "Retrieved catalogue lists 13 stories covering ecommerce, operations, media/content, founders and power users.",
+          "topic_tags": [
+            "case_studies"
+          ],
+          "claim_status": "reported",
+          "data_origin": "public_research",
+          "customer_id": null,
+          "extracted_at": null,
+          "research": {
+            "source_url": "https://viktor.com/case-study",
+            "publication_date": null,
+            "retrieval_date": "2026-12-19",
+            "evidence_type": "vendor_selected_case",
+            "source_locator": "All customer stories",
+            "conflict_group": null,
+            "review_reference": null,
+            "confirmed_churn": null,
+            "synthetic": false
+          },
+          "contradicting_evidence_ids": []
+        }
+      },
+      {
+        "kind": "evidence",
+        "raw": {
+          "evidence_id": "VKT-E031",
+          "source_id": "VKT-S016",
+          "source_url": "https://viktor.com/case-study/element-turf",
+          "publication_date": null,
+          "retrieval_date": "2026-12-19",
+          "topic": "case_studies",
+          "sentiment": "positive",
+          "evidence_type": "vendor_selected_case",
+          "observation": "Element Turf reports 62 automated workflows across 15 tools within 2 weeks, including HR, inbox triage and SOP work.",
+          "source_locator": "Day one and problem",
+          "conflict_group": null,
+          "review_reference": null,
+          "confirmed_churn": null,
+          "synthetic": false,
+          "claim": "Element Turf reports 62 automated workflows across 15 tools within 2 weeks, including HR, inbox triage and SOP work.",
+          "topic_tags": [
+            "case_studies"
+          ],
+          "claim_status": "reported",
+          "data_origin": "public_research",
+          "customer_id": null,
+          "extracted_at": null,
+          "research": {
+            "source_url": "https://viktor.com/case-study/element-turf",
+            "publication_date": null,
+            "retrieval_date": "2026-12-19",
+            "evidence_type": "vendor_selected_case",
+            "source_locator": "Day one and problem",
+            "conflict_group": null,
+            "review_reference": null,
+            "confirmed_churn": null,
+            "synthetic": false
+          },
+          "contradicting_evidence_ids": []
+        }
+      },
+      {
+        "kind": "evidence",
+        "raw": {
+          "evidence_id": "VKT-E032",
+          "source_id": "VKT-S017",
+          "source_url": "https://viktor.com/case-study/hellobill",
+          "publication_date": null,
+          "retrieval_date": "2026-12-19",
+          "topic": "case_studies",
+          "sentiment": "positive",
+          "evidence_type": "incentivized_case",
+          "observation": "helloBill reports Slack-based alert analysis and scheduled/event-driven operations across departments. Credits provided for case participation.",
+          "source_locator": "Disclosure and setup",
+          "conflict_group": null,
+          "review_reference": null,
+          "confirmed_churn": null,
+          "synthetic": false,
+          "claim": "helloBill reports Slack-based alert analysis and scheduled/event-driven operations across departments. Credits provided for case participation.",
+          "topic_tags": [
+            "case_studies"
+          ],
+          "claim_status": "reported",
+          "data_origin": "public_research",
+          "customer_id": null,
+          "extracted_at": null,
+          "research": {
+            "source_url": "https://viktor.com/case-study/hellobill",
+            "publication_date": null,
+            "retrieval_date": "2026-12-19",
+            "evidence_type": "incentivized_case",
+            "source_locator": "Disclosure and setup",
+            "conflict_group": null,
+            "review_reference": null,
+            "confirmed_churn": null,
+            "synthetic": false
+          },
+          "contradicting_evidence_ids": []
+        }
+      },
+      {
+        "kind": "evidence",
+        "raw": {
+          "evidence_id": "VKT-E033",
+          "source_id": "VKT-S018",
+          "source_url": "https://viktor.com/case-study/twl",
+          "publication_date": "2026-05",
+          "retrieval_date": "2026-12-19",
+          "topic": "case_studies",
+          "sentiment": "positive",
+          "evidence_type": "vendor_selected_case",
+          "observation": "TWL reports 12 scheduled workflows in 8 channels within 15 days, replacing about 2 hours of manual work daily.",
+          "source_locator": "Scoreboard",
+          "conflict_group": null,
+          "review_reference": null,
+          "confirmed_churn": null,
+          "synthetic": false,
+          "claim": "TWL reports 12 scheduled workflows in 8 channels within 15 days, replacing about 2 hours of manual work daily.",
+          "topic_tags": [
+            "case_studies"
+          ],
+          "claim_status": "reported",
+          "data_origin": "public_research",
+          "customer_id": null,
+          "extracted_at": null,
+          "research": {
+            "source_url": "https://viktor.com/case-study/twl",
+            "publication_date": "2026-05",
+            "retrieval_date": "2026-12-19",
+            "evidence_type": "vendor_selected_case",
+            "source_locator": "Scoreboard",
+            "conflict_group": null,
+            "review_reference": null,
+            "confirmed_churn": null,
+            "synthetic": false
+          },
+          "contradicting_evidence_ids": []
+        }
+      },
+      {
+        "kind": "evidence",
+        "raw": {
+          "evidence_id": "VKT-E034",
+          "source_id": "VKT-S019",
+          "source_url": "https://viktor.com/case-study/true-classic",
+          "publication_date": null,
+          "retrieval_date": "2026-12-19",
+          "topic": "case_studies",
+          "sentiment": "positive",
+          "evidence_type": "vendor_selected_case",
+          "observation": "True Classic reports five teams using Viktor, competitor research in under an hour versus five days, and rights checks for 11,000 images.",
+          "source_locator": "Case headline and sections",
+          "conflict_group": null,
+          "review_reference": null,
+          "confirmed_churn": null,
+          "synthetic": false,
+          "claim": "True Classic reports five teams using Viktor, competitor research in under an hour versus five days, and rights checks for 11,000 images.",
+          "topic_tags": [
+            "case_studies"
+          ],
+          "claim_status": "reported",
+          "data_origin": "public_research",
+          "customer_id": null,
+          "extracted_at": null,
+          "research": {
+            "source_url": "https://viktor.com/case-study/true-classic",
+            "publication_date": null,
+            "retrieval_date": "2026-12-19",
+            "evidence_type": "vendor_selected_case",
+            "source_locator": "Case headline and sections",
+            "conflict_group": null,
+            "review_reference": null,
+            "confirmed_churn": null,
+            "synthetic": false
+          },
+          "contradicting_evidence_ids": []
+        }
+      },
+      {
+        "kind": "evidence",
+        "raw": {
+          "evidence_id": "VKT-E035",
+          "source_id": "VKT-S020",
+          "source_url": "https://viktor.com/case-study/hampton",
+          "publication_date": "2026-05",
+          "retrieval_date": "2026-12-19",
+          "topic": "case_studies",
+          "sentiment": "positive",
+          "evidence_type": "vendor_selected_case",
+          "observation": "Hampton reports 24 integrations, 26 automated workflows and 12 dashboards after 44 days; 18 staff accounts.",
+          "source_locator": "Older case snapshot",
+          "conflict_group": null,
+          "review_reference": null,
+          "confirmed_churn": null,
+          "synthetic": false,
+          "claim": "Hampton reports 24 integrations, 26 automated workflows and 12 dashboards after 44 days; 18 staff accounts.",
+          "topic_tags": [
+            "case_studies"
+          ],
+          "claim_status": "reported",
+          "data_origin": "public_research",
+          "customer_id": null,
+          "extracted_at": null,
+          "research": {
+            "source_url": "https://viktor.com/case-study/hampton",
+            "publication_date": "2026-05",
+            "retrieval_date": "2026-12-19",
+            "evidence_type": "vendor_selected_case",
+            "source_locator": "Older case snapshot",
+            "conflict_group": null,
+            "review_reference": null,
+            "confirmed_churn": null,
+            "synthetic": false
+          },
+          "contradicting_evidence_ids": []
+        }
+      },
+      {
+        "kind": "evidence",
+        "raw": {
+          "evidence_id": "VKT-E036",
+          "source_id": "VKT-S021",
+          "source_url": "https://viktor.com/case-study/alpha-signal",
+          "publication_date": "2026-05",
+          "retrieval_date": "2026-12-19",
+          "topic": "case_studies",
+          "sentiment": "positive",
+          "evidence_type": "vendor_selected_case",
+          "observation": "AlphaSignal reports 18 workflows in 67 days, beginning with prospect research in an eight-person team.",
+          "source_locator": "May case heading and adoption",
+          "conflict_group": null,
+          "review_reference": null,
+          "confirmed_churn": null,
+          "synthetic": false,
+          "claim": "AlphaSignal reports 18 workflows in 67 days, beginning with prospect research in an eight-person team.",
+          "topic_tags": [
+            "case_studies"
+          ],
+          "claim_status": "reported",
+          "data_origin": "public_research",
+          "customer_id": null,
+          "extracted_at": null,
+          "research": {
+            "source_url": "https://viktor.com/case-study/alpha-signal",
+            "publication_date": "2026-05",
+            "retrieval_date": "2026-12-19",
+            "evidence_type": "vendor_selected_case",
+            "source_locator": "May case heading and adoption",
+            "conflict_group": null,
+            "review_reference": null,
+            "confirmed_churn": null,
+            "synthetic": false
+          },
+          "contradicting_evidence_ids": []
+        }
+      },
+      {
+        "kind": "evidence",
+        "raw": {
+          "evidence_id": "VKT-E037",
+          "source_id": "VKT-S022",
+          "source_url": "https://viktor.com/case-study/o8",
+          "publication_date": null,
+          "retrieval_date": "2026-12-19",
+          "topic": "case_studies",
+          "sentiment": "positive",
+          "evidence_type": "vendor_selected_case",
+          "observation": "O8 describes recurring client-meeting agenda assembly from verified project context and human review before external delivery.",
+          "source_locator": "Meeting Agenda Builder",
+          "conflict_group": null,
+          "review_reference": null,
+          "confirmed_churn": null,
+          "synthetic": false,
+          "claim": "O8 describes recurring client-meeting agenda assembly from verified project context and human review before external delivery.",
+          "topic_tags": [
+            "case_studies"
+          ],
+          "claim_status": "reported",
+          "data_origin": "public_research",
+          "customer_id": null,
+          "extracted_at": null,
+          "research": {
+            "source_url": "https://viktor.com/case-study/o8",
+            "publication_date": null,
+            "retrieval_date": "2026-12-19",
+            "evidence_type": "vendor_selected_case",
+            "source_locator": "Meeting Agenda Builder",
+            "conflict_group": null,
+            "review_reference": null,
+            "confirmed_churn": null,
+            "synthetic": false
+          },
+          "contradicting_evidence_ids": []
+        }
+      },
+      {
+        "kind": "evidence",
+        "raw": {
+          "evidence_id": "VKT-E038",
+          "source_id": "VKT-S023",
+          "source_url": "https://www.g2.com/products/viktor-com/reviews",
+          "publication_date": null,
+          "retrieval_date": "2026-12-19",
+          "topic": "reviews",
+          "sentiment": "mixed",
+          "evidence_type": "platform_aggregate",
+          "observation": "G2 open snapshot shows 130 reviews, 127 small-business and 3 mid-market; platform-generated themes praise integrations and report credit expense, learning curve, inaccuracies, and disconnects.",
+          "source_locator": "Review aggregate and filters",
+          "conflict_group": "review_count_versions",
+          "review_reference": null,
+          "confirmed_churn": null,
+          "synthetic": false,
+          "claim": "G2 open snapshot shows 130 reviews, 127 small-business and 3 mid-market; platform-generated themes praise integrations and report credit expense, learning curve, inaccuracies, and disconnects.",
+          "topic_tags": [
+            "reviews"
+          ],
+          "claim_status": "reported",
+          "data_origin": "public_research",
+          "customer_id": null,
+          "extracted_at": null,
+          "research": {
+            "source_url": "https://www.g2.com/products/viktor-com/reviews",
+            "publication_date": null,
+            "retrieval_date": "2026-12-19",
+            "evidence_type": "platform_aggregate",
+            "source_locator": "Review aggregate and filters",
+            "conflict_group": "review_count_versions",
+            "review_reference": null,
+            "confirmed_churn": null,
+            "synthetic": false
+          },
+          "contradicting_evidence_ids": []
+        }
+      },
+      {
+        "kind": "evidence",
+        "raw": {
+          "evidence_id": "VKT-E039",
+          "source_id": "VKT-S023",
+          "source_url": "https://www.g2.com/products/viktor-com/reviews",
+          "publication_date": "2026-10-30",
+          "retrieval_date": "2026-12-19",
+          "topic": "reviews",
+          "sentiment": "mixed",
+          "evidence_type": "self_report",
+          "observation": "A CTO reviewer reports fewer repetitive support tasks and faster dashboards, but initial price shock outweighed by perceived value.",
+          "source_locator": "Richard H., review dated Oct 30, 2026",
+          "conflict_group": null,
+          "review_reference": "G2-RICHARD-H-20261030",
+          "confirmed_churn": null,
+          "synthetic": false,
+          "claim": "A CTO reviewer reports fewer repetitive support tasks and faster dashboards, but initial price shock outweighed by perceived value.",
+          "topic_tags": [
+            "reviews"
+          ],
+          "claim_status": "reported",
+          "data_origin": "public_research",
+          "customer_id": null,
+          "extracted_at": null,
+          "research": {
+            "source_url": "https://www.g2.com/products/viktor-com/reviews",
+            "publication_date": "2026-10-30",
+            "retrieval_date": "2026-12-19",
+            "evidence_type": "self_report",
+            "source_locator": "Richard H., review dated Oct 30, 2026",
+            "conflict_group": null,
+            "review_reference": "G2-RICHARD-H-20261030",
+            "confirmed_churn": null,
+            "synthetic": false
+          },
+          "contradicting_evidence_ids": []
+        }
+      },
+      {
+        "kind": "evidence",
+        "raw": {
+          "evidence_id": "VKT-E040",
+          "source_id": "VKT-S023",
+          "source_url": "https://www.g2.com/products/viktor-com/reviews",
+          "publication_date": "2026-10-29",
+          "retrieval_date": "2026-12-19",
+          "topic": "reviews",
+          "sentiment": "mixed",
+          "evidence_type": "self_report",
+          "observation": "A PR agency partner reports daily dashboards and monthly reporting; finds model-level selection and credit optimization unclear despite perceived value.",
+          "source_locator": "Melissa D., Oct 29, 2026",
+          "conflict_group": null,
+          "review_reference": "G2-MELISSA-D-20261029",
+          "confirmed_churn": null,
+          "synthetic": false,
+          "claim": "A PR agency partner reports daily dashboards and monthly reporting; finds model-level selection and credit optimization unclear despite perceived value.",
+          "topic_tags": [
+            "reviews"
+          ],
+          "claim_status": "reported",
+          "data_origin": "public_research",
+          "customer_id": null,
+          "extracted_at": null,
+          "research": {
+            "source_url": "https://www.g2.com/products/viktor-com/reviews",
+            "publication_date": "2026-10-29",
+            "retrieval_date": "2026-12-19",
+            "evidence_type": "self_report",
+            "source_locator": "Melissa D., Oct 29, 2026",
+            "conflict_group": null,
+            "review_reference": "G2-MELISSA-D-20261029",
+            "confirmed_churn": null,
+            "synthetic": false
+          },
+          "contradicting_evidence_ids": []
+        }
+      },
+      {
+        "kind": "evidence",
+        "raw": {
+          "evidence_id": "VKT-E041",
+          "source_id": "VKT-S023",
+          "source_url": "https://www.g2.com/products/viktor-com/reviews",
+          "publication_date": "2026-10-27",
+          "retrieval_date": "2026-12-19",
+          "topic": "reviews",
+          "sentiment": "mixed",
+          "evidence_type": "self_report",
+          "observation": "An owner reports better organization but rapidly spent initial credits on proactively suggested tasks that were not needed and automations not believed to be in use.",
+          "source_locator": "Kelly P., Oct 27, 2026",
+          "conflict_group": null,
+          "review_reference": "G2-KELLY-P-20261027",
+          "confirmed_churn": null,
+          "synthetic": false,
+          "claim": "An owner reports better organization but rapidly spent initial credits on proactively suggested tasks that were not needed and automations not believed to be in use.",
+          "topic_tags": [
+            "reviews"
+          ],
+          "claim_status": "reported",
+          "data_origin": "public_research",
+          "customer_id": null,
+          "extracted_at": null,
+          "research": {
+            "source_url": "https://www.g2.com/products/viktor-com/reviews",
+            "publication_date": "2026-10-27",
+            "retrieval_date": "2026-12-19",
+            "evidence_type": "self_report",
+            "source_locator": "Kelly P., Oct 27, 2026",
+            "conflict_group": null,
+            "review_reference": "G2-KELLY-P-20261027",
+            "confirmed_churn": null,
+            "synthetic": false
+          },
+          "contradicting_evidence_ids": []
+        }
+      },
+      {
+        "kind": "evidence",
+        "raw": {
+          "evidence_id": "VKT-E042",
+          "source_id": "VKT-S024",
+          "source_url": "https://www.trustpilot.com/review/viktor.com",
+          "publication_date": "2026-06-26",
+          "retrieval_date": "2026-12-19",
+          "topic": "reviews",
+          "sentiment": "mixed",
+          "evidence_type": "self_report",
+          "observation": "One reviewer updated a former negative review after rapid credit loss was addressed by support; stated intent to continue monthly use. Cause of loss was the reviewer's belief, not confirmed.",
+          "source_locator": "Adam Watson, updated Jun 26, 2026",
+          "conflict_group": null,
+          "review_reference": "TP-ADAM-WATSON-20260626",
+          "confirmed_churn": null,
+          "synthetic": false,
+          "claim": "One reviewer updated a former negative review after rapid credit loss was addressed by support; stated intent to continue monthly use. Cause of loss was the reviewer's belief, not confirmed.",
+          "topic_tags": [
+            "reviews"
+          ],
+          "claim_status": "reported",
+          "data_origin": "public_research",
+          "customer_id": null,
+          "extracted_at": null,
+          "research": {
+            "source_url": "https://www.trustpilot.com/review/viktor.com",
+            "publication_date": "2026-06-26",
+            "retrieval_date": "2026-12-19",
+            "evidence_type": "self_report",
+            "source_locator": "Adam Watson, updated Jun 26, 2026",
+            "conflict_group": null,
+            "review_reference": "TP-ADAM-WATSON-20260626",
+            "confirmed_churn": null,
+            "synthetic": false
+          },
+          "contradicting_evidence_ids": []
+        }
+      },
+      {
+        "kind": "evidence",
+        "raw": {
+          "evidence_id": "VKT-E043",
+          "source_id": "VKT-S025",
+          "source_url": "https://www.producthunt.com/products/viktor/reviews",
+          "publication_date": null,
+          "retrieval_date": "2026-12-19",
+          "topic": "reviews",
+          "sentiment": "mixed",
+          "evidence_type": "platform_aggregate",
+          "observation": "Older Product Hunt snapshot summarized time savings and retained context alongside difficulty managing credits, limited debugging, missing integrations, and occasional speed/context/accuracy problems.",
+          "source_locator": "Platform-generated summary",
+          "conflict_group": "review_count_versions",
+          "review_reference": null,
+          "confirmed_churn": null,
+          "synthetic": false,
+          "claim": "Older Product Hunt snapshot summarized time savings and retained context alongside difficulty managing credits, limited debugging, missing integrations, and occasional speed/context/accuracy problems.",
+          "topic_tags": [
+            "reviews"
+          ],
+          "claim_status": "reported",
+          "data_origin": "public_research",
+          "customer_id": null,
+          "extracted_at": null,
+          "research": {
+            "source_url": "https://www.producthunt.com/products/viktor/reviews",
+            "publication_date": null,
+            "retrieval_date": "2026-12-19",
+            "evidence_type": "platform_aggregate",
+            "source_locator": "Platform-generated summary",
+            "conflict_group": "review_count_versions",
+            "review_reference": null,
+            "confirmed_churn": null,
+            "synthetic": false
+          },
+          "contradicting_evidence_ids": []
+        }
+      },
+      {
+        "kind": "evidence",
+        "raw": {
+          "evidence_id": "VKT-E044",
+          "source_id": "VKT-S025",
+          "source_url": "https://www.producthunt.com/products/viktor/reviews",
+          "publication_date": null,
+          "retrieval_date": "2026-12-19",
+          "topic": "reviews",
+          "sentiment": "mixed",
+          "evidence_type": "self_report",
+          "observation": "A reviewer reports subscribing after a successful trial and requests Dropbox/CamScanner/Google Photos support plus beginner credit tutorials; verify present integrations separately.",
+          "source_locator": "JT Taylor, review date only relative",
+          "conflict_group": null,
+          "review_reference": "PH-JT-TAYLOR",
+          "confirmed_churn": null,
+          "synthetic": false,
+          "claim": "A reviewer reports subscribing after a successful trial and requests Dropbox/CamScanner/Google Photos support plus beginner credit tutorials; verify present integrations separately.",
+          "topic_tags": [
+            "reviews"
+          ],
+          "claim_status": "reported",
+          "data_origin": "public_research",
+          "customer_id": null,
+          "extracted_at": null,
+          "research": {
+            "source_url": "https://www.producthunt.com/products/viktor/reviews",
+            "publication_date": null,
+            "retrieval_date": "2026-12-19",
+            "evidence_type": "self_report",
+            "source_locator": "JT Taylor, review date only relative",
+            "conflict_group": null,
+            "review_reference": "PH-JT-TAYLOR",
+            "confirmed_churn": null,
+            "synthetic": false
+          },
+          "contradicting_evidence_ids": []
+        }
+      },
+      {
+        "kind": "evidence",
+        "raw": {
+          "evidence_id": "VKT-E045",
+          "source_id": "VKT-S026",
+          "source_url": "https://www.reddit.com/r/AI_Agents/comments/1toph7s/viktor_ai/",
+          "publication_date": "2026-05-27",
+          "retrieval_date": "2026-12-19",
+          "topic": "reviews",
+          "sentiment": "negative",
+          "evidence_type": "anonymous_self_report",
+          "observation": "Poster reports service-not-supported error on Slack login and no response on a previously logged-in device; outcome unknown.",
+          "source_locator": "Original post May 27",
+          "conflict_group": null,
+          "review_reference": "REDDIT-1TOPH7S",
+          "confirmed_churn": null,
+          "synthetic": false,
+          "claim": "Poster reports service-not-supported error on Slack login and no response on a previously logged-in device; outcome unknown.",
+          "topic_tags": [
+            "reviews"
+          ],
+          "claim_status": "reported",
+          "data_origin": "public_research",
+          "customer_id": null,
+          "extracted_at": null,
+          "research": {
+            "source_url": "https://www.reddit.com/r/AI_Agents/comments/1toph7s/viktor_ai/",
+            "publication_date": "2026-05-27",
+            "retrieval_date": "2026-12-19",
+            "evidence_type": "anonymous_self_report",
+            "source_locator": "Original post May 27",
+            "conflict_group": null,
+            "review_reference": "REDDIT-1TOPH7S",
+            "confirmed_churn": null,
+            "synthetic": false
+          },
+          "contradicting_evidence_ids": []
+        }
+      },
+      {
+        "kind": "evidence",
+        "raw": {
+          "evidence_id": "VKT-E046",
+          "source_id": "VKT-S027",
+          "source_url": "https://pl.linkedin.com/posts/grzegorzberezowski_jestem-troch%C4%99-w-pozytywnym-ai-szoku-postanowi%C5%82em-activity-7498444314776068096-BSTY",
+          "publication_date": null,
+          "retrieval_date": "2026-12-19",
+          "topic": "reviews",
+          "sentiment": "positive",
+          "evidence_type": "self_report",
+          "observation": "Public author describes Viktor proactively beginning onboarding in Slack and states the post reflects organic impressions.",
+          "source_locator": "Public post",
+          "conflict_group": null,
+          "review_reference": null,
+          "confirmed_churn": null,
+          "synthetic": false,
+          "claim": "Public author describes Viktor proactively beginning onboarding in Slack and states the post reflects organic impressions.",
+          "topic_tags": [
+            "reviews"
+          ],
+          "claim_status": "reported",
+          "data_origin": "public_research",
+          "customer_id": null,
+          "extracted_at": null,
+          "research": {
+            "source_url": "https://pl.linkedin.com/posts/grzegorzberezowski_jestem-troch%C4%99-w-pozytywnym-ai-szoku-postanowi%C5%82em-activity-7498444314776068096-BSTY",
+            "publication_date": null,
+            "retrieval_date": "2026-12-19",
+            "evidence_type": "self_report",
+            "source_locator": "Public post",
+            "conflict_group": null,
+            "review_reference": null,
+            "confirmed_churn": null,
+            "synthetic": false
+          },
+          "contradicting_evidence_ids": []
+        }
+      },
+      {
+        "kind": "evidence",
+        "raw": {
+          "evidence_id": "VKT-E047",
+          "source_id": "VKT-S028",
+          "source_url": "https://www.linkedin.com/posts/viktor_com_today-were-sharing-our-most-significant-activity-7487866494249287680-dM0O",
+          "publication_date": null,
+          "retrieval_date": "2026-12-19",
+          "topic": "changelog",
+          "sentiment": "neutral",
+          "evidence_type": "vendor_claim",
+          "observation": "Company describes eleven July changes shipped with human review, including invoice-period selector and integration-card redesign.",
+          "source_locator": "Company post",
+          "conflict_group": null,
+          "review_reference": null,
+          "confirmed_churn": null,
+          "synthetic": false,
+          "claim": "Company describes eleven July changes shipped with human review, including invoice-period selector and integration-card redesign.",
+          "topic_tags": [
+            "changelog"
+          ],
+          "claim_status": "reported",
+          "data_origin": "public_research",
+          "customer_id": null,
+          "extracted_at": null,
+          "research": {
+            "source_url": "https://www.linkedin.com/posts/viktor_com_today-were-sharing-our-most-significant-activity-7487866494249287680-dM0O",
+            "publication_date": null,
+            "retrieval_date": "2026-12-19",
+            "evidence_type": "vendor_claim",
+            "source_locator": "Company post",
+            "conflict_group": null,
+            "review_reference": null,
+            "confirmed_churn": null,
+            "synthetic": false
+          },
+          "contradicting_evidence_ids": []
+        }
+      },
+      {
+        "kind": "evidence",
+        "raw": {
+          "evidence_id": "VKT-E048",
+          "source_id": "VKT-S029",
+          "source_url": "https://www.linkedin.com/posts/georgia-sarjeant_aiemployee-activity-7496163072391188482-B_Ej",
+          "publication_date": null,
+          "retrieval_date": "2026-12-19",
+          "topic": "reviews",
+          "sentiment": "positive",
+          "evidence_type": "sponsored_self_report",
+          "observation": "Creator describes building Notion client portals and summarizing LinkedIn export; explicitly paid collaboration.",
+          "source_locator": "Public post disclosure",
+          "conflict_group": null,
+          "review_reference": null,
+          "confirmed_churn": null,
+          "synthetic": false,
+          "claim": "Creator describes building Notion client portals and summarizing LinkedIn export; explicitly paid collaboration.",
+          "topic_tags": [
+            "reviews"
+          ],
+          "claim_status": "reported",
+          "data_origin": "public_research",
+          "customer_id": null,
+          "extracted_at": null,
+          "research": {
+            "source_url": "https://www.linkedin.com/posts/georgia-sarjeant_aiemployee-activity-7496163072391188482-B_Ej",
+            "publication_date": null,
+            "retrieval_date": "2026-12-19",
+            "evidence_type": "sponsored_self_report",
+            "source_locator": "Public post disclosure",
+            "conflict_group": null,
+            "review_reference": null,
+            "confirmed_churn": null,
+            "synthetic": false
+          },
+          "contradicting_evidence_ids": []
+        }
+      },
+      {
+        "kind": "evidence",
+        "raw": {
+          "evidence_id": "VKT-E049",
+          "source_id": "VKT-S030",
+          "source_url": "https://moelueker.com/blog/viktor-ai-review",
+          "publication_date": "2026-10-14",
+          "retrieval_date": "2026-12-19",
+          "topic": "reviews",
+          "sentiment": "positive",
+          "evidence_type": "sponsored_self_report",
+          "observation": "Hands-on reviewer reports turning meeting notes into actions, follow-up drafts and a live tracker; sponsored video and affiliate relationship disclosed.",
+          "source_locator": "Article test and disclosures",
+          "conflict_group": null,
+          "review_reference": null,
+          "confirmed_churn": null,
+          "synthetic": false,
+          "claim": "Hands-on reviewer reports turning meeting notes into actions, follow-up drafts and a live tracker; sponsored video and affiliate relationship disclosed.",
+          "topic_tags": [
+            "reviews"
+          ],
+          "claim_status": "reported",
+          "data_origin": "public_research",
+          "customer_id": null,
+          "extracted_at": null,
+          "research": {
+            "source_url": "https://moelueker.com/blog/viktor-ai-review",
+            "publication_date": "2026-10-14",
+            "retrieval_date": "2026-12-19",
+            "evidence_type": "sponsored_self_report",
+            "source_locator": "Article test and disclosures",
+            "conflict_group": null,
+            "review_reference": null,
+            "confirmed_churn": null,
+            "synthetic": false
+          },
+          "contradicting_evidence_ids": []
+        }
+      },
+      {
+        "kind": "evidence",
+        "raw": {
+          "evidence_id": "VKT-E050",
+          "source_id": "VKT-S031",
+          "source_url": "https://www.youtube.com/watch?v=HHrtTZ-YqIA",
+          "publication_date": "2026-12-08",
+          "retrieval_date": "2026-12-19",
+          "topic": "segments",
+          "sentiment": "neutral",
+          "evidence_type": "interview_description",
+          "observation": "Public CEO interview description identifies pricing, customer use, internal spread and biggest use cases as discussed topics; audio not independently transcribed.",
+          "source_locator": "Description and chapter list",
+          "conflict_group": null,
+          "review_reference": null,
+          "confirmed_churn": null,
+          "synthetic": false,
+          "claim": "Public CEO interview description identifies pricing, customer use, internal spread and biggest use cases as discussed topics; audio not independently transcribed.",
+          "topic_tags": [
+            "segments"
+          ],
+          "claim_status": "reported",
+          "data_origin": "public_research",
+          "customer_id": null,
+          "extracted_at": null,
+          "research": {
+            "source_url": "https://www.youtube.com/watch?v=HHrtTZ-YqIA",
+            "publication_date": "2026-12-08",
+            "retrieval_date": "2026-12-19",
+            "evidence_type": "interview_description",
+            "source_locator": "Description and chapter list",
+            "conflict_group": null,
+            "review_reference": null,
+            "confirmed_churn": null,
+            "synthetic": false
+          },
+          "contradicting_evidence_ids": []
+        }
+      },
+      {
+        "kind": "evidence",
+        "raw": {
+          "evidence_id": "VKT-E051",
+          "source_id": "VKT-S032",
+          "source_url": "https://dealroom.co/news/talk-HHrtTZ-YqIA-viktors-ai-employee-hits-a-50m-run-rate-in-seven-months-from-warsaw/",
+          "publication_date": "2026-12-09",
+          "retrieval_date": "2026-12-19",
+          "topic": "segments",
+          "sentiment": "neutral",
+          "evidence_type": "secondary_report",
+          "observation": "Interview summary identifies ecommerce, marketing agencies and tech startups as core digital SMB/mid-market segments.",
+          "source_locator": "Key points",
+          "conflict_group": null,
+          "review_reference": null,
+          "confirmed_churn": null,
+          "synthetic": false,
+          "claim": "Interview summary identifies ecommerce, marketing agencies and tech startups as core digital SMB/mid-market segments.",
+          "topic_tags": [
+            "segments"
+          ],
+          "claim_status": "reported",
+          "data_origin": "public_research",
+          "customer_id": null,
+          "extracted_at": null,
+          "research": {
+            "source_url": "https://dealroom.co/news/talk-HHrtTZ-YqIA-viktors-ai-employee-hits-a-50m-run-rate-in-seven-months-from-warsaw/",
+            "publication_date": "2026-12-09",
+            "retrieval_date": "2026-12-19",
+            "evidence_type": "secondary_report",
+            "source_locator": "Key points",
+            "conflict_group": null,
+            "review_reference": null,
+            "confirmed_churn": null,
+            "synthetic": false
+          },
+          "contradicting_evidence_ids": []
+        }
+      },
+      {
+        "kind": "evidence",
+        "raw": {
+          "evidence_id": "VKT-E052",
+          "source_id": "VKT-S032",
+          "source_url": "https://dealroom.co/news/talk-HHrtTZ-YqIA-viktors-ai-employee-hits-a-50m-run-rate-in-seven-months-from-warsaw/",
+          "publication_date": "2026-12-09",
+          "retrieval_date": "2026-12-19",
+          "topic": "pricing",
+          "sentiment": "neutral",
+          "evidence_type": "secondary_report",
+          "observation": "Secondary summary calls pricing user-based, conflicting with official no-per-seat documentation; do not use for billing.",
+          "source_locator": "Pricing key point",
+          "conflict_group": "pricing_model_conflict",
+          "review_reference": null,
+          "confirmed_churn": null,
+          "synthetic": false,
+          "claim": "Secondary summary calls pricing user-based, conflicting with official no-per-seat documentation; do not use for billing.",
+          "topic_tags": [
+            "pricing"
+          ],
+          "claim_status": "reported",
+          "data_origin": "public_research",
+          "customer_id": null,
+          "extracted_at": null,
+          "research": {
+            "source_url": "https://dealroom.co/news/talk-HHrtTZ-YqIA-viktors-ai-employee-hits-a-50m-run-rate-in-seven-months-from-warsaw/",
+            "publication_date": "2026-12-09",
+            "retrieval_date": "2026-12-19",
+            "evidence_type": "secondary_report",
+            "source_locator": "Pricing key point",
+            "conflict_group": "pricing_model_conflict",
+            "review_reference": null,
+            "confirmed_churn": null,
+            "synthetic": false
+          },
+          "contradicting_evidence_ids": [
+            "VKT-E004"
+          ]
+        }
+      },
+      {
+        "kind": "evidence",
+        "raw": {
+          "evidence_id": "VKT-E053",
+          "source_id": "VKT-S033",
+          "source_url": "https://www.pb.pl/viktor-com-automatyzuje-prace-umyslowa-i-ma-znanych-inwestorow-z-branzy-ai-otworzyl-biuro-w-nowym-jorku-1261427",
+          "publication_date": null,
+          "retrieval_date": "2026-12-19",
+          "topic": "segments",
+          "sentiment": "neutral",
+          "evidence_type": "reported_interview",
+          "observation": "Founder describes subscription sales to SMEs, commonly marketing agencies, tech startups and ecommerce, with large-enterprise conversations.",
+          "source_locator": "Public indexed interview excerpt",
+          "conflict_group": null,
+          "review_reference": null,
+          "confirmed_churn": null,
+          "synthetic": false,
+          "claim": "Founder describes subscription sales to SMEs, commonly marketing agencies, tech startups and ecommerce, with large-enterprise conversations.",
+          "topic_tags": [
+            "segments"
+          ],
+          "claim_status": "reported",
+          "data_origin": "public_research",
+          "customer_id": null,
+          "extracted_at": null,
+          "research": {
+            "source_url": "https://www.pb.pl/viktor-com-automatyzuje-prace-umyslowa-i-ma-znanych-inwestorow-z-branzy-ai-otworzyl-biuro-w-nowym-jorku-1261427",
+            "publication_date": null,
+            "retrieval_date": "2026-12-19",
+            "evidence_type": "reported_interview",
+            "source_locator": "Public indexed interview excerpt",
+            "conflict_group": null,
+            "review_reference": null,
+            "confirmed_churn": null,
+            "synthetic": false
+          },
+          "contradicting_evidence_ids": []
+        }
+      },
+      {
+        "kind": "evidence",
+        "raw": {
+          "evidence_id": "VKT-E054",
+          "source_id": "VKT-S034",
+          "source_url": "https://viktor.com/compare",
+          "publication_date": null,
+          "retrieval_date": "2026-12-19",
+          "topic": "competition",
+          "sentiment": "neutral",
+          "evidence_type": "vendor_comparison",
+          "observation": "Viktor emphasizes team-shared context, cross-tool execution and human signoff in its own comparisons.",
+          "source_locator": "Vendor comparison page",
+          "conflict_group": null,
+          "review_reference": null,
+          "confirmed_churn": null,
+          "synthetic": false,
+          "claim": "Viktor emphasizes team-shared context, cross-tool execution and human signoff in its own comparisons.",
+          "topic_tags": [
+            "competition"
+          ],
+          "claim_status": "reported",
+          "data_origin": "public_research",
+          "customer_id": null,
+          "extracted_at": null,
+          "research": {
+            "source_url": "https://viktor.com/compare",
+            "publication_date": null,
+            "retrieval_date": "2026-12-19",
+            "evidence_type": "vendor_comparison",
+            "source_locator": "Vendor comparison page",
+            "conflict_group": null,
+            "review_reference": null,
+            "confirmed_churn": null,
+            "synthetic": false
+          },
+          "contradicting_evidence_ids": []
+        }
+      },
+      {
+        "kind": "evidence",
+        "raw": {
+          "evidence_id": "VKT-E055",
+          "source_id": "VKT-S035",
+          "source_url": "https://tasklet.ai/pricing?refer=similarlabs_agent-builders_tasklet",
+          "publication_date": null,
+          "retrieval_date": "2026-12-19",
+          "topic": "competition",
+          "sentiment": "neutral",
+          "evidence_type": "vendor_documented",
+          "observation": "Tasklet uses organization-level monthly credits without per-user fees, plus top-ups; its $100 plan advertises 40,000 credits, but units are not comparable to Viktor.",
+          "source_locator": "Pricing and team billing",
+          "conflict_group": null,
+          "review_reference": null,
+          "confirmed_churn": null,
+          "synthetic": false,
+          "claim": "Tasklet uses organization-level monthly credits without per-user fees, plus top-ups; its $100 plan advertises 40,000 credits, but units are not comparable to Viktor.",
+          "topic_tags": [
+            "competition"
+          ],
+          "claim_status": "reported",
+          "data_origin": "public_research",
+          "customer_id": null,
+          "extracted_at": null,
+          "research": {
+            "source_url": "https://tasklet.ai/pricing?refer=similarlabs_agent-builders_tasklet",
+            "publication_date": null,
+            "retrieval_date": "2026-12-19",
+            "evidence_type": "vendor_documented",
+            "source_locator": "Pricing and team billing",
+            "conflict_group": null,
+            "review_reference": null,
+            "confirmed_churn": null,
+            "synthetic": false
+          },
+          "contradicting_evidence_ids": []
+        }
+      },
+      {
+        "kind": "evidence",
+        "raw": {
+          "evidence_id": "VKT-E056",
+          "source_id": "VKT-S036",
+          "source_url": "https://help.openai.com/en/articles/8792828-chatgpt-business-overview",
+          "publication_date": null,
+          "retrieval_date": "2026-12-19",
+          "topic": "competition",
+          "sentiment": "neutral",
+          "evidence_type": "vendor_documented",
+          "observation": "ChatGPT Business has Standard and Premium per-user seats with optional workspace credit purchase beyond included usage.",
+          "source_locator": "Pricing table",
+          "conflict_group": null,
+          "review_reference": null,
+          "confirmed_churn": null,
+          "synthetic": false,
+          "claim": "ChatGPT Business has Standard and Premium per-user seats with optional workspace credit purchase beyond included usage.",
+          "topic_tags": [
+            "competition"
+          ],
+          "claim_status": "reported",
+          "data_origin": "public_research",
+          "customer_id": null,
+          "extracted_at": null,
+          "research": {
+            "source_url": "https://help.openai.com/en/articles/8792828-chatgpt-business-overview",
+            "publication_date": null,
+            "retrieval_date": "2026-12-19",
+            "evidence_type": "vendor_documented",
+            "source_locator": "Pricing table",
+            "conflict_group": null,
+            "review_reference": null,
+            "confirmed_churn": null,
+            "synthetic": false
+          },
+          "contradicting_evidence_ids": []
+        }
+      },
+      {
+        "kind": "evidence",
+        "raw": {
+          "evidence_id": "VKT-E057",
+          "source_id": "VKT-S037",
+          "source_url": "https://tech.eu/2026/12/07/polish-ai-startup-viktor-raises-100m-at-2bn-valuation/",
+          "publication_date": "2026-12-07",
+          "retrieval_date": "2026-12-19",
+          "topic": "business",
+          "sentiment": "neutral",
+          "evidence_type": "press_report",
+          "observation": "Tech.eu reports the $100m Series B and $2bn valuation, identifying Warsaw headquarters and founders Fryd Wiatrowski and Peter Albert.",
+          "source_locator": "News report",
+          "conflict_group": null,
+          "review_reference": null,
+          "confirmed_churn": null,
+          "synthetic": false,
+          "claim": "Tech.eu reports the $100m Series B and $2bn valuation, identifying Warsaw headquarters and founders Fryd Wiatrowski and Peter Albert.",
+          "topic_tags": [
+            "business"
+          ],
+          "claim_status": "reported",
+          "data_origin": "public_research",
+          "customer_id": null,
+          "extracted_at": null,
+          "research": {
+            "source_url": "https://tech.eu/2026/12/07/polish-ai-startup-viktor-raises-100m-at-2bn-valuation/",
+            "publication_date": "2026-12-07",
+            "retrieval_date": "2026-12-19",
+            "evidence_type": "press_report",
+            "source_locator": "News report",
+            "conflict_group": null,
+            "review_reference": null,
+            "confirmed_churn": null,
+            "synthetic": false
+          },
+          "contradicting_evidence_ids": []
+        }
+      },
+      {
+        "kind": "evidence",
+        "raw": {
+          "evidence_id": "VKT-E058",
+          "source_id": "VKT-S038",
+          "source_url": "https://www.passionfroot.me/partner-story/viktor",
+          "publication_date": null,
+          "retrieval_date": "2026-12-19",
+          "topic": "workflows",
+          "sentiment": "positive",
+          "evidence_type": "partner_case",
+          "observation": "Partner case describes Viktor's own team using MCP-connected Passionfroot for creator discovery and booking, briefs, draft review and tracked links.",
+          "source_locator": "Partner story; internal dogfooding",
+          "conflict_group": null,
+          "review_reference": null,
+          "confirmed_churn": null,
+          "synthetic": false,
+          "claim": "Partner case describes Viktor's own team using MCP-connected Passionfroot for creator discovery and booking, briefs, draft review and tracked links.",
+          "topic_tags": [
+            "workflows"
+          ],
+          "claim_status": "reported",
+          "data_origin": "public_research",
+          "customer_id": null,
+          "extracted_at": null,
+          "research": {
+            "source_url": "https://www.passionfroot.me/partner-story/viktor",
+            "publication_date": null,
+            "retrieval_date": "2026-12-19",
+            "evidence_type": "partner_case",
+            "source_locator": "Partner story; internal dogfooding",
+            "conflict_group": null,
+            "review_reference": null,
+            "confirmed_churn": null,
+            "synthetic": false
+          },
+          "contradicting_evidence_ids": []
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "created_at": "2026-02-01T00:00:00Z",
+  "updated_at": "2026-03-01T00:00:00Z",
+  "customer_id": "cus_2",
+  "company_id": "co_2",
+  "display_name": "Demo frustrated",
+  "customer_type": null,
+  "industry": null,
+  "company_size": null,
+  "country": null,
+  "acquisition_channel": null,
+  "subscription_plan": null,
+  "customer_status": "active",
+  "signup_date": null,
+  "cancellation_date": null,
+  "reported_cancellation_reason": null,
+  "primary_use_cases": null,
+  "evidence_ids": [
+    "ev_2"
+  ],
+  "data_origin": "synthetic"
+}

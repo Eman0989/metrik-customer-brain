@@ -1,0 +1,34 @@
+{
+  "use_case_id": "hr",
+  "title": "HR administration",
+  "plain_language_description": "Draft an onboarding checklist from approved procedures.",
+  "applicable_industries": [],
+  "applicable_departments": [
+    "HR"
+  ],
+  "business_problem": "Routine HR instructions are hard to find.",
+  "suggested_workflow": "Draft an onboarding checklist from approved procedures.",
+  "implementation_steps": [
+    "Choose a non-sensitive procedure with an HR owner.",
+    "Run one supervised example.",
+    "Review the result against the baseline."
+  ],
+  "required_integrations": [
+    "Procedure library"
+  ],
+  "expected_business_outcome": "Reduce manual effort while maintaining reviewed quality.",
+  "reported_business_outcome": "Element Turf reports 62 automated workflows across 15 tools within 2 weeks, including HR, inbox triage and SOP work.",
+  "success_measurement": "Checklist completion and corrections",
+  "supporting_evidence_ids": [
+    "VKT-E031"
+  ],
+  "source_urls": [
+    "https://viktor.com/case-study/element-turf"
+  ],
+  "evidence_type": "vendor_selected_case",
+  "limitations": [
+    "Steps, prerequisites and applicability are suggested. The source describes its own experience only.",
+    "Reported by vendor/customer; no verified cost or current retention."
+  ],
+  "evidence_origin": "public_research"
+}

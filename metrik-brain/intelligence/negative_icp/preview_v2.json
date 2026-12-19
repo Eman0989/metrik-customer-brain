@@ -1,0 +1,441 @@
+[
+  {
+    "customer_id": "C1",
+    "dataset_scope": "preview_v2",
+    "classification": "INSUFFICIENT_EVIDENCE",
+    "findings": [],
+    "investigation": "Collect outcome and cost evidence",
+    "corrective_actions": [
+      "Avoid a fit judgement"
+    ],
+    "evidence_ids": [
+      "V0"
+    ],
+    "limitations": [
+      "Diagnostic only. Neither industry nor negative contribution warrants exclusion.",
+      "Two-cost preview basis."
+    ]
+  },
+  {
+    "customer_id": "C2",
+    "dataset_scope": "preview_v2",
+    "classification": "PRODUCT_FRICTION",
+    "findings": [
+      "Negative statement contribution",
+      "Infrastructure exceeds revenue",
+      "Technical friction requires investigation",
+      "Limited benefit with adverse signals"
+    ],
+    "investigation": "Trace failed tasks and integration errors",
+    "corrective_actions": [
+      "Repair and retest a representative workflow"
+    ],
+    "evidence_ids": [
+      "V1"
+    ],
+    "limitations": [
+      "Diagnostic only. Neither industry nor negative contribution warrants exclusion.",
+      "Two-cost preview basis."
+    ]
+  },
+  {
+    "customer_id": "C3",
+    "dataset_scope": "preview_v2",
+    "classification": "INSUFFICIENT_EVIDENCE",
+    "findings": [],
+    "investigation": "Collect outcome and cost evidence",
+    "corrective_actions": [
+      "Avoid a fit judgement"
+    ],
+    "evidence_ids": [
+      "V2"
+    ],
+    "limitations": [
+      "Diagnostic only. Neither industry nor negative contribution warrants exclusion.",
+      "Two-cost preview basis."
+    ]
+  },
+  {
+    "customer_id": "C4",
+    "dataset_scope": "preview_v2",
+    "classification": "INSUFFICIENT_EVIDENCE",
+    "findings": [
+      "Limited benefit with adverse signals"
+    ],
+    "investigation": "Collect outcome and cost evidence",
+    "corrective_actions": [
+      "Avoid a fit judgement"
+    ],
+    "evidence_ids": [
+      "V3"
+    ],
+    "limitations": [
+      "Diagnostic only. Neither industry nor negative contribution warrants exclusion.",
+      "Two-cost preview basis."
+    ]
+  },
+  {
+    "customer_id": "C5",
+    "dataset_scope": "preview_v2",
+    "classification": "INSUFFICIENT_EVIDENCE",
+    "findings": [],
+    "investigation": "Collect outcome and cost evidence",
+    "corrective_actions": [
+      "Avoid a fit judgement"
+    ],
+    "evidence_ids": [
+      "V4"
+    ],
+    "limitations": [
+      "Diagnostic only. Neither industry nor negative contribution warrants exclusion.",
+      "Two-cost preview basis."
+    ]
+  },
+  {
+    "customer_id": "C6",
+    "dataset_scope": "preview_v2",
+    "classification": "INSUFFICIENT_EVIDENCE",
+    "findings": [],
+    "investigation": "Collect outcome and cost evidence",
+    "corrective_actions": [
+      "Avoid a fit judgement"
+    ],
+    "evidence_ids": [
+      "V5"
+    ],
+    "limitations": [
+      "Diagnostic only. Neither industry nor negative contribution warrants exclusion.",
+      "Two-cost preview basis."
+    ]
+  },
+  {
+    "customer_id": "C7",
+    "dataset_scope": "preview_v2",
+    "classification": "PRODUCT_FRICTION",
+    "findings": [
+      "Negative statement contribution",
+      "Technical friction requires investigation",
+      "Limited benefit with adverse signals"
+    ],
+    "investigation": "Trace failed tasks and integration errors",
+    "corrective_actions": [
+      "Repair and retest a representative workflow"
+    ],
+    "evidence_ids": [
+      "V6"
+    ],
+    "limitations": [
+      "Diagnostic only. Neither industry nor negative contribution warrants exclusion.",
+      "Two-cost preview basis."
+    ]
+  },
+  {
+    "customer_id": "C8",
+    "dataset_scope": "preview_v2",
+    "classification": "INSUFFICIENT_EVIDENCE",
+    "findings": [
+      "Limited benefit with adverse signals"
+    ],
+    "investigation": "Collect outcome and cost evidence",
+    "corrective_actions": [
+      "Avoid a fit judgement"
+    ],
+    "evidence_ids": [
+      "V7"
+    ],
+    "limitations": [
+      "Diagnostic only. Neither industry nor negative contribution warrants exclusion.",
+      "Two-cost preview basis."
+    ]
+  },
+  {
+    "customer_id": "C9",
+    "dataset_scope": "preview_v2",
+    "classification": "INSUFFICIENT_EVIDENCE",
+    "findings": [],
+    "investigation": "Collect outcome and cost evidence",
+    "corrective_actions": [
+      "Avoid a fit judgement"
+    ],
+    "evidence_ids": [
+      "V8"
+    ],
+    "limitations": [
+      "Diagnostic only. Neither industry nor negative contribution warrants exclusion.",
+      "Two-cost preview basis."
+    ]
+  },
+  {
+    "customer_id": "C10",
+    "dataset_scope": "preview_v2",
+    "classification": "INSUFFICIENT_EVIDENCE",
+    "findings": [],
+    "investigation": "Collect outcome and cost evidence",
+    "corrective_actions": [
+      "Avoid a fit judgement"
+    ],
+    "evidence_ids": [
+      "V9"
+    ],
+    "limitations": [
+      "Diagnostic only. Neither industry nor negative contribution warrants exclusion.",
+      "Two-cost preview basis."
+    ]
+  },
+  {
+    "customer_id": "C11",
+    "dataset_scope": "preview_v2",
+    "classification": "INSUFFICIENT_EVIDENCE",
+    "findings": [],
+    "investigation": "Collect outcome and cost evidence",
+    "corrective_actions": [
+      "Avoid a fit judgement"
+    ],
+    "evidence_ids": [
+      "V10"
+    ],
+    "limitations": [
+      "Diagnostic only. Neither industry nor negative contribution warrants exclusion.",
+      "Two-cost preview basis."
+    ]
+  },
+  {
+    "customer_id": "C12",
+    "dataset_scope": "preview_v2",
+    "classification": "PRODUCT_FRICTION",
+    "findings": [
+      "Negative statement contribution",
+      "Technical friction requires investigation",
+      "Limited benefit with adverse signals"
+    ],
+    "investigation": "Trace failed tasks and integration errors",
+    "corrective_actions": [
+      "Repair and retest a representative workflow"
+    ],
+    "evidence_ids": [
+      "V11"
+    ],
+    "limitations": [
+      "Diagnostic only. Neither industry nor negative contribution warrants exclusion.",
+      "Two-cost preview basis."
+    ]
+  },
+  {
+    "customer_id": "C13",
+    "dataset_scope": "preview_v2",
+    "classification": "INSUFFICIENT_EVIDENCE",
+    "findings": [
+      "Limited benefit with adverse signals"
+    ],
+    "investigation": "Collect outcome and cost evidence",
+    "corrective_actions": [
+      "Avoid a fit judgement"
+    ],
+    "evidence_ids": [
+      "V12"
+    ],
+    "limitations": [
+      "Diagnostic only. Neither industry nor negative contribution warrants exclusion.",
+      "Two-cost preview basis."
+    ]
+  },
+  {
+    "customer_id": "C14",
+    "dataset_scope": "preview_v2",
+    "classification": "INSUFFICIENT_EVIDENCE",
+    "findings": [],
+    "investigation": "Collect outcome and cost evidence",
+    "corrective_actions": [
+      "Avoid a fit judgement"
+    ],
+    "evidence_ids": [
+      "V13"
+    ],
+    "limitations": [
+      "Diagnostic only. Neither industry nor negative contribution warrants exclusion.",
+      "Two-cost preview basis."
+    ]
+  },
+  {
+    "customer_id": "C15",
+    "dataset_scope": "preview_v2",
+    "classification": "INSUFFICIENT_EVIDENCE",
+    "findings": [],
+    "investigation": "Collect outcome and cost evidence",
+    "corrective_actions": [
+      "Avoid a fit judgement"
+    ],
+    "evidence_ids": [
+      "V14"
+    ],
+    "limitations": [
+      "Diagnostic only. Neither industry nor negative contribution warrants exclusion.",
+      "Two-cost preview basis."
+    ]
+  },
+  {
+    "customer_id": "C16",
+    "dataset_scope": "preview_v2",
+    "classification": "INSUFFICIENT_EVIDENCE",
+    "findings": [],
+    "investigation": "Collect outcome and cost evidence",
+    "corrective_actions": [
+      "Avoid a fit judgement"
+    ],
+    "evidence_ids": [
+      "V15"
+    ],
+    "limitations": [
+      "Diagnostic only. Neither industry nor negative contribution warrants exclusion.",
+      "Two-cost preview basis."
+    ]
+  },
+  {
+    "customer_id": "C17",
+    "dataset_scope": "preview_v2",
+    "classification": "PRODUCT_FRICTION",
+    "findings": [
+      "Negative statement contribution",
+      "Technical friction requires investigation",
+      "Limited benefit with adverse signals"
+    ],
+    "investigation": "Trace failed tasks and integration errors",
+    "corrective_actions": [
+      "Repair and retest a representative workflow"
+    ],
+    "evidence_ids": [
+      "V16"
+    ],
+    "limitations": [
+      "Diagnostic only. Neither industry nor negative contribution warrants exclusion.",
+      "Two-cost preview basis."
+    ]
+  },
+  {
+    "customer_id": "C18",
+    "dataset_scope": "preview_v2",
+    "classification": "INSUFFICIENT_EVIDENCE",
+    "findings": [
+      "Limited benefit with adverse signals"
+    ],
+    "investigation": "Collect outcome and cost evidence",
+    "corrective_actions": [
+      "Avoid a fit judgement"
+    ],
+    "evidence_ids": [
+      "V17"
+    ],
+    "limitations": [
+      "Diagnostic only. Neither industry nor negative contribution warrants exclusion.",
+      "Two-cost preview basis."
+    ]
+  },
+  {
+    "customer_id": "C19",
+    "dataset_scope": "preview_v2",
+    "classification": "INSUFFICIENT_EVIDENCE",
+    "findings": [],
+    "investigation": "Collect outcome and cost evidence",
+    "corrective_actions": [
+      "Avoid a fit judgement"
+    ],
+    "evidence_ids": [
+      "V18"
+    ],
+    "limitations": [
+      "Diagnostic only. Neither industry nor negative contribution warrants exclusion.",
+      "Two-cost preview basis."
+    ]
+  },
+  {
+    "customer_id": "C20",
+    "dataset_scope": "preview_v2",
+    "classification": "INSUFFICIENT_EVIDENCE",
+    "findings": [],
+    "investigation": "Collect outcome and cost evidence",
+    "corrective_actions": [
+      "Avoid a fit judgement"
+    ],
+    "evidence_ids": [
+      "V19"
+    ],
+    "limitations": [
+      "Diagnostic only. Neither industry nor negative contribution warrants exclusion.",
+      "Two-cost preview basis."
+    ]
+  },
+  {
+    "customer_id": "C21",
+    "dataset_scope": "preview_v2",
+    "classification": "INSUFFICIENT_EVIDENCE",
+    "findings": [],
+    "investigation": "Collect outcome and cost evidence",
+    "corrective_actions": [
+      "Avoid a fit judgement"
+    ],
+    "evidence_ids": [
+      "V20"
+    ],
+    "limitations": [
+      "Diagnostic only. Neither industry nor negative contribution warrants exclusion.",
+      "Two-cost preview basis."
+    ]
+  },
+  {
+    "customer_id": "C22",
+    "dataset_scope": "preview_v2",
+    "classification": "PRODUCT_FRICTION",
+    "findings": [
+      "Negative statement contribution",
+      "Technical friction requires investigation",
+      "Limited benefit with adverse signals"
+    ],
+    "investigation": "Trace failed tasks and integration errors",
+    "corrective_actions": [
+      "Repair and retest a representative workflow"
+    ],
+    "evidence_ids": [
+      "V21"
+    ],
+    "limitations": [
+      "Diagnostic only. Neither industry nor negative contribution warrants exclusion.",
+      "Two-cost preview basis."
+    ]
+  },
+  {
+    "customer_id": "C23",
+    "dataset_scope": "preview_v2",
+    "classification": "INSUFFICIENT_EVIDENCE",
+    "findings": [
+      "Limited benefit with adverse signals"
+    ],
+    "investigation": "Collect outcome and cost evidence",
+    "corrective_actions": [
+      "Avoid a fit judgement"
+    ],
+    "evidence_ids": [
+      "V22"
+    ],
+    "limitations": [
+      "Diagnostic only. Neither industry nor negative contribution warrants exclusion.",
+      "Two-cost preview basis."
+    ]
+  },
+  {
+    "customer_id": "C24",
+    "dataset_scope": "preview_v2",
+    "classification": "INSUFFICIENT_EVIDENCE",
+    "findings": [],
+    "investigation": "Collect outcome and cost evidence",
+    "corrective_actions": [
+      "Avoid a fit judgement"
+    ],
+    "evidence_ids": [
+      "V23"
+    ],
+    "limitations": [
+      "Diagnostic only. Neither industry nor negative contribution warrants exclusion.",
+      "Two-cost preview basis."
+    ]
+  }
+]

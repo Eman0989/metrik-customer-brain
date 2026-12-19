@@ -1,0 +1,623 @@
+{
+  "success": true,
+  "data": [
+    {
+      "prospect_id": "P1",
+      "company_id": "org_P1",
+      "display_name": "Sam Lee",
+      "job_title": "Operations lead",
+      "industry": "Agency",
+      "company_size": "11–50",
+      "professional_profile_url": null,
+      "relevant_use_cases": [
+        "reporting"
+      ],
+      "external_signal_ids": [
+        "buy_P1_0",
+        "buy_P1_1"
+      ],
+      "matched_segment_ids": [
+        "cohort_8098b6e35e2b5e9f"
+      ],
+      "contact_status": "uncontacted",
+      "evidence_ids": [
+        "profile_P1"
+      ],
+      "data_origin": "synthetic"
+    },
+    {
+      "prospect_id": "P2",
+      "company_id": "org_P2",
+      "display_name": "Ira Vale",
+      "job_title": "Operations lead",
+      "industry": "Agency",
+      "company_size": "51–200",
+      "professional_profile_url": null,
+      "relevant_use_cases": [
+        "reporting"
+      ],
+      "external_signal_ids": [
+        "buy_P2_0",
+        "buy_P2_1"
+      ],
+      "matched_segment_ids": [
+        "cohort_8098b6e35e2b5e9f"
+      ],
+      "contact_status": "uncontacted",
+      "evidence_ids": [
+        "profile_P2"
+      ],
+      "data_origin": "synthetic"
+    },
+    {
+      "prospect_id": "P3",
+      "company_id": "org_P3",
+      "display_name": "Noa West",
+      "job_title": "Operations lead",
+      "industry": "Consulting",
+      "company_size": "11–50",
+      "professional_profile_url": null,
+      "relevant_use_cases": [
+        "meeting"
+      ],
+      "external_signal_ids": [
+        "buy_P3_0",
+        "buy_P3_1"
+      ],
+      "matched_segment_ids": [
+        "cohort_eeec19cca0d2e061"
+      ],
+      "contact_status": "uncontacted",
+      "evidence_ids": [
+        "profile_P3"
+      ],
+      "data_origin": "synthetic"
+    },
+    {
+      "prospect_id": "P4",
+      "company_id": "org_P4",
+      "display_name": "Jay Ellison",
+      "job_title": "Operations lead",
+      "industry": "Agency",
+      "company_size": "51–200",
+      "professional_profile_url": null,
+      "relevant_use_cases": [
+        "reporting"
+      ],
+      "external_signal_ids": [
+        "buy_P4_0",
+        "buy_P4_1"
+      ],
+      "matched_segment_ids": [
+        "cohort_8098b6e35e2b5e9f"
+      ],
+      "contact_status": "contacted",
+      "evidence_ids": [
+        "profile_P4"
+      ],
+      "data_origin": "synthetic"
+    },
+    {
+      "prospect_id": "P5",
+      "company_id": "org_P5",
+      "display_name": "Em Chen",
+      "job_title": "Operations lead",
+      "industry": "Agency",
+      "company_size": "11–50",
+      "professional_profile_url": null,
+      "relevant_use_cases": [
+        "reporting"
+      ],
+      "external_signal_ids": [
+        "buy_P5_0",
+        "buy_P5_1"
+      ],
+      "matched_segment_ids": [
+        "cohort_8098b6e35e2b5e9f"
+      ],
+      "contact_status": "do_not_contact",
+      "evidence_ids": [
+        "profile_P5"
+      ],
+      "data_origin": "synthetic"
+    },
+    {
+      "prospect_id": "P6",
+      "company_id": "org_P6",
+      "display_name": "Zoe Parks",
+      "job_title": "Operations lead",
+      "industry": "Consulting",
+      "company_size": "51–200",
+      "professional_profile_url": null,
+      "relevant_use_cases": [
+        "meeting"
+      ],
+      "external_signal_ids": [
+        "buy_P6_0",
+        "buy_P6_1"
+      ],
+      "matched_segment_ids": [
+        "cohort_eeec19cca0d2e061"
+      ],
+      "contact_status": "uncontacted",
+      "evidence_ids": [
+        "profile_P6"
+      ],
+      "data_origin": "synthetic"
+    },
+    {
+      "prospect_id": "P7",
+      "company_id": "org_P7",
+      "display_name": "Ari Park",
+      "job_title": "Operations lead",
+      "industry": "Agency",
+      "company_size": "11–50",
+      "professional_profile_url": null,
+      "relevant_use_cases": [
+        "reporting"
+      ],
+      "external_signal_ids": [
+        "buy_P7_0",
+        "buy_P7_1"
+      ],
+      "matched_segment_ids": [
+        "cohort_8098b6e35e2b5e9f"
+      ],
+      "contact_status": "uncontacted",
+      "evidence_ids": [
+        "profile_P7"
+      ],
+      "data_origin": "synthetic"
+    },
+    {
+      "prospect_id": "P8",
+      "company_id": "org_P8",
+      "display_name": "Tao Ford",
+      "job_title": "Operations lead",
+      "industry": "Software",
+      "company_size": "51–200",
+      "professional_profile_url": null,
+      "relevant_use_cases": [
+        "alerts"
+      ],
+      "external_signal_ids": [
+        "buy_P8_0",
+        "buy_P8_1"
+      ],
+      "matched_segment_ids": [
+        "cohort_9c250270f14253cf"
+      ],
+      "contact_status": "uncontacted",
+      "evidence_ids": [
+        "profile_P8"
+      ],
+      "data_origin": "synthetic"
+    },
+    {
+      "prospect_id": "P9",
+      "company_id": "org_P9",
+      "display_name": "Gia Finch",
+      "job_title": "Operations lead",
+      "industry": "Retail",
+      "company_size": "11–50",
+      "professional_profile_url": null,
+      "relevant_use_cases": [
+        "competitor"
+      ],
+      "external_signal_ids": [
+        "buy_P9_0",
+        "buy_P9_1"
+      ],
+      "matched_segment_ids": [
+        "cohort_0e06f8b8967d1bc4"
+      ],
+      "contact_status": "uncontacted",
+      "evidence_ids": [
+        "profile_P9"
+      ],
+      "data_origin": "synthetic"
+    },
+    {
+      "prospect_id": "P10",
+      "company_id": "org_P10",
+      "display_name": "Ava Pike",
+      "job_title": "Operations lead",
+      "industry": "Consulting",
+      "company_size": "51–200",
+      "professional_profile_url": null,
+      "relevant_use_cases": [
+        "meeting"
+      ],
+      "external_signal_ids": [
+        "buy_P10_0",
+        "buy_P10_1"
+      ],
+      "matched_segment_ids": [
+        "cohort_eeec19cca0d2e061"
+      ],
+      "contact_status": "uncontacted",
+      "evidence_ids": [
+        "profile_P10"
+      ],
+      "data_origin": "synthetic"
+    },
+    {
+      "prospect_id": "P11",
+      "company_id": "org_P11",
+      "display_name": "Kai Moss",
+      "job_title": "Operations lead",
+      "industry": "Agency",
+      "company_size": "11–50",
+      "professional_profile_url": null,
+      "relevant_use_cases": [
+        "reporting"
+      ],
+      "external_signal_ids": [
+        "buy_P11_0"
+      ],
+      "matched_segment_ids": [
+        "cohort_8098b6e35e2b5e9f"
+      ],
+      "contact_status": "uncontacted",
+      "evidence_ids": [
+        "profile_P11"
+      ],
+      "data_origin": "synthetic"
+    },
+    {
+      "prospect_id": "P12",
+      "company_id": "org_P12",
+      "display_name": "Ash Grey",
+      "job_title": "Operations lead",
+      "industry": "Software",
+      "company_size": "51–200",
+      "professional_profile_url": null,
+      "relevant_use_cases": [
+        "alerts"
+      ],
+      "external_signal_ids": [
+        "buy_P12_0"
+      ],
+      "matched_segment_ids": [
+        "cohort_9c250270f14253cf"
+      ],
+      "contact_status": "uncontacted",
+      "evidence_ids": [
+        "profile_P12"
+      ],
+      "data_origin": "synthetic"
+    },
+    {
+      "prospect_id": "P13",
+      "company_id": "org_P13",
+      "display_name": "Rae Song",
+      "job_title": "Operations lead",
+      "industry": "Retail",
+      "company_size": "11–50",
+      "professional_profile_url": null,
+      "relevant_use_cases": [
+        "competitor"
+      ],
+      "external_signal_ids": [
+        "buy_P13_0"
+      ],
+      "matched_segment_ids": [
+        "cohort_0e06f8b8967d1bc4"
+      ],
+      "contact_status": "uncontacted",
+      "evidence_ids": [
+        "profile_P13"
+      ],
+      "data_origin": "synthetic"
+    },
+    {
+      "prospect_id": "P14",
+      "company_id": "org_P14",
+      "display_name": null,
+      "job_title": null,
+      "industry": null,
+      "company_size": null,
+      "professional_profile_url": null,
+      "relevant_use_cases": null,
+      "external_signal_ids": [
+        "buy_P14_0"
+      ],
+      "matched_segment_ids": [],
+      "contact_status": "uncontacted",
+      "evidence_ids": [
+        "profile_P14"
+      ],
+      "data_origin": "synthetic"
+    },
+    {
+      "prospect_id": "P15",
+      "company_id": "org_P15",
+      "display_name": "Alex Pine",
+      "job_title": "Operations lead",
+      "industry": "Agency",
+      "company_size": "11–50",
+      "professional_profile_url": null,
+      "relevant_use_cases": [
+        "reporting"
+      ],
+      "external_signal_ids": [
+        "buy_P15_0"
+      ],
+      "matched_segment_ids": [
+        "cohort_8098b6e35e2b5e9f"
+      ],
+      "contact_status": "uncontacted",
+      "evidence_ids": [
+        "profile_P15"
+      ],
+      "data_origin": "synthetic"
+    },
+    {
+      "prospect_id": "P16",
+      "company_id": "org_P16",
+      "display_name": "Drew March",
+      "job_title": "Operations lead",
+      "industry": "Software",
+      "company_size": "51–200",
+      "professional_profile_url": null,
+      "relevant_use_cases": [
+        "alerts"
+      ],
+      "external_signal_ids": [
+        "buy_P16_0"
+      ],
+      "matched_segment_ids": [
+        "cohort_9c250270f14253cf"
+      ],
+      "contact_status": "uncontacted",
+      "evidence_ids": [
+        "profile_P16"
+      ],
+      "data_origin": "synthetic"
+    },
+    {
+      "prospect_id": "P17",
+      "company_id": "org_P17",
+      "display_name": "Kim Dawn",
+      "job_title": "Operations lead",
+      "industry": "Retail",
+      "company_size": "11–50",
+      "professional_profile_url": null,
+      "relevant_use_cases": [
+        "competitor"
+      ],
+      "external_signal_ids": [
+        "buy_P17_0"
+      ],
+      "matched_segment_ids": [
+        "cohort_0e06f8b8967d1bc4"
+      ],
+      "contact_status": "uncontacted",
+      "evidence_ids": [
+        "profile_P17"
+      ],
+      "data_origin": "synthetic"
+    },
+    {
+      "prospect_id": "P18",
+      "company_id": "org_P18",
+      "display_name": "Sky Fox",
+      "job_title": "Operations lead",
+      "industry": "Consulting",
+      "company_size": "51–200",
+      "professional_profile_url": null,
+      "relevant_use_cases": [
+        "meeting"
+      ],
+      "external_signal_ids": [
+        "buy_P18_0"
+      ],
+      "matched_segment_ids": [
+        "cohort_eeec19cca0d2e061"
+      ],
+      "contact_status": "contacted",
+      "evidence_ids": [
+        "profile_P18"
+      ],
+      "data_origin": "synthetic"
+    },
+    {
+      "prospect_id": "P19",
+      "company_id": "org_P19",
+      "display_name": "Jo Storm",
+      "job_title": "Operations lead",
+      "industry": "Agency",
+      "company_size": "11–50",
+      "professional_profile_url": null,
+      "relevant_use_cases": [
+        "reporting"
+      ],
+      "external_signal_ids": [
+        "buy_P19_0"
+      ],
+      "matched_segment_ids": [
+        "cohort_8098b6e35e2b5e9f"
+      ],
+      "contact_status": "contacted",
+      "evidence_ids": [
+        "profile_P19"
+      ],
+      "data_origin": "synthetic"
+    },
+    {
+      "prospect_id": "P20",
+      "company_id": "org_P20",
+      "display_name": "Toni Quinn",
+      "job_title": "Operations lead",
+      "industry": "Software",
+      "company_size": "51–200",
+      "professional_profile_url": null,
+      "relevant_use_cases": [
+        "alerts"
+      ],
+      "external_signal_ids": [
+        "buy_P20_0"
+      ],
+      "matched_segment_ids": [
+        "cohort_9c250270f14253cf"
+      ],
+      "contact_status": "contacted",
+      "evidence_ids": [
+        "profile_P20"
+      ],
+      "data_origin": "synthetic"
+    },
+    {
+      "prospect_id": "P21",
+      "company_id": "org_P21",
+      "display_name": "Wes King",
+      "job_title": "Operations lead",
+      "industry": "Retail",
+      "company_size": "11–50",
+      "professional_profile_url": null,
+      "relevant_use_cases": [
+        "competitor"
+      ],
+      "external_signal_ids": [
+        "buy_P21_0"
+      ],
+      "matched_segment_ids": [
+        "cohort_0e06f8b8967d1bc4"
+      ],
+      "contact_status": "contacted",
+      "evidence_ids": [
+        "profile_P21"
+      ],
+      "data_origin": "synthetic"
+    },
+    {
+      "prospect_id": "P22",
+      "company_id": "org_P22",
+      "display_name": "Eva Nash",
+      "job_title": "Operations lead",
+      "industry": "Consulting",
+      "company_size": "51–200",
+      "professional_profile_url": null,
+      "relevant_use_cases": [
+        "meeting"
+      ],
+      "external_signal_ids": [
+        "buy_P22_0"
+      ],
+      "matched_segment_ids": [
+        "cohort_eeec19cca0d2e061"
+      ],
+      "contact_status": "contacted",
+      "evidence_ids": [
+        "profile_P22"
+      ],
+      "data_origin": "synthetic"
+    },
+    {
+      "prospect_id": "P23",
+      "company_id": "org_P23",
+      "display_name": "Vic Reed",
+      "job_title": "Operations lead",
+      "industry": "Agency",
+      "company_size": "11–50",
+      "professional_profile_url": null,
+      "relevant_use_cases": [
+        "reporting"
+      ],
+      "external_signal_ids": [
+        "buy_P23_0"
+      ],
+      "matched_segment_ids": [
+        "cohort_8098b6e35e2b5e9f"
+      ],
+      "contact_status": "contacted",
+      "evidence_ids": [
+        "profile_P23"
+      ],
+      "data_origin": "synthetic"
+    },
+    {
+      "prospect_id": "P24",
+      "company_id": "org_P24",
+      "display_name": "Lou Wood",
+      "job_title": "Operations lead",
+      "industry": "Software",
+      "company_size": "51–200",
+      "professional_profile_url": null,
+      "relevant_use_cases": [
+        "alerts"
+      ],
+      "external_signal_ids": [
+        "buy_P24_0"
+      ],
+      "matched_segment_ids": [
+        "cohort_9c250270f14253cf"
+      ],
+      "contact_status": "contacted",
+      "evidence_ids": [
+        "profile_P24"
+      ],
+      "data_origin": "synthetic"
+    },
+    {
+      "prospect_id": "P25",
+      "company_id": "org_P25",
+      "display_name": "Uma Rain",
+      "job_title": "Operations lead",
+      "industry": "Retail",
+      "company_size": "11–50",
+      "professional_profile_url": null,
+      "relevant_use_cases": [
+        "competitor"
+      ],
+      "external_signal_ids": [
+        "buy_P25_0"
+      ],
+      "matched_segment_ids": [
+        "cohort_0e06f8b8967d1bc4"
+      ],
+      "contact_status": "contacted",
+      "evidence_ids": [
+        "profile_P25"
+      ],
+      "data_origin": "synthetic"
+    },
+    {
+      "prospect_id": "P26",
+      "company_id": "org_P26",
+      "display_name": "Nat Stone",
+      "job_title": "Operations lead",
+      "industry": "Consulting",
+      "company_size": "51–200",
+      "professional_profile_url": null,
+      "relevant_use_cases": [
+        "meeting"
+      ],
+      "external_signal_ids": [
+        "buy_P26_0"
+      ],
+      "matched_segment_ids": [
+        "cohort_eeec19cca0d2e061"
+      ],
+      "contact_status": "contacted",
+      "evidence_ids": [
+        "profile_P26"
+      ],
+      "data_origin": "synthetic"
+    }
+  ],
+  "error": null,
+  "meta": {
+    "dataset_scope": "preview_v2",
+    "schema_version": "1.0.0",
+    "data_origins": [
+      "synthetic"
+    ],
+    "source_ids": [],
+    "pagination": {
+      "page": 1,
+      "page_size": 50,
+      "total": 26
+    }
+  }
+}

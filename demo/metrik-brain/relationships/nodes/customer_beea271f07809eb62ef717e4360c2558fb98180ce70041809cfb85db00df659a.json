@@ -1,0 +1,11 @@
+{
+  "node_id": "customer_beea271f07809eb62ef717e4360c2558fb98180ce70041809cfb85db00df659a",
+  "node_type": "customer",
+  "label": "Demo cancelled",
+  "summary": null,
+  "relative_file_path": "customers/beea271f07809eb62ef717e4360c2558fb98180ce70041809cfb85db00df659a.json",
+  "evidence_ids": [
+    "ev_4"
+  ],
+  "updated_at": "2026-12-19T11:42:36.503Z"
+}

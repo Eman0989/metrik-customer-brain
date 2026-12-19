@@ -1,0 +1,19 @@
+{
+  "source_id": "VKT-S020",
+  "source_type": "case_study",
+  "title": "Hampton operational adoption",
+  "url": "https://viktor.com/case-study/hampton",
+  "publication_date": "2026-05",
+  "retrieval_date": "2026-12-19",
+  "research_source": {
+    "source_type": "case_studies",
+    "publication_date_precision": "month",
+    "access_status": "public_content_retrieved"
+  },
+  "publisher": null,
+  "relevance": "Cross-team adoption and dashboards",
+  "limitations": [
+    "May date from older accessible version; budgeted hires avoided not realized audited savings."
+  ],
+  "data_origin": "public_research"
+}

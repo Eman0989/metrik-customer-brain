@@ -1,0 +1,107 @@
+{
+  "success": true,
+  "data": [
+    {
+      "customer_id": "C1",
+      "recommendation_id": "R0",
+      "evidence_ids": [
+        "V0"
+      ],
+      "reasoning": "Confirm rollout plans with the remaining 15 users.",
+      "priority": "high",
+      "action": "EXPAND",
+      "pillar": "Grow",
+      "estimated_impact": 15000,
+      "impact_type": "opportunity",
+      "part5": {
+        "value": {
+          "customer_id": "C1",
+          "dataset_scope": "preview_v2",
+          "value_classification": "INSUFFICIENT_EVIDENCE",
+          "value_evidence_type": "UNKNOWN_VALUE",
+          "positive_indicators": [
+            "Reliable task completion (technical only)"
+          ],
+          "negative_indicators": [],
+          "achieved_objectives": [],
+          "unmet_objectives": [],
+          "supporting_evidence_ids": [
+            "V0"
+          ],
+          "supporting_measurements": {
+            "task_success_rate": 96,
+            "failure_rate": 4,
+            "acceptance": null,
+            "recurring_workflows": null,
+            "retry_rate": null,
+            "abandonment_rate": null
+          },
+          "measurement_ids": [
+            "C1"
+          ],
+          "missing_information": [
+            "verified business outcome",
+            "output acceptance",
+            "original objectives"
+          ],
+          "confidence": "unknown",
+          "explanation": "Activity and technical completion alone cannot establish business value.",
+          "limitations": [
+            "No financial ROI or renewal is established.",
+            "Usage volume and vendor margin are independent of this assessment."
+          ]
+        },
+        "matrix": {
+          "classification": "INSUFFICIENT_EVIDENCE",
+          "consumption_rate": 70,
+          "interpretation": "Request consumption and business outcome evidence before proposing a change."
+        },
+        "time_to_value": {
+          "first_successful_task_days": null,
+          "first_accepted_output_days": null,
+          "first_recurring_workflow_days": null,
+          "first_verified_outcome_days": null,
+          "limitations": [
+            "Elapsed days from timestamped signup. Missing events do not prove inactivity."
+          ]
+        },
+        "diagnosis": {
+          "customer_id": "C1",
+          "dataset_scope": "preview_v2",
+          "classification": "INSUFFICIENT_EVIDENCE",
+          "findings": [],
+          "investigation": "Collect outcome and cost evidence",
+          "corrective_actions": [
+            "Avoid a fit judgement"
+          ],
+          "evidence_ids": [
+            "V0"
+          ],
+          "limitations": [
+            "Diagnostic only. Neither industry nor negative contribution warrants exclusion.",
+            "Two-cost preview basis."
+          ]
+        },
+        "contribution": 21000,
+        "contribution_basis": "preview_two_cost",
+        "period": "2026-11",
+        "currency": "USD",
+        "revenue_basis": "statement_period"
+      }
+    }
+  ],
+  "error": null,
+  "meta": {
+    "dataset_scope": "preview_v2",
+    "schema_version": "1.0.0",
+    "data_origins": [
+      "synthetic"
+    ],
+    "source_ids": [],
+    "pagination": {
+      "page": 1,
+      "page_size": 20,
+      "total": 1
+    }
+  }
+}

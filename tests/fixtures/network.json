@@ -1,0 +1,125 @@
+{
+  "data_origin": "synthetic",
+  "prospect": {
+    "prospect_id": "pros_6",
+    "company_id": null,
+    "display_name": "Demo prospect",
+    "job_title": null,
+    "industry": null,
+    "company_size": null,
+    "professional_profile_url": null,
+    "relevant_use_cases": null,
+    "external_signal_ids": [],
+    "matched_segment_ids": [
+      "seg_5"
+    ],
+    "contact_status": "uncontacted",
+    "evidence_ids": [
+      "ev_6"
+    ],
+    "data_origin": "synthetic"
+  },
+  "employees": [
+    {
+      "employee_id": "emp_a",
+      "display_name": "Demo employee a",
+      "department": null,
+      "role": null,
+      "network_source": "synthetic",
+      "network_authorised": null,
+      "active": true
+    },
+    {
+      "employee_id": "emp_b",
+      "display_name": "Demo employee b",
+      "department": null,
+      "role": null,
+      "network_source": "synthetic",
+      "network_authorised": null,
+      "active": true
+    }
+  ],
+  "relationships": [
+    {
+      "relationship_id": "rel_a",
+      "employee_id": "emp_a",
+      "prospect_id": "pros_6",
+      "relationship_type": "existing_connection",
+      "relationship_context": "Synthetic connection a",
+      "last_interaction": null,
+      "relationship_strength": null,
+      "evidence_ids": [
+        "ev_6"
+      ],
+      "data_origin": "synthetic"
+    },
+    {
+      "relationship_id": "rel_b",
+      "employee_id": "emp_b",
+      "prospect_id": "pros_6",
+      "relationship_type": "existing_connection",
+      "relationship_context": "Synthetic connection b",
+      "last_interaction": null,
+      "relationship_strength": null,
+      "evidence_ids": [
+        "ev_6"
+      ],
+      "data_origin": "synthetic"
+    }
+  ],
+  "evidence": {
+    "evidence_id": "ev_6",
+    "source_id": "src_demo",
+    "customer_id": null,
+    "claim": "Two fictional employee connections for UI testing.",
+    "supporting_excerpt": null,
+    "claim_status": "hypothetical",
+    "sentiment": "unknown",
+    "topic_tags": [
+      "network"
+    ],
+    "evidence_quality": null,
+    "observed_at": null,
+    "extracted_at": "2026-03-01T00:00:00Z",
+    "contradicting_evidence_ids": [],
+    "data_origin": "synthetic"
+  },
+  "recommendation": {
+    "recommendation_id": "rec_6",
+    "customer_id": null,
+    "prospect_id": "pros_6",
+    "assigned_employee_id": "emp_a",
+    "action": "CONTACT",
+    "priority": "low",
+    "reasoning": "Fictional review example",
+    "supporting_signal_ids": [],
+    "evidence_ids": [
+      "ev_6"
+    ],
+    "confidence": null,
+    "expected_outcome": null,
+    "limitations": [
+      "No network authorization established"
+    ],
+    "approval_required": true,
+    "approval_status": "pending",
+    "created_at": "2026-03-01T00:00:00Z"
+  },
+  "draft": {
+    "outreach_id": "draft_6",
+    "employee_id": "emp_a",
+    "prospect_id": "pros_6",
+    "recommendation_id": "rec_6",
+    "channel": "email",
+    "message": "Synthetic draft for interface testing only.",
+    "personalisation_reason": null,
+    "evidence_ids": [
+      "ev_6"
+    ],
+    "approval_status": "pending",
+    "delivery_status": "draft",
+    "created_at": "2026-03-01T00:00:00Z",
+    "sent_at": null,
+    "response_status": "unknown"
+  }
+}

@@ -1,0 +1,305 @@
+{
+  "success": true,
+  "data": {
+    "prospect": {
+      "prospect_id": "P6",
+      "company_id": "org_P6",
+      "display_name": "Zoe Parks",
+      "job_title": "Operations lead",
+      "industry": "Consulting",
+      "company_size": "51–200",
+      "professional_profile_url": null,
+      "relevant_use_cases": [
+        "meeting"
+      ],
+      "external_signal_ids": [
+        "buy_P6_0",
+        "buy_P6_1"
+      ],
+      "matched_segment_ids": [
+        "cohort_eeec19cca0d2e061"
+      ],
+      "contact_status": "uncontacted",
+      "evidence_ids": [
+        "profile_P6"
+      ],
+      "data_origin": "synthetic",
+      "company_name": "Arc Consulting",
+      "identity_verified": true,
+      "permission": true,
+      "owner_id": null,
+      "customer_conflict": false,
+      "workflow": "Client meeting preparation",
+      "need": "Prepare recurring client meetings",
+      "team": "Client services",
+      "integrations": [
+        "Calendar",
+        "Project notes"
+      ],
+      "potential": 80,
+      "risks": []
+    },
+    "opportunity": {
+      "prospect_id": "P6",
+      "company_name": "Arc Consulting",
+      "recipient": "Zoe Parks",
+      "data_origin": "synthetic",
+      "score": 94,
+      "confidence": 0,
+      "components": {
+        "fit": 100,
+        "relationship": 90,
+        "signal": null,
+        "commercial": 80,
+        "timing": null
+      },
+      "matched": [
+        "industry",
+        "workflow",
+        "need",
+        "team",
+        "integration",
+        "use_case"
+      ],
+      "missing": [
+        "size",
+        "signal",
+        "timing"
+      ],
+      "contradictions": [],
+      "segment_id": "cohort_eeec19cca0d2e061",
+      "comparable_customer_ids": [
+        "C9"
+      ],
+      "pattern_ids": [
+        "success_reliable"
+      ],
+      "use_case_id": "meeting",
+      "use_case_title": "Client meeting preparation",
+      "precedent_ids": [
+        "VKT-E037"
+      ],
+      "risk_adjustment": 0,
+      "risks": [],
+      "risk_diagnosis": "INSUFFICIENT_EVIDENCE",
+      "ranked_employees": [
+        {
+          "employee_id": "E2",
+          "name": "Leon",
+          "relationship_id": "link_P6_0",
+          "relationship_context": "Worked together on an operations project.",
+          "score": 90,
+          "eligible": true,
+          "explanation": [
+            "type 25",
+            "collaboration 20",
+            "recency 20",
+            "relevance 15",
+            "introduction 0",
+            "availability 10"
+          ],
+          "missing": [],
+          "blocks": [],
+          "evidence_ids": [
+            "rel_link_P6_0"
+          ]
+        },
+        {
+          "employee_id": "E4",
+          "name": "Omar",
+          "relationship_id": "link_P6_1",
+          "relationship_context": "Professional network connection only.",
+          "score": 15,
+          "eligible": true,
+          "explanation": [
+            "type 5",
+            "collaboration 0",
+            "recency 0",
+            "relevance 0",
+            "introduction 0",
+            "availability 10"
+          ],
+          "missing": [],
+          "blocks": [],
+          "evidence_ids": [
+            "rel_link_P6_1"
+          ]
+        }
+      ],
+      "excluded_employees": [],
+      "recommended_sender": null,
+      "current_signal_ids": [],
+      "ignored_signal_ids": [
+        "buy_P6_0",
+        "buy_P6_1"
+      ],
+      "why_now": null,
+      "decision": "MONITOR",
+      "reasons": [
+        "No supported current buying signal"
+      ],
+      "evidence_ids": [
+        "profile_P6",
+        "rel_link_P6_0"
+      ],
+      "recommendation": {
+        "data_origin": "synthetic",
+        "recommendation_id": "out_P6",
+        "customer_id": null,
+        "prospect_id": "P6",
+        "assigned_employee_id": null,
+        "action": "MONITOR",
+        "priority": "low",
+        "reasoning": "No supported current buying signal",
+        "supporting_signal_ids": [],
+        "evidence_ids": [
+          "profile_P6",
+          "rel_link_P6_0"
+        ],
+        "confidence": 0,
+        "expected_outcome": null,
+        "limitations": [
+          "Synthetic heuristic. Public workflow matches are suggestions. Small cohorts do not establish likelihood."
+        ],
+        "approval_required": false,
+        "approval_status": "not_required",
+        "created_at": "2026-12-19T12:00:00.000Z"
+      }
+    },
+    "relationships": [
+      {
+        "relationship_id": "link_P6_0",
+        "employee_id": "E2",
+        "prospect_id": "P6",
+        "relationship_type": "former_colleague",
+        "relationship_context": "Worked together on an operations project.",
+        "last_interaction": "2026-12-03T12:00:00.000Z",
+        "relationship_strength": null,
+        "evidence_ids": [
+          "rel_link_P6_0"
+        ],
+        "data_origin": "synthetic",
+        "collaborated": true,
+        "relevant": true,
+        "introduction": false,
+        "permitted": true
+      },
+      {
+        "relationship_id": "link_P6_1",
+        "employee_id": "E4",
+        "prospect_id": "P6",
+        "relationship_type": "existing_connection",
+        "relationship_context": "Professional network connection only.",
+        "last_interaction": "2026-03-04T12:00:00.000Z",
+        "relationship_strength": null,
+        "evidence_ids": [
+          "rel_link_P6_1"
+        ],
+        "data_origin": "synthetic",
+        "collaborated": false,
+        "relevant": false,
+        "introduction": false,
+        "permitted": true
+      }
+    ],
+    "buying_signals": [
+      {
+        "signal_id": "buy_P6_0",
+        "customer_id": null,
+        "prospect_id": "P6",
+        "signal_type": "complexity",
+        "signal_category": "buying_intent",
+        "description": "Your team is coordinating more recurring work.",
+        "severity": null,
+        "confidence": null,
+        "claim_status": "reported",
+        "detected_at": "2026-09-30T12:00:00.000Z",
+        "expires_at": "2026-11-14T12:00:00.000Z",
+        "evidence_ids": [
+          "event_buy_P6_0"
+        ],
+        "data_origin": "synthetic",
+        "source": "Synthetic event register",
+        "observed_at": "2026-09-30T12:00:00.000Z",
+        "relevance": 85,
+        "evidence_quality": "high",
+        "conflicting": false
+      },
+      {
+        "signal_id": "buy_P6_1",
+        "customer_id": null,
+        "prospect_id": "P6",
+        "signal_type": "workflow_problem",
+        "signal_category": "buying_intent",
+        "description": "Your team flagged manual reporting as a bottleneck.",
+        "severity": null,
+        "confidence": null,
+        "claim_status": "reported",
+        "detected_at": "2026-09-30T12:00:00.000Z",
+        "expires_at": "2026-11-14T12:00:00.000Z",
+        "evidence_ids": [
+          "event_buy_P6_1"
+        ],
+        "data_origin": "synthetic",
+        "source": "Synthetic event register",
+        "observed_at": "2026-09-30T12:00:00.000Z",
+        "relevance": 75,
+        "evidence_quality": "high",
+        "conflicting": false
+      }
+    ],
+    "evidence": [
+      {
+        "evidence_id": "profile_P6",
+        "prospect_id": "P6",
+        "source": "Synthetic scenario P6",
+        "claim": "Arc Consulting. Consulting. 51–200. Client meeting preparation. Prepare recurring client meetings. Client services. Calendar. Project notes. Potential rubric 80. Permission true. Owner none. Account conflict false",
+        "observed_at": "2026-12-07T12:00:00.000Z",
+        "data_origin": "synthetic"
+      },
+      {
+        "evidence_id": "event_buy_P6_0",
+        "prospect_id": "P6",
+        "source": "Synthetic scenario P6",
+        "claim": "Your team is coordinating more recurring work.",
+        "observed_at": "2026-09-30T12:00:00.000Z",
+        "data_origin": "synthetic"
+      },
+      {
+        "evidence_id": "event_buy_P6_1",
+        "prospect_id": "P6",
+        "source": "Synthetic scenario P6",
+        "claim": "Your team flagged manual reporting as a bottleneck.",
+        "observed_at": "2026-09-30T12:00:00.000Z",
+        "data_origin": "synthetic"
+      },
+      {
+        "evidence_id": "rel_link_P6_0",
+        "prospect_id": "P6",
+        "source": "Synthetic scenario P6",
+        "claim": "E2 Worked together on an operations project.",
+        "observed_at": "2026-12-03T12:00:00.000Z",
+        "data_origin": "synthetic"
+      },
+      {
+        "evidence_id": "rel_link_P6_1",
+        "prospect_id": "P6",
+        "source": "Synthetic scenario P6",
+        "claim": "E4 Professional network connection only.",
+        "observed_at": "2026-03-04T12:00:00.000Z",
+        "data_origin": "synthetic"
+      }
+    ],
+    "outreach": []
+  },
+  "error": null,
+  "meta": {
+    "dataset_scope": "preview_v2",
+    "schema_version": "1.0.0",
+    "data_origins": [
+      "synthetic"
+    ],
+    "source_ids": [],
+    "pagination": null
+  }
+}

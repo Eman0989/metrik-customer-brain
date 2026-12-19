@@ -1,0 +1,19 @@
+{
+  "success": true,
+  "data": {
+    "customer_count": 14,
+    "prospect_count": null,
+    "signal_count": 24
+  },
+  "error": null,
+  "meta": {
+    "schema_version": "1.0.0",
+    "data_origins": [
+      "synthetic"
+    ],
+    "source_ids": [
+      "src_demo"
+    ],
+    "pagination": null
+  }
+}

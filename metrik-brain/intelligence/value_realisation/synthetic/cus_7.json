@@ -1,0 +1,72 @@
+{
+  "customer_id": "cus_7",
+  "dataset_scope": "synthetic",
+  "value": {
+    "customer_id": "cus_7",
+    "dataset_scope": "synthetic",
+    "value_classification": "INSUFFICIENT_EVIDENCE",
+    "value_evidence_type": "UNKNOWN_VALUE",
+    "positive_indicators": [],
+    "negative_indicators": [],
+    "achieved_objectives": [],
+    "unmet_objectives": [],
+    "supporting_evidence_ids": [],
+    "supporting_measurements": {
+      "task_success_rate": null,
+      "failure_rate": null,
+      "acceptance": null,
+      "recurring_workflows": null,
+      "retry_rate": null,
+      "abandonment_rate": null
+    },
+    "measurement_ids": [
+      "cus_7"
+    ],
+    "missing_information": [
+      "verified business outcome",
+      "output acceptance",
+      "original objectives"
+    ],
+    "confidence": "unknown",
+    "explanation": "Activity and technical completion alone cannot establish business value.",
+    "limitations": [
+      "No financial ROI or renewal is established.",
+      "Usage volume and vendor margin are independent of this assessment."
+    ]
+  },
+  "matrix": {
+    "classification": "INSUFFICIENT_EVIDENCE",
+    "consumption_rate": null,
+    "interpretation": "Request consumption and business outcome evidence before proposing a change."
+  },
+  "time_to_value": {
+    "first_successful_task_days": null,
+    "first_accepted_output_days": null,
+    "first_recurring_workflow_days": null,
+    "first_verified_outcome_days": null,
+    "limitations": [
+      "Elapsed days from timestamped signup. Missing events do not prove inactivity."
+    ]
+  },
+  "diagnosis": {
+    "customer_id": "cus_7",
+    "dataset_scope": "synthetic",
+    "classification": "INSUFFICIENT_EVIDENCE",
+    "findings": [],
+    "investigation": "Collect outcome and cost evidence",
+    "corrective_actions": [
+      "Avoid a fit judgement"
+    ],
+    "evidence_ids": [],
+    "limitations": [
+      "Diagnostic only. Neither industry nor negative contribution warrants exclusion.",
+      "Full statement basis where available."
+    ]
+  },
+  "contribution": null,
+  "contribution_basis": "full_statement",
+  "currency": null,
+  "period": null,
+  "revenue_basis": "statement_period",
+  "workflows": []
+}

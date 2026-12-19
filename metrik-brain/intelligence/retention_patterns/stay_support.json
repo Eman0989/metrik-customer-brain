@@ -1,0 +1,26 @@
+{
+  "pattern_id": "stay_support",
+  "title": "Support resolution and stated intent",
+  "category": "support",
+  "direction": "stay",
+  "description": "A reviewer updated feedback after support intervened and expressed intent to continue.",
+  "supporting_evidence_ids": [
+    "VKT-E042"
+  ],
+  "contradicting_evidence_ids": [],
+  "unique_source_count": 1,
+  "evidence_count": 1,
+  "evidence_origin": "public_research",
+  "applicable_customer_characteristics": [
+    "Credit support cases"
+  ],
+  "possible_business_implication": "Timely help may restore confidence.",
+  "recommended_investigation": "Check subsequent renewal separately.",
+  "limitations": [
+    "Reported themes only. No verified renewal, cancellation or population rate.",
+    "Accessible open was cached older than search snippet; individual review permalink inaccessible."
+  ],
+  "source_urls": [
+    "https://www.trustpilot.com/review/viktor.com"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "source_id": "VKT-S013",
+  "source_type": "official_documentation",
+  "title": "Changelog",
+  "url": "https://viktor.com/changelog",
+  "publication_date": null,
+  "retrieval_date": "2026-12-19",
+  "research_source": {
+    "source_type": "official",
+    "publication_date_precision": null,
+    "access_status": "public_content_retrieved"
+  },
+  "publisher": null,
+  "relevance": "Recent releases and potential resolution monitoring",
+  "limitations": [
+    "Changes over time; release does not prove a specific customer's blocker resolved."
+  ],
+  "data_origin": "public_research"
+}

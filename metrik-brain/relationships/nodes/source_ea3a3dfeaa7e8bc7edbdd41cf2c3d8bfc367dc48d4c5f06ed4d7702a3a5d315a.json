@@ -1,0 +1,12 @@
+{
+  "node_id": "source_ea3a3dfeaa7e8bc7edbdd41cf2c3d8bfc367dc48d4c5f06ed4d7702a3a5d315a",
+  "node_type": "source",
+  "label": "Enterprise",
+  "summary": null,
+  "relative_file_path": "sources/official/ea3a3dfeaa7e8bc7edbdd41cf2c3d8bfc367dc48d4c5f06ed4d7702a3a5d315a.json",
+  "evidence_ids": [
+    "VKT-E017",
+    "VKT-E018"
+  ],
+  "updated_at": "2026-12-19T11:42:36.533Z"
+}

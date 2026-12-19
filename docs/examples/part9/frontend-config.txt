@@ -1,0 +1,7 @@
+# Server-side template only. Choose one backend origin.
+METRIK_AGENT_URL=http://127.0.0.1:3001
+# On Maciej's laptop use https://172.20.10.2:3001 and inject these BEFORE starting Node.
+METRIK_DEMO_TOKEN=
+NODE_EXTRA_CA_CERTS=
+# Vercel only, if platform protection requires it
+METRIK_VERCEL_BYPASS=

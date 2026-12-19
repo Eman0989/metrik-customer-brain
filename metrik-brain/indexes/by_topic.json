@@ -1,0 +1,84 @@
+{
+  "pricing": [
+    "VKT-E001",
+    "VKT-E002",
+    "VKT-E003",
+    "VKT-E004",
+    "VKT-E005",
+    "VKT-E006",
+    "VKT-E052"
+  ],
+  "limitations": [
+    "VKT-E007",
+    "VKT-E010",
+    "VKT-E012",
+    "VKT-E014",
+    "VKT-E016",
+    "VKT-E017"
+  ],
+  "telemetry": [
+    "VKT-E008",
+    "VKT-E009",
+    "VKT-E013",
+    "VKT-E018"
+  ],
+  "product": [
+    "VKT-E011",
+    "VKT-E019",
+    "VKT-E022",
+    "VKT-E027"
+  ],
+  "workflows": [
+    "VKT-E015",
+    "VKT-E058"
+  ],
+  "integrations": [
+    "VKT-E020",
+    "VKT-E021",
+    "VKT-E023",
+    "VKT-E029"
+  ],
+  "segments": [
+    "VKT-E024",
+    "VKT-E050",
+    "VKT-E051",
+    "VKT-E053"
+  ],
+  "business": [
+    "VKT-E025",
+    "VKT-E026",
+    "VKT-E057"
+  ],
+  "changelog": [
+    "VKT-E028",
+    "VKT-E047"
+  ],
+  "case_studies": [
+    "VKT-E030",
+    "VKT-E031",
+    "VKT-E032",
+    "VKT-E033",
+    "VKT-E034",
+    "VKT-E035",
+    "VKT-E036",
+    "VKT-E037"
+  ],
+  "reviews": [
+    "VKT-E038",
+    "VKT-E039",
+    "VKT-E040",
+    "VKT-E041",
+    "VKT-E042",
+    "VKT-E043",
+    "VKT-E044",
+    "VKT-E045",
+    "VKT-E046",
+    "VKT-E048",
+    "VKT-E049"
+  ],
+  "competition": [
+    "VKT-E054",
+    "VKT-E055",
+    "VKT-E056"
+  ]
+}

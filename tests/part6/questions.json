@@ -1,0 +1,138 @@
+[
+  {
+    "question": "Which two customers have identical credit consumption but different outcomes?",
+    "operation": "contrast",
+    "expected": [
+      "96%",
+      "32%"
+    ],
+    "scope": "preview_v2"
+  },
+  {
+    "question": "Why is Cedar Studio an expansion candidate?",
+    "operation": "profile",
+    "expected": [
+      "96%",
+      "15 users"
+    ],
+    "scope": "preview_v2"
+  },
+  {
+    "question": "Why should Atlas Works receive technical assistance before expansion?",
+    "operation": "recommendations",
+    "expected": [
+      "32%",
+      "Diagnose failures"
+    ],
+    "scope": "preview_v2"
+  },
+  {
+    "question": "What is our current active MRR in preview-v2?",
+    "operation": "mrr",
+    "expected": [
+      "$6,220",
+      "excluded"
+    ],
+    "scope": "preview_v2"
+  },
+  {
+    "question": "Why does low credit consumption not always indicate a churn risk?",
+    "operation": null,
+    "expected": [
+      "cannot establish",
+      "valuable"
+    ],
+    "scope": "preview_v2"
+  },
+  {
+    "question": "Which industry has the strongest observed contribution margin in the preview?",
+    "operation": "reverse",
+    "expected": [
+      "Agency",
+      "71.88%"
+    ],
+    "scope": "preview_v2"
+  },
+  {
+    "question": "Why is the software segment unranked?",
+    "operation": "reverse",
+    "expected": [
+      "5 of 10",
+      "Unranked"
+    ],
+    "scope": "preview_v2"
+  },
+  {
+    "question": "What are the most frequently observed complaints in the imported Viktor evidence?",
+    "operation": "leave",
+    "expected": [
+      "unexpected credit spend",
+      "overlapping"
+    ],
+    "scope": "public_research"
+  },
+  {
+    "question": "Which customer experiences demonstrate reasons to stay?",
+    "operation": "stay",
+    "expected": [
+      "time returned",
+      "recurring work"
+    ],
+    "scope": "public_research"
+  },
+  {
+    "question": "What should Cedar Studio automate first?",
+    "operation": "workflows",
+    "expected": [
+      "meeting",
+      "public precedents"
+    ],
+    "scope": "preview_v2"
+  },
+  {
+    "question": "What happens if Cedar Studio expands to 20 active users?",
+    "operation": "simulate",
+    "expected": [
+      "112000",
+      "72000"
+    ],
+    "scope": "preview_v2"
+  },
+  {
+    "question": "What happens with 20% optimisation?",
+    "operation": "simulate",
+    "expected": [
+      "89600",
+      "49600"
+    ],
+    "scope": "preview_v2",
+    "previous": "What happens if Cedar Studio expands to 20 active users?"
+  },
+  {
+    "question": "What is Viktor's actual churn rate?",
+    "operation": "manifest",
+    "expected": [
+      "insufficient",
+      "churn rates"
+    ],
+    "scope": "public_research"
+  },
+  {
+    "question": "Which existing customers have verified financial ROI?",
+    "operation": "manifest",
+    "expected": [
+      "insufficient",
+      "financial ROI"
+    ],
+    "scope": "preview_v2"
+  },
+  {
+    "question": "Which conclusions are unsupported by our currently available evidence?",
+    "operation": "manifest",
+    "expected": [
+      "insufficient",
+      "causal effects"
+    ],
+    "scope": "public_research"
+  }
+]

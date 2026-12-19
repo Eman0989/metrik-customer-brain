@@ -1,0 +1,304 @@
+{
+  "request": {
+    "mode": "customer_consultant",
+    "dataset_scope": "preview_v2",
+    "synthetic_demo": true,
+    "messages": [
+      {
+        "role": "user",
+        "content": "What should my company automate first?"
+      }
+    ]
+  },
+  "http_status": 200,
+  "events": [
+    {
+      "type": "start",
+      "messageId": "5dce4307-bb71-4f7c-8d05-d3b70ca8a80a"
+    },
+    {
+      "type": "data-trace",
+      "data": {
+        "trace_id": "5dce4307-bb71-4f7c-8d05-d3b70ca8a80a",
+        "conversation_id": "5dce4307-bb71-4f7c-8d05-d3b70ca8a80a",
+        "dataset_scope": "preview_v2"
+      }
+    },
+    {
+      "type": "data-activity",
+      "id": "81d3efe4-5ea7-4869-af2d-5571862908b1",
+      "data": {
+        "event_id": "81d3efe4-5ea7-4869-af2d-5571862908b1",
+        "tool_name": "myProfile",
+        "display_label": "Review your business objectives",
+        "status": "running",
+        "started_at": "2026-12-19T13:03:09.573Z",
+        "completed_at": null,
+        "duration_ms": null,
+        "result_count": null,
+        "evidence_ids": [],
+        "dataset_scope": "preview_v2"
+      }
+    },
+    {
+      "type": "data-activity",
+      "id": "81d3efe4-5ea7-4869-af2d-5571862908b1",
+      "data": {
+        "event_id": "81d3efe4-5ea7-4869-af2d-5571862908b1",
+        "tool_name": "myProfile",
+        "display_label": "Review your business objectives",
+        "status": "completed",
+        "started_at": "2026-12-19T13:03:09.573Z",
+        "completed_at": "2026-12-19T13:03:09.574Z",
+        "duration_ms": 1,
+        "result_count": 1,
+        "evidence_ids": [],
+        "dataset_scope": "preview_v2"
+      }
+    },
+    {
+      "type": "data-activity",
+      "id": "b2db9715-1280-492e-af34-775bbe56abd1",
+      "data": {
+        "event_id": "b2db9715-1280-492e-af34-775bbe56abd1",
+        "tool_name": "myWorkflows",
+        "display_label": "Find relevant public workflow examples",
+        "status": "running",
+        "started_at": "2026-12-19T13:03:09.574Z",
+        "completed_at": null,
+        "duration_ms": null,
+        "result_count": null,
+        "evidence_ids": [],
+        "dataset_scope": "preview_v2"
+      }
+    },
+    {
+      "type": "data-activity",
+      "id": "b2db9715-1280-492e-af34-775bbe56abd1",
+      "data": {
+        "event_id": "b2db9715-1280-492e-af34-775bbe56abd1",
+        "tool_name": "myWorkflows",
+        "display_label": "Find relevant public workflow examples",
+        "status": "completed",
+        "started_at": "2026-12-19T13:03:09.574Z",
+        "completed_at": "2026-12-19T13:03:09.580Z",
+        "duration_ms": 6,
+        "result_count": 3,
+        "evidence_ids": [
+          "VKT-E037",
+          "VKT-E040",
+          "VKT-E034"
+        ],
+        "dataset_scope": "preview_v2"
+      }
+    },
+    {
+      "type": "text-start",
+      "id": "5dce4307-bb71-4f7c-8d05-d3b70ca8a80a"
+    },
+    {
+      "type": "text-delta",
+      "id": "5dce4307-bb71-4f7c-8d05-d3b70ca8a80a",
+      "delta": "For Cedar Studio, the best first automations are:\n"
+    },
+    {
+      "type": "text-delta",
+      "id": "5dce4307-bb71-4f7c-8d05-d3b70ca8a80a",
+      "delta": "1. Client meeting preparation\n"
+    },
+    {
+      "type": "text-delta",
+      "id": "5dce4307-bb71-4f7c-8d05-d3b70ca8a80a",
+      "delta": "Business consequence: reduces prep time for recurring meetings.\n"
+    },
+    {
+      "type": "text-delta",
+      "id": "5dce4307-bb71-4f7c-8d05-d3b70ca8a80a",
+      "delta": "First step: pick one recurring client meeting and gather its approved notes.\n"
+    },
+    {
+      "type": "text-delta",
+      "id": "5dce4307-bb71-4f7c-8d05-d3b70ca8a80a",
+      "delta": "Example: “Using only the approved material I provide, build an agenda from verified project updates. Flag missing facts and cite the source for each update.”\n"
+    },
+    {
+      "type": "text-delta",
+      "id": "5dce4307-bb71-4f7c-8d05-d3b70ca8a80a",
+      "delta": "Success check: fewer preparation minutes and fewer reviewer corrections.\n"
+    },
+    {
+      "type": "text-delta",
+      "id": "5dce4307-bb71-4f7c-8d05-d3b70ca8a80a",
+      "delta": "2. Recurring client reporting\n"
+    },
+    {
+      "type": "text-delta",
+      "id": "5dce4307-bb71-4f7c-8d05-d3b70ca8a80a",
+      "delta": "Business consequence: speeds up monthly reporting and standardizes updates.\n"
+    },
+    {
+      "type": "text-delta",
+      "id": "5dce4307-bb71-4f7c-8d05-d3b70ca8a80a",
+      "delta": "First step: choose one client report and agree on three metrics.\n"
+    },
+    {
+      "type": "text-delta",
+      "id": "5dce4307-bb71-4f7c-8d05-d3b70ca8a80a",
+      "delta": "Example: “Using only the approved material I provide, draft a monthly report using an approved dashboard. Flag missing facts and cite the source for each update.”\n"
+    },
+    {
+      "type": "text-delta",
+      "id": "5dce4307-bb71-4f7c-8d05-d3b70ca8a80a",
+      "delta": "Success check: less preparation time and more accepted reports.\n"
+    },
+    {
+      "type": "text-delta",
+      "id": "5dce4307-bb71-4f7c-8d05-d3b70ca8a80a",
+      "delta": "3. Competitor research\n"
+    },
+    {
+      "type": "text-delta",
+      "id": "5dce4307-bb71-4f7c-8d05-d3b70ca8a80a",
+      "delta": "Business consequence: shortens research turnaround for strategy work.\n"
+    },
+    {
+      "type": "text-delta",
+      "id": "5dce4307-bb71-4f7c-8d05-d3b70ca8a80a",
+      "delta": "First step: select two competitors and one public information source.\n"
+    },
+    {
+      "type": "text-delta",
+      "id": "5dce4307-bb71-4f7c-8d05-d3b70ca8a80a",
+      "delta": "Example: “Using only the approved material I provide, summarise changes across a reviewed competitor list. Flag missing facts and cite the source for each update.”\n"
+    },
+    {
+      "type": "text-delta",
+      "id": "5dce4307-bb71-4f7c-8d05-d3b70ca8a80a",
+      "delta": "Success check: faster turnaround and more verified findings.\n"
+    },
+    {
+      "type": "text-delta",
+      "id": "5dce4307-bb71-4f7c-8d05-d3b70ca8a80a",
+      "delta": "If you want, I can help you choose the single best one based on your main business result.\n"
+    },
+    {
+      "type": "data-citation",
+      "data": {
+        "citation_id": "ref-1",
+        "record_ref": "C1",
+        "title": "Your rollout objectives and activity",
+        "source_type": "profile",
+        "dataset_scope": "preview_v2",
+        "data_origin": "synthetic",
+        "explanation": "Your synthetic demonstration record",
+        "customer_id": "C1"
+      }
+    },
+    {
+      "type": "data-citation",
+      "data": {
+        "citation_id": "ref-2",
+        "record_ref": "VKT-E037",
+        "title": "Client meeting preparation",
+        "source_type": "case_study",
+        "dataset_scope": "public_research",
+        "data_origin": "public_research",
+        "explanation": "Public precedent only",
+        "evidence_id": "VKT-E037",
+        "source_url": "https://viktor.com/case-study/o8"
+      }
+    },
+    {
+      "type": "data-citation",
+      "data": {
+        "citation_id": "ref-3",
+        "record_ref": "VKT-E040",
+        "title": "Recurring client reporting",
+        "source_type": "public_review",
+        "dataset_scope": "public_research",
+        "data_origin": "public_research",
+        "explanation": "Public precedent only",
+        "evidence_id": "VKT-E040",
+        "source_url": "https://www.g2.com/products/viktor-com/reviews"
+      }
+    },
+    {
+      "type": "data-citation",
+      "data": {
+        "citation_id": "ref-4",
+        "record_ref": "VKT-E034",
+        "title": "Competitor research",
+        "source_type": "case_study",
+        "dataset_scope": "public_research",
+        "data_origin": "public_research",
+        "explanation": "Public precedent only",
+        "evidence_id": "VKT-E034",
+        "source_url": "https://viktor.com/case-study/true-classic"
+      }
+    },
+    {
+      "type": "data-action",
+      "data": {
+        "type": "COPY_WORKFLOW_PROMPT",
+        "label": "Copy prompt for Client meeting preparation",
+        "refs": [
+          "C1",
+          "meeting"
+        ],
+        "dataset_scope": "preview_v2",
+        "prompt": "Using only the approved material I provide, build an agenda from verified project updates. Flag missing facts and cite the source for each update. Leave the draft for my review."
+      }
+    },
+    {
+      "type": "data-action",
+      "data": {
+        "type": "COPY_WORKFLOW_PROMPT",
+        "label": "Copy prompt for Recurring client reporting",
+        "refs": [
+          "C1",
+          "reporting"
+        ],
+        "dataset_scope": "preview_v2",
+        "prompt": "Using only the approved material I provide, draft a monthly report using an approved dashboard. Flag missing facts and cite the source for each update. Leave the draft for my review."
+      }
+    },
+    {
+      "type": "data-action",
+      "data": {
+        "type": "COPY_WORKFLOW_PROMPT",
+        "label": "Copy prompt for Competitor research",
+        "refs": [
+          "C1",
+          "competitor"
+        ],
+        "dataset_scope": "preview_v2",
+        "prompt": "Using only the approved material I provide, summarise changes across a reviewed competitor list. Flag missing facts and cite the source for each update. Leave the draft for my review."
+      }
+    },
+    {
+      "type": "data-action",
+      "data": {
+        "type": "VIEW_MY_WORKFLOWS",
+        "label": "Explore workflows",
+        "refs": [
+          "C1"
+        ],
+        "dataset_scope": "preview_v2"
+      }
+    },
+    {
+      "type": "data-status",
+      "data": {
+        "mode": "live_ai",
+        "selected_customer_id": "C1"
+      }
+    },
+    {
+      "type": "text-end",
+      "id": "5dce4307-bb71-4f7c-8d05-d3b70ca8a80a"
+    },
+    {
+      "type": "finish"
+    }
+  ]
+}

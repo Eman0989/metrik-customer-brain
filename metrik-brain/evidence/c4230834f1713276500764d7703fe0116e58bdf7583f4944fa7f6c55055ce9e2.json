@@ -1,0 +1,28 @@
+{
+  "evidence_id": "VKT-E050",
+  "source_id": "VKT-S031",
+  "customer_id": null,
+  "claim": "Public CEO interview description identifies pricing, customer use, internal spread and biggest use cases as discussed topics; audio not independently transcribed.",
+  "supporting_excerpt": null,
+  "claim_status": "reported",
+  "sentiment": "neutral",
+  "topic_tags": [
+    "segments"
+  ],
+  "evidence_quality": null,
+  "observed_at": null,
+  "extracted_at": null,
+  "research": {
+    "source_url": "https://www.youtube.com/watch?v=HHrtTZ-YqIA",
+    "publication_date": "2026-12-08",
+    "retrieval_date": "2026-12-19",
+    "evidence_type": "interview_description",
+    "source_locator": "Description and chapter list",
+    "conflict_group": null,
+    "review_reference": null,
+    "confirmed_churn": null,
+    "synthetic": false
+  },
+  "contradicting_evidence_ids": [],
+  "data_origin": "public_research"
+}

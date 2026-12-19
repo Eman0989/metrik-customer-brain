@@ -1,0 +1,29 @@
+{
+  "pattern_id": "leave_onboarding",
+  "title": "Activation barriers",
+  "category": "onboarding",
+  "direction": "leave",
+  "description": "Login trouble and requests for beginner tutorials suggest setup obstacles.",
+  "supporting_evidence_ids": [
+    "VKT-E044",
+    "VKT-E045"
+  ],
+  "contradicting_evidence_ids": [],
+  "unique_source_count": 2,
+  "evidence_count": 2,
+  "evidence_origin": "public_research",
+  "applicable_customer_characteristics": [
+    "New or returning users"
+  ],
+  "possible_business_implication": "Access barriers can delay a first useful result.",
+  "recommended_investigation": "Verify permissions and walk through one task.",
+  "limitations": [
+    "Reported themes only. No verified renewal, cancellation or population rate.",
+    "Launch/community bias; older cached page; relative review dates not converted.",
+    "Single anonymous post; no verification or resolution; competitor replies not user evidence."
+  ],
+  "source_urls": [
+    "https://www.producthunt.com/products/viktor/reviews",
+    "https://www.reddit.com/r/AI_Agents/comments/1toph7s/viktor_ai/"
+  ]
+}

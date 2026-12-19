@@ -1,0 +1,40 @@
+[
+  {
+    "name": "expansion_opportunities",
+    "claim_status": "hypothetical",
+    "evidence_count": 4,
+    "unique_source_count": 4,
+    "positive": 4,
+    "negative": 0,
+    "mixed": 0,
+    "neutral": 0,
+    "evidence_ids": [
+      "VKT-E031",
+      "VKT-E032",
+      "VKT-E034",
+      "VKT-E035"
+    ],
+    "source_ids": [
+      "VKT-S016",
+      "VKT-S017",
+      "VKT-S019",
+      "VKT-S020"
+    ],
+    "source_urls": [
+      "https://viktor.com/case-study/element-turf",
+      "https://viktor.com/case-study/hellobill",
+      "https://viktor.com/case-study/true-classic",
+      "https://viktor.com/case-study/hampton"
+    ],
+    "contradictions": [],
+    "conflict_groups": [],
+    "limitations": [
+      "Overlapping observations, not prevalence or account telemetry.",
+      "Hypothesis only. No account outcome or commercial intent established.",
+      "Reported by vendor/customer; no verified cost or current retention.",
+      "Featured Builder received credits; hiring savings are customer estimates.",
+      "Selected case; reported timing not controlled evaluation.",
+      "May date from older accessible version; budgeted hires avoided not realized audited savings."
+    ]
+  }
+]

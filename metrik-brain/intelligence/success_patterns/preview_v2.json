@@ -1,0 +1,122 @@
+[
+  {
+    "pattern_id": "success_reliable",
+    "pattern_name": "Task success at or above 90%",
+    "behaviour": "Task success at or above 90%",
+    "dataset_scope": "preview_v2",
+    "eligible_sample_size": 14,
+    "successful_group_size": 9,
+    "comparison_group_size": 5,
+    "supporting_customer_count": 9,
+    "observed_frequency": 100,
+    "comparison_frequency": 0,
+    "percentage_point_difference": 100,
+    "supporting_evidence_ids": [
+      "V0",
+      "V5",
+      "V8",
+      "V10",
+      "V13",
+      "V15",
+      "V18",
+      "V20",
+      "V23"
+    ],
+    "example_customer_ids": [
+      "C1",
+      "C6",
+      "C9"
+    ],
+    "applicability": "EXPLORATORY",
+    "limitations": [
+      "Synthetic active accounts. Positive versus nonpositive contribution, not customer value or retention.",
+      "At least two accounts per group required. Unadjusted industry mix. No causal inference.",
+      "No industry overlaps the two groups. Industry and commercial group cannot be separated.",
+      "Two-cost preview contribution."
+    ]
+  },
+  {
+    "pattern_id": "success_recurring",
+    "pattern_name": "Recurring workflows",
+    "behaviour": "Recurring workflows",
+    "dataset_scope": "preview_v2",
+    "eligible_sample_size": 0,
+    "successful_group_size": 0,
+    "comparison_group_size": 0,
+    "supporting_customer_count": 0,
+    "observed_frequency": null,
+    "comparison_frequency": null,
+    "percentage_point_difference": null,
+    "supporting_evidence_ids": [],
+    "example_customer_ids": [],
+    "applicability": "INSUFFICIENT_EVIDENCE",
+    "limitations": [
+      "Synthetic active accounts. Positive versus nonpositive contribution, not customer value or retention.",
+      "At least two accounts per group required. Unadjusted industry mix. No causal inference.",
+      "Two-cost preview contribution."
+    ]
+  },
+  {
+    "pattern_id": "success_integrated",
+    "pattern_name": "Connected tools",
+    "behaviour": "Connected tools",
+    "dataset_scope": "preview_v2",
+    "eligible_sample_size": 0,
+    "successful_group_size": 0,
+    "comparison_group_size": 0,
+    "supporting_customer_count": 0,
+    "observed_frequency": null,
+    "comparison_frequency": null,
+    "percentage_point_difference": null,
+    "supporting_evidence_ids": [],
+    "example_customer_ids": [],
+    "applicability": "INSUFFICIENT_EVIDENCE",
+    "limitations": [
+      "Synthetic active accounts. Positive versus nonpositive contribution, not customer value or retention.",
+      "At least two accounts per group required. Unadjusted industry mix. No causal inference.",
+      "Two-cost preview contribution."
+    ]
+  },
+  {
+    "pattern_id": "success_accepted",
+    "pattern_name": "Output acceptance at or above 80%",
+    "behaviour": "Output acceptance at or above 80%",
+    "dataset_scope": "preview_v2",
+    "eligible_sample_size": 0,
+    "successful_group_size": 0,
+    "comparison_group_size": 0,
+    "supporting_customer_count": 0,
+    "observed_frequency": null,
+    "comparison_frequency": null,
+    "percentage_point_difference": null,
+    "supporting_evidence_ids": [],
+    "example_customer_ids": [],
+    "applicability": "INSUFFICIENT_EVIDENCE",
+    "limitations": [
+      "Synthetic active accounts. Positive versus nonpositive contribution, not customer value or retention.",
+      "At least two accounts per group required. Unadjusted industry mix. No causal inference.",
+      "Two-cost preview contribution."
+    ]
+  },
+  {
+    "pattern_id": "success_departments",
+    "pattern_name": "Multiple active departments",
+    "behaviour": "Multiple active departments",
+    "dataset_scope": "preview_v2",
+    "eligible_sample_size": 0,
+    "successful_group_size": 0,
+    "comparison_group_size": 0,
+    "supporting_customer_count": 0,
+    "observed_frequency": null,
+    "comparison_frequency": null,
+    "percentage_point_difference": null,
+    "supporting_evidence_ids": [],
+    "example_customer_ids": [],
+    "applicability": "INSUFFICIENT_EVIDENCE",
+    "limitations": [
+      "Synthetic active accounts. Positive versus nonpositive contribution, not customer value or retention.",
+      "At least two accounts per group required. Unadjusted industry mix. No causal inference.",
+      "Two-cost preview contribution."
+    ]
+  }
+]

@@ -1,0 +1,105 @@
+[
+  {
+    "event_id": "event_1c952fd01597a5c628c7edfadb4d4d770167ef2eea53f444d0edddf6972167fb",
+    "customer_id": "cus_3",
+    "event_type": "record_created",
+    "timestamp": "2026-02-01T00:00:00Z",
+    "summary": "Customer record created",
+    "related_entity_ids": [
+      "cus_3"
+    ],
+    "evidence_ids": [],
+    "claim_status": "observed",
+    "data_origin": "synthetic"
+  },
+  {
+    "event_id": "event_916f511a4f5c8c6571d320376216aae212ac9dff4e54c59a4db82c59187c054d",
+    "customer_id": "cus_3",
+    "event_type": "discovery",
+    "timestamp": "2026-02-01T00:00:00Z",
+    "summary": "Purchase expectations recorded",
+    "related_entity_ids": [
+      "dis_3"
+    ],
+    "evidence_ids": [
+      "ev_3"
+    ],
+    "claim_status": "reported",
+    "data_origin": "synthetic"
+  },
+  {
+    "event_id": "event_3",
+    "customer_id": "cus_3",
+    "event_type": "report",
+    "timestamp": "2026-03-01T00:00:00Z",
+    "summary": "Five users are active. A second department requested training.",
+    "related_entity_ids": [
+      "sig_3"
+    ],
+    "evidence_ids": [
+      "ev_3"
+    ],
+    "claim_status": "reported",
+    "data_origin": "synthetic"
+  },
+  {
+    "event_id": "event_40d189b38499386418969d2dd57f19ba1847c6c4d77bbb6572e22cc66110fba7",
+    "customer_id": "cus_3",
+    "event_type": "evidence",
+    "timestamp": "2026-03-01T00:00:00Z",
+    "summary": "Five users are active. A second department requested training.",
+    "related_entity_ids": [
+      "ev_3"
+    ],
+    "evidence_ids": [
+      "ev_3"
+    ],
+    "claim_status": "reported",
+    "data_origin": "synthetic"
+  },
+  {
+    "event_id": "event_967281e9ae868d930580e7732f003e107c92aa1d7269e14a01fbb7de45ddee53",
+    "customer_id": "cus_3",
+    "event_type": "signal",
+    "timestamp": "2026-03-01T00:00:00Z",
+    "summary": "Five users are active. A second department requested training.",
+    "related_entity_ids": [
+      "sig_3"
+    ],
+    "evidence_ids": [
+      "ev_3"
+    ],
+    "claim_status": "inferred",
+    "data_origin": "synthetic"
+  },
+  {
+    "event_id": "event_aff9d9282ff614e2727f9b98cc22e9b49047d908089f4b7401117ff741677b70",
+    "customer_id": "cus_3",
+    "event_type": "usage",
+    "timestamp": "2026-03-01T00:00:00Z",
+    "summary": "Usage period closed",
+    "related_entity_ids": [
+      "snap_3"
+    ],
+    "evidence_ids": [
+      "ev_3"
+    ],
+    "claim_status": "observed",
+    "data_origin": "synthetic"
+  },
+  {
+    "event_id": "event_c26550bb8b51b151afe5490e9cb492568491269e3d6a337cfb776aefd9b70cce",
+    "customer_id": "cus_3",
+    "event_type": "recommendation",
+    "timestamp": "2026-03-01T00:00:00Z",
+    "summary": "Five users are active. A second department requested training.",
+    "related_entity_ids": [
+      "rec_3"
+    ],
+    "evidence_ids": [
+      "ev_3"
+    ],
+    "claim_status": "inferred",
+    "data_origin": "synthetic"
+  }
+]

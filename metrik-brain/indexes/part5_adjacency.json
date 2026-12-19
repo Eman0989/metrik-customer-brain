@@ -1,0 +1,738 @@
+{
+  "public_case_VKT-E031": [
+    "public_use_hr",
+    "public_use_inbox"
+  ],
+  "public_case_VKT-E032": [
+    "public_use_alerts"
+  ],
+  "public_case_VKT-E033": [
+    "public_use_operations"
+  ],
+  "public_case_VKT-E034": [
+    "public_use_competitor"
+  ],
+  "public_case_VKT-E035": [],
+  "public_case_VKT-E036": [
+    "public_use_prospecting"
+  ],
+  "public_case_VKT-E037": [
+    "public_use_meeting"
+  ],
+  "public_use_meeting": [
+    "public_outcome_meeting",
+    "public_case_VKT-E037",
+    "preview_v2_C1_suggest_meeting",
+    "preview_v2_C4_suggest_meeting",
+    "preview_v2_C6_suggest_meeting",
+    "preview_v2_C9_suggest_meeting",
+    "preview_v2_C11_suggest_meeting",
+    "preview_v2_C14_suggest_meeting",
+    "preview_v2_C16_suggest_meeting",
+    "preview_v2_C19_suggest_meeting",
+    "preview_v2_C21_suggest_meeting",
+    "preview_v2_C24_suggest_meeting"
+  ],
+  "public_outcome_meeting": [
+    "public_use_meeting"
+  ],
+  "public_use_reporting": [
+    "public_outcome_reporting",
+    "preview_v2_C1_suggest_reporting",
+    "preview_v2_C4_suggest_reporting",
+    "preview_v2_C6_suggest_reporting",
+    "preview_v2_C9_suggest_reporting",
+    "preview_v2_C11_suggest_reporting",
+    "preview_v2_C14_suggest_reporting",
+    "preview_v2_C16_suggest_reporting",
+    "preview_v2_C19_suggest_reporting",
+    "preview_v2_C21_suggest_reporting",
+    "preview_v2_C24_suggest_reporting"
+  ],
+  "public_outcome_reporting": [
+    "public_use_reporting"
+  ],
+  "public_use_competitor": [
+    "public_outcome_competitor",
+    "public_case_VKT-E034",
+    "preview_v2_C1_suggest_competitor",
+    "preview_v2_C4_suggest_competitor",
+    "preview_v2_C6_suggest_competitor",
+    "preview_v2_C8_suggest_competitor",
+    "preview_v2_C11_suggest_competitor",
+    "preview_v2_C13_suggest_competitor",
+    "preview_v2_C16_suggest_competitor",
+    "preview_v2_C18_suggest_competitor",
+    "preview_v2_C21_suggest_competitor",
+    "preview_v2_C23_suggest_competitor"
+  ],
+  "public_outcome_competitor": [
+    "public_use_competitor"
+  ],
+  "public_use_hr": [
+    "public_outcome_hr",
+    "public_case_VKT-E031"
+  ],
+  "public_outcome_hr": [
+    "public_use_hr"
+  ],
+  "public_use_inbox": [
+    "public_outcome_inbox",
+    "public_case_VKT-E031"
+  ],
+  "public_outcome_inbox": [
+    "public_use_inbox"
+  ],
+  "public_use_prospecting": [
+    "public_outcome_prospecting",
+    "public_case_VKT-E036"
+  ],
+  "public_outcome_prospecting": [
+    "public_use_prospecting"
+  ],
+  "public_use_dashboard": [
+    "public_outcome_dashboard",
+    "preview_v2_C2_suggest_dashboard",
+    "preview_v2_C3_suggest_dashboard",
+    "preview_v2_C5_suggest_dashboard",
+    "preview_v2_C7_suggest_dashboard",
+    "preview_v2_C10_suggest_dashboard",
+    "preview_v2_C12_suggest_dashboard",
+    "preview_v2_C15_suggest_dashboard",
+    "preview_v2_C17_suggest_dashboard",
+    "preview_v2_C20_suggest_dashboard",
+    "preview_v2_C22_suggest_dashboard"
+  ],
+  "public_outcome_dashboard": [
+    "public_use_dashboard"
+  ],
+  "public_use_alerts": [
+    "public_outcome_alerts",
+    "public_case_VKT-E032",
+    "preview_v2_C2_suggest_alerts",
+    "preview_v2_C3_suggest_alerts",
+    "preview_v2_C5_suggest_alerts",
+    "preview_v2_C7_suggest_alerts",
+    "preview_v2_C10_suggest_alerts",
+    "preview_v2_C12_suggest_alerts",
+    "preview_v2_C15_suggest_alerts",
+    "preview_v2_C17_suggest_alerts",
+    "preview_v2_C20_suggest_alerts",
+    "preview_v2_C22_suggest_alerts"
+  ],
+  "public_outcome_alerts": [
+    "public_use_alerts"
+  ],
+  "public_use_operations": [
+    "public_outcome_operations",
+    "public_case_VKT-E033"
+  ],
+  "public_outcome_operations": [
+    "public_use_operations"
+  ],
+  "public_leave_credit_spend": [
+    "public_feature_credit_spend"
+  ],
+  "public_feature_credit_spend": [
+    "public_leave_credit_spend"
+  ],
+  "public_leave_pricing": [
+    "public_feature_pricing"
+  ],
+  "public_feature_pricing": [
+    "public_leave_pricing"
+  ],
+  "public_leave_onboarding": [
+    "public_feature_onboarding"
+  ],
+  "public_feature_onboarding": [
+    "public_leave_onboarding"
+  ],
+  "public_leave_integration": [
+    "public_feature_integration"
+  ],
+  "public_feature_integration": [
+    "public_leave_integration"
+  ],
+  "public_leave_quality": [
+    "public_feature_quality"
+  ],
+  "public_feature_quality": [
+    "public_leave_quality"
+  ],
+  "public_stay_time": [],
+  "public_stay_automation": [],
+  "public_stay_cross_team": [],
+  "public_stay_support": [],
+  "public_stay_trial": [],
+  "synthetic_cohort_d7f5afe631db0337": [
+    "synthetic_cus_1",
+    "synthetic_cus_2",
+    "synthetic_cus_3",
+    "synthetic_cus_4",
+    "synthetic_cus_5",
+    "synthetic_cus_7",
+    "synthetic_demo_A",
+    "synthetic_demo_B",
+    "synthetic_demo_C",
+    "synthetic_demo_D",
+    "synthetic_demo_E",
+    "synthetic_demo_F",
+    "synthetic_demo_G",
+    "synthetic_demo_H"
+  ],
+  "synthetic_cus_1": [
+    "synthetic_cohort_d7f5afe631db0337",
+    "synthetic_cus_1_value"
+  ],
+  "synthetic_cus_1_value": [
+    "synthetic_cus_1"
+  ],
+  "synthetic_cus_2": [
+    "synthetic_cohort_d7f5afe631db0337",
+    "synthetic_cus_2_value"
+  ],
+  "synthetic_cus_2_value": [
+    "synthetic_cus_2"
+  ],
+  "synthetic_cus_3": [
+    "synthetic_cohort_d7f5afe631db0337",
+    "synthetic_cus_3_value"
+  ],
+  "synthetic_cus_3_value": [
+    "synthetic_cus_3"
+  ],
+  "synthetic_cus_4": [
+    "synthetic_cohort_d7f5afe631db0337",
+    "synthetic_cus_4_value"
+  ],
+  "synthetic_cus_4_value": [
+    "synthetic_cus_4"
+  ],
+  "synthetic_cus_5": [
+    "synthetic_cohort_d7f5afe631db0337",
+    "synthetic_cus_5_value"
+  ],
+  "synthetic_cus_5_value": [
+    "synthetic_cus_5"
+  ],
+  "synthetic_cus_7": [
+    "synthetic_cohort_d7f5afe631db0337",
+    "synthetic_cus_7_value"
+  ],
+  "synthetic_cus_7_value": [
+    "synthetic_cus_7"
+  ],
+  "synthetic_demo_A": [
+    "synthetic_cohort_d7f5afe631db0337",
+    "synthetic_demo_A_value"
+  ],
+  "synthetic_demo_A_value": [
+    "synthetic_demo_A"
+  ],
+  "synthetic_demo_B": [
+    "synthetic_cohort_d7f5afe631db0337",
+    "synthetic_demo_B_value"
+  ],
+  "synthetic_demo_B_value": [
+    "synthetic_demo_B"
+  ],
+  "synthetic_demo_C": [
+    "synthetic_cohort_d7f5afe631db0337",
+    "synthetic_demo_C_value"
+  ],
+  "synthetic_demo_C_value": [
+    "synthetic_demo_C"
+  ],
+  "synthetic_demo_D": [
+    "synthetic_cohort_d7f5afe631db0337",
+    "synthetic_demo_D_value"
+  ],
+  "synthetic_demo_D_value": [
+    "synthetic_demo_D"
+  ],
+  "synthetic_demo_E": [
+    "synthetic_cohort_d7f5afe631db0337",
+    "synthetic_demo_E_value"
+  ],
+  "synthetic_demo_E_value": [
+    "synthetic_demo_E"
+  ],
+  "synthetic_demo_F": [
+    "synthetic_cohort_d7f5afe631db0337",
+    "synthetic_demo_F_value"
+  ],
+  "synthetic_demo_F_value": [
+    "synthetic_demo_F"
+  ],
+  "synthetic_demo_G": [
+    "synthetic_cohort_d7f5afe631db0337",
+    "synthetic_demo_G_value"
+  ],
+  "synthetic_demo_G_value": [
+    "synthetic_demo_G"
+  ],
+  "synthetic_demo_H": [
+    "synthetic_cohort_d7f5afe631db0337",
+    "synthetic_demo_H_value"
+  ],
+  "synthetic_demo_H_value": [
+    "synthetic_demo_H"
+  ],
+  "preview_v2_cohort_8098b6e35e2b5e9f": [
+    "preview_v2_success_reliable",
+    "preview_v2_C1",
+    "preview_v2_C4",
+    "preview_v2_C6",
+    "preview_v2_C11",
+    "preview_v2_C16",
+    "preview_v2_C21"
+  ],
+  "preview_v2_cohort_eeec19cca0d2e061": [
+    "preview_v2_success_reliable",
+    "preview_v2_C9",
+    "preview_v2_C14",
+    "preview_v2_C19",
+    "preview_v2_C24"
+  ],
+  "preview_v2_cohort_0e06f8b8967d1bc4": [
+    "preview_v2_C8",
+    "preview_v2_C13",
+    "preview_v2_C18",
+    "preview_v2_C23"
+  ],
+  "preview_v2_cohort_9c250270f14253cf": [
+    "preview_v2_C2",
+    "preview_v2_C3",
+    "preview_v2_C5",
+    "preview_v2_C7",
+    "preview_v2_C10",
+    "preview_v2_C12",
+    "preview_v2_C15",
+    "preview_v2_C17",
+    "preview_v2_C20",
+    "preview_v2_C22"
+  ],
+  "preview_v2_success_reliable": [
+    "preview_v2_cohort_8098b6e35e2b5e9f",
+    "preview_v2_cohort_eeec19cca0d2e061"
+  ],
+  "preview_v2_C1": [
+    "preview_v2_cohort_8098b6e35e2b5e9f",
+    "preview_v2_C1_value",
+    "preview_v2_C1_suggest_meeting",
+    "preview_v2_C1_suggest_reporting",
+    "preview_v2_C1_suggest_competitor"
+  ],
+  "preview_v2_C1_value": [
+    "preview_v2_C1"
+  ],
+  "preview_v2_C1_suggest_meeting": [
+    "preview_v2_C1",
+    "public_use_meeting"
+  ],
+  "preview_v2_C1_suggest_reporting": [
+    "preview_v2_C1",
+    "public_use_reporting"
+  ],
+  "preview_v2_C1_suggest_competitor": [
+    "preview_v2_C1",
+    "public_use_competitor"
+  ],
+  "preview_v2_C2": [
+    "preview_v2_cohort_9c250270f14253cf",
+    "preview_v2_C2_value",
+    "preview_v2_C2_suggest_dashboard",
+    "preview_v2_C2_suggest_alerts"
+  ],
+  "preview_v2_C2_value": [
+    "preview_v2_C2"
+  ],
+  "preview_v2_C2_suggest_dashboard": [
+    "preview_v2_C2",
+    "public_use_dashboard"
+  ],
+  "preview_v2_C2_suggest_alerts": [
+    "preview_v2_C2",
+    "public_use_alerts"
+  ],
+  "preview_v2_C3": [
+    "preview_v2_cohort_9c250270f14253cf",
+    "preview_v2_C3_value",
+    "preview_v2_C3_suggest_dashboard",
+    "preview_v2_C3_suggest_alerts"
+  ],
+  "preview_v2_C3_value": [
+    "preview_v2_C3"
+  ],
+  "preview_v2_C3_suggest_dashboard": [
+    "preview_v2_C3",
+    "public_use_dashboard"
+  ],
+  "preview_v2_C3_suggest_alerts": [
+    "preview_v2_C3",
+    "public_use_alerts"
+  ],
+  "preview_v2_C4": [
+    "preview_v2_cohort_8098b6e35e2b5e9f",
+    "preview_v2_C4_value",
+    "preview_v2_C4_suggest_meeting",
+    "preview_v2_C4_suggest_reporting",
+    "preview_v2_C4_suggest_competitor"
+  ],
+  "preview_v2_C4_value": [
+    "preview_v2_C4"
+  ],
+  "preview_v2_C4_suggest_meeting": [
+    "preview_v2_C4",
+    "public_use_meeting"
+  ],
+  "preview_v2_C4_suggest_reporting": [
+    "preview_v2_C4",
+    "public_use_reporting"
+  ],
+  "preview_v2_C4_suggest_competitor": [
+    "preview_v2_C4",
+    "public_use_competitor"
+  ],
+  "preview_v2_C5": [
+    "preview_v2_cohort_9c250270f14253cf",
+    "preview_v2_C5_value",
+    "preview_v2_C5_suggest_dashboard",
+    "preview_v2_C5_suggest_alerts"
+  ],
+  "preview_v2_C5_value": [
+    "preview_v2_C5"
+  ],
+  "preview_v2_C5_suggest_dashboard": [
+    "preview_v2_C5",
+    "public_use_dashboard"
+  ],
+  "preview_v2_C5_suggest_alerts": [
+    "preview_v2_C5",
+    "public_use_alerts"
+  ],
+  "preview_v2_C6": [
+    "preview_v2_cohort_8098b6e35e2b5e9f",
+    "preview_v2_C6_value",
+    "preview_v2_C6_suggest_meeting",
+    "preview_v2_C6_suggest_reporting",
+    "preview_v2_C6_suggest_competitor"
+  ],
+  "preview_v2_C6_value": [
+    "preview_v2_C6"
+  ],
+  "preview_v2_C6_suggest_meeting": [
+    "preview_v2_C6",
+    "public_use_meeting"
+  ],
+  "preview_v2_C6_suggest_reporting": [
+    "preview_v2_C6",
+    "public_use_reporting"
+  ],
+  "preview_v2_C6_suggest_competitor": [
+    "preview_v2_C6",
+    "public_use_competitor"
+  ],
+  "preview_v2_C7": [
+    "preview_v2_cohort_9c250270f14253cf",
+    "preview_v2_C7_value",
+    "preview_v2_C7_suggest_dashboard",
+    "preview_v2_C7_suggest_alerts"
+  ],
+  "preview_v2_C7_value": [
+    "preview_v2_C7"
+  ],
+  "preview_v2_C7_suggest_dashboard": [
+    "preview_v2_C7",
+    "public_use_dashboard"
+  ],
+  "preview_v2_C7_suggest_alerts": [
+    "preview_v2_C7",
+    "public_use_alerts"
+  ],
+  "preview_v2_C8": [
+    "preview_v2_cohort_0e06f8b8967d1bc4",
+    "preview_v2_C8_value",
+    "preview_v2_C8_suggest_competitor"
+  ],
+  "preview_v2_C8_value": [
+    "preview_v2_C8"
+  ],
+  "preview_v2_C8_suggest_competitor": [
+    "preview_v2_C8",
+    "public_use_competitor"
+  ],
+  "preview_v2_C9": [
+    "preview_v2_cohort_eeec19cca0d2e061",
+    "preview_v2_C9_value",
+    "preview_v2_C9_suggest_meeting",
+    "preview_v2_C9_suggest_reporting"
+  ],
+  "preview_v2_C9_value": [
+    "preview_v2_C9"
+  ],
+  "preview_v2_C9_suggest_meeting": [
+    "preview_v2_C9",
+    "public_use_meeting"
+  ],
+  "preview_v2_C9_suggest_reporting": [
+    "preview_v2_C9",
+    "public_use_reporting"
+  ],
+  "preview_v2_C10": [
+    "preview_v2_cohort_9c250270f14253cf",
+    "preview_v2_C10_value",
+    "preview_v2_C10_suggest_dashboard",
+    "preview_v2_C10_suggest_alerts"
+  ],
+  "preview_v2_C10_value": [
+    "preview_v2_C10"
+  ],
+  "preview_v2_C10_suggest_dashboard": [
+    "preview_v2_C10",
+    "public_use_dashboard"
+  ],
+  "preview_v2_C10_suggest_alerts": [
+    "preview_v2_C10",
+    "public_use_alerts"
+  ],
+  "preview_v2_C11": [
+    "preview_v2_cohort_8098b6e35e2b5e9f",
+    "preview_v2_C11_value",
+    "preview_v2_C11_suggest_meeting",
+    "preview_v2_C11_suggest_reporting",
+    "preview_v2_C11_suggest_competitor"
+  ],
+  "preview_v2_C11_value": [
+    "preview_v2_C11"
+  ],
+  "preview_v2_C11_suggest_meeting": [
+    "preview_v2_C11",
+    "public_use_meeting"
+  ],
+  "preview_v2_C11_suggest_reporting": [
+    "preview_v2_C11",
+    "public_use_reporting"
+  ],
+  "preview_v2_C11_suggest_competitor": [
+    "preview_v2_C11",
+    "public_use_competitor"
+  ],
+  "preview_v2_C12": [
+    "preview_v2_cohort_9c250270f14253cf",
+    "preview_v2_C12_value",
+    "preview_v2_C12_suggest_dashboard",
+    "preview_v2_C12_suggest_alerts"
+  ],
+  "preview_v2_C12_value": [
+    "preview_v2_C12"
+  ],
+  "preview_v2_C12_suggest_dashboard": [
+    "preview_v2_C12",
+    "public_use_dashboard"
+  ],
+  "preview_v2_C12_suggest_alerts": [
+    "preview_v2_C12",
+    "public_use_alerts"
+  ],
+  "preview_v2_C13": [
+    "preview_v2_cohort_0e06f8b8967d1bc4",
+    "preview_v2_C13_value",
+    "preview_v2_C13_suggest_competitor"
+  ],
+  "preview_v2_C13_value": [
+    "preview_v2_C13"
+  ],
+  "preview_v2_C13_suggest_competitor": [
+    "preview_v2_C13",
+    "public_use_competitor"
+  ],
+  "preview_v2_C14": [
+    "preview_v2_cohort_eeec19cca0d2e061",
+    "preview_v2_C14_value",
+    "preview_v2_C14_suggest_meeting",
+    "preview_v2_C14_suggest_reporting"
+  ],
+  "preview_v2_C14_value": [
+    "preview_v2_C14"
+  ],
+  "preview_v2_C14_suggest_meeting": [
+    "preview_v2_C14",
+    "public_use_meeting"
+  ],
+  "preview_v2_C14_suggest_reporting": [
+    "preview_v2_C14",
+    "public_use_reporting"
+  ],
+  "preview_v2_C15": [
+    "preview_v2_cohort_9c250270f14253cf",
+    "preview_v2_C15_value",
+    "preview_v2_C15_suggest_dashboard",
+    "preview_v2_C15_suggest_alerts"
+  ],
+  "preview_v2_C15_value": [
+    "preview_v2_C15"
+  ],
+  "preview_v2_C15_suggest_dashboard": [
+    "preview_v2_C15",
+    "public_use_dashboard"
+  ],
+  "preview_v2_C15_suggest_alerts": [
+    "preview_v2_C15",
+    "public_use_alerts"
+  ],
+  "preview_v2_C16": [
+    "preview_v2_cohort_8098b6e35e2b5e9f",
+    "preview_v2_C16_value",
+    "preview_v2_C16_suggest_meeting",
+    "preview_v2_C16_suggest_reporting",
+    "preview_v2_C16_suggest_competitor"
+  ],
+  "preview_v2_C16_value": [
+    "preview_v2_C16"
+  ],
+  "preview_v2_C16_suggest_meeting": [
+    "preview_v2_C16",
+    "public_use_meeting"
+  ],
+  "preview_v2_C16_suggest_reporting": [
+    "preview_v2_C16",
+    "public_use_reporting"
+  ],
+  "preview_v2_C16_suggest_competitor": [
+    "preview_v2_C16",
+    "public_use_competitor"
+  ],
+  "preview_v2_C17": [
+    "preview_v2_cohort_9c250270f14253cf",
+    "preview_v2_C17_value",
+    "preview_v2_C17_suggest_dashboard",
+    "preview_v2_C17_suggest_alerts"
+  ],
+  "preview_v2_C17_value": [
+    "preview_v2_C17"
+  ],
+  "preview_v2_C17_suggest_dashboard": [
+    "preview_v2_C17",
+    "public_use_dashboard"
+  ],
+  "preview_v2_C17_suggest_alerts": [
+    "preview_v2_C17",
+    "public_use_alerts"
+  ],
+  "preview_v2_C18": [
+    "preview_v2_cohort_0e06f8b8967d1bc4",
+    "preview_v2_C18_value",
+    "preview_v2_C18_suggest_competitor"
+  ],
+  "preview_v2_C18_value": [
+    "preview_v2_C18"
+  ],
+  "preview_v2_C18_suggest_competitor": [
+    "preview_v2_C18",
+    "public_use_competitor"
+  ],
+  "preview_v2_C19": [
+    "preview_v2_cohort_eeec19cca0d2e061",
+    "preview_v2_C19_value",
+    "preview_v2_C19_suggest_meeting",
+    "preview_v2_C19_suggest_reporting"
+  ],
+  "preview_v2_C19_value": [
+    "preview_v2_C19"
+  ],
+  "preview_v2_C19_suggest_meeting": [
+    "preview_v2_C19",
+    "public_use_meeting"
+  ],
+  "preview_v2_C19_suggest_reporting": [
+    "preview_v2_C19",
+    "public_use_reporting"
+  ],
+  "preview_v2_C20": [
+    "preview_v2_cohort_9c250270f14253cf",
+    "preview_v2_C20_value",
+    "preview_v2_C20_suggest_dashboard",
+    "preview_v2_C20_suggest_alerts"
+  ],
+  "preview_v2_C20_value": [
+    "preview_v2_C20"
+  ],
+  "preview_v2_C20_suggest_dashboard": [
+    "preview_v2_C20",
+    "public_use_dashboard"
+  ],
+  "preview_v2_C20_suggest_alerts": [
+    "preview_v2_C20",
+    "public_use_alerts"
+  ],
+  "preview_v2_C21": [
+    "preview_v2_cohort_8098b6e35e2b5e9f",
+    "preview_v2_C21_value",
+    "preview_v2_C21_suggest_meeting",
+    "preview_v2_C21_suggest_reporting",
+    "preview_v2_C21_suggest_competitor"
+  ],
+  "preview_v2_C21_value": [
+    "preview_v2_C21"
+  ],
+  "preview_v2_C21_suggest_meeting": [
+    "preview_v2_C21",
+    "public_use_meeting"
+  ],
+  "preview_v2_C21_suggest_reporting": [
+    "preview_v2_C21",
+    "public_use_reporting"
+  ],
+  "preview_v2_C21_suggest_competitor": [
+    "preview_v2_C21",
+    "public_use_competitor"
+  ],
+  "preview_v2_C22": [
+    "preview_v2_cohort_9c250270f14253cf",
+    "preview_v2_C22_value",
+    "preview_v2_C22_suggest_dashboard",
+    "preview_v2_C22_suggest_alerts"
+  ],
+  "preview_v2_C22_value": [
+    "preview_v2_C22"
+  ],
+  "preview_v2_C22_suggest_dashboard": [
+    "preview_v2_C22",
+    "public_use_dashboard"
+  ],
+  "preview_v2_C22_suggest_alerts": [
+    "preview_v2_C22",
+    "public_use_alerts"
+  ],
+  "preview_v2_C23": [
+    "preview_v2_cohort_0e06f8b8967d1bc4",
+    "preview_v2_C23_value",
+    "preview_v2_C23_suggest_competitor"
+  ],
+  "preview_v2_C23_value": [
+    "preview_v2_C23"
+  ],
+  "preview_v2_C23_suggest_competitor": [
+    "preview_v2_C23",
+    "public_use_competitor"
+  ],
+  "preview_v2_C24": [
+    "preview_v2_cohort_eeec19cca0d2e061",
+    "preview_v2_C24_value",
+    "preview_v2_C24_suggest_meeting",
+    "preview_v2_C24_suggest_reporting"
+  ],
+  "preview_v2_C24_value": [
+    "preview_v2_C24"
+  ],
+  "preview_v2_C24_suggest_meeting": [
+    "preview_v2_C24",
+    "public_use_meeting"
+  ],
+  "preview_v2_C24_suggest_reporting": [
+    "preview_v2_C24",
+    "public_use_reporting"
+  ]
+}

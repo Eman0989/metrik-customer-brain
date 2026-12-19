@@ -1,0 +1,178 @@
+[
+  {
+    "case": "A",
+    "test": "matrix",
+    "input": {
+      "customer_id": "scenario_0",
+      "dataset_scope": "synthetic",
+      "measurement_ids": [
+        "observation_0"
+      ],
+      "consumption_rate": 10,
+      "verified_outcomes": [
+        "Approved monthly close met its deadline"
+      ],
+      "achieved": [
+        "On-time close"
+      ]
+    },
+    "expected": "LOW_USAGE_HIGH_VALUE"
+  },
+  {
+    "case": "B",
+    "test": "diagnosis",
+    "input": {
+      "customer_id": "scenario_1",
+      "dataset_scope": "synthetic",
+      "measurement_ids": [
+        "observation_1"
+      ],
+      "consumption_rate": 12,
+      "unmet": [
+        "First report incomplete"
+      ],
+      "incomplete_onboarding": true
+    },
+    "expected": "ONBOARDING_PROBLEM"
+  },
+  {
+    "case": "C",
+    "test": "matrix",
+    "input": {
+      "customer_id": "scenario_2",
+      "dataset_scope": "synthetic",
+      "measurement_ids": [
+        "observation_2"
+      ],
+      "consumption_rate": 95,
+      "outputs": 40,
+      "acceptance": 95,
+      "attempts": 50,
+      "task_success_rate": 96,
+      "workflows": [
+        "Daily close",
+        "Reconciliation"
+      ]
+    },
+    "expected": "HIGH_USAGE_HIGH_VALUE"
+  },
+  {
+    "case": "D",
+    "test": "matrix",
+    "input": {
+      "customer_id": "scenario_3",
+      "dataset_scope": "synthetic",
+      "measurement_ids": [
+        "observation_3"
+      ],
+      "consumption_rate": 90,
+      "attempts": 100,
+      "failure_rate": 68,
+      "persistent_failures": true,
+      "outputs": 30,
+      "acceptance": 10
+    },
+    "expected": "HIGH_USAGE_LOW_VALUE"
+  },
+  {
+    "case": "E",
+    "test": "economics",
+    "input": {
+      "customer_id": "scenario_4",
+      "dataset_scope": "synthetic",
+      "measurement_ids": [
+        "observation_4"
+      ],
+      "verified_outcomes": [
+        "Review time reduced against baseline"
+      ],
+      "revenue": 20000,
+      "contribution": -5000,
+      "currency": "USD"
+    },
+    "expected": "HIGH_VALUE/COST_STRUCTURE_PROBLEM"
+  },
+  {
+    "case": "F",
+    "test": "report",
+    "input": {
+      "customer_id": "scenario_5",
+      "dataset_scope": "synthetic",
+      "measurement_ids": [
+        "observation_5"
+      ],
+      "reports": [
+        "The team is satisfied with reporting."
+      ]
+    },
+    "expected": "REPORTED_VALUE/unknown"
+  },
+  {
+    "case": "G",
+    "test": "complaint",
+    "input": {
+      "customer_id": "scenario_6",
+      "dataset_scope": "synthetic",
+      "measurement_ids": [
+        "observation_6"
+      ],
+      "complaints": [
+        "The connector keeps disconnecting."
+      ],
+      "blockers": [
+        "Unresolved connection"
+      ]
+    },
+    "expected": "PRODUCT_FRICTION/unknown"
+  },
+  {
+    "case": "H",
+    "test": "workflows",
+    "input": {
+      "customer_id": "scenario_7",
+      "dataset_scope": "synthetic",
+      "measurement_ids": [
+        "observation_7"
+      ],
+      "industry": "Marketing agency",
+      "objectives": [
+        "Client reporting and competitor research"
+      ]
+    },
+    "expected": "meeting,reporting,competitor"
+  },
+  {
+    "case": "I",
+    "test": "value",
+    "input": {
+      "customer_id": "scenario_8",
+      "dataset_scope": "synthetic",
+      "measurement_ids": [
+        "observation_8"
+      ]
+    },
+    "expected": "INSUFFICIENT_EVIDENCE"
+  },
+  {
+    "case": "J",
+    "test": "value",
+    "input": {
+      "customer_id": "scenario_9",
+      "dataset_scope": "synthetic",
+      "measurement_ids": [
+        "observation_9"
+      ],
+      "reports": [
+        "Weekly reports save preparation time"
+      ],
+      "complaints": [
+        "Corrections are still frequent"
+      ],
+      "evidence_ids": [
+        "case_positive",
+        "case_negative"
+      ]
+    },
+    "expected": "MIXED_VALUE"
+  }
+]

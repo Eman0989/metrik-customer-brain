@@ -1,0 +1,2525 @@
+{
+  "0": [
+    "VKT-E007"
+  ],
+  "1": [
+    "VKT-E003"
+  ],
+  "2": [
+    "VKT-E003",
+    "VKT-E031",
+    "VKT-E033"
+  ],
+  "3": [
+    "VKT-E029",
+    "VKT-E038"
+  ],
+  "5": [
+    "VKT-E003"
+  ],
+  "7": [
+    "VKT-E025",
+    "VKT-E028"
+  ],
+  "8": [
+    "VKT-E033"
+  ],
+  "9": [
+    "VKT-E021"
+  ],
+  "11": [
+    "VKT-E034"
+  ],
+  "12": [
+    "VKT-E033",
+    "VKT-E035"
+  ],
+  "13": [
+    "VKT-E028",
+    "VKT-E030"
+  ],
+  "15": [
+    "VKT-E031",
+    "VKT-E033"
+  ],
+  "18": [
+    "VKT-E035",
+    "VKT-E036"
+  ],
+  "24": [
+    "VKT-E035"
+  ],
+  "26": [
+    "VKT-E035"
+  ],
+  "40": [
+    "VKT-E001",
+    "VKT-E055"
+  ],
+  "44": [
+    "VKT-E035"
+  ],
+  "50": [
+    "VKT-E003",
+    "VKT-E029"
+  ],
+  "62": [
+    "VKT-E031"
+  ],
+  "67": [
+    "VKT-E036"
+  ],
+  "70": [
+    "VKT-E009"
+  ],
+  "80": [
+    "VKT-E001",
+    "VKT-E025"
+  ],
+  "90": [
+    "VKT-E009"
+  ],
+  "100": [
+    "VKT-E001",
+    "VKT-E002",
+    "VKT-E003",
+    "VKT-E055"
+  ],
+  "127": [
+    "VKT-E038"
+  ],
+  "130": [
+    "VKT-E038"
+  ],
+  "200": [
+    "VKT-E001",
+    "VKT-E029"
+  ],
+  "300": [
+    "VKT-E003"
+  ],
+  "500": [
+    "VKT-E003"
+  ],
+  "800": [
+    "VKT-E021"
+  ],
+  "team": [
+    "VKT-E001",
+    "VKT-E018",
+    "VKT-E036",
+    "VKT-E054",
+    "VKT-E058"
+  ],
+  "card": [
+    "VKT-E001",
+    "VKT-E047"
+  ],
+  "monthly": [
+    "VKT-E001",
+    "VKT-E007",
+    "VKT-E040",
+    "VKT-E042",
+    "VKT-E055"
+  ],
+  "includes": [
+    "VKT-E001",
+    "VKT-E021"
+  ],
+  "000": [
+    "VKT-E001",
+    "VKT-E003",
+    "VKT-E025",
+    "VKT-E034",
+    "VKT-E055"
+  ],
+  "workspace": [
+    "VKT-E001",
+    "VKT-E004",
+    "VKT-E016",
+    "VKT-E019",
+    "VKT-E020",
+    "VKT-E022",
+    "VKT-E056"
+  ],
+  "credits": [
+    "VKT-E001",
+    "VKT-E002",
+    "VKT-E003",
+    "VKT-E004",
+    "VKT-E006",
+    "VKT-E007",
+    "VKT-E008",
+    "VKT-E032",
+    "VKT-E041",
+    "VKT-E043",
+    "VKT-E055"
+  ],
+  "selector": [
+    "VKT-E001",
+    "VKT-E047"
+  ],
+  "also": [
+    "VKT-E001",
+    "VKT-E022"
+  ],
+  "displays": [
+    "VKT-E001"
+  ],
+  "and": [
+    "VKT-E001",
+    "VKT-E003",
+    "VKT-E005",
+    "VKT-E008",
+    "VKT-E009",
+    "VKT-E010",
+    "VKT-E011",
+    "VKT-E013",
+    "VKT-E015",
+    "VKT-E018",
+    "VKT-E020",
+    "VKT-E021",
+    "VKT-E022",
+    "VKT-E023",
+    "VKT-E024",
+    "VKT-E025",
+    "VKT-E026",
+    "VKT-E028",
+    "VKT-E029",
+    "VKT-E030",
+    "VKT-E031",
+    "VKT-E032",
+    "VKT-E034",
+    "VKT-E035",
+    "VKT-E037",
+    "VKT-E038",
+    "VKT-E039",
+    "VKT-E040",
+    "VKT-E041",
+    "VKT-E043",
+    "VKT-E044",
+    "VKT-E045",
+    "VKT-E046",
+    "VKT-E047",
+    "VKT-E048",
+    "VKT-E049",
+    "VKT-E050",
+    "VKT-E051",
+    "VKT-E053",
+    "VKT-E054",
+    "VKT-E056",
+    "VKT-E057",
+    "VKT-E058"
+  ],
+  "pricing": [
+    "VKT-E001",
+    "VKT-E002",
+    "VKT-E003",
+    "VKT-E004",
+    "VKT-E005",
+    "VKT-E006",
+    "VKT-E050",
+    "VKT-E052"
+  ],
+  "free": [
+    "VKT-E002",
+    "VKT-E007"
+  ],
+  "offer": [
+    "VKT-E002"
+  ],
+  "advertises": [
+    "VKT-E002",
+    "VKT-E021",
+    "VKT-E022",
+    "VKT-E055"
+  ],
+  "up": [
+    "VKT-E002",
+    "VKT-E009",
+    "VKT-E016",
+    "VKT-E025",
+    "VKT-E049"
+  ],
+  "to": [
+    "VKT-E002",
+    "VKT-E007",
+    "VKT-E014",
+    "VKT-E028",
+    "VKT-E041",
+    "VKT-E042",
+    "VKT-E053",
+    "VKT-E055"
+  ],
+  "in": [
+    "VKT-E002",
+    "VKT-E020",
+    "VKT-E033",
+    "VKT-E034",
+    "VKT-E036",
+    "VKT-E041",
+    "VKT-E045",
+    "VKT-E046",
+    "VKT-E054"
+  ],
+  "starter": [
+    "VKT-E002",
+    "VKT-E005"
+  ],
+  "enterprise": [
+    "VKT-E002",
+    "VKT-E007",
+    "VKT-E017",
+    "VKT-E053"
+  ],
+  "terms": [
+    "VKT-E002"
+  ],
+  "are": [
+    "VKT-E002",
+    "VKT-E007",
+    "VKT-E012",
+    "VKT-E014",
+    "VKT-E020",
+    "VKT-E025",
+    "VKT-E055"
+  ],
+  "bespoke": [
+    "VKT-E002"
+  ],
+  "advertised": [
+    "VKT-E003"
+  ],
+  "examples": [
+    "VKT-E003",
+    "VKT-E023"
+  ],
+  "range": [
+    "VKT-E003"
+  ],
+  "from": [
+    "VKT-E003",
+    "VKT-E018",
+    "VKT-E037"
+  ],
+  "for": [
+    "VKT-E003",
+    "VKT-E009",
+    "VKT-E018",
+    "VKT-E020",
+    "VKT-E028",
+    "VKT-E032",
+    "VKT-E034",
+    "VKT-E052",
+    "VKT-E058"
+  ],
+  "quick": [
+    "VKT-E003"
+  ],
+  "work": [
+    "VKT-E003",
+    "VKT-E004",
+    "VKT-E005",
+    "VKT-E012",
+    "VKT-E031",
+    "VKT-E033"
+  ],
+  "complex": [
+    "VKT-E003"
+  ],
+  "flows": [
+    "VKT-E003"
+  ],
+  "full": [
+    "VKT-E003"
+  ],
+  "projects": [
+    "VKT-E003"
+  ],
+  "faq": [
+    "VKT-E003"
+  ],
+  "separately": [
+    "VKT-E003",
+    "VKT-E044"
+  ],
+  "estimates": [
+    "VKT-E003"
+  ],
+  "a": [
+    "VKT-E003",
+    "VKT-E016",
+    "VKT-E022",
+    "VKT-E026",
+    "VKT-E039",
+    "VKT-E040",
+    "VKT-E042",
+    "VKT-E044",
+    "VKT-E045",
+    "VKT-E049"
+  ],
+  "simple": [
+    "VKT-E003"
+  ],
+  "question": [
+    "VKT-E003"
+  ],
+  "replace": [
+    "VKT-E004"
+  ],
+  "per": [
+    "VKT-E004",
+    "VKT-E052",
+    "VKT-E055",
+    "VKT-E056"
+  ],
+  "seat": [
+    "VKT-E004",
+    "VKT-E024",
+    "VKT-E052"
+  ],
+  "charging": [
+    "VKT-E004"
+  ],
+  "listed": [
+    "VKT-E004"
+  ],
+  "prices": [
+    "VKT-E004"
+  ],
+  "exclude": [
+    "VKT-E004"
+  ],
+  "vat": [
+    "VKT-E004"
+  ],
+  "caching": [
+    "VKT-E004"
+  ],
+  "can": [
+    "VKT-E004",
+    "VKT-E008",
+    "VKT-E010",
+    "VKT-E011",
+    "VKT-E016",
+    "VKT-E018",
+    "VKT-E019",
+    "VKT-E024"
+  ],
+  "lower": [
+    "VKT-E004"
+  ],
+  "repeated": [
+    "VKT-E004"
+  ],
+  "consumption": [
+    "VKT-E004"
+  ],
+  "allowance": [
+    "VKT-E005"
+  ],
+  "varies": [
+    "VKT-E005"
+  ],
+  "by": [
+    "VKT-E005",
+    "VKT-E008",
+    "VKT-E012",
+    "VKT-E025",
+    "VKT-E039",
+    "VKT-E042"
+  ],
+  "signup": [
+    "VKT-E005"
+  ],
+  "route": [
+    "VKT-E005"
+  ],
+  "pauses": [
+    "VKT-E005"
+  ],
+  "on": [
+    "VKT-E005",
+    "VKT-E016",
+    "VKT-E017",
+    "VKT-E026",
+    "VKT-E041",
+    "VKT-E045",
+    "VKT-E049"
+  ],
+  "depletion": [
+    "VKT-E005"
+  ],
+  "cannot": [
+    "VKT-E005"
+  ],
+  "buy": [
+    "VKT-E005"
+  ],
+  "top": [
+    "VKT-E005",
+    "VKT-E006",
+    "VKT-E009",
+    "VKT-E016",
+    "VKT-E055"
+  ],
+  "ups": [
+    "VKT-E005",
+    "VKT-E006",
+    "VKT-E055"
+  ],
+  "or": [
+    "VKT-E005",
+    "VKT-E016",
+    "VKT-E020"
+  ],
+  "roll": [
+    "VKT-E005"
+  ],
+  "over": [
+    "VKT-E005",
+    "VKT-E029"
+  ],
+  "credit": [
+    "VKT-E006",
+    "VKT-E038",
+    "VKT-E040",
+    "VKT-E042",
+    "VKT-E044",
+    "VKT-E056"
+  ],
+  "spend": [
+    "VKT-E006",
+    "VKT-E008"
+  ],
+  "order": [
+    "VKT-E006"
+  ],
+  "is": [
+    "VKT-E006",
+    "VKT-E012",
+    "VKT-E014",
+    "VKT-E016",
+    "VKT-E017",
+    "VKT-E026",
+    "VKT-E027"
+  ],
+  "rollover": [
+    "VKT-E006"
+  ],
+  "current": [
+    "VKT-E006"
+  ],
+  "plan": [
+    "VKT-E006",
+    "VKT-E055"
+  ],
+  "purchased": [
+    "VKT-E006"
+  ],
+  "then": [
+    "VKT-E006"
+  ],
+  "rewards": [
+    "VKT-E006"
+  ],
+  "expires": [
+    "VKT-E006"
+  ],
+  "after": [
+    "VKT-E006",
+    "VKT-E035",
+    "VKT-E042",
+    "VKT-E044"
+  ],
+  "one": [
+    "VKT-E006",
+    "VKT-E042"
+  ],
+  "further": [
+    "VKT-E006"
+  ],
+  "billing": [
+    "VKT-E006",
+    "VKT-E010",
+    "VKT-E052"
+  ],
+  "period": [
+    "VKT-E006",
+    "VKT-E008",
+    "VKT-E047"
+  ],
+  "reward": [
+    "VKT-E006"
+  ],
+  "do": [
+    "VKT-E006",
+    "VKT-E009",
+    "VKT-E052"
+  ],
+  "not": [
+    "VKT-E006",
+    "VKT-E009",
+    "VKT-E012",
+    "VKT-E016",
+    "VKT-E017",
+    "VKT-E025",
+    "VKT-E026",
+    "VKT-E041",
+    "VKT-E042",
+    "VKT-E045",
+    "VKT-E050",
+    "VKT-E052",
+    "VKT-E055"
+  ],
+  "expire": [
+    "VKT-E006"
+  ],
+  "tool": [
+    "VKT-E007",
+    "VKT-E054"
+  ],
+  "api": [
+    "VKT-E007"
+  ],
+  "rate": [
+    "VKT-E007"
+  ],
+  "multipliers": [
+    "VKT-E007"
+  ],
+  "relative": [
+    "VKT-E007"
+  ],
+  "entry": [
+    "VKT-E007"
+  ],
+  "5x": [
+    "VKT-E007"
+  ],
+  "1x": [
+    "VKT-E007"
+  ],
+  "below": [
+    "VKT-E007"
+  ],
+  "80k": [
+    "VKT-E007"
+  ],
+  "2x": [
+    "VKT-E007"
+  ],
+  "at": [
+    "VKT-E007",
+    "VKT-E009",
+    "VKT-E025",
+    "VKT-E029"
+  ],
+  "300k": [
+    "VKT-E007"
+  ],
+  "4x": [
+    "VKT-E007"
+  ],
+  "8x": [
+    "VKT-E007"
+  ],
+  "limitations": [
+    "VKT-E007",
+    "VKT-E010",
+    "VKT-E012",
+    "VKT-E014",
+    "VKT-E016",
+    "VKT-E017"
+  ],
+  "member": [
+    "VKT-E008"
+  ],
+  "profile": [
+    "VKT-E008"
+  ],
+  "exposes": [
+    "VKT-E008"
+  ],
+  "used": [
+    "VKT-E008"
+  ],
+  "threads": [
+    "VKT-E008"
+  ],
+  "routine": [
+    "VKT-E008",
+    "VKT-E014"
+  ],
+  "runs": [
+    "VKT-E008",
+    "VKT-E013",
+    "VKT-E015"
+  ],
+  "active": [
+    "VKT-E008"
+  ],
+  "days": [
+    "VKT-E008",
+    "VKT-E033",
+    "VKT-E034",
+    "VKT-E035",
+    "VKT-E036"
+  ],
+  "model": [
+    "VKT-E008",
+    "VKT-E040"
+  ],
+  "information": [
+    "VKT-E008"
+  ],
+  "admins": [
+    "VKT-E008"
+  ],
+  "inspect": [
+    "VKT-E008",
+    "VKT-E010"
+  ],
+  "workplace": [
+    "VKT-E008"
+  ],
+  "may": [
+    "VKT-E008",
+    "VKT-E014",
+    "VKT-E015"
+  ],
+  "see": [
+    "VKT-E008"
+  ],
+  "teammate": [
+    "VKT-E008"
+  ],
+  "space": [
+    "VKT-E008"
+  ],
+  "breakdowns": [
+    "VKT-E008"
+  ],
+  "telemetry": [
+    "VKT-E008",
+    "VKT-E009",
+    "VKT-E013",
+    "VKT-E018"
+  ],
+  "usage": [
+    "VKT-E009",
+    "VKT-E010",
+    "VKT-E013",
+    "VKT-E018",
+    "VKT-E056"
+  ],
+  "alerts": [
+    "VKT-E009"
+  ],
+  "trigger": [
+    "VKT-E009"
+  ],
+  "payer": [
+    "VKT-E009"
+  ],
+  "admin": [
+    "VKT-E009",
+    "VKT-E014",
+    "VKT-E018"
+  ],
+  "auto": [
+    "VKT-E009",
+    "VKT-E016"
+  ],
+  "workspaces": [
+    "VKT-E009"
+  ],
+  "receive": [
+    "VKT-E009"
+  ],
+  "them": [
+    "VKT-E009"
+  ],
+  "chat": [
+    "VKT-E010",
+    "VKT-E022"
+  ],
+  "balances": [
+    "VKT-E010"
+  ],
+  "but": [
+    "VKT-E010",
+    "VKT-E039",
+    "VKT-E041",
+    "VKT-E055"
+  ],
+  "has": [
+    "VKT-E010",
+    "VKT-E056"
+  ],
+  "no": [
+    "VKT-E010",
+    "VKT-E045",
+    "VKT-E052"
+  ],
+  "ready": [
+    "VKT-E010"
+  ],
+  "made": [
+    "VKT-E010"
+  ],
+  "runout": [
+    "VKT-E010"
+  ],
+  "forecast": [
+    "VKT-E010"
+  ],
+  "changing": [
+    "VKT-E010"
+  ],
+  "requires": [
+    "VKT-E010"
+  ],
+  "the": [
+    "VKT-E010",
+    "VKT-E042",
+    "VKT-E046",
+    "VKT-E057"
+  ],
+  "interface": [
+    "VKT-E010"
+  ],
+  "viktor": [
+    "VKT-E011",
+    "VKT-E018",
+    "VKT-E026",
+    "VKT-E034",
+    "VKT-E046",
+    "VKT-E054",
+    "VKT-E055",
+    "VKT-E058"
+  ],
+  "create": [
+    "VKT-E011"
+  ],
+  "reports": [
+    "VKT-E011",
+    "VKT-E018",
+    "VKT-E025",
+    "VKT-E031",
+    "VKT-E032",
+    "VKT-E033",
+    "VKT-E034",
+    "VKT-E035",
+    "VKT-E036",
+    "VKT-E039",
+    "VKT-E040",
+    "VKT-E041",
+    "VKT-E044",
+    "VKT-E045",
+    "VKT-E049",
+    "VKT-E057"
+  ],
+  "decks": [
+    "VKT-E011"
+  ],
+  "generate": [
+    "VKT-E011"
+  ],
+  "media": [
+    "VKT-E011",
+    "VKT-E030"
+  ],
+  "transcribe": [
+    "VKT-E011"
+  ],
+  "browse": [
+    "VKT-E011"
+  ],
+  "sites": [
+    "VKT-E011"
+  ],
+  "without": [
+    "VKT-E011",
+    "VKT-E024",
+    "VKT-E055"
+  ],
+  "integrations": [
+    "VKT-E011",
+    "VKT-E014",
+    "VKT-E020",
+    "VKT-E021",
+    "VKT-E023",
+    "VKT-E029",
+    "VKT-E035",
+    "VKT-E038",
+    "VKT-E043",
+    "VKT-E044"
+  ],
+  "propose": [
+    "VKT-E011"
+  ],
+  "github": [
+    "VKT-E011",
+    "VKT-E012",
+    "VKT-E023"
+  ],
+  "changes": [
+    "VKT-E011",
+    "VKT-E047"
+  ],
+  "via": [
+    "VKT-E011",
+    "VKT-E021"
+  ],
+  "pull": [
+    "VKT-E011"
+  ],
+  "requests": [
+    "VKT-E011",
+    "VKT-E044"
+  ],
+  "product": [
+    "VKT-E011",
+    "VKT-E019",
+    "VKT-E022",
+    "VKT-E027",
+    "VKT-E043"
+  ],
+  "constrained": [
+    "VKT-E012"
+  ],
+  "authorized": [
+    "VKT-E012"
+  ],
+  "repository": [
+    "VKT-E012"
+  ],
+  "access": [
+    "VKT-E012",
+    "VKT-E020"
+  ],
+  "drawn": [
+    "VKT-E012"
+  ],
+  "pdf": [
+    "VKT-E012"
+  ],
+  "signatures": [
+    "VKT-E012"
+  ],
+  "certified": [
+    "VKT-E012"
+  ],
+  "digital": [
+    "VKT-E012",
+    "VKT-E051"
+  ],
+  "helpers": [
+    "VKT-E012"
+  ],
+  "normally": [
+    "VKT-E012"
+  ],
+  "read": [
+    "VKT-E012"
+  ],
+  "research": [
+    "VKT-E012",
+    "VKT-E034",
+    "VKT-E036"
+  ],
+  "only": [
+    "VKT-E012"
+  ],
+  "views": [
+    "VKT-E013"
+  ],
+  "support": [
+    "VKT-E013",
+    "VKT-E021",
+    "VKT-E039",
+    "VKT-E042",
+    "VKT-E044"
+  ],
+  "drilldown": [
+    "VKT-E013"
+  ],
+  "into": [
+    "VKT-E013",
+    "VKT-E049"
+  ],
+  "conversations": [
+    "VKT-E013",
+    "VKT-E053"
+  ],
+  "scheduled": [
+    "VKT-E013",
+    "VKT-E028",
+    "VKT-E032",
+    "VKT-E033"
+  ],
+  "daily": [
+    "VKT-E013",
+    "VKT-E014",
+    "VKT-E033",
+    "VKT-E040"
+  ],
+  "integration": [
+    "VKT-E013",
+    "VKT-E019",
+    "VKT-E047"
+  ],
+  "charges": [
+    "VKT-E013",
+    "VKT-E016"
+  ],
+  "parent": [
+    "VKT-E013"
+  ],
+  "totals": [
+    "VKT-E013"
+  ],
+  "include": [
+    "VKT-E013",
+    "VKT-E023"
+  ],
+  "helper": [
+    "VKT-E013"
+  ],
+  "costs": [
+    "VKT-E013"
+  ],
+  "so": [
+    "VKT-E013"
+  ],
+  "summing": [
+    "VKT-E013"
+  ],
+  "both": [
+    "VKT-E013"
+  ],
+  "doubles": [
+    "VKT-E013"
+  ],
+  "expenditure": [
+    "VKT-E013"
+  ],
+  "transcripts": [
+    "VKT-E014"
+  ],
+  "limited": [
+    "VKT-E014",
+    "VKT-E043"
+  ],
+  "creators": [
+    "VKT-E014"
+  ],
+  "even": [
+    "VKT-E014"
+  ],
+  "if": [
+    "VKT-E014"
+  ],
+  "another": [
+    "VKT-E014"
+  ],
+  "user": [
+    "VKT-E014",
+    "VKT-E052",
+    "VKT-E055",
+    "VKT-E056"
+  ],
+  "charged": [
+    "VKT-E014"
+  ],
+  "be": [
+    "VKT-E014",
+    "VKT-E015",
+    "VKT-E016",
+    "VKT-E019",
+    "VKT-E041"
+  ],
+  "aggregated": [
+    "VKT-E014"
+  ],
+  "vendor": [
+    "VKT-E015"
+  ],
+  "suggests": [
+    "VKT-E015"
+  ],
+  "comparing": [
+    "VKT-E015"
+  ],
+  "equally": [
+    "VKT-E015"
+  ],
+  "scoped": [
+    "VKT-E015"
+  ],
+  "run": [
+    "VKT-E015",
+    "VKT-E016"
+  ],
+  "periods": [
+    "VKT-E015"
+  ],
+  "reducing": [
+    "VKT-E015"
+  ],
+  "excessive": [
+    "VKT-E015"
+  ],
+  "frequency": [
+    "VKT-E015"
+  ],
+  "checking": [
+    "VKT-E015"
+  ],
+  "output": [
+    "VKT-E015"
+  ],
+  "usefulness": [
+    "VKT-E015"
+  ],
+  "testing": [
+    "VKT-E015"
+  ],
+  "cheaper": [
+    "VKT-E015"
+  ],
+  "models": [
+    "VKT-E015"
+  ],
+  "inexpensive": [
+    "VKT-E015"
+  ],
+  "needing": [
+    "VKT-E015"
+  ],
+  "repair": [
+    "VKT-E015"
+  ],
+  "inefficient": [
+    "VKT-E015"
+  ],
+  "workflows": [
+    "VKT-E015",
+    "VKT-E031",
+    "VKT-E033",
+    "VKT-E035",
+    "VKT-E036",
+    "VKT-E058"
+  ],
+  "failed": [
+    "VKT-E016"
+  ],
+  "review": [
+    "VKT-E016",
+    "VKT-E037",
+    "VKT-E042",
+    "VKT-E047",
+    "VKT-E058"
+  ],
+  "requested": [
+    "VKT-E016"
+  ],
+  "dissatisfaction": [
+    "VKT-E016"
+  ],
+  "unclear": [
+    "VKT-E016",
+    "VKT-E040"
+  ],
+  "prompting": [
+    "VKT-E016"
+  ],
+  "alone": [
+    "VKT-E016"
+  ],
+  "does": [
+    "VKT-E016"
+  ],
+  "establish": [
+    "VKT-E016"
+  ],
+  "refund": [
+    "VKT-E016"
+  ],
+  "cap": [
+    "VKT-E016"
+  ],
+  "all": [
+    "VKT-E016"
+  ],
+  "configurable": [
+    "VKT-E017"
+  ],
+  "retention": [
+    "VKT-E017"
+  ],
+  "currently": [
+    "VKT-E017"
+  ],
+  "offered": [
+    "VKT-E017"
+  ],
+  "page": [
+    "VKT-E017"
+  ],
+  "discuss": [
+    "VKT-E017"
+  ],
+  "specific": [
+    "VKT-E017",
+    "VKT-E019"
+  ],
+  "data": [
+    "VKT-E017",
+    "VKT-E018"
+  ],
+  "location": [
+    "VKT-E017"
+  ],
+  "requirements": [
+    "VKT-E017",
+    "VKT-E019"
+  ],
+  "with": [
+    "VKT-E017",
+    "VKT-E020",
+    "VKT-E022",
+    "VKT-E036",
+    "VKT-E047",
+    "VKT-E052",
+    "VKT-E053",
+    "VKT-E056"
+  ],
+  "sales": [
+    "VKT-E017",
+    "VKT-E053"
+  ],
+  "says": [
+    "VKT-E018"
+  ],
+  "its": [
+    "VKT-E018",
+    "VKT-E054",
+    "VKT-E055"
+  ],
+  "prepare": [
+    "VKT-E018"
+  ],
+  "procurement": [
+    "VKT-E018"
+  ],
+  "adoption": [
+    "VKT-E018"
+  ],
+  "reviews": [
+    "VKT-E018",
+    "VKT-E038",
+    "VKT-E039",
+    "VKT-E040",
+    "VKT-E041",
+    "VKT-E042",
+    "VKT-E043",
+    "VKT-E044",
+    "VKT-E045",
+    "VKT-E046",
+    "VKT-E048",
+    "VKT-E049"
+  ],
+  "certain": [
+    "VKT-E019"
+  ],
+  "actions": [
+    "VKT-E019",
+    "VKT-E049"
+  ],
+  "always": [
+    "VKT-E019"
+  ],
+  "require": [
+    "VKT-E019",
+    "VKT-E028"
+  ],
+  "approval": [
+    "VKT-E019",
+    "VKT-E028"
+  ],
+  "configured": [
+    "VKT-E019"
+  ],
+  "including": [
+    "VKT-E019",
+    "VKT-E031",
+    "VKT-E047"
+  ],
+  "persistent": [
+    "VKT-E019"
+  ],
+  "where": [
+    "VKT-E019"
+  ],
+  "permitted": [
+    "VKT-E019"
+  ],
+  "tools": [
+    "VKT-E020",
+    "VKT-E021",
+    "VKT-E024",
+    "VKT-E029",
+    "VKT-E031"
+  ],
+  "connected": [
+    "VKT-E020",
+    "VKT-E058"
+  ],
+  "through": [
+    "VKT-E020"
+  ],
+  "app": [
+    "VKT-E020"
+  ],
+  "sign": [
+    "VKT-E020"
+  ],
+  "choices": [
+    "VKT-E020"
+  ],
+  "personal": [
+    "VKT-E020"
+  ],
+  "shared": [
+    "VKT-E020",
+    "VKT-E022",
+    "VKT-E029",
+    "VKT-E054"
+  ],
+  "connections": [
+    "VKT-E020",
+    "VKT-E021"
+  ],
+  "defaults": [
+    "VKT-E020"
+  ],
+  "vary": [
+    "VKT-E020"
+  ],
+  "across": [
+    "VKT-E020",
+    "VKT-E031",
+    "VKT-E032"
+  ],
+  "apps": [
+    "VKT-E020",
+    "VKT-E022"
+  ],
+  "types": [
+    "VKT-E020"
+  ],
+  "managed": [
+    "VKT-E021"
+  ],
+  "connectors": [
+    "VKT-E021"
+  ],
+  "custom": [
+    "VKT-E021"
+  ],
+  "directory": [
+    "VKT-E021"
+  ],
+  "crm": [
+    "VKT-E021"
+  ],
+  "marketing": [
+    "VKT-E021",
+    "VKT-E051",
+    "VKT-E053"
+  ],
+  "productivity": [
+    "VKT-E021"
+  ],
+  "payments": [
+    "VKT-E021"
+  ],
+  "hr": [
+    "VKT-E021",
+    "VKT-E031"
+  ],
+  "engineering": [
+    "VKT-E021"
+  ],
+  "ecommerce": [
+    "VKT-E021",
+    "VKT-E030",
+    "VKT-E051",
+    "VKT-E053"
+  ],
+  "positioned": [
+    "VKT-E022"
+  ],
+  "as": [
+    "VKT-E022",
+    "VKT-E027",
+    "VKT-E050",
+    "VKT-E051"
+  ],
+  "ai": [
+    "VKT-E022"
+  ],
+  "employee": [
+    "VKT-E022"
+  ],
+  "cloud": [
+    "VKT-E022"
+  ],
+  "execution": [
+    "VKT-E022",
+    "VKT-E054"
+  ],
+  "interfaces": [
+    "VKT-E022"
+  ],
+  "email": [
+    "VKT-E022",
+    "VKT-E026"
+  ],
+  "standalone": [
+    "VKT-E022"
+  ],
+  "jobs": [
+    "VKT-E022",
+    "VKT-E027"
+  ],
+  "code": [
+    "VKT-E022"
+  ],
+  "named": [
+    "VKT-E023"
+  ],
+  "salesforce": [
+    "VKT-E023"
+  ],
+  "hubspot": [
+    "VKT-E023"
+  ],
+  "notion": [
+    "VKT-E023",
+    "VKT-E048"
+  ],
+  "jira": [
+    "VKT-E023"
+  ],
+  "linear": [
+    "VKT-E023"
+  ],
+  "stripe": [
+    "VKT-E023"
+  ],
+  "google": [
+    "VKT-E023",
+    "VKT-E044"
+  ],
+  "drive": [
+    "VKT-E023"
+  ],
+  "small": [
+    "VKT-E024",
+    "VKT-E038"
+  ],
+  "growing": [
+    "VKT-E024"
+  ],
+  "businesses": [
+    "VKT-E024"
+  ],
+  "start": [
+    "VKT-E024"
+  ],
+  "minimum": [
+    "VKT-E024"
+  ],
+  "count": [
+    "VKT-E024"
+  ],
+  "gradually": [
+    "VKT-E024"
+  ],
+  "add": [
+    "VKT-E024"
+  ],
+  "colleagues": [
+    "VKT-E024"
+  ],
+  "segments": [
+    "VKT-E024",
+    "VKT-E050",
+    "VKT-E051",
+    "VKT-E053"
+  ],
+  "founder": [
+    "VKT-E025",
+    "VKT-E053"
+  ],
+  "signed": [
+    "VKT-E025"
+  ],
+  "teams": [
+    "VKT-E025",
+    "VKT-E034"
+  ],
+  "dec": [
+    "VKT-E025",
+    "VKT-E028"
+  ],
+  "100m": [
+    "VKT-E025",
+    "VKT-E057"
+  ],
+  "series": [
+    "VKT-E025",
+    "VKT-E057"
+  ],
+  "b": [
+    "VKT-E025",
+    "VKT-E057"
+  ],
+  "2bn": [
+    "VKT-E025",
+    "VKT-E057"
+  ],
+  "valuation": [
+    "VKT-E025",
+    "VKT-E057"
+  ],
+  "paying": [
+    "VKT-E025"
+  ],
+  "accounts": [
+    "VKT-E025",
+    "VKT-E035"
+  ],
+  "business": [
+    "VKT-E025",
+    "VKT-E026",
+    "VKT-E027",
+    "VKT-E038",
+    "VKT-E056",
+    "VKT-E057"
+  ],
+  "predecessor": [
+    "VKT-E026"
+  ],
+  "agent": [
+    "VKT-E026"
+  ],
+  "jace": [
+    "VKT-E026"
+  ],
+  "had": [
+    "VKT-E026"
+  ],
+  "uneconomic": [
+    "VKT-E026"
+  ],
+  "cost": [
+    "VKT-E026"
+  ],
+  "growth": [
+    "VKT-E026"
+  ],
+  "because": [
+    "VKT-E026"
+  ],
+  "it": [
+    "VKT-E026"
+  ],
+  "ran": [
+    "VKT-E026"
+  ],
+  "every": [
+    "VKT-E026"
+  ],
+  "incoming": [
+    "VKT-E026"
+  ],
+  "this": [
+    "VKT-E026"
+  ],
+  "historical": [
+    "VKT-E026"
+  ],
+  "claim": [
+    "VKT-E026"
+  ],
+  "about": [
+    "VKT-E026",
+    "VKT-E033"
+  ],
+  "margins": [
+    "VKT-E026"
+  ],
+  "new": [
+    "VKT-E027"
+  ],
+  "feature": [
+    "VKT-E027"
+  ],
+  "framed": [
+    "VKT-E027"
+  ],
+  "delegating": [
+    "VKT-E027"
+  ],
+  "sustained": [
+    "VKT-E027"
+  ],
+  "outcomes": [
+    "VKT-E027"
+  ],
+  "rather": [
+    "VKT-E027"
+  ],
+  "than": [
+    "VKT-E027"
+  ],
+  "isolated": [
+    "VKT-E027"
+  ],
+  "tasks": [
+    "VKT-E027",
+    "VKT-E028",
+    "VKT-E039",
+    "VKT-E041"
+  ],
+  "changelog": [
+    "VKT-E028",
+    "VKT-E047"
+  ],
+  "introduces": [
+    "VKT-E028"
+  ],
+  "an": [
+    "VKT-E028",
+    "VKT-E034",
+    "VKT-E036",
+    "VKT-E041"
+  ],
+  "option": [
+    "VKT-E028"
+  ],
+  "gmail": [
+    "VKT-E028"
+  ],
+  "outlook": [
+    "VKT-E028"
+  ],
+  "sends": [
+    "VKT-E028"
+  ],
+  "renames": [
+    "VKT-E028"
+  ],
+  "routines": [
+    "VKT-E028"
+  ],
+  "slack": [
+    "VKT-E029",
+    "VKT-E032",
+    "VKT-E045",
+    "VKT-E046"
+  ],
+  "marketplace": [
+    "VKT-E029"
+  ],
+  "text": [
+    "VKT-E029"
+  ],
+  "describes": [
+    "VKT-E029",
+    "VKT-E037",
+    "VKT-E046",
+    "VKT-E047",
+    "VKT-E048",
+    "VKT-E053",
+    "VKT-E058"
+  ],
+  "paid": [
+    "VKT-E029",
+    "VKT-E048"
+  ],
+  "plans": [
+    "VKT-E029"
+  ],
+  "beginning": [
+    "VKT-E029",
+    "VKT-E036",
+    "VKT-E046"
+  ],
+  "channel": [
+    "VKT-E029"
+  ],
+  "context": [
+    "VKT-E029",
+    "VKT-E037",
+    "VKT-E043",
+    "VKT-E054"
+  ],
+  "permission": [
+    "VKT-E029"
+  ],
+  "boundaries": [
+    "VKT-E029"
+  ],
+  "retrieved": [
+    "VKT-E030"
+  ],
+  "catalogue": [
+    "VKT-E030"
+  ],
+  "lists": [
+    "VKT-E030"
+  ],
+  "stories": [
+    "VKT-E030"
+  ],
+  "covering": [
+    "VKT-E030"
+  ],
+  "operations": [
+    "VKT-E030",
+    "VKT-E032"
+  ],
+  "content": [
+    "VKT-E030"
+  ],
+  "founders": [
+    "VKT-E030",
+    "VKT-E057"
+  ],
+  "power": [
+    "VKT-E030"
+  ],
+  "users": [
+    "VKT-E030"
+  ],
+  "case": [
+    "VKT-E030",
+    "VKT-E031",
+    "VKT-E032",
+    "VKT-E033",
+    "VKT-E034",
+    "VKT-E035",
+    "VKT-E036",
+    "VKT-E037",
+    "VKT-E058"
+  ],
+  "studies": [
+    "VKT-E030",
+    "VKT-E031",
+    "VKT-E032",
+    "VKT-E033",
+    "VKT-E034",
+    "VKT-E035",
+    "VKT-E036",
+    "VKT-E037"
+  ],
+  "element": [
+    "VKT-E031"
+  ],
+  "turf": [
+    "VKT-E031"
+  ],
+  "automated": [
+    "VKT-E031",
+    "VKT-E035"
+  ],
+  "within": [
+    "VKT-E031",
+    "VKT-E033"
+  ],
+  "weeks": [
+    "VKT-E031"
+  ],
+  "inbox": [
+    "VKT-E031"
+  ],
+  "triage": [
+    "VKT-E031"
+  ],
+  "sop": [
+    "VKT-E031"
+  ],
+  "hellobill": [
+    "VKT-E032"
+  ],
+  "based": [
+    "VKT-E032",
+    "VKT-E052"
+  ],
+  "alert": [
+    "VKT-E032"
+  ],
+  "analysis": [
+    "VKT-E032"
+  ],
+  "event": [
+    "VKT-E032"
+  ],
+  "driven": [
+    "VKT-E032"
+  ],
+  "departments": [
+    "VKT-E032"
+  ],
+  "provided": [
+    "VKT-E032"
+  ],
+  "participation": [
+    "VKT-E032"
+  ],
+  "twl": [
+    "VKT-E033"
+  ],
+  "channels": [
+    "VKT-E033"
+  ],
+  "replacing": [
+    "VKT-E033"
+  ],
+  "hours": [
+    "VKT-E033"
+  ],
+  "of": [
+    "VKT-E033",
+    "VKT-E042"
+  ],
+  "manual": [
+    "VKT-E033"
+  ],
+  "true": [
+    "VKT-E034"
+  ],
+  "classic": [
+    "VKT-E034"
+  ],
+  "five": [
+    "VKT-E034"
+  ],
+  "using": [
+    "VKT-E034",
+    "VKT-E058"
+  ],
+  "competitor": [
+    "VKT-E034"
+  ],
+  "under": [
+    "VKT-E034"
+  ],
+  "hour": [
+    "VKT-E034"
+  ],
+  "versus": [
+    "VKT-E034"
+  ],
+  "rights": [
+    "VKT-E034"
+  ],
+  "checks": [
+    "VKT-E034"
+  ],
+  "images": [
+    "VKT-E034"
+  ],
+  "hampton": [
+    "VKT-E035"
+  ],
+  "dashboards": [
+    "VKT-E035",
+    "VKT-E039",
+    "VKT-E040"
+  ],
+  "staff": [
+    "VKT-E035"
+  ],
+  "alphasignal": [
+    "VKT-E036"
+  ],
+  "prospect": [
+    "VKT-E036"
+  ],
+  "eight": [
+    "VKT-E036"
+  ],
+  "person": [
+    "VKT-E036"
+  ],
+  "o8": [
+    "VKT-E037"
+  ],
+  "recurring": [
+    "VKT-E037"
+  ],
+  "client": [
+    "VKT-E037",
+    "VKT-E048"
+  ],
+  "meeting": [
+    "VKT-E037",
+    "VKT-E049"
+  ],
+  "agenda": [
+    "VKT-E037"
+  ],
+  "assembly": [
+    "VKT-E037"
+  ],
+  "verified": [
+    "VKT-E037"
+  ],
+  "project": [
+    "VKT-E037"
+  ],
+  "human": [
+    "VKT-E037",
+    "VKT-E047",
+    "VKT-E054"
+  ],
+  "before": [
+    "VKT-E037"
+  ],
+  "external": [
+    "VKT-E037"
+  ],
+  "delivery": [
+    "VKT-E037"
+  ],
+  "g2": [
+    "VKT-E038"
+  ],
+  "open": [
+    "VKT-E038"
+  ],
+  "snapshot": [
+    "VKT-E038",
+    "VKT-E043"
+  ],
+  "shows": [
+    "VKT-E038"
+  ],
+  "mid": [
+    "VKT-E038",
+    "VKT-E051"
+  ],
+  "market": [
+    "VKT-E038",
+    "VKT-E051"
+  ],
+  "platform": [
+    "VKT-E038"
+  ],
+  "generated": [
+    "VKT-E038"
+  ],
+  "themes": [
+    "VKT-E038"
+  ],
+  "praise": [
+    "VKT-E038"
+  ],
+  "report": [
+    "VKT-E038"
+  ],
+  "expense": [
+    "VKT-E038"
+  ],
+  "learning": [
+    "VKT-E038"
+  ],
+  "curve": [
+    "VKT-E038"
+  ],
+  "inaccuracies": [
+    "VKT-E038"
+  ],
+  "disconnects": [
+    "VKT-E038"
+  ],
+  "cto": [
+    "VKT-E039"
+  ],
+  "reviewer": [
+    "VKT-E039",
+    "VKT-E042",
+    "VKT-E044",
+    "VKT-E049"
+  ],
+  "fewer": [
+    "VKT-E039"
+  ],
+  "repetitive": [
+    "VKT-E039"
+  ],
+  "faster": [
+    "VKT-E039"
+  ],
+  "initial": [
+    "VKT-E039",
+    "VKT-E041"
+  ],
+  "price": [
+    "VKT-E039"
+  ],
+  "shock": [
+    "VKT-E039"
+  ],
+  "outweighed": [
+    "VKT-E039"
+  ],
+  "perceived": [
+    "VKT-E039",
+    "VKT-E040"
+  ],
+  "value": [
+    "VKT-E039",
+    "VKT-E040"
+  ],
+  "pr": [
+    "VKT-E040"
+  ],
+  "agency": [
+    "VKT-E040"
+  ],
+  "partner": [
+    "VKT-E040",
+    "VKT-E058"
+  ],
+  "reporting": [
+    "VKT-E040"
+  ],
+  "finds": [
+    "VKT-E040"
+  ],
+  "level": [
+    "VKT-E040",
+    "VKT-E055"
+  ],
+  "selection": [
+    "VKT-E040"
+  ],
+  "optimization": [
+    "VKT-E040"
+  ],
+  "despite": [
+    "VKT-E040"
+  ],
+  "owner": [
+    "VKT-E041"
+  ],
+  "better": [
+    "VKT-E041"
+  ],
+  "organization": [
+    "VKT-E041",
+    "VKT-E055"
+  ],
+  "rapidly": [
+    "VKT-E041"
+  ],
+  "spent": [
+    "VKT-E041"
+  ],
+  "proactively": [
+    "VKT-E041",
+    "VKT-E046"
+  ],
+  "suggested": [
+    "VKT-E041"
+  ],
+  "that": [
+    "VKT-E041"
+  ],
+  "were": [
+    "VKT-E041"
+  ],
+  "needed": [
+    "VKT-E041"
+  ],
+  "automations": [
+    "VKT-E041"
+  ],
+  "believed": [
+    "VKT-E041"
+  ],
+  "use": [
+    "VKT-E041",
+    "VKT-E042",
+    "VKT-E050",
+    "VKT-E052"
+  ],
+  "updated": [
+    "VKT-E042"
+  ],
+  "former": [
+    "VKT-E042"
+  ],
+  "negative": [
+    "VKT-E042"
+  ],
+  "rapid": [
+    "VKT-E042"
+  ],
+  "loss": [
+    "VKT-E042"
+  ],
+  "was": [
+    "VKT-E042"
+  ],
+  "addressed": [
+    "VKT-E042"
+  ],
+  "stated": [
+    "VKT-E042"
+  ],
+  "intent": [
+    "VKT-E042"
+  ],
+  "continue": [
+    "VKT-E042"
+  ],
+  "cause": [
+    "VKT-E042"
+  ],
+  "s": [
+    "VKT-E042",
+    "VKT-E058"
+  ],
+  "belief": [
+    "VKT-E042"
+  ],
+  "confirmed": [
+    "VKT-E042"
+  ],
+  "older": [
+    "VKT-E043"
+  ],
+  "hunt": [
+    "VKT-E043"
+  ],
+  "summarized": [
+    "VKT-E043"
+  ],
+  "time": [
+    "VKT-E043"
+  ],
+  "savings": [
+    "VKT-E043"
+  ],
+  "retained": [
+    "VKT-E043"
+  ],
+  "alongside": [
+    "VKT-E043"
+  ],
+  "difficulty": [
+    "VKT-E043"
+  ],
+  "managing": [
+    "VKT-E043"
+  ],
+  "debugging": [
+    "VKT-E043"
+  ],
+  "missing": [
+    "VKT-E043"
+  ],
+  "occasional": [
+    "VKT-E043"
+  ],
+  "speed": [
+    "VKT-E043"
+  ],
+  "accuracy": [
+    "VKT-E043"
+  ],
+  "problems": [
+    "VKT-E043"
+  ],
+  "subscribing": [
+    "VKT-E044"
+  ],
+  "successful": [
+    "VKT-E044"
+  ],
+  "trial": [
+    "VKT-E044"
+  ],
+  "dropbox": [
+    "VKT-E044"
+  ],
+  "camscanner": [
+    "VKT-E044"
+  ],
+  "photos": [
+    "VKT-E044"
+  ],
+  "plus": [
+    "VKT-E044",
+    "VKT-E055"
+  ],
+  "beginner": [
+    "VKT-E044"
+  ],
+  "tutorials": [
+    "VKT-E044"
+  ],
+  "verify": [
+    "VKT-E044"
+  ],
+  "present": [
+    "VKT-E044"
+  ],
+  "poster": [
+    "VKT-E045"
+  ],
+  "service": [
+    "VKT-E045"
+  ],
+  "supported": [
+    "VKT-E045"
+  ],
+  "error": [
+    "VKT-E045"
+  ],
+  "login": [
+    "VKT-E045"
+  ],
+  "response": [
+    "VKT-E045"
+  ],
+  "previously": [
+    "VKT-E045"
+  ],
+  "logged": [
+    "VKT-E045"
+  ],
+  "device": [
+    "VKT-E045"
+  ],
+  "outcome": [
+    "VKT-E045"
+  ],
+  "unknown": [
+    "VKT-E045"
+  ],
+  "public": [
+    "VKT-E046",
+    "VKT-E050"
+  ],
+  "author": [
+    "VKT-E046"
+  ],
+  "onboarding": [
+    "VKT-E046"
+  ],
+  "states": [
+    "VKT-E046"
+  ],
+  "post": [
+    "VKT-E046"
+  ],
+  "reflects": [
+    "VKT-E046"
+  ],
+  "organic": [
+    "VKT-E046"
+  ],
+  "impressions": [
+    "VKT-E046"
+  ],
+  "company": [
+    "VKT-E047"
+  ],
+  "eleven": [
+    "VKT-E047"
+  ],
+  "july": [
+    "VKT-E047"
+  ],
+  "shipped": [
+    "VKT-E047"
+  ],
+  "invoice": [
+    "VKT-E047"
+  ],
+  "redesign": [
+    "VKT-E047"
+  ],
+  "creator": [
+    "VKT-E048",
+    "VKT-E058"
+  ],
+  "building": [
+    "VKT-E048"
+  ],
+  "portals": [
+    "VKT-E048"
+  ],
+  "summarizing": [
+    "VKT-E048"
+  ],
+  "linkedin": [
+    "VKT-E048"
+  ],
+  "export": [
+    "VKT-E048"
+  ],
+  "explicitly": [
+    "VKT-E048"
+  ],
+  "collaboration": [
+    "VKT-E048"
+  ],
+  "hands": [
+    "VKT-E049"
+  ],
+  "turning": [
+    "VKT-E049"
+  ],
+  "notes": [
+    "VKT-E049"
+  ],
+  "follow": [
+    "VKT-E049"
+  ],
+  "drafts": [
+    "VKT-E049"
+  ],
+  "live": [
+    "VKT-E049"
+  ],
+  "tracker": [
+    "VKT-E049"
+  ],
+  "sponsored": [
+    "VKT-E049"
+  ],
+  "video": [
+    "VKT-E049"
+  ],
+  "affiliate": [
+    "VKT-E049"
+  ],
+  "relationship": [
+    "VKT-E049"
+  ],
+  "disclosed": [
+    "VKT-E049"
+  ],
+  "ceo": [
+    "VKT-E050"
+  ],
+  "interview": [
+    "VKT-E050",
+    "VKT-E051"
+  ],
+  "description": [
+    "VKT-E050"
+  ],
+  "identifies": [
+    "VKT-E050",
+    "VKT-E051"
+  ],
+  "customer": [
+    "VKT-E050"
+  ],
+  "internal": [
+    "VKT-E050"
+  ],
+  "spread": [
+    "VKT-E050"
+  ],
+  "biggest": [
+    "VKT-E050"
+  ],
+  "cases": [
+    "VKT-E050"
+  ],
+  "discussed": [
+    "VKT-E050"
+  ],
+  "topics": [
+    "VKT-E050"
+  ],
+  "audio": [
+    "VKT-E050"
+  ],
+  "independently": [
+    "VKT-E050"
+  ],
+  "transcribed": [
+    "VKT-E050"
+  ],
+  "summary": [
+    "VKT-E051",
+    "VKT-E052"
+  ],
+  "agencies": [
+    "VKT-E051",
+    "VKT-E053"
+  ],
+  "tech": [
+    "VKT-E051",
+    "VKT-E053",
+    "VKT-E057"
+  ],
+  "startups": [
+    "VKT-E051",
+    "VKT-E053"
+  ],
+  "core": [
+    "VKT-E051"
+  ],
+  "smb": [
+    "VKT-E051"
+  ],
+  "secondary": [
+    "VKT-E052"
+  ],
+  "calls": [
+    "VKT-E052"
+  ],
+  "conflicting": [
+    "VKT-E052"
+  ],
+  "official": [
+    "VKT-E052"
+  ],
+  "documentation": [
+    "VKT-E052"
+  ],
+  "subscription": [
+    "VKT-E053"
+  ],
+  "smes": [
+    "VKT-E053"
+  ],
+  "commonly": [
+    "VKT-E053"
+  ],
+  "large": [
+    "VKT-E053"
+  ],
+  "emphasizes": [
+    "VKT-E054"
+  ],
+  "cross": [
+    "VKT-E054"
+  ],
+  "signoff": [
+    "VKT-E054"
+  ],
+  "own": [
+    "VKT-E054",
+    "VKT-E058"
+  ],
+  "comparisons": [
+    "VKT-E054"
+  ],
+  "competition": [
+    "VKT-E054",
+    "VKT-E055",
+    "VKT-E056"
+  ],
+  "tasklet": [
+    "VKT-E055"
+  ],
+  "uses": [
+    "VKT-E055"
+  ],
+  "fees": [
+    "VKT-E055"
+  ],
+  "units": [
+    "VKT-E055"
+  ],
+  "comparable": [
+    "VKT-E055"
+  ],
+  "chatgpt": [
+    "VKT-E056"
+  ],
+  "standard": [
+    "VKT-E056"
+  ],
+  "premium": [
+    "VKT-E056"
+  ],
+  "seats": [
+    "VKT-E056"
+  ],
+  "optional": [
+    "VKT-E056"
+  ],
+  "purchase": [
+    "VKT-E056"
+  ],
+  "beyond": [
+    "VKT-E056"
+  ],
+  "included": [
+    "VKT-E056"
+  ],
+  "eu": [
+    "VKT-E057"
+  ],
+  "identifying": [
+    "VKT-E057"
+  ],
+  "warsaw": [
+    "VKT-E057"
+  ],
+  "headquarters": [
+    "VKT-E057"
+  ],
+  "fryd": [
+    "VKT-E057"
+  ],
+  "wiatrowski": [
+    "VKT-E057"
+  ],
+  "peter": [
+    "VKT-E057"
+  ],
+  "albert": [
+    "VKT-E057"
+  ],
+  "mcp": [
+    "VKT-E058"
+  ],
+  "passionfroot": [
+    "VKT-E058"
+  ],
+  "discovery": [
+    "VKT-E058"
+  ],
+  "booking": [
+    "VKT-E058"
+  ],
+  "briefs": [
+    "VKT-E058"
+  ],
+  "draft": [
+    "VKT-E058"
+  ],
+  "tracked": [
+    "VKT-E058"
+  ],
+  "links": [
+    "VKT-E058"
+  ]
+}

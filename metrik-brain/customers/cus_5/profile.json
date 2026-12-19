@@ -1,0 +1,357 @@
+{
+  "data_origin": "synthetic",
+  "customer": {
+    "created_at": "2026-02-01T00:00:00Z",
+    "updated_at": "2026-03-01T00:00:00Z",
+    "customer_id": "cus_5",
+    "company_id": "co_5",
+    "display_name": "Demo champion",
+    "customer_type": null,
+    "industry": null,
+    "company_size": null,
+    "country": null,
+    "acquisition_channel": null,
+    "subscription_plan": null,
+    "customer_status": "active",
+    "signup_date": null,
+    "cancellation_date": null,
+    "reported_cancellation_reason": null,
+    "primary_use_cases": null,
+    "evidence_ids": [
+      "ev_5"
+    ],
+    "data_origin": "synthetic"
+  },
+  "company": {
+    "company_id": "co_5",
+    "name": "Synthetic Team 5",
+    "domain": null,
+    "industry": null,
+    "company_size": null,
+    "country": null,
+    "business_model": null,
+    "products": null,
+    "integrations": null,
+    "pricing_model": null,
+    "evidence_ids": [
+      "ev_5"
+    ],
+    "data_origin": "synthetic"
+  },
+  "discovery": [],
+  "usage": [
+    {
+      "period_start": "2026-02-01T00:00:00Z",
+      "period_end": "2026-03-01T00:00:00Z",
+      "snapshot_id": "snap_5",
+      "customer_id": "cus_5",
+      "active_users": 12,
+      "total_credits": 1000,
+      "credits_consumed": 810,
+      "tasks_attempted": 100,
+      "tasks_successful": 80,
+      "tasks_failed": 20,
+      "tasks_abandoned": 0,
+      "tasks_retried": null,
+      "outputs_generated": 80,
+      "outputs_accepted": null,
+      "recurring_workflows": null,
+      "connected_integrations": null,
+      "active_departments": null,
+      "support_tickets": null,
+      "last_activity": null,
+      "evidence_ids": [
+        "ev_5"
+      ],
+      "data_origin": "synthetic"
+    }
+  ],
+  "profitability": [
+    {
+      "period_start": "2026-02-01T00:00:00Z",
+      "period_end": "2026-03-01T00:00:00Z",
+      "profitability_id": "profit_5",
+      "customer_id": "cus_5",
+      "currency": "USD",
+      "subscription_revenue": 20000,
+      "additional_revenue": 0,
+      "infrastructure_cost": 5000,
+      "support_cost": 2000,
+      "other_variable_cost": 1000,
+      "contribution_amount": 12000,
+      "contribution_margin": 60,
+      "evidence_ids": [
+        "ev_5"
+      ],
+      "data_origin": "synthetic"
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "ev_5",
+      "source_id": "src_demo",
+      "customer_id": "cus_5",
+      "claim": "The customer volunteered to host a peer workshop.",
+      "supporting_excerpt": null,
+      "claim_status": "reported",
+      "sentiment": "positive",
+      "topic_tags": [
+        "customer_success"
+      ],
+      "evidence_quality": "medium",
+      "observed_at": null,
+      "extracted_at": "2026-03-01T00:00:00Z",
+      "contradicting_evidence_ids": [],
+      "data_origin": "synthetic"
+    }
+  ],
+  "signals": [
+    {
+      "signal_id": "sig_5",
+      "customer_id": "cus_5",
+      "prospect_id": null,
+      "signal_type": "champion",
+      "signal_category": "customer_success",
+      "description": "The customer volunteered to host a peer workshop.",
+      "severity": "medium",
+      "confidence": 0.7,
+      "claim_status": "inferred",
+      "detected_at": "2026-03-01T00:00:00Z",
+      "expires_at": null,
+      "evidence_ids": [
+        "ev_5"
+      ],
+      "data_origin": "synthetic"
+    }
+  ],
+  "recommendations": [
+    {
+      "recommendation_id": "rec_5",
+      "customer_id": "cus_5",
+      "prospect_id": null,
+      "assigned_employee_id": null,
+      "action": "REPLICATE",
+      "priority": "medium",
+      "reasoning": "The customer volunteered to host a peer workshop.",
+      "supporting_signal_ids": [
+        "sig_5"
+      ],
+      "evidence_ids": [
+        "ev_5"
+      ],
+      "confidence": 0.6,
+      "expected_outcome": null,
+      "limitations": [
+        "Synthetic example"
+      ],
+      "approval_required": true,
+      "approval_status": "pending",
+      "created_at": "2026-03-01T00:00:00Z"
+    }
+  ],
+  "interventions": [],
+  "memory": [
+    {
+      "event_id": "event_5",
+      "customer_id": "cus_5",
+      "event_type": "report",
+      "timestamp": "2026-03-01T00:00:00Z",
+      "summary": "The customer volunteered to host a peer workshop.",
+      "related_entity_ids": [
+        "sig_5"
+      ],
+      "evidence_ids": [
+        "ev_5"
+      ],
+      "claim_status": "reported",
+      "data_origin": "synthetic"
+    }
+  ],
+  "do_not_contact": null,
+  "resolution": null,
+  "complaints": [],
+  "reported_successes": [
+    {
+      "evidence_id": "ev_5",
+      "source_id": "src_demo",
+      "customer_id": "cus_5",
+      "claim": "The customer volunteered to host a peer workshop.",
+      "supporting_excerpt": null,
+      "claim_status": "reported",
+      "sentiment": "positive",
+      "topic_tags": [
+        "customer_success"
+      ],
+      "evidence_quality": "medium",
+      "observed_at": null,
+      "extracted_at": "2026-03-01T00:00:00Z",
+      "contradicting_evidence_ids": [],
+      "data_origin": "synthetic"
+    }
+  ],
+  "observed_outcomes": [],
+  "current_review": {
+    "signals": [
+      {
+        "measurement_ids": [
+          "cus_5",
+          "snap_5",
+          "profit_5",
+          "sig_5"
+        ],
+        "missing_information": [
+          "retry_rate",
+          "output_acceptance_rate",
+          "workflow_adoption",
+          "recurring_automation_usage",
+          "complexity_mix",
+          "adoption_rate: no matching discovery at period start",
+          "adoption_gap: no matching discovery at period start",
+          "projected_full_adoption_consumption: no matching discovery at period start",
+          "projected_capacity_percentage: no matching discovery at period start"
+        ],
+        "limitations": [
+          "Acceptance is a proxy for value. Recurring workflows count distinct names, not runs.",
+          "Task complexity unknown. No cost-efficiency inference from raw spend.",
+          "Demonstration rules. Confidence measures input coverage, not likelihood."
+        ],
+        "signal_id": "sig_7a746df7eb4487f040011a7323579f9af576cf6a177d4fa1877267d9caca2dc2",
+        "customer_id": "cus_5",
+        "prospect_id": null,
+        "signal_type": "INSUFFICIENT_DATA",
+        "signal_category": "data_quality",
+        "description": "Missing support for a commercial action.",
+        "severity": "medium",
+        "confidence": null,
+        "claim_status": "inferred",
+        "detected_at": "2026-03-01T00:00:00Z",
+        "expires_at": null,
+        "evidence_ids": [
+          "ev_5"
+        ],
+        "data_origin": "synthetic"
+      }
+    ],
+    "recommendation": {
+      "supporting_metrics": {
+        "adoption_rate": null,
+        "adoption_gap": null,
+        "consumption_rate": 81,
+        "task_success_rate": 80,
+        "failure_rate": 20,
+        "credits_per_successful_task": 10.125,
+        "retry_rate": null,
+        "abandonment_rate": 0,
+        "output_acceptance_rate": null,
+        "credits_per_active_user": 67.5,
+        "workflow_adoption": null,
+        "recurring_automation_usage": null,
+        "complexity_mix": null,
+        "active_user_decline": null,
+        "currency": "USD",
+        "total_revenue": 20000,
+        "total_variable_cost": 8000,
+        "contribution": 12000,
+        "contribution_margin": 60,
+        "financial_completeness": 1
+      },
+      "measurement_ids": [
+        "cus_5",
+        "snap_5",
+        "profit_5",
+        "sig_5"
+      ],
+      "missing_information": [
+        "retry_rate",
+        "output_acceptance_rate",
+        "workflow_adoption",
+        "recurring_automation_usage",
+        "complexity_mix",
+        "adoption_rate: no matching discovery at period start",
+        "adoption_gap: no matching discovery at period start",
+        "projected_full_adoption_consumption: no matching discovery at period start",
+        "projected_capacity_percentage: no matching discovery at period start"
+      ],
+      "data_origin": "synthetic",
+      "recommendation_id": "rec_7bc71999d8a261ee43baed9f90ebbb317c5854fbb3d7bfcb9a8a4ac28351bc70",
+      "customer_id": "cus_5",
+      "prospect_id": null,
+      "assigned_employee_id": null,
+      "action": "INVESTIGATE",
+      "priority": "medium",
+      "reasoning": "Gather missing usage or value evidence.",
+      "supporting_signal_ids": [
+        "sig_7a746df7eb4487f040011a7323579f9af576cf6a177d4fa1877267d9caca2dc2"
+      ],
+      "evidence_ids": [
+        "ev_5"
+      ],
+      "confidence": null,
+      "expected_outcome": null,
+      "limitations": [
+        "Acceptance is a proxy for value. Recurring workflows count distinct names, not runs.",
+        "Task complexity unknown. No cost-efficiency inference from raw spend.",
+        "Demonstration rules. Confidence measures input coverage, not likelihood."
+      ],
+      "approval_required": true,
+      "approval_status": "pending",
+      "created_at": "2026-03-01T00:00:00Z"
+    },
+    "analysis": {
+      "metrics": {
+        "adoption_rate": null,
+        "adoption_gap": null,
+        "consumption_rate": 81,
+        "task_success_rate": 80,
+        "failure_rate": 20,
+        "credits_per_successful_task": 10.125,
+        "retry_rate": null,
+        "abandonment_rate": 0,
+        "output_acceptance_rate": null,
+        "credits_per_active_user": 67.5,
+        "workflow_adoption": null,
+        "recurring_automation_usage": null,
+        "complexity_mix": null,
+        "active_user_decline": null,
+        "currency": "USD",
+        "total_revenue": 20000,
+        "total_variable_cost": 8000,
+        "contribution": 12000,
+        "contribution_margin": 60,
+        "financial_completeness": 1
+      },
+      "projection": {
+        "claim_status": "hypothetical",
+        "assumption": "Linear scenario holding per-user credits constant for the same period.",
+        "projected_capacity_percentage": null,
+        "projected_full_adoption_consumption": null
+      },
+      "classification": "INSUFFICIENT_EVIDENCE",
+      "profitability": "POSITIVE_CONTRIBUTION",
+      "missing_information": [
+        "retry_rate",
+        "output_acceptance_rate",
+        "workflow_adoption",
+        "recurring_automation_usage",
+        "complexity_mix",
+        "adoption_rate: no matching discovery at period start",
+        "adoption_gap: no matching discovery at period start",
+        "projected_full_adoption_consumption: no matching discovery at period start",
+        "projected_capacity_percentage: no matching discovery at period start"
+      ],
+      "limitations": [
+        "Acceptance is a proxy for value. Recurring workflows count distinct names, not runs.",
+        "Task complexity unknown. No cost-efficiency inference from raw spend.",
+        "Demonstration rules. Confidence measures input coverage, not likelihood."
+      ],
+      "explanations": [
+        "Available measurements do not establish productivity or friction.",
+        "Subscription plus additional revenue less infrastructure, support and other variable costs in minor units.",
+        "adoption_rate: no matching discovery at period start",
+        "adoption_gap: no matching discovery at period start",
+        "projected_full_adoption_consumption: no matching discovery at period start",
+        "projected_capacity_percentage: no matching discovery at period start"
+      ]
+    }
+  }
+}

@@ -1,0 +1,2737 @@
+{
+  "E1": {
+    "id": "E1",
+    "kind": "employee",
+    "label": "Maya",
+    "links": [
+      "L0",
+      "link_P5_0",
+      "link_P10_0",
+      "link_P13_1",
+      "link_P15_0",
+      "link_P18_1",
+      "link_P20_0",
+      "link_P23_1",
+      "link_P25_0",
+      "O1",
+      "past_P20",
+      "past_P25"
+    ]
+  },
+  "E2": {
+    "id": "E2",
+    "kind": "employee",
+    "label": "Leon",
+    "links": [
+      "L1",
+      "link_P4_1",
+      "link_P6_0",
+      "link_P9_1",
+      "link_P11_0",
+      "link_P14_1",
+      "link_P19_1",
+      "link_P21_0",
+      "link_P24_1",
+      "link_P26_0",
+      "past_P21",
+      "past_P26"
+    ]
+  },
+  "E3": {
+    "id": "E3",
+    "kind": "employee",
+    "label": "Lina",
+    "links": [
+      "out_P7",
+      "out_P2",
+      "out_P8",
+      "link_P2_0",
+      "link_P5_1",
+      "link_P7_0",
+      "link_P8_1",
+      "link_P10_1",
+      "link_P12_0",
+      "link_P15_1",
+      "link_P17_0",
+      "link_P20_1",
+      "link_P22_0",
+      "link_P25_1",
+      "past_P22"
+    ]
+  },
+  "E4": {
+    "id": "E4",
+    "kind": "employee",
+    "label": "Omar",
+    "links": [
+      "out_P3",
+      "link_P3_0",
+      "link_P6_1",
+      "link_P11_1",
+      "link_P13_0",
+      "link_P16_1",
+      "link_P18_0",
+      "link_P21_1",
+      "link_P23_0",
+      "link_P26_1",
+      "past_P18",
+      "past_P23"
+    ]
+  },
+  "E5": {
+    "id": "E5",
+    "kind": "employee",
+    "label": "Nora",
+    "links": [
+      "link_P2_1",
+      "link_P4_0",
+      "link_P7_1",
+      "link_P9_0",
+      "link_P12_1",
+      "link_P14_0",
+      "link_P19_0",
+      "link_P22_1",
+      "link_P24_0",
+      "past_P4",
+      "past_P19",
+      "past_P24"
+    ]
+  },
+  "E6": {
+    "id": "E6",
+    "kind": "employee",
+    "label": "Ben",
+    "links": [
+      "link_P3_1"
+    ]
+  },
+  "E7": {
+    "id": "E7",
+    "kind": "employee",
+    "label": "Elisa",
+    "links": [
+      "link_P8_0",
+      "link_P16_0"
+    ]
+  },
+  "E8": {
+    "id": "E8",
+    "kind": "employee",
+    "label": "Theo",
+    "links": [
+      "link_P17_1"
+    ]
+  },
+  "P7": {
+    "id": "P7",
+    "kind": "prospect",
+    "label": "Canvas & Co",
+    "links": [
+      "out_P7",
+      "cohort_8098b6e35e2b5e9f",
+      "public_use_reporting",
+      "link_P7_0",
+      "link_P7_1",
+      "buy_P7_0",
+      "buy_P7_1",
+      "profile_P7"
+    ]
+  },
+  "out_P7": {
+    "id": "out_P7",
+    "kind": "recommendation",
+    "label": "CONTACT",
+    "links": [
+      "P7",
+      "E3"
+    ]
+  },
+  "cohort_8098b6e35e2b5e9f": {
+    "id": "cohort_8098b6e35e2b5e9f",
+    "kind": "segment",
+    "label": "Agency",
+    "links": [
+      "P7",
+      "success_reliable",
+      "P2",
+      "P11",
+      "P15",
+      "P19",
+      "P23",
+      "P5",
+      "P1",
+      "P4"
+    ]
+  },
+  "success_reliable": {
+    "id": "success_reliable",
+    "kind": "success_pattern",
+    "label": "success_reliable",
+    "links": [
+      "cohort_8098b6e35e2b5e9f",
+      "cohort_eeec19cca0d2e061"
+    ]
+  },
+  "public_use_reporting": {
+    "id": "public_use_reporting",
+    "kind": "public_precedent",
+    "label": "Recurring client reporting",
+    "links": [
+      "P7",
+      "P2",
+      "P11",
+      "P15",
+      "P19",
+      "P23",
+      "P5",
+      "P1",
+      "P4"
+    ]
+  },
+  "P3": {
+    "id": "P3",
+    "kind": "prospect",
+    "label": "Harbour Advisory",
+    "links": [
+      "out_P3",
+      "cohort_eeec19cca0d2e061",
+      "public_use_meeting",
+      "link_P3_0",
+      "link_P3_1",
+      "buy_P3_0",
+      "buy_P3_1",
+      "profile_P3"
+    ]
+  },
+  "out_P3": {
+    "id": "out_P3",
+    "kind": "recommendation",
+    "label": "CONTACT",
+    "links": [
+      "P3",
+      "E4"
+    ]
+  },
+  "cohort_eeec19cca0d2e061": {
+    "id": "cohort_eeec19cca0d2e061",
+    "kind": "segment",
+    "label": "Consulting",
+    "links": [
+      "P3",
+      "success_reliable",
+      "P10",
+      "P6",
+      "P22",
+      "P26",
+      "P18"
+    ]
+  },
+  "public_use_meeting": {
+    "id": "public_use_meeting",
+    "kind": "public_precedent",
+    "label": "Client meeting preparation",
+    "links": [
+      "P3",
+      "P10",
+      "P6",
+      "P22",
+      "P26",
+      "P18"
+    ]
+  },
+  "P2": {
+    "id": "P2",
+    "kind": "prospect",
+    "label": "Juniper Brief",
+    "links": [
+      "out_P2",
+      "cohort_8098b6e35e2b5e9f",
+      "public_use_reporting",
+      "link_P2_0",
+      "link_P2_1",
+      "buy_P2_0",
+      "buy_P2_1",
+      "profile_P2"
+    ]
+  },
+  "out_P2": {
+    "id": "out_P2",
+    "kind": "recommendation",
+    "label": "CONTACT",
+    "links": [
+      "P2",
+      "E3"
+    ]
+  },
+  "P8": {
+    "id": "P8",
+    "kind": "prospect",
+    "label": "Delta Logic",
+    "links": [
+      "out_P8",
+      "cohort_9c250270f14253cf",
+      "public_use_alerts",
+      "link_P8_0",
+      "link_P8_1",
+      "buy_P8_0",
+      "buy_P8_1",
+      "profile_P8"
+    ]
+  },
+  "out_P8": {
+    "id": "out_P8",
+    "kind": "recommendation",
+    "label": "CONTACT",
+    "links": [
+      "P8",
+      "E3"
+    ]
+  },
+  "cohort_9c250270f14253cf": {
+    "id": "cohort_9c250270f14253cf",
+    "kind": "segment",
+    "label": "Software",
+    "links": [
+      "P8",
+      "P16",
+      "P12",
+      "P20",
+      "P24"
+    ]
+  },
+  "public_use_alerts": {
+    "id": "public_use_alerts",
+    "kind": "public_precedent",
+    "label": "Operational alert review",
+    "links": [
+      "P8",
+      "P16",
+      "P12",
+      "P20",
+      "P24"
+    ]
+  },
+  "P17": {
+    "id": "P17",
+    "kind": "prospect",
+    "label": "Amber Draft",
+    "links": [
+      "out_P17",
+      "cohort_0e06f8b8967d1bc4",
+      "public_use_competitor",
+      "link_P17_0",
+      "link_P17_1",
+      "buy_P17_0",
+      "profile_P17"
+    ]
+  },
+  "out_P17": {
+    "id": "out_P17",
+    "kind": "recommendation",
+    "label": "INVESTIGATE",
+    "links": [
+      "P17"
+    ]
+  },
+  "cohort_0e06f8b8967d1bc4": {
+    "id": "cohort_0e06f8b8967d1bc4",
+    "kind": "segment",
+    "label": "Retail",
+    "links": [
+      "P17",
+      "P9",
+      "P13",
+      "P25",
+      "P21"
+    ]
+  },
+  "public_use_competitor": {
+    "id": "public_use_competitor",
+    "kind": "public_precedent",
+    "label": "Competitor research",
+    "links": [
+      "P17",
+      "P9",
+      "P13",
+      "P25",
+      "P21"
+    ]
+  },
+  "P16": {
+    "id": "P16",
+    "kind": "prospect",
+    "label": "Cloudline Partners",
+    "links": [
+      "out_P16",
+      "cohort_9c250270f14253cf",
+      "public_use_alerts",
+      "link_P16_0",
+      "link_P16_1",
+      "buy_P16_0",
+      "profile_P16"
+    ]
+  },
+  "out_P16": {
+    "id": "out_P16",
+    "kind": "recommendation",
+    "label": "INVESTIGATE",
+    "links": [
+      "P16"
+    ]
+  },
+  "P9": {
+    "id": "P9",
+    "kind": "prospect",
+    "label": "Elm Merchants",
+    "links": [
+      "out_P9",
+      "cohort_0e06f8b8967d1bc4",
+      "public_use_competitor",
+      "link_P9_0",
+      "link_P9_1",
+      "buy_P9_0",
+      "buy_P9_1",
+      "profile_P9"
+    ]
+  },
+  "out_P9": {
+    "id": "out_P9",
+    "kind": "recommendation",
+    "label": "INVESTIGATE",
+    "links": [
+      "P9"
+    ]
+  },
+  "P13": {
+    "id": "P13",
+    "kind": "prospect",
+    "label": "Mosaic Digital",
+    "links": [
+      "out_P13",
+      "cohort_0e06f8b8967d1bc4",
+      "risk_inefficiency",
+      "public_use_competitor",
+      "link_P13_0",
+      "link_P13_1",
+      "buy_P13_0",
+      "profile_P13"
+    ]
+  },
+  "out_P13": {
+    "id": "out_P13",
+    "kind": "recommendation",
+    "label": "INVESTIGATE",
+    "links": [
+      "P13"
+    ]
+  },
+  "risk_inefficiency": {
+    "id": "risk_inefficiency",
+    "kind": "risk",
+    "label": "inefficiency",
+    "links": [
+      "P13"
+    ]
+  },
+  "P12": {
+    "id": "P12",
+    "kind": "prospect",
+    "label": "Vale Partners",
+    "links": [
+      "out_P12",
+      "cohort_9c250270f14253cf",
+      "risk_onboarding",
+      "public_use_alerts",
+      "link_P12_0",
+      "link_P12_1",
+      "buy_P12_0",
+      "profile_P12"
+    ]
+  },
+  "out_P12": {
+    "id": "out_P12",
+    "kind": "recommendation",
+    "label": "INVESTIGATE",
+    "links": [
+      "P12"
+    ]
+  },
+  "risk_onboarding": {
+    "id": "risk_onboarding",
+    "kind": "risk",
+    "label": "onboarding",
+    "links": [
+      "P12"
+    ]
+  },
+  "P11": {
+    "id": "P11",
+    "kind": "prospect",
+    "label": "Solace Retail",
+    "links": [
+      "out_P11",
+      "cohort_8098b6e35e2b5e9f",
+      "risk_incompatible",
+      "public_use_reporting",
+      "link_P11_0",
+      "link_P11_1",
+      "buy_P11_0",
+      "profile_P11"
+    ]
+  },
+  "out_P11": {
+    "id": "out_P11",
+    "kind": "recommendation",
+    "label": "INVESTIGATE",
+    "links": [
+      "P11"
+    ]
+  },
+  "risk_incompatible": {
+    "id": "risk_incompatible",
+    "kind": "risk",
+    "label": "incompatible",
+    "links": [
+      "P11"
+    ]
+  },
+  "P10": {
+    "id": "P10",
+    "kind": "prospect",
+    "label": "Wren Labs",
+    "links": [
+      "out_P10",
+      "cohort_eeec19cca0d2e061",
+      "risk_unsupported",
+      "risk_capability",
+      "public_use_meeting",
+      "link_P10_0",
+      "link_P10_1",
+      "buy_P10_0",
+      "buy_P10_1",
+      "profile_P10"
+    ]
+  },
+  "out_P10": {
+    "id": "out_P10",
+    "kind": "recommendation",
+    "label": "INVESTIGATE",
+    "links": [
+      "P10"
+    ]
+  },
+  "risk_unsupported": {
+    "id": "risk_unsupported",
+    "kind": "risk",
+    "label": "unsupported",
+    "links": [
+      "P10"
+    ]
+  },
+  "risk_capability": {
+    "id": "risk_capability",
+    "kind": "risk",
+    "label": "capability",
+    "links": [
+      "P10"
+    ]
+  },
+  "P14": {
+    "id": "P14",
+    "kind": "prospect",
+    "label": "Tower Software",
+    "links": [
+      "out_P14",
+      "link_P14_0",
+      "link_P14_1",
+      "buy_P14_0",
+      "profile_P14"
+    ]
+  },
+  "out_P14": {
+    "id": "out_P14",
+    "kind": "recommendation",
+    "label": "INVESTIGATE",
+    "links": [
+      "P14"
+    ]
+  },
+  "P6": {
+    "id": "P6",
+    "kind": "prospect",
+    "label": "Arc Consulting",
+    "links": [
+      "out_P6",
+      "cohort_eeec19cca0d2e061",
+      "public_use_meeting",
+      "link_P6_0",
+      "link_P6_1",
+      "buy_P6_0",
+      "buy_P6_1",
+      "profile_P6"
+    ]
+  },
+  "out_P6": {
+    "id": "out_P6",
+    "kind": "recommendation",
+    "label": "MONITOR",
+    "links": [
+      "P6"
+    ]
+  },
+  "P15": {
+    "id": "P15",
+    "kind": "prospect",
+    "label": "Poppy Market",
+    "links": [
+      "out_P15",
+      "cohort_8098b6e35e2b5e9f",
+      "public_use_reporting",
+      "link_P15_0",
+      "link_P15_1",
+      "buy_P15_0",
+      "profile_P15"
+    ]
+  },
+  "out_P15": {
+    "id": "out_P15",
+    "kind": "recommendation",
+    "label": "DO_NOT_CONTACT",
+    "links": [
+      "P15"
+    ]
+  },
+  "P19": {
+    "id": "P19",
+    "kind": "prospect",
+    "label": "Slate Goods",
+    "links": [
+      "out_P19",
+      "cohort_8098b6e35e2b5e9f",
+      "public_use_reporting",
+      "link_P19_0",
+      "link_P19_1",
+      "buy_P19_0",
+      "past_P19",
+      "profile_P19"
+    ]
+  },
+  "out_P19": {
+    "id": "out_P19",
+    "kind": "recommendation",
+    "label": "DO_NOT_CONTACT",
+    "links": [
+      "P19"
+    ]
+  },
+  "P22": {
+    "id": "P22",
+    "kind": "prospect",
+    "label": "Aspen Tools",
+    "links": [
+      "out_P22",
+      "cohort_eeec19cca0d2e061",
+      "public_use_meeting",
+      "link_P22_0",
+      "link_P22_1",
+      "buy_P22_0",
+      "past_P22",
+      "profile_P22"
+    ]
+  },
+  "out_P22": {
+    "id": "out_P22",
+    "kind": "recommendation",
+    "label": "DO_NOT_CONTACT",
+    "links": [
+      "P22"
+    ]
+  },
+  "P23": {
+    "id": "P23",
+    "kind": "prospect",
+    "label": "Bay Retail",
+    "links": [
+      "out_P23",
+      "cohort_8098b6e35e2b5e9f",
+      "public_use_reporting",
+      "link_P23_0",
+      "link_P23_1",
+      "buy_P23_0",
+      "past_P23",
+      "profile_P23"
+    ]
+  },
+  "out_P23": {
+    "id": "out_P23",
+    "kind": "recommendation",
+    "label": "DO_NOT_CONTACT",
+    "links": [
+      "P23"
+    ]
+  },
+  "P25": {
+    "id": "P25",
+    "kind": "prospect",
+    "label": "Lark Creative",
+    "links": [
+      "out_P25",
+      "cohort_0e06f8b8967d1bc4",
+      "public_use_competitor",
+      "link_P25_0",
+      "link_P25_1",
+      "buy_P25_0",
+      "past_P25",
+      "profile_P25"
+    ]
+  },
+  "out_P25": {
+    "id": "out_P25",
+    "kind": "recommendation",
+    "label": "DO_NOT_CONTACT",
+    "links": [
+      "P25"
+    ]
+  },
+  "P26": {
+    "id": "P26",
+    "kind": "prospect",
+    "label": "Lumen Apps",
+    "links": [
+      "out_P26",
+      "cohort_eeec19cca0d2e061",
+      "public_use_meeting",
+      "link_P26_0",
+      "link_P26_1",
+      "buy_P26_0",
+      "past_P26",
+      "profile_P26"
+    ]
+  },
+  "out_P26": {
+    "id": "out_P26",
+    "kind": "recommendation",
+    "label": "DO_NOT_CONTACT",
+    "links": [
+      "P26"
+    ]
+  },
+  "P5": {
+    "id": "P5",
+    "kind": "prospect",
+    "label": "Beacon Collective",
+    "links": [
+      "out_P5",
+      "cohort_8098b6e35e2b5e9f",
+      "public_use_reporting",
+      "link_P5_0",
+      "link_P5_1",
+      "buy_P5_0",
+      "buy_P5_1",
+      "profile_P5"
+    ]
+  },
+  "out_P5": {
+    "id": "out_P5",
+    "kind": "recommendation",
+    "label": "DO_NOT_CONTACT",
+    "links": [
+      "P5"
+    ]
+  },
+  "P1": {
+    "id": "P1",
+    "kind": "prospect",
+    "label": "River Studio",
+    "links": [
+      "out_P1",
+      "cohort_8098b6e35e2b5e9f",
+      "public_use_reporting",
+      "L0",
+      "L1",
+      "buy_P1_0",
+      "buy_P1_1",
+      "O1",
+      "profile_P1"
+    ]
+  },
+  "out_P1": {
+    "id": "out_P1",
+    "kind": "recommendation",
+    "label": "DO_NOT_CONTACT",
+    "links": [
+      "P1"
+    ]
+  },
+  "P18": {
+    "id": "P18",
+    "kind": "prospect",
+    "label": "Rain Software",
+    "links": [
+      "out_P18",
+      "cohort_eeec19cca0d2e061",
+      "public_use_meeting",
+      "link_P18_0",
+      "link_P18_1",
+      "buy_P18_0",
+      "past_P18",
+      "profile_P18"
+    ]
+  },
+  "out_P18": {
+    "id": "out_P18",
+    "kind": "recommendation",
+    "label": "DO_NOT_CONTACT",
+    "links": [
+      "P18"
+    ]
+  },
+  "P20": {
+    "id": "P20",
+    "kind": "prospect",
+    "label": "Loom Advisors",
+    "links": [
+      "out_P20",
+      "cohort_9c250270f14253cf",
+      "public_use_alerts",
+      "link_P20_0",
+      "link_P20_1",
+      "buy_P20_0",
+      "past_P20",
+      "profile_P20"
+    ]
+  },
+  "out_P20": {
+    "id": "out_P20",
+    "kind": "recommendation",
+    "label": "DO_NOT_CONTACT",
+    "links": [
+      "P20"
+    ]
+  },
+  "P21": {
+    "id": "P21",
+    "kind": "prospect",
+    "label": "Field Agency",
+    "links": [
+      "out_P21",
+      "cohort_0e06f8b8967d1bc4",
+      "public_use_competitor",
+      "link_P21_0",
+      "link_P21_1",
+      "buy_P21_0",
+      "past_P21",
+      "profile_P21"
+    ]
+  },
+  "out_P21": {
+    "id": "out_P21",
+    "kind": "recommendation",
+    "label": "DO_NOT_CONTACT",
+    "links": [
+      "P21"
+    ]
+  },
+  "P24": {
+    "id": "P24",
+    "kind": "prospect",
+    "label": "Ridge Partners",
+    "links": [
+      "out_P24",
+      "cohort_9c250270f14253cf",
+      "public_use_alerts",
+      "link_P24_0",
+      "link_P24_1",
+      "buy_P24_0",
+      "past_P24",
+      "profile_P24"
+    ]
+  },
+  "out_P24": {
+    "id": "out_P24",
+    "kind": "recommendation",
+    "label": "DO_NOT_CONTACT",
+    "links": [
+      "P24"
+    ]
+  },
+  "P4": {
+    "id": "P4",
+    "kind": "prospect",
+    "label": "Orchid Agency",
+    "links": [
+      "out_P4",
+      "cohort_8098b6e35e2b5e9f",
+      "public_use_reporting",
+      "link_P4_0",
+      "link_P4_1",
+      "buy_P4_0",
+      "buy_P4_1",
+      "past_P4",
+      "profile_P4"
+    ]
+  },
+  "out_P4": {
+    "id": "out_P4",
+    "kind": "recommendation",
+    "label": "DO_NOT_CONTACT",
+    "links": [
+      "P4"
+    ]
+  },
+  "profile_P1": {
+    "id": "profile_P1",
+    "kind": "synthetic_evidence",
+    "label": "River Studio. Agency. 11–50. Recurring client reporting. Draft recurring client reports. Marketing. Reporting dashboard. Potential rubric 75. Permission true. Owner E1. Account conflict false",
+    "links": [
+      "P1"
+    ]
+  },
+  "event_buy_P1_0": {
+    "id": "event_buy_P1_0",
+    "kind": "synthetic_evidence",
+    "label": "Your team is hiring for operations.",
+    "links": [
+      "buy_P1_0"
+    ]
+  },
+  "event_buy_P1_1": {
+    "id": "event_buy_P1_1",
+    "kind": "synthetic_evidence",
+    "label": "Your team is adding new colleagues.",
+    "links": [
+      "buy_P1_1"
+    ]
+  },
+  "rel_L0": {
+    "id": "rel_L0",
+    "kind": "synthetic_evidence",
+    "label": "E1 Worked together on an operations project.",
+    "links": [
+      "L0"
+    ]
+  },
+  "rel_L1": {
+    "id": "rel_L1",
+    "kind": "synthetic_evidence",
+    "label": "E2 Shared education only.",
+    "links": [
+      "L1"
+    ]
+  },
+  "profile_P2": {
+    "id": "profile_P2",
+    "kind": "synthetic_evidence",
+    "label": "Juniper Brief. Agency. 51–200. Recurring client reporting. Draft recurring client reports. Marketing. Reporting dashboard. Potential rubric 100. Permission true. Owner none. Account conflict false",
+    "links": [
+      "P2"
+    ]
+  },
+  "event_buy_P2_0": {
+    "id": "event_buy_P2_0",
+    "kind": "synthetic_evidence",
+    "label": "Your team flagged manual reporting as a bottleneck.",
+    "links": [
+      "buy_P2_0"
+    ]
+  },
+  "event_buy_P2_1": {
+    "id": "event_buy_P2_1",
+    "kind": "synthetic_evidence",
+    "label": "Your team is hiring for operations.",
+    "links": [
+      "buy_P2_1"
+    ]
+  },
+  "rel_link_P2_0": {
+    "id": "rel_link_P2_0",
+    "kind": "synthetic_evidence",
+    "label": "E3 A mutual contact offered an introduction.",
+    "links": [
+      "link_P2_0"
+    ]
+  },
+  "rel_link_P2_1": {
+    "id": "rel_link_P2_1",
+    "kind": "synthetic_evidence",
+    "label": "E5 Professional network connection only.",
+    "links": [
+      "link_P2_1"
+    ]
+  },
+  "profile_P3": {
+    "id": "profile_P3",
+    "kind": "synthetic_evidence",
+    "label": "Harbour Advisory. Consulting. 11–50. Client meeting preparation. Prepare recurring client meetings. Client services. Calendar. Project notes. Potential rubric 85. Permission true. Owner none. Account conflict false",
+    "links": [
+      "P3"
+    ]
+  },
+  "event_buy_P3_0": {
+    "id": "event_buy_P3_0",
+    "kind": "synthetic_evidence",
+    "label": "Your operations team has a new lead.",
+    "links": [
+      "buy_P3_0"
+    ]
+  },
+  "event_buy_P3_1": {
+    "id": "event_buy_P3_1",
+    "kind": "synthetic_evidence",
+    "label": "Your team is entering a new market.",
+    "links": [
+      "buy_P3_1"
+    ]
+  },
+  "rel_link_P3_0": {
+    "id": "rel_link_P3_0",
+    "kind": "synthetic_evidence",
+    "label": "E4 Worked together on an operations project.",
+    "links": [
+      "link_P3_0"
+    ]
+  },
+  "rel_link_P3_1": {
+    "id": "rel_link_P3_1",
+    "kind": "synthetic_evidence",
+    "label": "E6 A mutual contact offered an introduction.",
+    "links": [
+      "link_P3_1"
+    ]
+  },
+  "profile_P4": {
+    "id": "profile_P4",
+    "kind": "synthetic_evidence",
+    "label": "Orchid Agency. Agency. 51–200. Recurring client reporting. Draft recurring client reports. Marketing. Reporting dashboard. Potential rubric 70. Permission true. Owner none. Account conflict false",
+    "links": [
+      "P4"
+    ]
+  },
+  "event_buy_P4_0": {
+    "id": "event_buy_P4_0",
+    "kind": "synthetic_evidence",
+    "label": "Your team is entering a new market.",
+    "links": [
+      "buy_P4_0"
+    ]
+  },
+  "event_buy_P4_1": {
+    "id": "event_buy_P4_1",
+    "kind": "synthetic_evidence",
+    "label": "Your team is adopting new reporting tools.",
+    "links": [
+      "buy_P4_1"
+    ]
+  },
+  "rel_link_P4_0": {
+    "id": "rel_link_P4_0",
+    "kind": "synthetic_evidence",
+    "label": "E5 Worked together on an operations project.",
+    "links": [
+      "link_P4_0"
+    ]
+  },
+  "rel_link_P4_1": {
+    "id": "rel_link_P4_1",
+    "kind": "synthetic_evidence",
+    "label": "E2 Professional network connection only.",
+    "links": [
+      "link_P4_1"
+    ]
+  },
+  "profile_P5": {
+    "id": "profile_P5",
+    "kind": "synthetic_evidence",
+    "label": "Beacon Collective. Agency. 11–50. Recurring client reporting. Draft recurring client reports. Marketing. Reporting dashboard. Potential rubric 75. Permission false. Owner none. Account conflict false",
+    "links": [
+      "P5"
+    ]
+  },
+  "event_buy_P5_0": {
+    "id": "event_buy_P5_0",
+    "kind": "synthetic_evidence",
+    "label": "Your team is adopting new reporting tools.",
+    "links": [
+      "buy_P5_0"
+    ]
+  },
+  "event_buy_P5_1": {
+    "id": "event_buy_P5_1",
+    "kind": "synthetic_evidence",
+    "label": "Your team is coordinating more recurring work.",
+    "links": [
+      "buy_P5_1"
+    ]
+  },
+  "rel_link_P5_0": {
+    "id": "rel_link_P5_0",
+    "kind": "synthetic_evidence",
+    "label": "E1 Worked together on an operations project.",
+    "links": [
+      "link_P5_0"
+    ]
+  },
+  "rel_link_P5_1": {
+    "id": "rel_link_P5_1",
+    "kind": "synthetic_evidence",
+    "label": "E3 Professional network connection only.",
+    "links": [
+      "link_P5_1"
+    ]
+  },
+  "profile_P6": {
+    "id": "profile_P6",
+    "kind": "synthetic_evidence",
+    "label": "Arc Consulting. Consulting. 51–200. Client meeting preparation. Prepare recurring client meetings. Client services. Calendar. Project notes. Potential rubric 80. Permission true. Owner none. Account conflict false",
+    "links": [
+      "P6"
+    ]
+  },
+  "event_buy_P6_0": {
+    "id": "event_buy_P6_0",
+    "kind": "synthetic_evidence",
+    "label": "Your team is coordinating more recurring work.",
+    "links": [
+      "buy_P6_0"
+    ]
+  },
+  "event_buy_P6_1": {
+    "id": "event_buy_P6_1",
+    "kind": "synthetic_evidence",
+    "label": "Your team flagged manual reporting as a bottleneck.",
+    "links": [
+      "buy_P6_1"
+    ]
+  },
+  "rel_link_P6_0": {
+    "id": "rel_link_P6_0",
+    "kind": "synthetic_evidence",
+    "label": "E2 Worked together on an operations project.",
+    "links": [
+      "link_P6_0"
+    ]
+  },
+  "rel_link_P6_1": {
+    "id": "rel_link_P6_1",
+    "kind": "synthetic_evidence",
+    "label": "E4 Professional network connection only.",
+    "links": [
+      "link_P6_1"
+    ]
+  },
+  "profile_P7": {
+    "id": "profile_P7",
+    "kind": "synthetic_evidence",
+    "label": "Canvas & Co. Agency. 11–50. Recurring client reporting. Draft recurring client reports. Marketing. Reporting dashboard. Potential rubric 95. Permission true. Owner none. Account conflict false",
+    "links": [
+      "P7"
+    ]
+  },
+  "event_buy_P7_0": {
+    "id": "event_buy_P7_0",
+    "kind": "synthetic_evidence",
+    "label": "Your team flagged manual reporting as a bottleneck.",
+    "links": [
+      "buy_P7_0"
+    ]
+  },
+  "event_buy_P7_1": {
+    "id": "event_buy_P7_1",
+    "kind": "synthetic_evidence",
+    "label": "Your team is hiring for operations.",
+    "links": [
+      "buy_P7_1"
+    ]
+  },
+  "rel_link_P7_0": {
+    "id": "rel_link_P7_0",
+    "kind": "synthetic_evidence",
+    "label": "E3 Worked together on an operations project.",
+    "links": [
+      "link_P7_0"
+    ]
+  },
+  "rel_link_P7_1": {
+    "id": "rel_link_P7_1",
+    "kind": "synthetic_evidence",
+    "label": "E5 Professional network connection only.",
+    "links": [
+      "link_P7_1"
+    ]
+  },
+  "profile_P8": {
+    "id": "profile_P8",
+    "kind": "synthetic_evidence",
+    "label": "Delta Logic. Software. 51–200. Operational alert review. Review operational alerts. Operations. Slack. Potential rubric 70. Permission true. Owner none. Account conflict false",
+    "links": [
+      "P8"
+    ]
+  },
+  "event_buy_P8_0": {
+    "id": "event_buy_P8_0",
+    "kind": "synthetic_evidence",
+    "label": "Your team is hiring for operations.",
+    "links": [
+      "buy_P8_0"
+    ]
+  },
+  "event_buy_P8_1": {
+    "id": "event_buy_P8_1",
+    "kind": "synthetic_evidence",
+    "label": "Your team is adding new colleagues.",
+    "links": [
+      "buy_P8_1"
+    ]
+  },
+  "rel_link_P8_0": {
+    "id": "rel_link_P8_0",
+    "kind": "synthetic_evidence",
+    "label": "E7 Worked together on an operations project.",
+    "links": [
+      "link_P8_0"
+    ]
+  },
+  "rel_link_P8_1": {
+    "id": "rel_link_P8_1",
+    "kind": "synthetic_evidence",
+    "label": "E3 Worked together on an operations project.",
+    "links": [
+      "link_P8_1"
+    ]
+  },
+  "profile_P9": {
+    "id": "profile_P9",
+    "kind": "synthetic_evidence",
+    "label": "Elm Merchants. Retail. 11–50. Competitor research. Track competitor changes. Strategy. Public sources. Potential rubric 75. Permission true. Owner none. Account conflict false",
+    "links": [
+      "P9"
+    ]
+  },
+  "event_buy_P9_0": {
+    "id": "event_buy_P9_0",
+    "kind": "synthetic_evidence",
+    "label": "Your team is adding new colleagues.",
+    "links": [
+      "buy_P9_0"
+    ]
+  },
+  "event_buy_P9_1": {
+    "id": "event_buy_P9_1",
+    "kind": "synthetic_evidence",
+    "label": "The team has paused its automation project.",
+    "links": [
+      "buy_P9_1"
+    ]
+  },
+  "rel_link_P9_0": {
+    "id": "rel_link_P9_0",
+    "kind": "synthetic_evidence",
+    "label": "E5 Worked together on an operations project.",
+    "links": [
+      "link_P9_0"
+    ]
+  },
+  "rel_link_P9_1": {
+    "id": "rel_link_P9_1",
+    "kind": "synthetic_evidence",
+    "label": "E2 Professional network connection only.",
+    "links": [
+      "link_P9_1"
+    ]
+  },
+  "profile_P10": {
+    "id": "profile_P10",
+    "kind": "synthetic_evidence",
+    "label": "Wren Labs. Consulting. 51–200. Client meeting preparation. Prepare recurring client meetings. Client services. Closed document repository. Requires a connector outside the demo support list. Requires unattended sign-off beyond the reviewed draft workflow. Potential rubric 80. Permission true. Owner none. Account conflict false",
+    "links": [
+      "P10"
+    ]
+  },
+  "event_buy_P10_0": {
+    "id": "event_buy_P10_0",
+    "kind": "synthetic_evidence",
+    "label": "Your operations team has a new lead.",
+    "links": [
+      "buy_P10_0"
+    ]
+  },
+  "event_buy_P10_1": {
+    "id": "event_buy_P10_1",
+    "kind": "synthetic_evidence",
+    "label": "Your team is entering a new market.",
+    "links": [
+      "buy_P10_1"
+    ]
+  },
+  "rel_link_P10_0": {
+    "id": "rel_link_P10_0",
+    "kind": "synthetic_evidence",
+    "label": "E1 Worked together on an operations project.",
+    "links": [
+      "link_P10_0"
+    ]
+  },
+  "rel_link_P10_1": {
+    "id": "rel_link_P10_1",
+    "kind": "synthetic_evidence",
+    "label": "E3 Professional network connection only.",
+    "links": [
+      "link_P10_1"
+    ]
+  },
+  "profile_P11": {
+    "id": "profile_P11",
+    "kind": "synthetic_evidence",
+    "label": "Solace Retail. Agency. 11–50. Offline review and sign-off. Approve offline changes. Marketing. Reporting dashboard. Requires a closed offline workflow. Potential rubric 85. Permission true. Owner none. Account conflict false",
+    "links": [
+      "P11"
+    ]
+  },
+  "event_buy_P11_0": {
+    "id": "event_buy_P11_0",
+    "kind": "synthetic_evidence",
+    "label": "Your team is entering a new market.",
+    "links": [
+      "buy_P11_0"
+    ]
+  },
+  "rel_link_P11_0": {
+    "id": "rel_link_P11_0",
+    "kind": "synthetic_evidence",
+    "label": "E2 Worked together on an operations project.",
+    "links": [
+      "link_P11_0"
+    ]
+  },
+  "rel_link_P11_1": {
+    "id": "rel_link_P11_1",
+    "kind": "synthetic_evidence",
+    "label": "E4 Professional network connection only.",
+    "links": [
+      "link_P11_1"
+    ]
+  },
+  "profile_P12": {
+    "id": "profile_P12",
+    "kind": "synthetic_evidence",
+    "label": "Vale Partners. Software. 51–200. Operational alert review. Review operational alerts. Finance. Slack. No implementation owner available. Potential rubric 70. Permission true. Owner none. Account conflict false",
+    "links": [
+      "P12"
+    ]
+  },
+  "event_buy_P12_0": {
+    "id": "event_buy_P12_0",
+    "kind": "synthetic_evidence",
+    "label": "Your team is adopting new reporting tools.",
+    "links": [
+      "buy_P12_0"
+    ]
+  },
+  "rel_link_P12_0": {
+    "id": "rel_link_P12_0",
+    "kind": "synthetic_evidence",
+    "label": "E3 Worked together on an operations project.",
+    "links": [
+      "link_P12_0"
+    ]
+  },
+  "rel_link_P12_1": {
+    "id": "rel_link_P12_1",
+    "kind": "synthetic_evidence",
+    "label": "E5 Professional network connection only.",
+    "links": [
+      "link_P12_1"
+    ]
+  },
+  "profile_P13": {
+    "id": "profile_P13",
+    "kind": "synthetic_evidence",
+    "label": "Mosaic Digital. Retail. 11–50. Competitor research. Track competitor changes. Strategy. Public sources. Requests repeated full refreshes without incremental filters. Potential rubric 75. Permission true. Owner none. Account conflict false",
+    "links": [
+      "P13"
+    ]
+  },
+  "event_buy_P13_0": {
+    "id": "event_buy_P13_0",
+    "kind": "synthetic_evidence",
+    "label": "Your team is coordinating more recurring work.",
+    "links": [
+      "buy_P13_0"
+    ]
+  },
+  "rel_link_P13_0": {
+    "id": "rel_link_P13_0",
+    "kind": "synthetic_evidence",
+    "label": "E4 Worked together on an operations project.",
+    "links": [
+      "link_P13_0"
+    ]
+  },
+  "rel_link_P13_1": {
+    "id": "rel_link_P13_1",
+    "kind": "synthetic_evidence",
+    "label": "E1 Professional network connection only.",
+    "links": [
+      "link_P13_1"
+    ]
+  },
+  "profile_P14": {
+    "id": "profile_P14",
+    "kind": "synthetic_evidence",
+    "label": "Tower Software. Potential rubric unknown. Permission null. Owner none. Account conflict false",
+    "links": [
+      "P14"
+    ]
+  },
+  "event_buy_P14_0": {
+    "id": "event_buy_P14_0",
+    "kind": "synthetic_evidence",
+    "label": "Your team flagged manual reporting as a bottleneck.",
+    "links": [
+      "buy_P14_0"
+    ]
+  },
+  "rel_link_P14_0": {
+    "id": "rel_link_P14_0",
+    "kind": "synthetic_evidence",
+    "label": "E5 Worked together on an operations project.",
+    "links": [
+      "link_P14_0"
+    ]
+  },
+  "rel_link_P14_1": {
+    "id": "rel_link_P14_1",
+    "kind": "synthetic_evidence",
+    "label": "E2 Professional network connection only.",
+    "links": [
+      "link_P14_1"
+    ]
+  },
+  "profile_P15": {
+    "id": "profile_P15",
+    "kind": "synthetic_evidence",
+    "label": "Poppy Market. Agency. 11–50. Recurring client reporting. Draft recurring client reports. Marketing. Reporting dashboard. Potential rubric 85. Permission true. Owner none. Account conflict true",
+    "links": [
+      "P15"
+    ]
+  },
+  "event_buy_P15_0": {
+    "id": "event_buy_P15_0",
+    "kind": "synthetic_evidence",
+    "label": "Your team is hiring for operations.",
+    "links": [
+      "buy_P15_0"
+    ]
+  },
+  "rel_link_P15_0": {
+    "id": "rel_link_P15_0",
+    "kind": "synthetic_evidence",
+    "label": "E1 Worked together on an operations project.",
+    "links": [
+      "link_P15_0"
+    ]
+  },
+  "rel_link_P15_1": {
+    "id": "rel_link_P15_1",
+    "kind": "synthetic_evidence",
+    "label": "E3 Professional network connection only.",
+    "links": [
+      "link_P15_1"
+    ]
+  },
+  "profile_P16": {
+    "id": "profile_P16",
+    "kind": "synthetic_evidence",
+    "label": "Cloudline Partners. Software. 51–200. Operational alert review. Review operational alerts. Operations. Slack. Potential rubric 70. Permission true. Owner E7. Account conflict false",
+    "links": [
+      "P16"
+    ]
+  },
+  "event_buy_P16_0": {
+    "id": "event_buy_P16_0",
+    "kind": "synthetic_evidence",
+    "label": "Your team is adding new colleagues.",
+    "links": [
+      "buy_P16_0"
+    ]
+  },
+  "rel_link_P16_0": {
+    "id": "rel_link_P16_0",
+    "kind": "synthetic_evidence",
+    "label": "E7 Worked together on an operations project.",
+    "links": [
+      "link_P16_0"
+    ]
+  },
+  "rel_link_P16_1": {
+    "id": "rel_link_P16_1",
+    "kind": "synthetic_evidence",
+    "label": "E4 Professional network connection only.",
+    "links": [
+      "link_P16_1"
+    ]
+  },
+  "profile_P17": {
+    "id": "profile_P17",
+    "kind": "synthetic_evidence",
+    "label": "Amber Draft. Retail. 11–50. Competitor research. Track competitor changes. Strategy. Public sources. Potential rubric 75. Permission true. Owner none. Account conflict false",
+    "links": [
+      "P17"
+    ]
+  },
+  "event_buy_P17_0": {
+    "id": "event_buy_P17_0",
+    "kind": "synthetic_evidence",
+    "label": "Your operations team has a new lead.",
+    "links": [
+      "buy_P17_0"
+    ]
+  },
+  "rel_link_P17_0": {
+    "id": "rel_link_P17_0",
+    "kind": "synthetic_evidence",
+    "label": "E3 Worked together on an operations project.",
+    "links": [
+      "link_P17_0"
+    ]
+  },
+  "rel_link_P17_1": {
+    "id": "rel_link_P17_1",
+    "kind": "synthetic_evidence",
+    "label": "E8 Professional network connection only.",
+    "links": [
+      "link_P17_1"
+    ]
+  },
+  "profile_P18": {
+    "id": "profile_P18",
+    "kind": "synthetic_evidence",
+    "label": "Rain Software. Consulting. 51–200. Client meeting preparation. Prepare recurring client meetings. Client services. Calendar. Project notes. Potential rubric 80. Permission true. Owner none. Account conflict false",
+    "links": [
+      "P18"
+    ]
+  },
+  "event_buy_P18_0": {
+    "id": "event_buy_P18_0",
+    "kind": "synthetic_evidence",
+    "label": "Your team is entering a new market.",
+    "links": [
+      "buy_P18_0"
+    ]
+  },
+  "rel_link_P18_0": {
+    "id": "rel_link_P18_0",
+    "kind": "synthetic_evidence",
+    "label": "E4 Worked together on an operations project.",
+    "links": [
+      "link_P18_0"
+    ]
+  },
+  "rel_link_P18_1": {
+    "id": "rel_link_P18_1",
+    "kind": "synthetic_evidence",
+    "label": "E1 Professional network connection only.",
+    "links": [
+      "link_P18_1"
+    ]
+  },
+  "profile_P19": {
+    "id": "profile_P19",
+    "kind": "synthetic_evidence",
+    "label": "Slate Goods. Agency. 11–50. Recurring client reporting. Draft recurring client reports. Marketing. Reporting dashboard. Potential rubric 85. Permission true. Owner none. Account conflict false",
+    "links": [
+      "P19"
+    ]
+  },
+  "event_buy_P19_0": {
+    "id": "event_buy_P19_0",
+    "kind": "synthetic_evidence",
+    "label": "Your team is adopting new reporting tools.",
+    "links": [
+      "buy_P19_0"
+    ]
+  },
+  "rel_link_P19_0": {
+    "id": "rel_link_P19_0",
+    "kind": "synthetic_evidence",
+    "label": "E5 Worked together on an operations project.",
+    "links": [
+      "link_P19_0"
+    ]
+  },
+  "rel_link_P19_1": {
+    "id": "rel_link_P19_1",
+    "kind": "synthetic_evidence",
+    "label": "E2 Professional network connection only.",
+    "links": [
+      "link_P19_1"
+    ]
+  },
+  "profile_P20": {
+    "id": "profile_P20",
+    "kind": "synthetic_evidence",
+    "label": "Loom Advisors. Software. 51–200. Operational alert review. Review operational alerts. Operations. Slack. Potential rubric 70. Permission true. Owner none. Account conflict false",
+    "links": [
+      "P20"
+    ]
+  },
+  "event_buy_P20_0": {
+    "id": "event_buy_P20_0",
+    "kind": "synthetic_evidence",
+    "label": "Your team is coordinating more recurring work.",
+    "links": [
+      "buy_P20_0"
+    ]
+  },
+  "rel_link_P20_0": {
+    "id": "rel_link_P20_0",
+    "kind": "synthetic_evidence",
+    "label": "E1 Worked together on an operations project.",
+    "links": [
+      "link_P20_0"
+    ]
+  },
+  "rel_link_P20_1": {
+    "id": "rel_link_P20_1",
+    "kind": "synthetic_evidence",
+    "label": "E3 Professional network connection only.",
+    "links": [
+      "link_P20_1"
+    ]
+  },
+  "profile_P21": {
+    "id": "profile_P21",
+    "kind": "synthetic_evidence",
+    "label": "Field Agency. Retail. 11–50. Competitor research. Track competitor changes. Strategy. Public sources. Potential rubric 75. Permission true. Owner none. Account conflict false",
+    "links": [
+      "P21"
+    ]
+  },
+  "event_buy_P21_0": {
+    "id": "event_buy_P21_0",
+    "kind": "synthetic_evidence",
+    "label": "Your team flagged manual reporting as a bottleneck.",
+    "links": [
+      "buy_P21_0"
+    ]
+  },
+  "rel_link_P21_0": {
+    "id": "rel_link_P21_0",
+    "kind": "synthetic_evidence",
+    "label": "E2 Worked together on an operations project.",
+    "links": [
+      "link_P21_0"
+    ]
+  },
+  "rel_link_P21_1": {
+    "id": "rel_link_P21_1",
+    "kind": "synthetic_evidence",
+    "label": "E4 Professional network connection only.",
+    "links": [
+      "link_P21_1"
+    ]
+  },
+  "profile_P22": {
+    "id": "profile_P22",
+    "kind": "synthetic_evidence",
+    "label": "Aspen Tools. Consulting. 51–200. Client meeting preparation. Prepare recurring client meetings. Client services. Calendar. Project notes. Potential rubric 80. Permission true. Owner none. Account conflict false",
+    "links": [
+      "P22"
+    ]
+  },
+  "event_buy_P22_0": {
+    "id": "event_buy_P22_0",
+    "kind": "synthetic_evidence",
+    "label": "Your team is hiring for operations.",
+    "links": [
+      "buy_P22_0"
+    ]
+  },
+  "rel_link_P22_0": {
+    "id": "rel_link_P22_0",
+    "kind": "synthetic_evidence",
+    "label": "E3 Worked together on an operations project.",
+    "links": [
+      "link_P22_0"
+    ]
+  },
+  "rel_link_P22_1": {
+    "id": "rel_link_P22_1",
+    "kind": "synthetic_evidence",
+    "label": "E5 Professional network connection only.",
+    "links": [
+      "link_P22_1"
+    ]
+  },
+  "profile_P23": {
+    "id": "profile_P23",
+    "kind": "synthetic_evidence",
+    "label": "Bay Retail. Agency. 11–50. Recurring client reporting. Draft recurring client reports. Marketing. Reporting dashboard. Potential rubric 85. Permission true. Owner none. Account conflict false",
+    "links": [
+      "P23"
+    ]
+  },
+  "event_buy_P23_0": {
+    "id": "event_buy_P23_0",
+    "kind": "synthetic_evidence",
+    "label": "Your team is adding new colleagues.",
+    "links": [
+      "buy_P23_0"
+    ]
+  },
+  "rel_link_P23_0": {
+    "id": "rel_link_P23_0",
+    "kind": "synthetic_evidence",
+    "label": "E4 Worked together on an operations project.",
+    "links": [
+      "link_P23_0"
+    ]
+  },
+  "rel_link_P23_1": {
+    "id": "rel_link_P23_1",
+    "kind": "synthetic_evidence",
+    "label": "E1 Professional network connection only.",
+    "links": [
+      "link_P23_1"
+    ]
+  },
+  "profile_P24": {
+    "id": "profile_P24",
+    "kind": "synthetic_evidence",
+    "label": "Ridge Partners. Software. 51–200. Operational alert review. Review operational alerts. Operations. Slack. Potential rubric 70. Permission true. Owner none. Account conflict false",
+    "links": [
+      "P24"
+    ]
+  },
+  "event_buy_P24_0": {
+    "id": "event_buy_P24_0",
+    "kind": "synthetic_evidence",
+    "label": "Your operations team has a new lead.",
+    "links": [
+      "buy_P24_0"
+    ]
+  },
+  "rel_link_P24_0": {
+    "id": "rel_link_P24_0",
+    "kind": "synthetic_evidence",
+    "label": "E5 Worked together on an operations project.",
+    "links": [
+      "link_P24_0"
+    ]
+  },
+  "rel_link_P24_1": {
+    "id": "rel_link_P24_1",
+    "kind": "synthetic_evidence",
+    "label": "E2 Professional network connection only.",
+    "links": [
+      "link_P24_1"
+    ]
+  },
+  "profile_P25": {
+    "id": "profile_P25",
+    "kind": "synthetic_evidence",
+    "label": "Lark Creative. Retail. 11–50. Competitor research. Track competitor changes. Strategy. Public sources. Potential rubric 75. Permission true. Owner none. Account conflict false",
+    "links": [
+      "P25"
+    ]
+  },
+  "event_buy_P25_0": {
+    "id": "event_buy_P25_0",
+    "kind": "synthetic_evidence",
+    "label": "Your team is entering a new market.",
+    "links": [
+      "buy_P25_0"
+    ]
+  },
+  "rel_link_P25_0": {
+    "id": "rel_link_P25_0",
+    "kind": "synthetic_evidence",
+    "label": "E1 Worked together on an operations project.",
+    "links": [
+      "link_P25_0"
+    ]
+  },
+  "rel_link_P25_1": {
+    "id": "rel_link_P25_1",
+    "kind": "synthetic_evidence",
+    "label": "E3 Professional network connection only.",
+    "links": [
+      "link_P25_1"
+    ]
+  },
+  "profile_P26": {
+    "id": "profile_P26",
+    "kind": "synthetic_evidence",
+    "label": "Lumen Apps. Consulting. 51–200. Client meeting preparation. Prepare recurring client meetings. Client services. Calendar. Project notes. Potential rubric 80. Permission true. Owner none. Account conflict false",
+    "links": [
+      "P26"
+    ]
+  },
+  "event_buy_P26_0": {
+    "id": "event_buy_P26_0",
+    "kind": "synthetic_evidence",
+    "label": "Your team is adopting new reporting tools.",
+    "links": [
+      "buy_P26_0"
+    ]
+  },
+  "rel_link_P26_0": {
+    "id": "rel_link_P26_0",
+    "kind": "synthetic_evidence",
+    "label": "E2 Worked together on an operations project.",
+    "links": [
+      "link_P26_0"
+    ]
+  },
+  "rel_link_P26_1": {
+    "id": "rel_link_P26_1",
+    "kind": "synthetic_evidence",
+    "label": "E4 Professional network connection only.",
+    "links": [
+      "link_P26_1"
+    ]
+  },
+  "L0": {
+    "id": "L0",
+    "kind": "relationship",
+    "label": "former_colleague",
+    "links": [
+      "P1",
+      "E1",
+      "rel_L0"
+    ]
+  },
+  "L1": {
+    "id": "L1",
+    "kind": "relationship",
+    "label": "shared_education",
+    "links": [
+      "P1",
+      "E2",
+      "rel_L1"
+    ]
+  },
+  "link_P2_0": {
+    "id": "link_P2_0",
+    "kind": "relationship",
+    "label": "mutual_connection",
+    "links": [
+      "P2",
+      "E3",
+      "rel_link_P2_0"
+    ]
+  },
+  "link_P2_1": {
+    "id": "link_P2_1",
+    "kind": "relationship",
+    "label": "existing_connection",
+    "links": [
+      "P2",
+      "E5",
+      "rel_link_P2_1"
+    ]
+  },
+  "link_P3_0": {
+    "id": "link_P3_0",
+    "kind": "relationship",
+    "label": "former_colleague",
+    "links": [
+      "P3",
+      "E4",
+      "rel_link_P3_0"
+    ]
+  },
+  "link_P3_1": {
+    "id": "link_P3_1",
+    "kind": "relationship",
+    "label": "mutual_connection",
+    "links": [
+      "P3",
+      "E6",
+      "rel_link_P3_1"
+    ]
+  },
+  "link_P4_0": {
+    "id": "link_P4_0",
+    "kind": "relationship",
+    "label": "former_colleague",
+    "links": [
+      "P4",
+      "E5",
+      "rel_link_P4_0"
+    ]
+  },
+  "link_P4_1": {
+    "id": "link_P4_1",
+    "kind": "relationship",
+    "label": "existing_connection",
+    "links": [
+      "P4",
+      "E2",
+      "rel_link_P4_1"
+    ]
+  },
+  "link_P5_0": {
+    "id": "link_P5_0",
+    "kind": "relationship",
+    "label": "former_colleague",
+    "links": [
+      "P5",
+      "E1",
+      "rel_link_P5_0"
+    ]
+  },
+  "link_P5_1": {
+    "id": "link_P5_1",
+    "kind": "relationship",
+    "label": "existing_connection",
+    "links": [
+      "P5",
+      "E3",
+      "rel_link_P5_1"
+    ]
+  },
+  "link_P6_0": {
+    "id": "link_P6_0",
+    "kind": "relationship",
+    "label": "former_colleague",
+    "links": [
+      "P6",
+      "E2",
+      "rel_link_P6_0"
+    ]
+  },
+  "link_P6_1": {
+    "id": "link_P6_1",
+    "kind": "relationship",
+    "label": "existing_connection",
+    "links": [
+      "P6",
+      "E4",
+      "rel_link_P6_1"
+    ]
+  },
+  "link_P7_0": {
+    "id": "link_P7_0",
+    "kind": "relationship",
+    "label": "former_colleague",
+    "links": [
+      "P7",
+      "E3",
+      "rel_link_P7_0"
+    ]
+  },
+  "link_P7_1": {
+    "id": "link_P7_1",
+    "kind": "relationship",
+    "label": "existing_connection",
+    "links": [
+      "P7",
+      "E5",
+      "rel_link_P7_1"
+    ]
+  },
+  "link_P8_0": {
+    "id": "link_P8_0",
+    "kind": "relationship",
+    "label": "former_colleague",
+    "links": [
+      "P8",
+      "E7",
+      "rel_link_P8_0"
+    ]
+  },
+  "link_P8_1": {
+    "id": "link_P8_1",
+    "kind": "relationship",
+    "label": "former_colleague",
+    "links": [
+      "P8",
+      "E3",
+      "rel_link_P8_1"
+    ]
+  },
+  "link_P9_0": {
+    "id": "link_P9_0",
+    "kind": "relationship",
+    "label": "former_colleague",
+    "links": [
+      "P9",
+      "E5",
+      "rel_link_P9_0"
+    ]
+  },
+  "link_P9_1": {
+    "id": "link_P9_1",
+    "kind": "relationship",
+    "label": "existing_connection",
+    "links": [
+      "P9",
+      "E2",
+      "rel_link_P9_1"
+    ]
+  },
+  "link_P10_0": {
+    "id": "link_P10_0",
+    "kind": "relationship",
+    "label": "former_colleague",
+    "links": [
+      "P10",
+      "E1",
+      "rel_link_P10_0"
+    ]
+  },
+  "link_P10_1": {
+    "id": "link_P10_1",
+    "kind": "relationship",
+    "label": "existing_connection",
+    "links": [
+      "P10",
+      "E3",
+      "rel_link_P10_1"
+    ]
+  },
+  "link_P11_0": {
+    "id": "link_P11_0",
+    "kind": "relationship",
+    "label": "former_colleague",
+    "links": [
+      "P11",
+      "E2",
+      "rel_link_P11_0"
+    ]
+  },
+  "link_P11_1": {
+    "id": "link_P11_1",
+    "kind": "relationship",
+    "label": "existing_connection",
+    "links": [
+      "P11",
+      "E4",
+      "rel_link_P11_1"
+    ]
+  },
+  "link_P12_0": {
+    "id": "link_P12_0",
+    "kind": "relationship",
+    "label": "former_colleague",
+    "links": [
+      "P12",
+      "E3",
+      "rel_link_P12_0"
+    ]
+  },
+  "link_P12_1": {
+    "id": "link_P12_1",
+    "kind": "relationship",
+    "label": "existing_connection",
+    "links": [
+      "P12",
+      "E5",
+      "rel_link_P12_1"
+    ]
+  },
+  "link_P13_0": {
+    "id": "link_P13_0",
+    "kind": "relationship",
+    "label": "former_colleague",
+    "links": [
+      "P13",
+      "E4",
+      "rel_link_P13_0"
+    ]
+  },
+  "link_P13_1": {
+    "id": "link_P13_1",
+    "kind": "relationship",
+    "label": "existing_connection",
+    "links": [
+      "P13",
+      "E1",
+      "rel_link_P13_1"
+    ]
+  },
+  "link_P14_0": {
+    "id": "link_P14_0",
+    "kind": "relationship",
+    "label": "former_colleague",
+    "links": [
+      "P14",
+      "E5",
+      "rel_link_P14_0"
+    ]
+  },
+  "link_P14_1": {
+    "id": "link_P14_1",
+    "kind": "relationship",
+    "label": "existing_connection",
+    "links": [
+      "P14",
+      "E2",
+      "rel_link_P14_1"
+    ]
+  },
+  "link_P15_0": {
+    "id": "link_P15_0",
+    "kind": "relationship",
+    "label": "former_colleague",
+    "links": [
+      "P15",
+      "E1",
+      "rel_link_P15_0"
+    ]
+  },
+  "link_P15_1": {
+    "id": "link_P15_1",
+    "kind": "relationship",
+    "label": "existing_connection",
+    "links": [
+      "P15",
+      "E3",
+      "rel_link_P15_1"
+    ]
+  },
+  "link_P16_0": {
+    "id": "link_P16_0",
+    "kind": "relationship",
+    "label": "former_colleague",
+    "links": [
+      "P16",
+      "E7",
+      "rel_link_P16_0"
+    ]
+  },
+  "link_P16_1": {
+    "id": "link_P16_1",
+    "kind": "relationship",
+    "label": "existing_connection",
+    "links": [
+      "P16",
+      "E4",
+      "rel_link_P16_1"
+    ]
+  },
+  "link_P17_0": {
+    "id": "link_P17_0",
+    "kind": "relationship",
+    "label": "former_colleague",
+    "links": [
+      "P17",
+      "E3",
+      "rel_link_P17_0"
+    ]
+  },
+  "link_P17_1": {
+    "id": "link_P17_1",
+    "kind": "relationship",
+    "label": "existing_connection",
+    "links": [
+      "P17",
+      "E8",
+      "rel_link_P17_1"
+    ]
+  },
+  "link_P18_0": {
+    "id": "link_P18_0",
+    "kind": "relationship",
+    "label": "former_colleague",
+    "links": [
+      "P18",
+      "E4",
+      "rel_link_P18_0"
+    ]
+  },
+  "link_P18_1": {
+    "id": "link_P18_1",
+    "kind": "relationship",
+    "label": "existing_connection",
+    "links": [
+      "P18",
+      "E1",
+      "rel_link_P18_1"
+    ]
+  },
+  "link_P19_0": {
+    "id": "link_P19_0",
+    "kind": "relationship",
+    "label": "former_colleague",
+    "links": [
+      "P19",
+      "E5",
+      "rel_link_P19_0"
+    ]
+  },
+  "link_P19_1": {
+    "id": "link_P19_1",
+    "kind": "relationship",
+    "label": "existing_connection",
+    "links": [
+      "P19",
+      "E2",
+      "rel_link_P19_1"
+    ]
+  },
+  "link_P20_0": {
+    "id": "link_P20_0",
+    "kind": "relationship",
+    "label": "former_colleague",
+    "links": [
+      "P20",
+      "E1",
+      "rel_link_P20_0"
+    ]
+  },
+  "link_P20_1": {
+    "id": "link_P20_1",
+    "kind": "relationship",
+    "label": "existing_connection",
+    "links": [
+      "P20",
+      "E3",
+      "rel_link_P20_1"
+    ]
+  },
+  "link_P21_0": {
+    "id": "link_P21_0",
+    "kind": "relationship",
+    "label": "former_colleague",
+    "links": [
+      "P21",
+      "E2",
+      "rel_link_P21_0"
+    ]
+  },
+  "link_P21_1": {
+    "id": "link_P21_1",
+    "kind": "relationship",
+    "label": "existing_connection",
+    "links": [
+      "P21",
+      "E4",
+      "rel_link_P21_1"
+    ]
+  },
+  "link_P22_0": {
+    "id": "link_P22_0",
+    "kind": "relationship",
+    "label": "former_colleague",
+    "links": [
+      "P22",
+      "E3",
+      "rel_link_P22_0"
+    ]
+  },
+  "link_P22_1": {
+    "id": "link_P22_1",
+    "kind": "relationship",
+    "label": "existing_connection",
+    "links": [
+      "P22",
+      "E5",
+      "rel_link_P22_1"
+    ]
+  },
+  "link_P23_0": {
+    "id": "link_P23_0",
+    "kind": "relationship",
+    "label": "former_colleague",
+    "links": [
+      "P23",
+      "E4",
+      "rel_link_P23_0"
+    ]
+  },
+  "link_P23_1": {
+    "id": "link_P23_1",
+    "kind": "relationship",
+    "label": "existing_connection",
+    "links": [
+      "P23",
+      "E1",
+      "rel_link_P23_1"
+    ]
+  },
+  "link_P24_0": {
+    "id": "link_P24_0",
+    "kind": "relationship",
+    "label": "former_colleague",
+    "links": [
+      "P24",
+      "E5",
+      "rel_link_P24_0"
+    ]
+  },
+  "link_P24_1": {
+    "id": "link_P24_1",
+    "kind": "relationship",
+    "label": "existing_connection",
+    "links": [
+      "P24",
+      "E2",
+      "rel_link_P24_1"
+    ]
+  },
+  "link_P25_0": {
+    "id": "link_P25_0",
+    "kind": "relationship",
+    "label": "former_colleague",
+    "links": [
+      "P25",
+      "E1",
+      "rel_link_P25_0"
+    ]
+  },
+  "link_P25_1": {
+    "id": "link_P25_1",
+    "kind": "relationship",
+    "label": "existing_connection",
+    "links": [
+      "P25",
+      "E3",
+      "rel_link_P25_1"
+    ]
+  },
+  "link_P26_0": {
+    "id": "link_P26_0",
+    "kind": "relationship",
+    "label": "former_colleague",
+    "links": [
+      "P26",
+      "E2",
+      "rel_link_P26_0"
+    ]
+  },
+  "link_P26_1": {
+    "id": "link_P26_1",
+    "kind": "relationship",
+    "label": "existing_connection",
+    "links": [
+      "P26",
+      "E4",
+      "rel_link_P26_1"
+    ]
+  },
+  "buy_P1_0": {
+    "id": "buy_P1_0",
+    "kind": "buying_signal",
+    "label": "Your team is hiring for operations.",
+    "links": [
+      "P1",
+      "event_buy_P1_0"
+    ]
+  },
+  "buy_P1_1": {
+    "id": "buy_P1_1",
+    "kind": "buying_signal",
+    "label": "Your team is adding new colleagues.",
+    "links": [
+      "P1",
+      "event_buy_P1_1"
+    ]
+  },
+  "buy_P2_0": {
+    "id": "buy_P2_0",
+    "kind": "buying_signal",
+    "label": "Your team flagged manual reporting as a bottleneck.",
+    "links": [
+      "P2",
+      "event_buy_P2_0"
+    ]
+  },
+  "buy_P2_1": {
+    "id": "buy_P2_1",
+    "kind": "buying_signal",
+    "label": "Your team is hiring for operations.",
+    "links": [
+      "P2",
+      "event_buy_P2_1"
+    ]
+  },
+  "buy_P3_0": {
+    "id": "buy_P3_0",
+    "kind": "buying_signal",
+    "label": "Your operations team has a new lead.",
+    "links": [
+      "P3",
+      "event_buy_P3_0"
+    ]
+  },
+  "buy_P3_1": {
+    "id": "buy_P3_1",
+    "kind": "buying_signal",
+    "label": "Your team is entering a new market.",
+    "links": [
+      "P3",
+      "event_buy_P3_1"
+    ]
+  },
+  "buy_P4_0": {
+    "id": "buy_P4_0",
+    "kind": "buying_signal",
+    "label": "Your team is entering a new market.",
+    "links": [
+      "P4",
+      "event_buy_P4_0"
+    ]
+  },
+  "buy_P4_1": {
+    "id": "buy_P4_1",
+    "kind": "buying_signal",
+    "label": "Your team is adopting new reporting tools.",
+    "links": [
+      "P4",
+      "event_buy_P4_1"
+    ]
+  },
+  "buy_P5_0": {
+    "id": "buy_P5_0",
+    "kind": "buying_signal",
+    "label": "Your team is adopting new reporting tools.",
+    "links": [
+      "P5",
+      "event_buy_P5_0"
+    ]
+  },
+  "buy_P5_1": {
+    "id": "buy_P5_1",
+    "kind": "buying_signal",
+    "label": "Your team is coordinating more recurring work.",
+    "links": [
+      "P5",
+      "event_buy_P5_1"
+    ]
+  },
+  "buy_P6_0": {
+    "id": "buy_P6_0",
+    "kind": "buying_signal",
+    "label": "Your team is coordinating more recurring work.",
+    "links": [
+      "P6",
+      "event_buy_P6_0"
+    ]
+  },
+  "buy_P6_1": {
+    "id": "buy_P6_1",
+    "kind": "buying_signal",
+    "label": "Your team flagged manual reporting as a bottleneck.",
+    "links": [
+      "P6",
+      "event_buy_P6_1"
+    ]
+  },
+  "buy_P7_0": {
+    "id": "buy_P7_0",
+    "kind": "buying_signal",
+    "label": "Your team flagged manual reporting as a bottleneck.",
+    "links": [
+      "P7",
+      "event_buy_P7_0"
+    ]
+  },
+  "buy_P7_1": {
+    "id": "buy_P7_1",
+    "kind": "buying_signal",
+    "label": "Your team is hiring for operations.",
+    "links": [
+      "P7",
+      "event_buy_P7_1"
+    ]
+  },
+  "buy_P8_0": {
+    "id": "buy_P8_0",
+    "kind": "buying_signal",
+    "label": "Your team is hiring for operations.",
+    "links": [
+      "P8",
+      "event_buy_P8_0"
+    ]
+  },
+  "buy_P8_1": {
+    "id": "buy_P8_1",
+    "kind": "buying_signal",
+    "label": "Your team is adding new colleagues.",
+    "links": [
+      "P8",
+      "event_buy_P8_1"
+    ]
+  },
+  "buy_P9_0": {
+    "id": "buy_P9_0",
+    "kind": "buying_signal",
+    "label": "Your team is adding new colleagues.",
+    "links": [
+      "P9",
+      "event_buy_P9_0"
+    ]
+  },
+  "buy_P9_1": {
+    "id": "buy_P9_1",
+    "kind": "buying_signal",
+    "label": "The team has paused its automation project.",
+    "links": [
+      "P9",
+      "event_buy_P9_1"
+    ]
+  },
+  "buy_P10_0": {
+    "id": "buy_P10_0",
+    "kind": "buying_signal",
+    "label": "Your operations team has a new lead.",
+    "links": [
+      "P10",
+      "event_buy_P10_0"
+    ]
+  },
+  "buy_P10_1": {
+    "id": "buy_P10_1",
+    "kind": "buying_signal",
+    "label": "Your team is entering a new market.",
+    "links": [
+      "P10",
+      "event_buy_P10_1"
+    ]
+  },
+  "buy_P11_0": {
+    "id": "buy_P11_0",
+    "kind": "buying_signal",
+    "label": "Your team is entering a new market.",
+    "links": [
+      "P11",
+      "event_buy_P11_0"
+    ]
+  },
+  "buy_P12_0": {
+    "id": "buy_P12_0",
+    "kind": "buying_signal",
+    "label": "Your team is adopting new reporting tools.",
+    "links": [
+      "P12",
+      "event_buy_P12_0"
+    ]
+  },
+  "buy_P13_0": {
+    "id": "buy_P13_0",
+    "kind": "buying_signal",
+    "label": "Your team is coordinating more recurring work.",
+    "links": [
+      "P13",
+      "event_buy_P13_0"
+    ]
+  },
+  "buy_P14_0": {
+    "id": "buy_P14_0",
+    "kind": "buying_signal",
+    "label": "Your team flagged manual reporting as a bottleneck.",
+    "links": [
+      "P14",
+      "event_buy_P14_0"
+    ]
+  },
+  "buy_P15_0": {
+    "id": "buy_P15_0",
+    "kind": "buying_signal",
+    "label": "Your team is hiring for operations.",
+    "links": [
+      "P15",
+      "event_buy_P15_0"
+    ]
+  },
+  "buy_P16_0": {
+    "id": "buy_P16_0",
+    "kind": "buying_signal",
+    "label": "Your team is adding new colleagues.",
+    "links": [
+      "P16",
+      "event_buy_P16_0"
+    ]
+  },
+  "buy_P17_0": {
+    "id": "buy_P17_0",
+    "kind": "buying_signal",
+    "label": "Your operations team has a new lead.",
+    "links": [
+      "P17",
+      "event_buy_P17_0"
+    ]
+  },
+  "buy_P18_0": {
+    "id": "buy_P18_0",
+    "kind": "buying_signal",
+    "label": "Your team is entering a new market.",
+    "links": [
+      "P18",
+      "event_buy_P18_0"
+    ]
+  },
+  "buy_P19_0": {
+    "id": "buy_P19_0",
+    "kind": "buying_signal",
+    "label": "Your team is adopting new reporting tools.",
+    "links": [
+      "P19",
+      "event_buy_P19_0"
+    ]
+  },
+  "buy_P20_0": {
+    "id": "buy_P20_0",
+    "kind": "buying_signal",
+    "label": "Your team is coordinating more recurring work.",
+    "links": [
+      "P20",
+      "event_buy_P20_0"
+    ]
+  },
+  "buy_P21_0": {
+    "id": "buy_P21_0",
+    "kind": "buying_signal",
+    "label": "Your team flagged manual reporting as a bottleneck.",
+    "links": [
+      "P21",
+      "event_buy_P21_0"
+    ]
+  },
+  "buy_P22_0": {
+    "id": "buy_P22_0",
+    "kind": "buying_signal",
+    "label": "Your team is hiring for operations.",
+    "links": [
+      "P22",
+      "event_buy_P22_0"
+    ]
+  },
+  "buy_P23_0": {
+    "id": "buy_P23_0",
+    "kind": "buying_signal",
+    "label": "Your team is adding new colleagues.",
+    "links": [
+      "P23",
+      "event_buy_P23_0"
+    ]
+  },
+  "buy_P24_0": {
+    "id": "buy_P24_0",
+    "kind": "buying_signal",
+    "label": "Your operations team has a new lead.",
+    "links": [
+      "P24",
+      "event_buy_P24_0"
+    ]
+  },
+  "buy_P25_0": {
+    "id": "buy_P25_0",
+    "kind": "buying_signal",
+    "label": "Your team is entering a new market.",
+    "links": [
+      "P25",
+      "event_buy_P25_0"
+    ]
+  },
+  "buy_P26_0": {
+    "id": "buy_P26_0",
+    "kind": "buying_signal",
+    "label": "Your team is adopting new reporting tools.",
+    "links": [
+      "P26",
+      "event_buy_P26_0"
+    ]
+  },
+  "O1": {
+    "id": "O1",
+    "kind": "outreach",
+    "label": "draft",
+    "links": [
+      "P1",
+      "E1"
+    ]
+  },
+  "past_P4": {
+    "id": "past_P4",
+    "kind": "outreach",
+    "label": "sent",
+    "links": [
+      "P4",
+      "E5"
+    ]
+  },
+  "past_P18": {
+    "id": "past_P18",
+    "kind": "outreach",
+    "label": "sent",
+    "links": [
+      "P18",
+      "E4"
+    ]
+  },
+  "past_P19": {
+    "id": "past_P19",
+    "kind": "outreach",
+    "label": "sent",
+    "links": [
+      "P19",
+      "E5"
+    ]
+  },
+  "past_P20": {
+    "id": "past_P20",
+    "kind": "outreach",
+    "label": "sent",
+    "links": [
+      "P20",
+      "E1"
+    ]
+  },
+  "past_P21": {
+    "id": "past_P21",
+    "kind": "outreach",
+    "label": "sent",
+    "links": [
+      "P21",
+      "E2"
+    ]
+  },
+  "past_P22": {
+    "id": "past_P22",
+    "kind": "outreach",
+    "label": "sent",
+    "links": [
+      "P22",
+      "E3"
+    ]
+  },
+  "past_P23": {
+    "id": "past_P23",
+    "kind": "outreach",
+    "label": "sent",
+    "links": [
+      "P23",
+      "E4"
+    ]
+  },
+  "past_P24": {
+    "id": "past_P24",
+    "kind": "outreach",
+    "label": "sent",
+    "links": [
+      "P24",
+      "E5"
+    ]
+  },
+  "past_P25": {
+    "id": "past_P25",
+    "kind": "outreach",
+    "label": "sent",
+    "links": [
+      "P25",
+      "E1"
+    ]
+  },
+  "past_P26": {
+    "id": "past_P26",
+    "kind": "outreach",
+    "label": "sent",
+    "links": [
+      "P26",
+      "E2"
+    ]
+  }
+}

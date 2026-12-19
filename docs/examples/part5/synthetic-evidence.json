@@ -1,0 +1,123 @@
+{
+  "success": true,
+  "data": [
+    {
+      "evidence_id": "ev_1",
+      "source_id": "src_demo",
+      "customer_id": "cus_1",
+      "claim": "The team accepted 86 outputs while consuming 920 credits.",
+      "supporting_excerpt": null,
+      "claim_status": "reported",
+      "sentiment": "positive",
+      "topic_tags": [
+        "credit_efficiency"
+      ],
+      "evidence_quality": "medium",
+      "observed_at": null,
+      "extracted_at": "2026-03-01T00:00:00Z",
+      "contradicting_evidence_ids": [],
+      "data_origin": "synthetic"
+    },
+    {
+      "evidence_id": "ev_2",
+      "source_id": "src_demo",
+      "customer_id": "cus_2",
+      "claim": "Repeated failures consumed most of our credits.",
+      "supporting_excerpt": null,
+      "claim_status": "reported",
+      "sentiment": "negative",
+      "topic_tags": [
+        "technical_friction"
+      ],
+      "evidence_quality": "medium",
+      "observed_at": null,
+      "extracted_at": "2026-03-01T00:00:00Z",
+      "contradicting_evidence_ids": [],
+      "data_origin": "synthetic"
+    },
+    {
+      "evidence_id": "ev_3",
+      "source_id": "src_demo",
+      "customer_id": "cus_3",
+      "claim": "Five users are active. A second department requested training.",
+      "supporting_excerpt": null,
+      "claim_status": "reported",
+      "sentiment": "positive",
+      "topic_tags": [
+        "expansion"
+      ],
+      "evidence_quality": "medium",
+      "observed_at": null,
+      "extracted_at": "2026-03-01T00:00:00Z",
+      "contradicting_evidence_ids": [],
+      "data_origin": "synthetic"
+    },
+    {
+      "evidence_id": "ev_4",
+      "source_id": "src_demo",
+      "customer_id": "cus_4",
+      "claim": "The missing export option was fixed after cancellation.",
+      "supporting_excerpt": null,
+      "claim_status": "reported",
+      "sentiment": "mixed",
+      "topic_tags": [
+        "recovery"
+      ],
+      "evidence_quality": "medium",
+      "observed_at": null,
+      "extracted_at": "2026-03-01T00:00:00Z",
+      "contradicting_evidence_ids": [],
+      "data_origin": "synthetic"
+    },
+    {
+      "evidence_id": "ev_5",
+      "source_id": "src_demo",
+      "customer_id": "cus_5",
+      "claim": "The customer volunteered to host a peer workshop.",
+      "supporting_excerpt": null,
+      "claim_status": "reported",
+      "sentiment": "positive",
+      "topic_tags": [
+        "customer_success"
+      ],
+      "evidence_quality": "medium",
+      "observed_at": null,
+      "extracted_at": "2026-03-01T00:00:00Z",
+      "contradicting_evidence_ids": [],
+      "data_origin": "synthetic"
+    },
+    {
+      "evidence_id": "ev_6",
+      "source_id": "src_demo",
+      "customer_id": null,
+      "claim": "Two fictional employee connections for UI testing.",
+      "supporting_excerpt": null,
+      "claim_status": "hypothetical",
+      "sentiment": "unknown",
+      "topic_tags": [
+        "network"
+      ],
+      "evidence_quality": null,
+      "observed_at": null,
+      "extracted_at": "2026-03-01T00:00:00Z",
+      "contradicting_evidence_ids": [],
+      "data_origin": "synthetic"
+    }
+  ],
+  "error": null,
+  "meta": {
+    "dataset_scope": "synthetic",
+    "schema_version": "1.0.0",
+    "data_origins": [
+      "synthetic"
+    ],
+    "source_ids": [
+      "src_demo"
+    ],
+    "pagination": {
+      "page": 1,
+      "page_size": 20,
+      "total": 6
+    }
+  }
+}

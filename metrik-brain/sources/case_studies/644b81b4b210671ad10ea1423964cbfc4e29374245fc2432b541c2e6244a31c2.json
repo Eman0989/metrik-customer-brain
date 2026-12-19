@@ -1,0 +1,19 @@
+{
+  "source_id": "VKT-S015",
+  "source_type": "case_study",
+  "title": "Case study catalogue",
+  "url": "https://viktor.com/case-study",
+  "publication_date": null,
+  "retrieval_date": "2026-12-19",
+  "research_source": {
+    "source_type": "case_studies",
+    "publication_date_precision": null,
+    "access_status": "public_content_retrieved"
+  },
+  "publisher": null,
+  "relevance": "13 published stories and segments in retrieved index",
+  "limitations": [
+    "Vendor-selected successes; not representative, no retention denominator."
+  ],
+  "data_origin": "public_research"
+}

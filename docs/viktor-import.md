@@ -1,0 +1,10 @@
+# Viktor Part 1 research import
+
+From METRIK run `npm run brain:ingest -- --input "metrik-brain/research/part1/metrik-brain"`, then `npm run brain:validate`. The no-argument command selects this bundle when present. Index rebuilds from the processed copy. Only the exact bundle directory is allowed inside the output tree. The adapter opens the manifest and the two canonical JSON tables at fixed paths and checks counts and SHA-256 digests. CSV mirrors, narrative documents and hypotheses remain reference material. Generated document retirement excludes research/.
+
+The main manifest covers 39 public sources and 58 reported observations. Demo fixtures have a separate manifest and graph under demo/metrik-brain. Search defaults to public_research. Use data_origin=synthetic for demo queries. Direct ID lookup stays within the selected snapshot.
+
+- Original IDs, URLs and dates are preserved. Source retrieval accepts a calendar date. Publication accepts YYYY-MM where only a month was given. No extraction time, account ID, quality rating or excerpt was supplied. These stay null. Missing extraction time is allowed for structured research only.
+- Official, case_studies and interviews map to official_documentation, case_study and interview. Independent and competitors map to other. The original category, date precision and access status remain in research_source. Limitations become a single-element list.
+- Observation maps to claim and topic to a one-item topic_tags list. All claims remain reported, including vendor statements. The research object preserves source URL, locator, individual publication and retrieval dates, evidence type, review reference, conflict group, synthetic flag and null churn status.
+- The explicit pricing-model disagreement between VKT-E052 and VKT-E004 is linked. Other version and selector differences are indexed by conflict group without assuming pairwise contradiction. VKT-S039 is a headline-only inventory entry without evidence. Source availability and current product terms were not independently checked.

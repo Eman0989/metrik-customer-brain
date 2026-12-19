@@ -1,0 +1,28 @@
+{
+  "evidence_id": "VKT-E036",
+  "source_id": "VKT-S021",
+  "customer_id": null,
+  "claim": "AlphaSignal reports 18 workflows in 67 days, beginning with prospect research in an eight-person team.",
+  "supporting_excerpt": null,
+  "claim_status": "reported",
+  "sentiment": "positive",
+  "topic_tags": [
+    "case_studies"
+  ],
+  "evidence_quality": null,
+  "observed_at": null,
+  "extracted_at": null,
+  "research": {
+    "source_url": "https://viktor.com/case-study/alpha-signal",
+    "publication_date": "2026-05",
+    "retrieval_date": "2026-12-19",
+    "evidence_type": "vendor_selected_case",
+    "source_locator": "May case heading and adoption",
+    "conflict_group": null,
+    "review_reference": null,
+    "confirmed_churn": null,
+    "synthetic": false
+  },
+  "contradicting_evidence_ids": [],
+  "data_origin": "public_research"
+}

@@ -1,0 +1,28 @@
+{
+  "evidence_id": "VKT-E034",
+  "source_id": "VKT-S019",
+  "customer_id": null,
+  "claim": "True Classic reports five teams using Viktor, competitor research in under an hour versus five days, and rights checks for 11,000 images.",
+  "supporting_excerpt": null,
+  "claim_status": "reported",
+  "sentiment": "positive",
+  "topic_tags": [
+    "case_studies"
+  ],
+  "evidence_quality": null,
+  "observed_at": null,
+  "extracted_at": null,
+  "research": {
+    "source_url": "https://viktor.com/case-study/true-classic",
+    "publication_date": null,
+    "retrieval_date": "2026-12-19",
+    "evidence_type": "vendor_selected_case",
+    "source_locator": "Case headline and sections",
+    "conflict_group": null,
+    "review_reference": null,
+    "confirmed_churn": null,
+    "synthetic": false
+  },
+  "contradicting_evidence_ids": [],
+  "data_origin": "public_research"
+}

@@ -1,0 +1,11 @@
+{
+  "node_id": "evidence_b770ed203f67498cd812a0ae450118da1937d5ecd1966b7667083a14fc2cc123",
+  "node_type": "evidence",
+  "label": "ev_1",
+  "summary": null,
+  "relative_file_path": "evidence/b770ed203f67498cd812a0ae450118da1937d5ecd1966b7667083a14fc2cc123.json",
+  "evidence_ids": [
+    "ev_1"
+  ],
+  "updated_at": "2026-12-19T11:42:36.503Z"
+}

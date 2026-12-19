@@ -1,0 +1,255 @@
+.profile {
+  max-width: 1072px;
+  margin: 6px auto;
+  display: grid;
+  gap: 20px;
+  font-size: 14px;
+  line-height: 1.55;
+  font-variant-numeric: tabular-nums;
+}
+.profile,
+.brief {
+  overflow-wrap: anywhere;
+  color: var(--foreground);
+}
+.profile :is(small, a),
+.brief :is(small, a) {
+  font-size: 13px;
+  color: var(--subtle);
+}
+.profile a:hover,
+.brief a:hover {
+  color: white;
+}
+.line,
+.name,
+.links,
+.buttons,
+.metrics {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.line {
+  justify-content: space-between;
+}
+.name {
+  margin: 6px 0 0;
+}
+.name h2 {
+  font-size: 27px;
+  font-weight: 550;
+  letter-spacing: -0.04em;
+}
+.buttons :is(button, a) {
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  padding: 7px 13px;
+  font-size: 13px;
+  cursor: pointer;
+  color: var(--foreground);
+}
+.buttons :is(button, a):hover {
+  background: var(--hover);
+  border-color: var(--edge-hover);
+}
+.strip {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  margin: 4px 0;
+}
+.strip > div + div {
+  border-left: 1px solid var(--border);
+  padding-left: clamp(14px, 2.4vw, 36px);
+}
+.strip strong {
+  display: block;
+  font-size: clamp(26px, 2.3vw, 32px);
+  font-weight: 500;
+  letter-spacing: -0.04em;
+  line-height: 1.25;
+  margin: 4px 0;
+}
+.strip [data-loss="true"] {
+  color: var(--negative);
+}
+.card,
+.brief {
+  padding: 18px 22px 10px;
+  background: var(--card);
+  border-radius: 12px;
+  border: 1px solid var(--border);
+}
+.brief {
+  margin: 0 0 12px;
+  font-size: 14px;
+  line-height: 1.55;
+}
+.card h3 {
+  font-size: 17px;
+  font-weight: 550;
+  letter-spacing: -0.025em;
+}
+.card > .line {
+  margin-bottom: 16px;
+}
+.split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+.split small {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: 500;
+}
+.split p,
+.split .lines {
+  color: var(--foreground);
+  font-size: 14px;
+  margin: 0;
+}
+.lines {
+  display: grid;
+  gap: 4px;
+  color: #c5c5ce;
+  font-size: 14px;
+  margin: 8px 0;
+  list-style: none;
+  padding: 0;
+}
+.metrics {
+  margin-top: 14px;
+  color: #c6c6ce;
+  font-size: 13px;
+}
+.metrics span + span {
+  padding-left: 12px;
+  border-left: 1px solid var(--edge-hover);
+}
+.links {
+  padding: 15px 0;
+  gap: 18px;
+}
+.links b {
+  font-weight: 500;
+  color: var(--subtle);
+  margin-right: auto;
+}
+.links a {
+  color: var(--foreground);
+  font-size: 13px;
+  font-weight: 500;
+}
+.links a:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.profile details,
+.brief details {
+  border-top: 1px solid var(--border);
+  scroll-margin-top: 12px;
+}
+.profile details[open],
+.brief details[open] {
+  padding-bottom: 12px;
+}
+.profile summary,
+.brief.brief details summary {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  list-style: none;
+  cursor: pointer;
+  min-height: 36px;
+  font-weight: 450;
+  font-size: 13px;
+  color: var(--subtle);
+  padding: 6px 4px;
+  transition:
+    background-color var(--motion),
+    color var(--motion);
+}
+.folds > details > summary {
+  min-height: 48px;
+  color: var(--foreground);
+  font-size: 14px;
+}
+.profile summary::-webkit-details-marker,
+.brief summary::-webkit-details-marker {
+  display: none;
+}
+.profile summary::before,
+.brief summary::before {
+  content: "";
+  height: 7px;
+  width: 7px;
+  flex: none;
+  border: solid var(--subtle);
+  border-width: 1px 1px 0 0;
+  transform: rotate(45deg);
+  transition: transform var(--motion);
+  margin-right: 3px;
+}
+.profile details[open] > summary:before,
+.brief details[open] > summary:before {
+  transform: rotate(135deg);
+}
+.profile summary small {
+  margin-left: auto;
+  text-align: right;
+  font-size: 12px;
+}
+.profile summary:hover,
+.brief.brief details summary:hover {
+  color: white;
+  background: var(--hover);
+}
+.profile details a,
+.brief details a {
+  display: inline-block;
+  margin: 6px 18px 4px 0;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.folds > details > :not(summary) {
+  margin: 6px 10px 6px 24px;
+}
+.event {
+  padding: 5px 0;
+}
+.folds details:target > summary {
+  color: white;
+}
+@media (max-width: 740px) {
+  .strip {
+    grid-template-columns: repeat(2, 1fr);
+    row-gap: 20px;
+  }
+  .strip > div:nth-child(3) {
+    padding: 0;
+    border: none;
+  }
+  .split {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  .card,
+  .brief {
+    padding: 15px 14px 6px;
+  }
+  .links,
+  .metrics {
+    gap: 10px;
+  }
+  .metrics span + span {
+    padding-left: 6px;
+  }
+  .profile {
+    gap: 18px;
+  }
+  .profile summary small {
+    max-width: 46%;
+  }
+}

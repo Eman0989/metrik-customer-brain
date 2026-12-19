@@ -1,0 +1,91 @@
+{
+  "success": true,
+  "data": [
+    {
+      "employee_id": "E1",
+      "display_name": "Maya",
+      "department": "Growth",
+      "role": "Demo specialist",
+      "network_source": "Synthetic scenario only",
+      "network_authorised": true,
+      "active": true
+    },
+    {
+      "employee_id": "E2",
+      "display_name": "Leon",
+      "department": "Success",
+      "role": "Demo specialist",
+      "network_source": "Synthetic scenario only",
+      "network_authorised": true,
+      "active": true
+    },
+    {
+      "employee_id": "E3",
+      "display_name": "Lina",
+      "department": "Growth",
+      "role": "Demo specialist",
+      "network_source": "Synthetic scenario only",
+      "network_authorised": true,
+      "active": true
+    },
+    {
+      "employee_id": "E4",
+      "display_name": "Omar",
+      "department": "Success",
+      "role": "Demo specialist",
+      "network_source": "Synthetic scenario only",
+      "network_authorised": true,
+      "active": true
+    },
+    {
+      "employee_id": "E5",
+      "display_name": "Nora",
+      "department": "Growth",
+      "role": "Demo specialist",
+      "network_source": "Synthetic scenario only",
+      "network_authorised": true,
+      "active": true
+    },
+    {
+      "employee_id": "E6",
+      "display_name": "Ben",
+      "department": "Success",
+      "role": "Demo specialist",
+      "network_source": "Synthetic scenario only",
+      "network_authorised": true,
+      "active": true
+    },
+    {
+      "employee_id": "E7",
+      "display_name": "Elisa",
+      "department": "Growth",
+      "role": "Demo specialist",
+      "network_source": "Synthetic scenario only",
+      "network_authorised": true,
+      "active": true
+    },
+    {
+      "employee_id": "E8",
+      "display_name": "Theo",
+      "department": "Success",
+      "role": "Demo specialist",
+      "network_source": "Synthetic scenario only",
+      "network_authorised": false,
+      "active": true
+    }
+  ],
+  "error": null,
+  "meta": {
+    "dataset_scope": "preview_v2",
+    "schema_version": "1.0.0",
+    "data_origins": [
+      "synthetic"
+    ],
+    "source_ids": [],
+    "pagination": {
+      "page": 1,
+      "page_size": 20,
+      "total": 8
+    }
+  }
+}

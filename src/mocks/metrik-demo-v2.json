@@ -1,0 +1,1840 @@
+{
+  "success": true,
+  "data": {
+    "customers": [
+      {
+        "customer_id": "C1",
+        "display_name": "Cedar Studio",
+        "industry": "Agency",
+        "customer_status": "active"
+      },
+      {
+        "customer_id": "C2",
+        "display_name": "Atlas Works",
+        "industry": "Software",
+        "customer_status": "active"
+      },
+      {
+        "customer_id": "C3",
+        "display_name": "North Labs",
+        "industry": "Software",
+        "customer_status": "active"
+      },
+      {
+        "customer_id": "C4",
+        "display_name": "Pine Media",
+        "industry": "Agency",
+        "customer_status": "cancelled"
+      },
+      {
+        "customer_id": "C5",
+        "display_name": "Amber Cloud",
+        "industry": "Software",
+        "customer_status": "active"
+      },
+      {
+        "customer_id": "C6",
+        "display_name": "Birch Creative",
+        "industry": "Agency",
+        "customer_status": "active"
+      },
+      {
+        "customer_id": "C7",
+        "display_name": "Coral Systems",
+        "industry": "Software",
+        "customer_status": "active"
+      },
+      {
+        "customer_id": "C8",
+        "display_name": "Delta Store",
+        "industry": "Retail",
+        "customer_status": "cancelled"
+      },
+      {
+        "customer_id": "C9",
+        "display_name": "Elm Advisory",
+        "industry": "Consulting",
+        "customer_status": "active"
+      },
+      {
+        "customer_id": "C10",
+        "display_name": "Flint Cloud",
+        "industry": "Software",
+        "customer_status": "active"
+      },
+      {
+        "customer_id": "C11",
+        "display_name": "Grove Creative",
+        "industry": "Agency",
+        "customer_status": "active"
+      },
+      {
+        "customer_id": "C12",
+        "display_name": "Haven Systems",
+        "industry": "Software",
+        "customer_status": "active"
+      },
+      {
+        "customer_id": "C13",
+        "display_name": "Indigo Store",
+        "industry": "Retail",
+        "customer_status": "cancelled"
+      },
+      {
+        "customer_id": "C14",
+        "display_name": "Jade Advisory",
+        "industry": "Consulting",
+        "customer_status": "active"
+      },
+      {
+        "customer_id": "C15",
+        "display_name": "Kite Cloud",
+        "industry": "Software",
+        "customer_status": "active"
+      },
+      {
+        "customer_id": "C16",
+        "display_name": "Linden Creative",
+        "industry": "Agency",
+        "customer_status": "active"
+      },
+      {
+        "customer_id": "C17",
+        "display_name": "Mist Systems",
+        "industry": "Software",
+        "customer_status": "active"
+      },
+      {
+        "customer_id": "C18",
+        "display_name": "Nova Store",
+        "industry": "Retail",
+        "customer_status": "cancelled"
+      },
+      {
+        "customer_id": "C19",
+        "display_name": "Olive Advisory",
+        "industry": "Consulting",
+        "customer_status": "active"
+      },
+      {
+        "customer_id": "C20",
+        "display_name": "Pearl Cloud",
+        "industry": "Software",
+        "customer_status": "active"
+      },
+      {
+        "customer_id": "C21",
+        "display_name": "Quartz Creative",
+        "industry": "Agency",
+        "customer_status": "active"
+      },
+      {
+        "customer_id": "C22",
+        "display_name": "Reed Systems",
+        "industry": "Software",
+        "customer_status": "active"
+      },
+      {
+        "customer_id": "C23",
+        "display_name": "Sage Store",
+        "industry": "Retail",
+        "customer_status": "cancelled"
+      },
+      {
+        "customer_id": "C24",
+        "display_name": "Vale Advisory",
+        "industry": "Consulting",
+        "customer_status": "active"
+      }
+    ],
+    "discovery": [
+      {
+        "customer_id": "C1",
+        "expected_users": 20
+      },
+      {
+        "customer_id": "C2",
+        "expected_users": 20
+      },
+      {
+        "customer_id": "C3",
+        "expected_users": null
+      },
+      {
+        "customer_id": "C4",
+        "expected_users": 20
+      },
+      {
+        "customer_id": "C5",
+        "expected_users": 20
+      },
+      {
+        "customer_id": "C6",
+        "expected_users": 21
+      },
+      {
+        "customer_id": "C7",
+        "expected_users": 21
+      },
+      {
+        "customer_id": "C8",
+        "expected_users": 21
+      },
+      {
+        "customer_id": "C9",
+        "expected_users": 21
+      },
+      {
+        "customer_id": "C10",
+        "expected_users": 21
+      },
+      {
+        "customer_id": "C11",
+        "expected_users": 22
+      },
+      {
+        "customer_id": "C12",
+        "expected_users": 22
+      },
+      {
+        "customer_id": "C13",
+        "expected_users": 22
+      },
+      {
+        "customer_id": "C14",
+        "expected_users": 22
+      },
+      {
+        "customer_id": "C15",
+        "expected_users": 22
+      },
+      {
+        "customer_id": "C16",
+        "expected_users": 23
+      },
+      {
+        "customer_id": "C17",
+        "expected_users": 23
+      },
+      {
+        "customer_id": "C18",
+        "expected_users": 23
+      },
+      {
+        "customer_id": "C19",
+        "expected_users": 23
+      },
+      {
+        "customer_id": "C20",
+        "expected_users": 23
+      },
+      {
+        "customer_id": "C21",
+        "expected_users": 24
+      },
+      {
+        "customer_id": "C22",
+        "expected_users": 24
+      },
+      {
+        "customer_id": "C23",
+        "expected_users": 24
+      },
+      {
+        "customer_id": "C24",
+        "expected_users": 24
+      }
+    ],
+    "usage": [
+      {
+        "customer_id": "C1",
+        "active_users": 5,
+        "total_credits": 40000,
+        "credits_consumed": 28000,
+        "tasks_attempted": 100,
+        "tasks_successful": 96,
+        "tasks_failed": 4
+      },
+      {
+        "customer_id": "C2",
+        "active_users": 5,
+        "total_credits": 40000,
+        "credits_consumed": 28000,
+        "tasks_attempted": 100,
+        "tasks_successful": 32,
+        "tasks_failed": 68
+      },
+      {
+        "customer_id": "C3",
+        "active_users": 3,
+        "total_credits": 40000,
+        "credits_consumed": 3000,
+        "tasks_attempted": 100,
+        "tasks_successful": null,
+        "tasks_failed": null
+      },
+      {
+        "customer_id": "C4",
+        "active_users": 12,
+        "total_credits": 40000,
+        "credits_consumed": 21000,
+        "tasks_attempted": 100,
+        "tasks_successful": 80,
+        "tasks_failed": 20
+      },
+      {
+        "customer_id": "C5",
+        "active_users": 3,
+        "total_credits": 40000,
+        "credits_consumed": 26600,
+        "tasks_attempted": 100,
+        "tasks_successful": null,
+        "tasks_failed": null
+      },
+      {
+        "customer_id": "C6",
+        "active_users": 7,
+        "total_credits": 40000,
+        "credits_consumed": 23500,
+        "tasks_attempted": 100,
+        "tasks_successful": 96,
+        "tasks_failed": 4
+      },
+      {
+        "customer_id": "C7",
+        "active_users": 5,
+        "total_credits": 40000,
+        "credits_consumed": 24400,
+        "tasks_attempted": 100,
+        "tasks_successful": 31,
+        "tasks_failed": 69
+      },
+      {
+        "customer_id": "C8",
+        "active_users": 9,
+        "total_credits": 40000,
+        "credits_consumed": 25300,
+        "tasks_attempted": 100,
+        "tasks_successful": 80,
+        "tasks_failed": 20
+      },
+      {
+        "customer_id": "C9",
+        "active_users": 11,
+        "total_credits": 40000,
+        "credits_consumed": 26200,
+        "tasks_attempted": 100,
+        "tasks_successful": 93,
+        "tasks_failed": 7
+      },
+      {
+        "customer_id": "C10",
+        "active_users": 4,
+        "total_credits": 40000,
+        "credits_consumed": 27100,
+        "tasks_attempted": 100,
+        "tasks_successful": null,
+        "tasks_failed": null
+      },
+      {
+        "customer_id": "C11",
+        "active_users": 8,
+        "total_credits": 40000,
+        "credits_consumed": 24000,
+        "tasks_attempted": 100,
+        "tasks_successful": 95,
+        "tasks_failed": 5
+      },
+      {
+        "customer_id": "C12",
+        "active_users": 6,
+        "total_credits": 40000,
+        "credits_consumed": 24900,
+        "tasks_attempted": 100,
+        "tasks_successful": 32,
+        "tasks_failed": 68
+      },
+      {
+        "customer_id": "C13",
+        "active_users": 10,
+        "total_credits": 40000,
+        "credits_consumed": 25800,
+        "tasks_attempted": 100,
+        "tasks_successful": 80,
+        "tasks_failed": 20
+      },
+      {
+        "customer_id": "C14",
+        "active_users": 12,
+        "total_credits": 40000,
+        "credits_consumed": 26700,
+        "tasks_attempted": 100,
+        "tasks_successful": 94,
+        "tasks_failed": 6
+      },
+      {
+        "customer_id": "C15",
+        "active_users": 5,
+        "total_credits": 40000,
+        "credits_consumed": 27600,
+        "tasks_attempted": 100,
+        "tasks_successful": null,
+        "tasks_failed": null
+      },
+      {
+        "customer_id": "C16",
+        "active_users": 9,
+        "total_credits": 40000,
+        "credits_consumed": 24500,
+        "tasks_attempted": 100,
+        "tasks_successful": 94,
+        "tasks_failed": 6
+      },
+      {
+        "customer_id": "C17",
+        "active_users": 7,
+        "total_credits": 40000,
+        "credits_consumed": 25400,
+        "tasks_attempted": 100,
+        "tasks_successful": 33,
+        "tasks_failed": 67
+      },
+      {
+        "customer_id": "C18",
+        "active_users": 11,
+        "total_credits": 40000,
+        "credits_consumed": 26300,
+        "tasks_attempted": 100,
+        "tasks_successful": 80,
+        "tasks_failed": 20
+      },
+      {
+        "customer_id": "C19",
+        "active_users": 13,
+        "total_credits": 40000,
+        "credits_consumed": 27200,
+        "tasks_attempted": 100,
+        "tasks_successful": 95,
+        "tasks_failed": 5
+      },
+      {
+        "customer_id": "C20",
+        "active_users": 6,
+        "total_credits": 40000,
+        "credits_consumed": 28100,
+        "tasks_attempted": 100,
+        "tasks_successful": null,
+        "tasks_failed": null
+      },
+      {
+        "customer_id": "C21",
+        "active_users": 10,
+        "total_credits": 40000,
+        "credits_consumed": 25000,
+        "tasks_attempted": 100,
+        "tasks_successful": 93,
+        "tasks_failed": 7
+      },
+      {
+        "customer_id": "C22",
+        "active_users": 8,
+        "total_credits": 40000,
+        "credits_consumed": 25900,
+        "tasks_attempted": 100,
+        "tasks_successful": 34,
+        "tasks_failed": 66
+      },
+      {
+        "customer_id": "C23",
+        "active_users": 12,
+        "total_credits": 40000,
+        "credits_consumed": 26800,
+        "tasks_attempted": 100,
+        "tasks_successful": 80,
+        "tasks_failed": 20
+      },
+      {
+        "customer_id": "C24",
+        "active_users": 14,
+        "total_credits": 40000,
+        "credits_consumed": 27700,
+        "tasks_attempted": 100,
+        "tasks_successful": 96,
+        "tasks_failed": 4
+      }
+    ],
+    "profitability": [
+      {
+        "customer_id": "C1",
+        "currency": "USD",
+        "subscription_revenue": 30000,
+        "infrastructure_cost": 7000,
+        "support_cost": 2000,
+        "contribution_amount": 21000
+      },
+      {
+        "customer_id": "C2",
+        "currency": "USD",
+        "subscription_revenue": 30000,
+        "infrastructure_cost": 31000,
+        "support_cost": 2000,
+        "contribution_amount": -3000
+      },
+      {
+        "customer_id": "C3",
+        "currency": "USD",
+        "subscription_revenue": 30000,
+        "infrastructure_cost": null,
+        "support_cost": 2000,
+        "contribution_amount": null
+      },
+      {
+        "customer_id": "C4",
+        "currency": "USD",
+        "subscription_revenue": 30000,
+        "infrastructure_cost": 9000,
+        "support_cost": 2000,
+        "contribution_amount": 19000
+      },
+      {
+        "customer_id": "C5",
+        "currency": "USD",
+        "subscription_revenue": 24000,
+        "infrastructure_cost": null,
+        "support_cost": 3000,
+        "contribution_amount": null
+      },
+      {
+        "customer_id": "C6",
+        "currency": "USD",
+        "subscription_revenue": 25000,
+        "infrastructure_cost": 6000,
+        "support_cost": 3000,
+        "contribution_amount": 16000
+      },
+      {
+        "customer_id": "C7",
+        "currency": "USD",
+        "subscription_revenue": 26000,
+        "infrastructure_cost": 25000,
+        "support_cost": 3000,
+        "contribution_amount": -2000
+      },
+      {
+        "customer_id": "C8",
+        "currency": "USD",
+        "subscription_revenue": 27000,
+        "infrastructure_cost": 8000,
+        "support_cost": 3000,
+        "contribution_amount": 16000
+      },
+      {
+        "customer_id": "C9",
+        "currency": "USD",
+        "subscription_revenue": 28000,
+        "infrastructure_cost": 7000,
+        "support_cost": 3000,
+        "contribution_amount": 18000
+      },
+      {
+        "customer_id": "C10",
+        "currency": "USD",
+        "subscription_revenue": 29000,
+        "infrastructure_cost": null,
+        "support_cost": 3000,
+        "contribution_amount": null
+      },
+      {
+        "customer_id": "C11",
+        "currency": "USD",
+        "subscription_revenue": 30000,
+        "infrastructure_cost": 6000,
+        "support_cost": 3000,
+        "contribution_amount": 21000
+      },
+      {
+        "customer_id": "C12",
+        "currency": "USD",
+        "subscription_revenue": 31000,
+        "infrastructure_cost": 30000,
+        "support_cost": 3000,
+        "contribution_amount": -2000
+      },
+      {
+        "customer_id": "C13",
+        "currency": "USD",
+        "subscription_revenue": 32000,
+        "infrastructure_cost": 8000,
+        "support_cost": 3000,
+        "contribution_amount": 21000
+      },
+      {
+        "customer_id": "C14",
+        "currency": "USD",
+        "subscription_revenue": 33000,
+        "infrastructure_cost": 7000,
+        "support_cost": 3000,
+        "contribution_amount": 23000
+      },
+      {
+        "customer_id": "C15",
+        "currency": "USD",
+        "subscription_revenue": 34000,
+        "infrastructure_cost": null,
+        "support_cost": 3000,
+        "contribution_amount": null
+      },
+      {
+        "customer_id": "C16",
+        "currency": "USD",
+        "subscription_revenue": 35000,
+        "infrastructure_cost": 6000,
+        "support_cost": 3000,
+        "contribution_amount": 26000
+      },
+      {
+        "customer_id": "C17",
+        "currency": "USD",
+        "subscription_revenue": 36000,
+        "infrastructure_cost": 35000,
+        "support_cost": 3000,
+        "contribution_amount": -2000
+      },
+      {
+        "customer_id": "C18",
+        "currency": "USD",
+        "subscription_revenue": 37000,
+        "infrastructure_cost": 8000,
+        "support_cost": 3000,
+        "contribution_amount": 26000
+      },
+      {
+        "customer_id": "C19",
+        "currency": "USD",
+        "subscription_revenue": 38000,
+        "infrastructure_cost": 7000,
+        "support_cost": 3000,
+        "contribution_amount": 28000
+      },
+      {
+        "customer_id": "C20",
+        "currency": "USD",
+        "subscription_revenue": 39000,
+        "infrastructure_cost": null,
+        "support_cost": 3000,
+        "contribution_amount": null
+      },
+      {
+        "customer_id": "C21",
+        "currency": "USD",
+        "subscription_revenue": 40000,
+        "infrastructure_cost": 6000,
+        "support_cost": 3000,
+        "contribution_amount": 31000
+      },
+      {
+        "customer_id": "C22",
+        "currency": "USD",
+        "subscription_revenue": 41000,
+        "infrastructure_cost": 40000,
+        "support_cost": 3000,
+        "contribution_amount": -2000
+      },
+      {
+        "customer_id": "C23",
+        "currency": "USD",
+        "subscription_revenue": 42000,
+        "infrastructure_cost": 8000,
+        "support_cost": 3000,
+        "contribution_amount": 31000
+      },
+      {
+        "customer_id": "C24",
+        "currency": "USD",
+        "subscription_revenue": 43000,
+        "infrastructure_cost": 7000,
+        "support_cost": 3000,
+        "contribution_amount": 33000
+      }
+    ],
+    "recommendations": [
+      {
+        "customer_id": "C1",
+        "recommendation_id": "R0",
+        "action": "EXPAND",
+        "evidence_ids": [
+          "V0"
+        ],
+        "reasoning": "Confirm rollout plans with the remaining 15 users.",
+        "pillar": "Grow",
+        "estimated_impact": 15000,
+        "priority": "high",
+        "impact_type": "opportunity"
+      },
+      {
+        "customer_id": "C2",
+        "recommendation_id": "R1",
+        "action": "OPTIMISE",
+        "evidence_ids": [
+          "V1"
+        ],
+        "reasoning": "Diagnose failures before discussing expansion.",
+        "pillar": "Protect",
+        "estimated_impact": 30000,
+        "priority": "high",
+        "impact_type": "risk"
+      },
+      {
+        "customer_id": "C3",
+        "recommendation_id": "R2",
+        "action": "INVESTIGATE",
+        "evidence_ids": [
+          "V2"
+        ],
+        "reasoning": "Verify missing information.",
+        "pillar": "Data check",
+        "estimated_impact": null,
+        "priority": "low",
+        "impact_type": "unknown"
+      },
+      {
+        "customer_id": "C4",
+        "recommendation_id": "R3",
+        "action": "RECOVER",
+        "evidence_ids": [
+          "V3"
+        ],
+        "reasoning": "Check integration requirements before outreach.",
+        "pillar": "Recover",
+        "estimated_impact": 30000,
+        "priority": "medium",
+        "impact_type": "opportunity"
+      },
+      {
+        "customer_id": "C5",
+        "recommendation_id": "R4",
+        "action": "INVESTIGATE",
+        "evidence_ids": [
+          "V4"
+        ],
+        "reasoning": "Request missing task outcomes.",
+        "pillar": "Data check",
+        "estimated_impact": null,
+        "priority": "low",
+        "impact_type": "unknown"
+      },
+      {
+        "customer_id": "C6",
+        "recommendation_id": "R5",
+        "action": "EXPAND",
+        "evidence_ids": [
+          "V5"
+        ],
+        "reasoning": "Review wider rollout with team lead.",
+        "pillar": "Grow",
+        "estimated_impact": 12500,
+        "priority": "medium",
+        "impact_type": "opportunity"
+      },
+      {
+        "customer_id": "C7",
+        "recommendation_id": "R6",
+        "action": "OPTIMISE",
+        "evidence_ids": [
+          "V6"
+        ],
+        "reasoning": "Check repeated workflow failures.",
+        "pillar": "Protect",
+        "estimated_impact": 26000,
+        "priority": "high",
+        "impact_type": "risk"
+      },
+      {
+        "customer_id": "C8",
+        "recommendation_id": "R7",
+        "action": "RECOVER",
+        "evidence_ids": [
+          "V7"
+        ],
+        "reasoning": "Verify the new integration meets the original requirement.",
+        "pillar": "Recover",
+        "estimated_impact": 27000,
+        "priority": "medium",
+        "impact_type": "opportunity"
+      },
+      {
+        "customer_id": "C9",
+        "recommendation_id": "R8",
+        "action": "EXPAND",
+        "evidence_ids": [
+          "V8"
+        ],
+        "reasoning": "Discuss adding another department.",
+        "pillar": "Grow",
+        "estimated_impact": 14000,
+        "priority": "medium",
+        "impact_type": "opportunity"
+      },
+      {
+        "customer_id": "C10",
+        "recommendation_id": "R9",
+        "action": "INVESTIGATE",
+        "evidence_ids": [
+          "V9"
+        ],
+        "reasoning": "Request missing task outcomes.",
+        "pillar": "Data check",
+        "estimated_impact": null,
+        "priority": "low",
+        "impact_type": "unknown"
+      },
+      {
+        "customer_id": "C11",
+        "recommendation_id": "R10",
+        "action": "EXPAND",
+        "evidence_ids": [
+          "V10"
+        ],
+        "reasoning": "Review wider rollout with team lead.",
+        "pillar": "Grow",
+        "estimated_impact": 15000,
+        "priority": "medium",
+        "impact_type": "opportunity"
+      },
+      {
+        "customer_id": "C12",
+        "recommendation_id": "R11",
+        "action": "OPTIMISE",
+        "evidence_ids": [
+          "V11"
+        ],
+        "reasoning": "Check repeated workflow failures.",
+        "pillar": "Protect",
+        "estimated_impact": 31000,
+        "priority": "high",
+        "impact_type": "risk"
+      },
+      {
+        "customer_id": "C13",
+        "recommendation_id": "R12",
+        "action": "RECOVER",
+        "evidence_ids": [
+          "V12"
+        ],
+        "reasoning": "Verify the new integration meets the original requirement.",
+        "pillar": "Recover",
+        "estimated_impact": 32000,
+        "priority": "medium",
+        "impact_type": "opportunity"
+      },
+      {
+        "customer_id": "C14",
+        "recommendation_id": "R13",
+        "action": "EXPAND",
+        "evidence_ids": [
+          "V13"
+        ],
+        "reasoning": "Discuss adding another department.",
+        "pillar": "Grow",
+        "estimated_impact": 16500,
+        "priority": "medium",
+        "impact_type": "opportunity"
+      },
+      {
+        "customer_id": "C15",
+        "recommendation_id": "R14",
+        "action": "INVESTIGATE",
+        "evidence_ids": [
+          "V14"
+        ],
+        "reasoning": "Request missing task outcomes.",
+        "pillar": "Data check",
+        "estimated_impact": null,
+        "priority": "low",
+        "impact_type": "unknown"
+      },
+      {
+        "customer_id": "C16",
+        "recommendation_id": "R15",
+        "action": "EXPAND",
+        "evidence_ids": [
+          "V15"
+        ],
+        "reasoning": "Review wider rollout with team lead.",
+        "pillar": "Grow",
+        "estimated_impact": 17500,
+        "priority": "medium",
+        "impact_type": "opportunity"
+      },
+      {
+        "customer_id": "C17",
+        "recommendation_id": "R16",
+        "action": "OPTIMISE",
+        "evidence_ids": [
+          "V16"
+        ],
+        "reasoning": "Check repeated workflow failures.",
+        "pillar": "Protect",
+        "estimated_impact": 36000,
+        "priority": "high",
+        "impact_type": "risk"
+      },
+      {
+        "customer_id": "C18",
+        "recommendation_id": "R17",
+        "action": "RECOVER",
+        "evidence_ids": [
+          "V17"
+        ],
+        "reasoning": "Verify the new integration meets the original requirement.",
+        "pillar": "Recover",
+        "estimated_impact": 37000,
+        "priority": "medium",
+        "impact_type": "opportunity"
+      },
+      {
+        "customer_id": "C19",
+        "recommendation_id": "R18",
+        "action": "EXPAND",
+        "evidence_ids": [
+          "V18"
+        ],
+        "reasoning": "Discuss adding another department.",
+        "pillar": "Grow",
+        "estimated_impact": 19000,
+        "priority": "medium",
+        "impact_type": "opportunity"
+      },
+      {
+        "customer_id": "C20",
+        "recommendation_id": "R19",
+        "action": "INVESTIGATE",
+        "evidence_ids": [
+          "V19"
+        ],
+        "reasoning": "Request missing task outcomes.",
+        "pillar": "Data check",
+        "estimated_impact": null,
+        "priority": "low",
+        "impact_type": "unknown"
+      },
+      {
+        "customer_id": "C21",
+        "recommendation_id": "R20",
+        "action": "EXPAND",
+        "evidence_ids": [
+          "V20"
+        ],
+        "reasoning": "Review wider rollout with team lead.",
+        "pillar": "Grow",
+        "estimated_impact": 20000,
+        "priority": "medium",
+        "impact_type": "opportunity"
+      },
+      {
+        "customer_id": "C22",
+        "recommendation_id": "R21",
+        "action": "OPTIMISE",
+        "evidence_ids": [
+          "V21"
+        ],
+        "reasoning": "Check repeated workflow failures.",
+        "pillar": "Protect",
+        "estimated_impact": 41000,
+        "priority": "high",
+        "impact_type": "risk"
+      },
+      {
+        "customer_id": "C23",
+        "recommendation_id": "R22",
+        "action": "RECOVER",
+        "evidence_ids": [
+          "V22"
+        ],
+        "reasoning": "Verify the new integration meets the original requirement.",
+        "pillar": "Recover",
+        "estimated_impact": 42000,
+        "priority": "medium",
+        "impact_type": "opportunity"
+      },
+      {
+        "customer_id": "C24",
+        "recommendation_id": "R23",
+        "action": "EXPAND",
+        "evidence_ids": [
+          "V23"
+        ],
+        "reasoning": "Discuss adding another department.",
+        "pillar": "Grow",
+        "estimated_impact": 21500,
+        "priority": "medium",
+        "impact_type": "opportunity"
+      }
+    ],
+    "evidence": [
+      {
+        "customer_id": "C1",
+        "evidence_id": "V0",
+        "claim": "Five of 20 planned users consumed 70% of credits with 96 successful tasks.",
+        "data_origin": "synthetic"
+      },
+      {
+        "customer_id": "C2",
+        "evidence_id": "V1",
+        "claim": "68 of 100 tasks failed.",
+        "data_origin": "synthetic"
+      },
+      {
+        "customer_id": "C3",
+        "evidence_id": "V2",
+        "claim": "Discovery notes and task outcomes unavailable.",
+        "data_origin": "synthetic"
+      },
+      {
+        "customer_id": "C4",
+        "evidence_id": "V3",
+        "claim": "Cancelled over missing integration. Release notes now list it.",
+        "data_origin": "synthetic"
+      },
+      {
+        "customer_id": "C5",
+        "evidence_id": "V4",
+        "claim": "Task outcomes unavailable.",
+        "data_origin": "synthetic"
+      },
+      {
+        "customer_id": "C6",
+        "evidence_id": "V5",
+        "claim": "96 of 100 tasks succeeded.",
+        "data_origin": "synthetic"
+      },
+      {
+        "customer_id": "C7",
+        "evidence_id": "V6",
+        "claim": "31 of 100 tasks succeeded.",
+        "data_origin": "synthetic"
+      },
+      {
+        "customer_id": "C8",
+        "evidence_id": "V7",
+        "claim": "Cancelled over missing integration. New release lists it.",
+        "data_origin": "synthetic"
+      },
+      {
+        "customer_id": "C9",
+        "evidence_id": "V8",
+        "claim": "93 of 100 tasks succeeded.",
+        "data_origin": "synthetic"
+      },
+      {
+        "customer_id": "C10",
+        "evidence_id": "V9",
+        "claim": "Task outcomes unavailable.",
+        "data_origin": "synthetic"
+      },
+      {
+        "customer_id": "C11",
+        "evidence_id": "V10",
+        "claim": "95 of 100 tasks succeeded.",
+        "data_origin": "synthetic"
+      },
+      {
+        "customer_id": "C12",
+        "evidence_id": "V11",
+        "claim": "32 of 100 tasks succeeded.",
+        "data_origin": "synthetic"
+      },
+      {
+        "customer_id": "C13",
+        "evidence_id": "V12",
+        "claim": "Cancelled over missing integration. New release lists it.",
+        "data_origin": "synthetic"
+      },
+      {
+        "customer_id": "C14",
+        "evidence_id": "V13",
+        "claim": "94 of 100 tasks succeeded.",
+        "data_origin": "synthetic"
+      },
+      {
+        "customer_id": "C15",
+        "evidence_id": "V14",
+        "claim": "Task outcomes unavailable.",
+        "data_origin": "synthetic"
+      },
+      {
+        "customer_id": "C16",
+        "evidence_id": "V15",
+        "claim": "94 of 100 tasks succeeded.",
+        "data_origin": "synthetic"
+      },
+      {
+        "customer_id": "C17",
+        "evidence_id": "V16",
+        "claim": "33 of 100 tasks succeeded.",
+        "data_origin": "synthetic"
+      },
+      {
+        "customer_id": "C18",
+        "evidence_id": "V17",
+        "claim": "Cancelled over missing integration. New release lists it.",
+        "data_origin": "synthetic"
+      },
+      {
+        "customer_id": "C19",
+        "evidence_id": "V18",
+        "claim": "95 of 100 tasks succeeded.",
+        "data_origin": "synthetic"
+      },
+      {
+        "customer_id": "C20",
+        "evidence_id": "V19",
+        "claim": "Task outcomes unavailable.",
+        "data_origin": "synthetic"
+      },
+      {
+        "customer_id": "C21",
+        "evidence_id": "V20",
+        "claim": "93 of 100 tasks succeeded.",
+        "data_origin": "synthetic"
+      },
+      {
+        "customer_id": "C22",
+        "evidence_id": "V21",
+        "claim": "34 of 100 tasks succeeded.",
+        "data_origin": "synthetic"
+      },
+      {
+        "customer_id": "C23",
+        "evidence_id": "V22",
+        "claim": "Cancelled over missing integration. New release lists it.",
+        "data_origin": "synthetic"
+      },
+      {
+        "customer_id": "C24",
+        "evidence_id": "V23",
+        "claim": "96 of 100 tasks succeeded.",
+        "data_origin": "synthetic"
+      }
+    ],
+    "employees": [
+      {
+        "employee_id": "E1",
+        "display_name": "Maya",
+        "network_authorised": true
+      },
+      {
+        "employee_id": "E2",
+        "display_name": "Leon",
+        "network_authorised": true
+      }
+    ],
+    "prospects": [
+      {
+        "prospect_id": "P1",
+        "display_name": "Sam Lee",
+        "company_name": "River Studio",
+        "industry": "Agency",
+        "contact_status": "uncontacted"
+      }
+    ],
+    "relationships": [
+      {
+        "relationship_id": "L0",
+        "employee_id": "E1",
+        "prospect_id": "P1",
+        "relationship_type": "former_colleague"
+      },
+      {
+        "relationship_id": "L1",
+        "employee_id": "E2",
+        "prospect_id": "P1",
+        "relationship_type": "shared_education"
+      }
+    ],
+    "outreach": [
+      {
+        "outreach_id": "O1",
+        "employee_id": "E1",
+        "prospect_id": "P1",
+        "approval_status": "pending",
+        "delivery_status": "draft",
+        "message": "Hi Sam, how does River Studio handle weekly client reporting? I\u2019d love to show you a workflow that automates the first draft."
+      }
+    ],
+    "events": [
+      {
+        "customer_id": "C1",
+        "date": "2026-11-01",
+        "type": "discovery",
+        "description": "Planned rollout for 20 users."
+      },
+      {
+        "customer_id": "C1",
+        "date": "2026-11-18",
+        "type": "usage",
+        "description": "5 active users consumed 28,000 credits."
+      },
+      {
+        "customer_id": "C1",
+        "date": "2026-11-24",
+        "type": "evidence",
+        "description": "Five of 20 planned users consumed 70% of credits with 96 successful tasks."
+      },
+      {
+        "customer_id": "C1",
+        "date": "2026-11-29",
+        "type": "recommendation",
+        "description": "Confirm rollout plans with the remaining 15 users."
+      },
+      {
+        "customer_id": "C2",
+        "date": "2026-11-01",
+        "type": "discovery",
+        "description": "Planned rollout for 20 users."
+      },
+      {
+        "customer_id": "C2",
+        "date": "2026-11-18",
+        "type": "usage",
+        "description": "5 active users consumed 28,000 credits."
+      },
+      {
+        "customer_id": "C2",
+        "date": "2026-11-24",
+        "type": "evidence",
+        "description": "68 of 100 tasks failed."
+      },
+      {
+        "customer_id": "C2",
+        "date": "2026-11-29",
+        "type": "recommendation",
+        "description": "Diagnose failures before discussing expansion."
+      },
+      {
+        "customer_id": "C3",
+        "date": "2026-11-01",
+        "type": "discovery",
+        "description": "Rollout target unavailable."
+      },
+      {
+        "customer_id": "C3",
+        "date": "2026-11-18",
+        "type": "usage",
+        "description": "3 active users consumed 3,000 credits."
+      },
+      {
+        "customer_id": "C3",
+        "date": "2026-11-24",
+        "type": "evidence",
+        "description": "Discovery notes and task outcomes unavailable."
+      },
+      {
+        "customer_id": "C3",
+        "date": "2026-11-29",
+        "type": "recommendation",
+        "description": "Verify missing information."
+      },
+      {
+        "customer_id": "C4",
+        "date": "2026-11-01",
+        "type": "discovery",
+        "description": "Planned rollout for 20 users."
+      },
+      {
+        "customer_id": "C4",
+        "date": "2026-11-18",
+        "type": "usage",
+        "description": "12 active users consumed 21,000 credits."
+      },
+      {
+        "customer_id": "C4",
+        "date": "2026-11-24",
+        "type": "evidence",
+        "description": "Cancelled over missing integration. Release notes now list it."
+      },
+      {
+        "customer_id": "C4",
+        "date": "2026-11-29",
+        "type": "recommendation",
+        "description": "Check integration requirements before outreach."
+      },
+      {
+        "customer_id": "C5",
+        "date": "2026-11-01",
+        "type": "discovery",
+        "description": "Planned rollout for 20 users."
+      },
+      {
+        "customer_id": "C5",
+        "date": "2026-11-18",
+        "type": "usage",
+        "description": "3 active users consumed 26,600 credits."
+      },
+      {
+        "customer_id": "C5",
+        "date": "2026-11-24",
+        "type": "evidence",
+        "description": "Task outcomes unavailable."
+      },
+      {
+        "customer_id": "C5",
+        "date": "2026-11-29",
+        "type": "recommendation",
+        "description": "Request missing task outcomes."
+      },
+      {
+        "customer_id": "C6",
+        "date": "2026-11-01",
+        "type": "discovery",
+        "description": "Planned rollout for 21 users."
+      },
+      {
+        "customer_id": "C6",
+        "date": "2026-11-18",
+        "type": "usage",
+        "description": "7 active users consumed 23,500 credits."
+      },
+      {
+        "customer_id": "C6",
+        "date": "2026-11-24",
+        "type": "evidence",
+        "description": "96 of 100 tasks succeeded."
+      },
+      {
+        "customer_id": "C6",
+        "date": "2026-11-29",
+        "type": "recommendation",
+        "description": "Review wider rollout with team lead."
+      },
+      {
+        "customer_id": "C7",
+        "date": "2026-11-01",
+        "type": "discovery",
+        "description": "Planned rollout for 21 users."
+      },
+      {
+        "customer_id": "C7",
+        "date": "2026-11-18",
+        "type": "usage",
+        "description": "5 active users consumed 24,400 credits."
+      },
+      {
+        "customer_id": "C7",
+        "date": "2026-11-24",
+        "type": "evidence",
+        "description": "31 of 100 tasks succeeded."
+      },
+      {
+        "customer_id": "C7",
+        "date": "2026-11-29",
+        "type": "recommendation",
+        "description": "Check repeated workflow failures."
+      },
+      {
+        "customer_id": "C8",
+        "date": "2026-11-01",
+        "type": "discovery",
+        "description": "Planned rollout for 21 users."
+      },
+      {
+        "customer_id": "C8",
+        "date": "2026-11-18",
+        "type": "usage",
+        "description": "9 active users consumed 25,300 credits."
+      },
+      {
+        "customer_id": "C8",
+        "date": "2026-11-24",
+        "type": "evidence",
+        "description": "Cancelled over missing integration. New release lists it."
+      },
+      {
+        "customer_id": "C8",
+        "date": "2026-11-29",
+        "type": "recommendation",
+        "description": "Verify the new integration meets the original requirement."
+      },
+      {
+        "customer_id": "C9",
+        "date": "2026-11-01",
+        "type": "discovery",
+        "description": "Planned rollout for 21 users."
+      },
+      {
+        "customer_id": "C9",
+        "date": "2026-11-18",
+        "type": "usage",
+        "description": "11 active users consumed 26,200 credits."
+      },
+      {
+        "customer_id": "C9",
+        "date": "2026-11-24",
+        "type": "evidence",
+        "description": "93 of 100 tasks succeeded."
+      },
+      {
+        "customer_id": "C9",
+        "date": "2026-11-29",
+        "type": "recommendation",
+        "description": "Discuss adding another department."
+      },
+      {
+        "customer_id": "C10",
+        "date": "2026-11-01",
+        "type": "discovery",
+        "description": "Planned rollout for 21 users."
+      },
+      {
+        "customer_id": "C10",
+        "date": "2026-11-18",
+        "type": "usage",
+        "description": "4 active users consumed 27,100 credits."
+      },
+      {
+        "customer_id": "C10",
+        "date": "2026-11-24",
+        "type": "evidence",
+        "description": "Task outcomes unavailable."
+      },
+      {
+        "customer_id": "C10",
+        "date": "2026-11-29",
+        "type": "recommendation",
+        "description": "Request missing task outcomes."
+      },
+      {
+        "customer_id": "C11",
+        "date": "2026-11-01",
+        "type": "discovery",
+        "description": "Planned rollout for 22 users."
+      },
+      {
+        "customer_id": "C11",
+        "date": "2026-11-18",
+        "type": "usage",
+        "description": "8 active users consumed 24,000 credits."
+      },
+      {
+        "customer_id": "C11",
+        "date": "2026-11-24",
+        "type": "evidence",
+        "description": "95 of 100 tasks succeeded."
+      },
+      {
+        "customer_id": "C11",
+        "date": "2026-11-29",
+        "type": "recommendation",
+        "description": "Review wider rollout with team lead."
+      },
+      {
+        "customer_id": "C12",
+        "date": "2026-11-01",
+        "type": "discovery",
+        "description": "Planned rollout for 22 users."
+      },
+      {
+        "customer_id": "C12",
+        "date": "2026-11-18",
+        "type": "usage",
+        "description": "6 active users consumed 24,900 credits."
+      },
+      {
+        "customer_id": "C12",
+        "date": "2026-11-24",
+        "type": "evidence",
+        "description": "32 of 100 tasks succeeded."
+      },
+      {
+        "customer_id": "C12",
+        "date": "2026-11-29",
+        "type": "recommendation",
+        "description": "Check repeated workflow failures."
+      },
+      {
+        "customer_id": "C13",
+        "date": "2026-11-01",
+        "type": "discovery",
+        "description": "Planned rollout for 22 users."
+      },
+      {
+        "customer_id": "C13",
+        "date": "2026-11-18",
+        "type": "usage",
+        "description": "10 active users consumed 25,800 credits."
+      },
+      {
+        "customer_id": "C13",
+        "date": "2026-11-24",
+        "type": "evidence",
+        "description": "Cancelled over missing integration. New release lists it."
+      },
+      {
+        "customer_id": "C13",
+        "date": "2026-11-29",
+        "type": "recommendation",
+        "description": "Verify the new integration meets the original requirement."
+      },
+      {
+        "customer_id": "C14",
+        "date": "2026-11-01",
+        "type": "discovery",
+        "description": "Planned rollout for 22 users."
+      },
+      {
+        "customer_id": "C14",
+        "date": "2026-11-18",
+        "type": "usage",
+        "description": "12 active users consumed 26,700 credits."
+      },
+      {
+        "customer_id": "C14",
+        "date": "2026-11-24",
+        "type": "evidence",
+        "description": "94 of 100 tasks succeeded."
+      },
+      {
+        "customer_id": "C14",
+        "date": "2026-11-29",
+        "type": "recommendation",
+        "description": "Discuss adding another department."
+      },
+      {
+        "customer_id": "C15",
+        "date": "2026-11-01",
+        "type": "discovery",
+        "description": "Planned rollout for 22 users."
+      },
+      {
+        "customer_id": "C15",
+        "date": "2026-11-18",
+        "type": "usage",
+        "description": "5 active users consumed 27,600 credits."
+      },
+      {
+        "customer_id": "C15",
+        "date": "2026-11-24",
+        "type": "evidence",
+        "description": "Task outcomes unavailable."
+      },
+      {
+        "customer_id": "C15",
+        "date": "2026-11-29",
+        "type": "recommendation",
+        "description": "Request missing task outcomes."
+      },
+      {
+        "customer_id": "C16",
+        "date": "2026-11-01",
+        "type": "discovery",
+        "description": "Planned rollout for 23 users."
+      },
+      {
+        "customer_id": "C16",
+        "date": "2026-11-18",
+        "type": "usage",
+        "description": "9 active users consumed 24,500 credits."
+      },
+      {
+        "customer_id": "C16",
+        "date": "2026-11-24",
+        "type": "evidence",
+        "description": "94 of 100 tasks succeeded."
+      },
+      {
+        "customer_id": "C16",
+        "date": "2026-11-29",
+        "type": "recommendation",
+        "description": "Review wider rollout with team lead."
+      },
+      {
+        "customer_id": "C17",
+        "date": "2026-11-01",
+        "type": "discovery",
+        "description": "Planned rollout for 23 users."
+      },
+      {
+        "customer_id": "C17",
+        "date": "2026-11-18",
+        "type": "usage",
+        "description": "7 active users consumed 25,400 credits."
+      },
+      {
+        "customer_id": "C17",
+        "date": "2026-11-24",
+        "type": "evidence",
+        "description": "33 of 100 tasks succeeded."
+      },
+      {
+        "customer_id": "C17",
+        "date": "2026-11-29",
+        "type": "recommendation",
+        "description": "Check repeated workflow failures."
+      },
+      {
+        "customer_id": "C18",
+        "date": "2026-11-01",
+        "type": "discovery",
+        "description": "Planned rollout for 23 users."
+      },
+      {
+        "customer_id": "C18",
+        "date": "2026-11-18",
+        "type": "usage",
+        "description": "11 active users consumed 26,300 credits."
+      },
+      {
+        "customer_id": "C18",
+        "date": "2026-11-24",
+        "type": "evidence",
+        "description": "Cancelled over missing integration. New release lists it."
+      },
+      {
+        "customer_id": "C18",
+        "date": "2026-11-29",
+        "type": "recommendation",
+        "description": "Verify the new integration meets the original requirement."
+      },
+      {
+        "customer_id": "C19",
+        "date": "2026-11-01",
+        "type": "discovery",
+        "description": "Planned rollout for 23 users."
+      },
+      {
+        "customer_id": "C19",
+        "date": "2026-11-18",
+        "type": "usage",
+        "description": "13 active users consumed 27,200 credits."
+      },
+      {
+        "customer_id": "C19",
+        "date": "2026-11-24",
+        "type": "evidence",
+        "description": "95 of 100 tasks succeeded."
+      },
+      {
+        "customer_id": "C19",
+        "date": "2026-11-29",
+        "type": "recommendation",
+        "description": "Discuss adding another department."
+      },
+      {
+        "customer_id": "C20",
+        "date": "2026-11-01",
+        "type": "discovery",
+        "description": "Planned rollout for 23 users."
+      },
+      {
+        "customer_id": "C20",
+        "date": "2026-11-18",
+        "type": "usage",
+        "description": "6 active users consumed 28,100 credits."
+      },
+      {
+        "customer_id": "C20",
+        "date": "2026-11-24",
+        "type": "evidence",
+        "description": "Task outcomes unavailable."
+      },
+      {
+        "customer_id": "C20",
+        "date": "2026-11-29",
+        "type": "recommendation",
+        "description": "Request missing task outcomes."
+      },
+      {
+        "customer_id": "C21",
+        "date": "2026-11-01",
+        "type": "discovery",
+        "description": "Planned rollout for 24 users."
+      },
+      {
+        "customer_id": "C21",
+        "date": "2026-11-18",
+        "type": "usage",
+        "description": "10 active users consumed 25,000 credits."
+      },
+      {
+        "customer_id": "C21",
+        "date": "2026-11-24",
+        "type": "evidence",
+        "description": "93 of 100 tasks succeeded."
+      },
+      {
+        "customer_id": "C21",
+        "date": "2026-11-29",
+        "type": "recommendation",
+        "description": "Review wider rollout with team lead."
+      },
+      {
+        "customer_id": "C22",
+        "date": "2026-11-01",
+        "type": "discovery",
+        "description": "Planned rollout for 24 users."
+      },
+      {
+        "customer_id": "C22",
+        "date": "2026-11-18",
+        "type": "usage",
+        "description": "8 active users consumed 25,900 credits."
+      },
+      {
+        "customer_id": "C22",
+        "date": "2026-11-24",
+        "type": "evidence",
+        "description": "34 of 100 tasks succeeded."
+      },
+      {
+        "customer_id": "C22",
+        "date": "2026-11-29",
+        "type": "recommendation",
+        "description": "Check repeated workflow failures."
+      },
+      {
+        "customer_id": "C23",
+        "date": "2026-11-01",
+        "type": "discovery",
+        "description": "Planned rollout for 24 users."
+      },
+      {
+        "customer_id": "C23",
+        "date": "2026-11-18",
+        "type": "usage",
+        "description": "12 active users consumed 26,800 credits."
+      },
+      {
+        "customer_id": "C23",
+        "date": "2026-11-24",
+        "type": "evidence",
+        "description": "Cancelled over missing integration. New release lists it."
+      },
+      {
+        "customer_id": "C23",
+        "date": "2026-11-29",
+        "type": "recommendation",
+        "description": "Verify the new integration meets the original requirement."
+      },
+      {
+        "customer_id": "C24",
+        "date": "2026-11-01",
+        "type": "discovery",
+        "description": "Planned rollout for 24 users."
+      },
+      {
+        "customer_id": "C24",
+        "date": "2026-11-18",
+        "type": "usage",
+        "description": "14 active users consumed 27,700 credits."
+      },
+      {
+        "customer_id": "C24",
+        "date": "2026-11-24",
+        "type": "evidence",
+        "description": "96 of 100 tasks succeeded."
+      },
+      {
+        "customer_id": "C24",
+        "date": "2026-11-29",
+        "type": "recommendation",
+        "description": "Discuss adding another department."
+      }
+    ],
+    "segments": [
+      {
+        "segment_id": "S1",
+        "segment_name": "Agency",
+        "segment_type": "reverse_icp",
+        "customer_ids": [
+          "C1",
+          "C4",
+          "C6",
+          "C11",
+          "C16",
+          "C21"
+        ],
+        "sample_size": 6,
+        "margin_sample_size": 6,
+        "average_revenue": 31667,
+        "average_contribution_margin": 70.53,
+        "limitations": "Synthetic, revenue-weighted margin on complete records only."
+      },
+      {
+        "segment_id": "S2",
+        "segment_name": "Consulting",
+        "segment_type": "reverse_icp",
+        "customer_ids": [
+          "C9",
+          "C14",
+          "C19",
+          "C24"
+        ],
+        "sample_size": 4,
+        "margin_sample_size": 4,
+        "average_revenue": 35500,
+        "average_contribution_margin": 71.83,
+        "limitations": "Synthetic, revenue-weighted margin on complete records only."
+      },
+      {
+        "segment_id": "S3",
+        "segment_name": "Retail",
+        "segment_type": "recovery_candidate",
+        "customer_ids": [
+          "C8",
+          "C13",
+          "C18",
+          "C23"
+        ],
+        "sample_size": 4,
+        "margin_sample_size": 4,
+        "average_revenue": 34500,
+        "average_contribution_margin": 68.12,
+        "limitations": "Synthetic, revenue-weighted margin on complete records only."
+      },
+      {
+        "segment_id": "S4",
+        "segment_name": "Software",
+        "segment_type": "negative_icp",
+        "customer_ids": [
+          "C2",
+          "C3",
+          "C5",
+          "C7",
+          "C10",
+          "C12",
+          "C15",
+          "C17",
+          "C20",
+          "C22"
+        ],
+        "sample_size": 10,
+        "margin_sample_size": 5,
+        "average_revenue": 32000,
+        "average_contribution_margin": -6.71,
+        "limitations": "Synthetic, revenue-weighted margin on complete records only."
+      }
+    ],
+    "assumptions": {
+      "target_adoption_pct": 100,
+      "credit_reduction_pct": 0,
+      "plan_capacity_multiplier": 1,
+      "period": "monthly",
+      "formula": "Projected credits = credits_consumed / active_users * expected_users * target_adoption_pct / 100 * (1 - credit_reduction_pct / 100). Capacity = total_credits * plan_capacity_multiplier. Return null if missing inputs or zero active users. Linear hypothetical only."
+    }
+  },
+  "error": null,
+  "meta": {
+    "schema_version": "0.2-preview",
+    "data_origin": "synthetic",
+    "period": "2026-11",
+    "money_unit": "cents",
+    "currency": "USD",
+    "impact_period": "monthly",
+    "impact_basis": "Illustrative monthly revenue exposure or opportunity, not forecast. Cancelled account revenue is last paid month.",
+    "priority_order": [
+      "high",
+      "medium",
+      "low"
+    ]
+  }
+}

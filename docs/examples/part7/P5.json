@@ -1,0 +1,315 @@
+{
+  "success": true,
+  "data": {
+    "prospect": {
+      "prospect_id": "P5",
+      "company_id": "org_P5",
+      "display_name": "Em Chen",
+      "job_title": "Operations lead",
+      "industry": "Agency",
+      "company_size": "11–50",
+      "professional_profile_url": null,
+      "relevant_use_cases": [
+        "reporting"
+      ],
+      "external_signal_ids": [
+        "buy_P5_0",
+        "buy_P5_1"
+      ],
+      "matched_segment_ids": [
+        "cohort_8098b6e35e2b5e9f"
+      ],
+      "contact_status": "do_not_contact",
+      "evidence_ids": [
+        "profile_P5"
+      ],
+      "data_origin": "synthetic",
+      "company_name": "Beacon Collective",
+      "identity_verified": true,
+      "permission": false,
+      "owner_id": null,
+      "customer_conflict": false,
+      "workflow": "Recurring client reporting",
+      "need": "Draft recurring client reports",
+      "team": "Marketing",
+      "integrations": [
+        "Reporting dashboard"
+      ],
+      "potential": 75,
+      "risks": []
+    },
+    "opportunity": {
+      "prospect_id": "P5",
+      "company_name": "Beacon Collective",
+      "recipient": "Em Chen",
+      "data_origin": "synthetic",
+      "score": 92,
+      "confidence": 0,
+      "components": {
+        "fit": 100,
+        "relationship": null,
+        "signal": 85,
+        "commercial": 75,
+        "timing": 96
+      },
+      "matched": [
+        "industry",
+        "workflow",
+        "need",
+        "team",
+        "integration",
+        "use_case"
+      ],
+      "missing": [
+        "size",
+        "relationship"
+      ],
+      "contradictions": [],
+      "segment_id": "cohort_8098b6e35e2b5e9f",
+      "comparable_customer_ids": [
+        "C1",
+        "C6"
+      ],
+      "pattern_ids": [
+        "success_reliable"
+      ],
+      "use_case_id": "reporting",
+      "use_case_title": "Recurring client reporting",
+      "precedent_ids": [
+        "VKT-E040"
+      ],
+      "risk_adjustment": 0,
+      "risks": [],
+      "risk_diagnosis": "INSUFFICIENT_EVIDENCE",
+      "ranked_employees": [],
+      "excluded_employees": [
+        {
+          "employee_id": "E1",
+          "name": "Maya",
+          "relationship_id": "link_P5_0",
+          "relationship_context": "Worked together on an operations project.",
+          "score": 90,
+          "eligible": false,
+          "explanation": [
+            "type 25",
+            "collaboration 20",
+            "recency 20",
+            "relevance 15",
+            "introduction 0",
+            "availability 10"
+          ],
+          "missing": [],
+          "blocks": [
+            "Permission unavailable"
+          ],
+          "evidence_ids": [
+            "rel_link_P5_0"
+          ]
+        },
+        {
+          "employee_id": "E3",
+          "name": "Lina",
+          "relationship_id": "link_P5_1",
+          "relationship_context": "Professional network connection only.",
+          "score": 15,
+          "eligible": false,
+          "explanation": [
+            "type 5",
+            "collaboration 0",
+            "recency 0",
+            "relevance 0",
+            "introduction 0",
+            "availability 10"
+          ],
+          "missing": [],
+          "blocks": [
+            "Permission unavailable"
+          ],
+          "evidence_ids": [
+            "rel_link_P5_1"
+          ]
+        }
+      ],
+      "recommended_sender": null,
+      "current_signal_ids": [
+        "buy_P5_0",
+        "buy_P5_1"
+      ],
+      "ignored_signal_ids": [],
+      "why_now": "Your team is adopting new reporting tools.",
+      "decision": "DO_NOT_CONTACT",
+      "reasons": [
+        "Explicit contact restriction",
+        "No sufficiently supported, available sender",
+        "Weak signal evidence"
+      ],
+      "evidence_ids": [
+        "profile_P5",
+        "event_buy_P5_0",
+        "event_buy_P5_1"
+      ],
+      "recommendation": {
+        "data_origin": "synthetic",
+        "recommendation_id": "out_P5",
+        "customer_id": null,
+        "prospect_id": "P5",
+        "assigned_employee_id": null,
+        "action": "DO_NOT_CONTACT",
+        "priority": "low",
+        "reasoning": "Explicit contact restriction. No sufficiently supported, available sender. Weak signal evidence",
+        "supporting_signal_ids": [
+          "buy_P5_0",
+          "buy_P5_1"
+        ],
+        "evidence_ids": [
+          "profile_P5",
+          "event_buy_P5_0",
+          "event_buy_P5_1"
+        ],
+        "confidence": 0,
+        "expected_outcome": null,
+        "limitations": [
+          "Synthetic heuristic. Public workflow matches are suggestions. Small cohorts do not establish likelihood."
+        ],
+        "approval_required": false,
+        "approval_status": "not_required",
+        "created_at": "2026-12-19T12:00:00.000Z"
+      }
+    },
+    "relationships": [
+      {
+        "relationship_id": "link_P5_0",
+        "employee_id": "E1",
+        "prospect_id": "P5",
+        "relationship_type": "former_colleague",
+        "relationship_context": "Worked together on an operations project.",
+        "last_interaction": "2026-12-03T12:00:00.000Z",
+        "relationship_strength": null,
+        "evidence_ids": [
+          "rel_link_P5_0"
+        ],
+        "data_origin": "synthetic",
+        "collaborated": true,
+        "relevant": true,
+        "introduction": false,
+        "permitted": false
+      },
+      {
+        "relationship_id": "link_P5_1",
+        "employee_id": "E3",
+        "prospect_id": "P5",
+        "relationship_type": "existing_connection",
+        "relationship_context": "Professional network connection only.",
+        "last_interaction": "2026-03-04T12:00:00.000Z",
+        "relationship_strength": null,
+        "evidence_ids": [
+          "rel_link_P5_1"
+        ],
+        "data_origin": "synthetic",
+        "collaborated": false,
+        "relevant": false,
+        "introduction": false,
+        "permitted": false
+      }
+    ],
+    "buying_signals": [
+      {
+        "signal_id": "buy_P5_0",
+        "customer_id": null,
+        "prospect_id": "P5",
+        "signal_type": "technology_adoption",
+        "signal_category": "buying_intent",
+        "description": "Your team is adopting new reporting tools.",
+        "severity": null,
+        "confidence": null,
+        "claim_status": "reported",
+        "detected_at": "2026-12-17T12:00:00.000Z",
+        "expires_at": "2027-01-31T12:00:00.000Z",
+        "evidence_ids": [
+          "event_buy_P5_0"
+        ],
+        "data_origin": "synthetic",
+        "source": "Synthetic event register",
+        "observed_at": "2026-12-17T12:00:00.000Z",
+        "relevance": 85,
+        "evidence_quality": "high",
+        "conflicting": false
+      },
+      {
+        "signal_id": "buy_P5_1",
+        "customer_id": null,
+        "prospect_id": "P5",
+        "signal_type": "complexity",
+        "signal_category": "buying_intent",
+        "description": "Your team is coordinating more recurring work.",
+        "severity": null,
+        "confidence": null,
+        "claim_status": "reported",
+        "detected_at": "2026-12-16T12:00:00.000Z",
+        "expires_at": "2027-01-30T12:00:00.000Z",
+        "evidence_ids": [
+          "event_buy_P5_1"
+        ],
+        "data_origin": "synthetic",
+        "source": "Synthetic event register",
+        "observed_at": "2026-12-16T12:00:00.000Z",
+        "relevance": 75,
+        "evidence_quality": "high",
+        "conflicting": false
+      }
+    ],
+    "evidence": [
+      {
+        "evidence_id": "profile_P5",
+        "prospect_id": "P5",
+        "source": "Synthetic scenario P5",
+        "claim": "Beacon Collective. Agency. 11–50. Recurring client reporting. Draft recurring client reports. Marketing. Reporting dashboard. Potential rubric 75. Permission false. Owner none. Account conflict false",
+        "observed_at": "2026-12-07T12:00:00.000Z",
+        "data_origin": "synthetic"
+      },
+      {
+        "evidence_id": "event_buy_P5_0",
+        "prospect_id": "P5",
+        "source": "Synthetic scenario P5",
+        "claim": "Your team is adopting new reporting tools.",
+        "observed_at": "2026-12-17T12:00:00.000Z",
+        "data_origin": "synthetic"
+      },
+      {
+        "evidence_id": "event_buy_P5_1",
+        "prospect_id": "P5",
+        "source": "Synthetic scenario P5",
+        "claim": "Your team is coordinating more recurring work.",
+        "observed_at": "2026-12-16T12:00:00.000Z",
+        "data_origin": "synthetic"
+      },
+      {
+        "evidence_id": "rel_link_P5_0",
+        "prospect_id": "P5",
+        "source": "Synthetic scenario P5",
+        "claim": "E1 Worked together on an operations project.",
+        "observed_at": "2026-12-03T12:00:00.000Z",
+        "data_origin": "synthetic"
+      },
+      {
+        "evidence_id": "rel_link_P5_1",
+        "prospect_id": "P5",
+        "source": "Synthetic scenario P5",
+        "claim": "E3 Professional network connection only.",
+        "observed_at": "2026-03-04T12:00:00.000Z",
+        "data_origin": "synthetic"
+      }
+    ],
+    "outreach": []
+  },
+  "error": null,
+  "meta": {
+    "dataset_scope": "preview_v2",
+    "schema_version": "1.0.0",
+    "data_origins": [
+      "synthetic"
+    ],
+    "source_ids": [],
+    "pagination": null
+  }
+}

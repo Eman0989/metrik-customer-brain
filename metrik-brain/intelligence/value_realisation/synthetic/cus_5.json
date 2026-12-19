@@ -1,0 +1,81 @@
+{
+  "customer_id": "cus_5",
+  "dataset_scope": "synthetic",
+  "value": {
+    "customer_id": "cus_5",
+    "dataset_scope": "synthetic",
+    "value_classification": "MODERATE_VALUE",
+    "value_evidence_type": "REPORTED_VALUE",
+    "positive_indicators": [
+      "The customer volunteered to host a peer workshop."
+    ],
+    "negative_indicators": [],
+    "achieved_objectives": [],
+    "unmet_objectives": [],
+    "supporting_evidence_ids": [
+      "ev_5"
+    ],
+    "supporting_measurements": {
+      "task_success_rate": 80,
+      "failure_rate": 20,
+      "acceptance": null,
+      "recurring_workflows": null,
+      "retry_rate": null,
+      "abandonment_rate": 0
+    },
+    "measurement_ids": [
+      "cus_5",
+      "snap_5",
+      "profit_5",
+      "sig_5"
+    ],
+    "missing_information": [
+      "verified business outcome",
+      "output acceptance",
+      "original objectives"
+    ],
+    "confidence": "limited",
+    "explanation": "A benefit is reported or outputs were accepted. Validate its business impact.",
+    "limitations": [
+      "No financial ROI or renewal is established.",
+      "Usage volume and vendor margin are independent of this assessment."
+    ]
+  },
+  "matrix": {
+    "classification": "MODERATE_OR_MIXED",
+    "consumption_rate": 81,
+    "interpretation": "Review the benefits and remaining friction with the customer."
+  },
+  "time_to_value": {
+    "first_successful_task_days": null,
+    "first_accepted_output_days": null,
+    "first_recurring_workflow_days": null,
+    "first_verified_outcome_days": null,
+    "limitations": [
+      "Elapsed days from timestamped signup. Missing events do not prove inactivity."
+    ]
+  },
+  "diagnosis": {
+    "customer_id": "cus_5",
+    "dataset_scope": "synthetic",
+    "classification": "INSUFFICIENT_EVIDENCE",
+    "findings": [],
+    "investigation": "Collect outcome and cost evidence",
+    "corrective_actions": [
+      "Avoid a fit judgement"
+    ],
+    "evidence_ids": [
+      "ev_5"
+    ],
+    "limitations": [
+      "Diagnostic only. Neither industry nor negative contribution warrants exclusion.",
+      "Full statement basis where available."
+    ]
+  },
+  "contribution": 12000,
+  "contribution_basis": "full_statement",
+  "currency": "USD",
+  "period": "2026-02-01T00:00:00Z/2026-03-01T00:00:00Z",
+  "revenue_basis": "statement_period",
+  "workflows": []
+}

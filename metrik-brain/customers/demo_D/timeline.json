@@ -1,0 +1,54 @@
+[
+  {
+    "event_id": "event_2eb99408a0d6b6916b342f4fd87a5914911226ac192c16a327edd8f9f030309d",
+    "customer_id": "demo_D",
+    "event_type": "record_created",
+    "timestamp": "2026-02-01T00:00:00Z",
+    "summary": "Customer record created",
+    "related_entity_ids": [
+      "demo_D"
+    ],
+    "evidence_ids": [],
+    "claim_status": "observed",
+    "data_origin": "synthetic"
+  },
+  {
+    "event_id": "event_357d5652f80c6e443cfe097f2c852af05e4729229ce111ced5c8d6f199627692",
+    "customer_id": "demo_D",
+    "event_type": "cancellation",
+    "timestamp": "2026-02-10T12:00:00Z",
+    "summary": "Missing calendar integration",
+    "related_entity_ids": [
+      "demo_D"
+    ],
+    "evidence_ids": [],
+    "claim_status": "observed",
+    "data_origin": "synthetic"
+  },
+  {
+    "event_id": "event_e1458b3a28afea8a5342430ef392f1fad9af90dacb634a43e69f9e4540c37fdb",
+    "customer_id": "demo_D",
+    "event_type": "release",
+    "timestamp": "2026-02-20T00:00:00Z",
+    "summary": "Missing calendar integration",
+    "related_entity_ids": [
+      "fix_calendar"
+    ],
+    "evidence_ids": [],
+    "claim_status": "observed",
+    "data_origin": "synthetic"
+  },
+  {
+    "event_id": "event_f5ca3daf73611bb230a1fbf1b546850ea09afcfc6ecc07574988383f4fb876ce",
+    "customer_id": "demo_D",
+    "event_type": "verification",
+    "timestamp": "2026-02-25T00:00:00Z",
+    "summary": "Blocker status checked",
+    "related_entity_ids": [
+      "fix_calendar"
+    ],
+    "evidence_ids": [],
+    "claim_status": "observed",
+    "data_origin": "synthetic"
+  }
+]

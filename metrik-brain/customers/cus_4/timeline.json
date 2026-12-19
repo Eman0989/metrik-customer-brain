@@ -1,0 +1,75 @@
+[
+  {
+    "event_id": "event_667ea89fc3dbe053267ed09f0dbd76598d1bdd410bfcfe1807e6e0431e963c98",
+    "customer_id": "cus_4",
+    "event_type": "record_created",
+    "timestamp": "2026-02-01T00:00:00Z",
+    "summary": "Customer record created",
+    "related_entity_ids": [
+      "cus_4"
+    ],
+    "evidence_ids": [],
+    "claim_status": "observed",
+    "data_origin": "synthetic"
+  },
+  {
+    "event_id": "event_2994d5c17e238911a9386bcb59fb35260626d8ec4deb67965eec3a0bb37ffc13",
+    "customer_id": "cus_4",
+    "event_type": "evidence",
+    "timestamp": "2026-03-01T00:00:00Z",
+    "summary": "The missing export option was fixed after cancellation.",
+    "related_entity_ids": [
+      "ev_4"
+    ],
+    "evidence_ids": [
+      "ev_4"
+    ],
+    "claim_status": "reported",
+    "data_origin": "synthetic"
+  },
+  {
+    "event_id": "event_4",
+    "customer_id": "cus_4",
+    "event_type": "report",
+    "timestamp": "2026-03-01T00:00:00Z",
+    "summary": "The missing export option was fixed after cancellation.",
+    "related_entity_ids": [
+      "sig_4"
+    ],
+    "evidence_ids": [
+      "ev_4"
+    ],
+    "claim_status": "reported",
+    "data_origin": "synthetic"
+  },
+  {
+    "event_id": "event_42f59180bbba604645d5af8c11778148dd810113f1ca86c6170a30a2c9e0de17",
+    "customer_id": "cus_4",
+    "event_type": "signal",
+    "timestamp": "2026-03-01T00:00:00Z",
+    "summary": "The missing export option was fixed after cancellation.",
+    "related_entity_ids": [
+      "sig_4"
+    ],
+    "evidence_ids": [
+      "ev_4"
+    ],
+    "claim_status": "inferred",
+    "data_origin": "synthetic"
+  },
+  {
+    "event_id": "event_4b23f3233332bc573586cd255582c0a966609bdb0f822c2bfd0f03559f98ef3e",
+    "customer_id": "cus_4",
+    "event_type": "recommendation",
+    "timestamp": "2026-03-01T00:00:00Z",
+    "summary": "The missing export option was fixed after cancellation.",
+    "related_entity_ids": [
+      "rec_4"
+    ],
+    "evidence_ids": [
+      "ev_4"
+    ],
+    "claim_status": "inferred",
+    "data_origin": "synthetic"
+  }
+]

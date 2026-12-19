@@ -1,0 +1,16 @@
+{
+  "success": false,
+  "data": null,
+  "error": {
+    "code": "not_found",
+    "message": "Customer unavailable in this origin"
+  },
+  "meta": {
+    "schema_version": "1.0.0",
+    "data_origins": [
+      "public_research"
+    ],
+    "source_ids": [],
+    "pagination": null
+  }
+}

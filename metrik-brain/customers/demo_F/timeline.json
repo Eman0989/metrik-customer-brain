@@ -1,0 +1,15 @@
+[
+  {
+    "event_id": "event_031f861b360bc15df83c599ecf4ae546140418611890d22d5bd4f998e0836970",
+    "customer_id": "demo_F",
+    "event_type": "record_created",
+    "timestamp": "2026-02-01T00:00:00Z",
+    "summary": "Customer record created",
+    "related_entity_ids": [
+      "demo_F"
+    ],
+    "evidence_ids": [],
+    "claim_status": "observed",
+    "data_origin": "synthetic"
+  }
+]

@@ -1,0 +1,61 @@
+{
+  "name": "metrik-customer-brain",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --webpack",
+    "build": "next build --webpack",
+    "start": "next start",
+    "lint": "eslint .",
+    "test": "vitest run",
+    "typecheck": "next typegen && tsc --noEmit",
+    "brain:ingest": "jiti src/lib/data/ingestion/cli.ts ingest",
+    "brain:validate": "jiti src/lib/data/ingestion/cli.ts validate",
+    "brain:index": "jiti src/lib/data/ingestion/cli.ts index",
+    "brain:report": "jiti src/lib/data/ingestion/cli.ts report",
+    "brain:benchmark": "jiti src/lib/memory/benchmark.ts",
+    "brain:part5": "jiti tests/part5/report.ts",
+    "brain:part7": "jiti tests/part7/examples.ts",
+    "demo:health": "node scripts/health.mjs",
+    "demo:e2e": "npm --prefix tests/e2e test"
+  },
+  "dependencies": {
+    "@ai-sdk/openai": "^4.0.141",
+    "@vercel/blob": "^3.0.0",
+    "ai": "^7.1.15",
+    "class-variance-authority": "0.7.1",
+    "clsx": "2.1.1",
+    "cn": "0.5.2",
+    "csv-parse": "^7.0.3",
+    "geist": "1.10.0",
+    "lucide-react": "1.94.0",
+    "next": "^16.5.3",
+    "next-themes": "0.4.6",
+    "radix-ui": "1.9.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "recharts": "3.8.0",
+    "server-only": "0.0.1",
+    "shadcn": "4.24.1",
+    "sonner": "2.0.8",
+    "tailwind-merge": "3.7.3",
+    "tw-animate-css": "1.5.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^24.19.5",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "^16.5.3",
+    "jiti": "^2.7.0",
+    "postcss": "^8.5.35",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.2"
+  },
+  "engines": {
+    "node": "24.x"
+  }
+}

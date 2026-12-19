@@ -1,0 +1,9 @@
+{
+  "framework": "nextjs",
+  "env": {
+    "METRIK_PUBLIC_DEMO": "1",
+    "METRIK_DEMO_OFFLINE": "0",
+    "METRIK_READ_ONLY": "1",
+    "METRIK_OUTBOUND_AI": "disabled"
+  }
+}

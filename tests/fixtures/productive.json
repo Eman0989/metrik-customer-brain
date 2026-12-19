@@ -1,0 +1,150 @@
+{
+  "data_origin": "synthetic",
+  "customer": {
+    "customer_id": "cus_1",
+    "evidence_ids": [
+      "ev_1"
+    ],
+    "data_origin": "synthetic",
+    "company_id": "co_1",
+    "display_name": "Demo productive",
+    "customer_type": null,
+    "industry": null,
+    "company_size": null,
+    "country": null,
+    "acquisition_channel": null,
+    "subscription_plan": null,
+    "customer_status": "active",
+    "signup_date": null,
+    "cancellation_date": null,
+    "reported_cancellation_reason": null,
+    "primary_use_cases": null,
+    "created_at": "2026-02-01T00:00:00Z",
+    "updated_at": "2026-03-01T00:00:00Z"
+  },
+  "company": {
+    "company_id": "co_1",
+    "name": "Synthetic Team 1",
+    "domain": null,
+    "industry": null,
+    "company_size": null,
+    "country": null,
+    "business_model": null,
+    "products": null,
+    "integrations": null,
+    "pricing_model": null,
+    "evidence_ids": [
+      "ev_1"
+    ],
+    "data_origin": "synthetic"
+  },
+  "evidence": [
+    {
+      "evidence_id": "ev_1",
+      "source_id": "src_demo",
+      "customer_id": "cus_1",
+      "claim": "The team accepted 86 outputs while consuming 920 credits.",
+      "supporting_excerpt": null,
+      "claim_status": "reported",
+      "sentiment": "positive",
+      "topic_tags": [
+        "credit_efficiency"
+      ],
+      "evidence_quality": "medium",
+      "observed_at": null,
+      "extracted_at": "2026-03-01T00:00:00Z",
+      "contradicting_evidence_ids": [],
+      "data_origin": "synthetic"
+    }
+  ],
+  "usage": [
+    {
+      "snapshot_id": "snap_1",
+      "customer_id": "cus_1",
+      "evidence_ids": [
+        "ev_1"
+      ],
+      "data_origin": "synthetic",
+      "period_start": "2026-02-01T00:00:00Z",
+      "period_end": "2026-03-01T00:00:00Z",
+      "active_users": 18,
+      "total_credits": 1000,
+      "credits_consumed": 920,
+      "tasks_attempted": 100,
+      "tasks_successful": 90,
+      "tasks_failed": 10,
+      "tasks_abandoned": 0,
+      "tasks_retried": null,
+      "outputs_generated": 90,
+      "outputs_accepted": 86,
+      "recurring_workflows": null,
+      "connected_integrations": null,
+      "active_departments": null,
+      "support_tickets": null,
+      "last_activity": null
+    }
+  ],
+  "discovery": [],
+  "profitability": [],
+  "signals": [
+    {
+      "signal_id": "sig_1",
+      "customer_id": "cus_1",
+      "evidence_ids": [
+        "ev_1"
+      ],
+      "data_origin": "synthetic",
+      "prospect_id": null,
+      "signal_type": "productive",
+      "signal_category": "credit_efficiency",
+      "description": "The team accepted 86 outputs while consuming 920 credits.",
+      "severity": "medium",
+      "confidence": 0.7,
+      "claim_status": "inferred",
+      "detected_at": "2026-03-01T00:00:00Z",
+      "expires_at": null
+    }
+  ],
+  "memory": [
+    {
+      "event_id": "event_1",
+      "customer_id": "cus_1",
+      "evidence_ids": [
+        "ev_1"
+      ],
+      "data_origin": "synthetic",
+      "event_type": "report",
+      "timestamp": "2026-03-01T00:00:00Z",
+      "summary": "The team accepted 86 outputs while consuming 920 credits.",
+      "related_entity_ids": [
+        "sig_1"
+      ],
+      "claim_status": "reported"
+    }
+  ],
+  "recommendations": [
+    {
+      "recommendation_id": "rec_1",
+      "customer_id": "cus_1",
+      "prospect_id": null,
+      "assigned_employee_id": null,
+      "action": "MONITOR",
+      "priority": "medium",
+      "reasoning": "The team accepted 86 outputs while consuming 920 credits.",
+      "supporting_signal_ids": [
+        "sig_1"
+      ],
+      "evidence_ids": [
+        "ev_1"
+      ],
+      "confidence": 0.6,
+      "expected_outcome": null,
+      "limitations": [
+        "Synthetic example"
+      ],
+      "approval_required": true,
+      "approval_status": "pending",
+      "created_at": "2026-03-01T00:00:00Z"
+    }
+  ]
+}

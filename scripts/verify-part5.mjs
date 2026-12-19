@@ -1,0 +1,15 @@
+import assert from "node:assert/strict";
+import { readFile } from "node:fs/promises";
+const snapshot = JSON.parse(await readFile(new URL("../data/metrik-intelligence-v3.json", import.meta.url), "utf8"));
+const {customers,part5} = snapshot.data;
+const c2 = part5.accounts.find(account => account.customer_id === "C2" && account.dataset_scope === "preview_v2");
+assert.ok(c2);
+const active = customers.filter(c => c.customer_status === "active");
+const cancelled = customers.filter(c => c.customer_status === "cancelled");
+assert.equal(active.length, 19);
+assert.equal(cancelled.length, 5);
+assert.equal(part5.recurring.active_mrr, 622000);
+assert.equal(c2.value.value_classification, "LOW_VALUE");
+console.log("C2:", c2.value.value_classification, c2.value.value_evidence_type, c2.matrix.classification);
+console.log("Active monthly revenue:", new Intl.NumberFormat("en-US",{style:"currency",currency:part5.recurring.currency}).format(part5.recurring.active_mrr/100));
+console.log("Active:", active.length, "Cancelled:", cancelled.length);

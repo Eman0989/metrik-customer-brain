@@ -1,0 +1,446 @@
+.launch,
+.panel {
+  position: fixed;
+  right: 22px;
+  bottom: 22px;
+  z-index: 49;
+  color: #f5f5f6;
+  background: #151516;
+  border: 1px solid #38383b;
+  box-shadow:
+    0 20px 70px #0007,
+    0 4px 14px #0005;
+  font-family: var(--font-geist-sans), Inter, sans-serif;
+}
+.launch:not([hidden]) {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 18px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  border-radius: 32px;
+  background: #ededee;
+  color: #171719;
+}
+.panel {
+  display: flex;
+  flex-direction: column;
+  width: min(464px, 100vw - 44px);
+  height: min(674px, 100dvh - 44px);
+  border-radius: 21px;
+  overflow: hidden;
+  font-size: 13px;
+  transition:
+    opacity 0.16s,
+    transform 0.18s,
+    visibility 0.18s;
+}
+.panel[data-open="false"] {
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(10px) scale(0.99);
+  pointer-events: none;
+}
+.panel[data-wide="true"] {
+  width: min(740px, 100vw - 44px);
+  height: min(890px, 100dvh - 44px);
+}
+.panel :is(button, summary, select) {
+  cursor: pointer;
+}
+.panel :is(button, a, select, summary),
+.launch {
+  transition:
+    background 0.14s,
+    color 0.14s,
+    transform 0.14s;
+}
+.panel button:active,
+.launch:active {
+  transform: scale(0.97);
+}
+.panel :is(button, a, select, summary):focus-visible,
+.launch:focus-visible {
+  outline: 2px solid #aecaff;
+  outline-offset: 1px;
+}
+.panel header {
+  padding: 15px 19px;
+  border-bottom: 1px solid #2b2b2e;
+}
+.row,
+.tabs,
+.meta,
+.actions,
+.form {
+  display: flex;
+  align-items: center;
+}
+.row {
+  gap: 3px;
+  color: #adadb5;
+}
+.row + .row {
+  justify-content: space-between;
+  margin-top: 12px;
+  font-size: 12px;
+}
+.row h2 {
+  color: #fafafa;
+  font-size: 16px;
+  letter-spacing: -0.03em;
+  font-weight: 600;
+  margin-inline: 6px;
+}
+.row > svg {
+  color: #dddde4;
+}
+.demo {
+  margin-right: auto;
+  font-size: 12px;
+}
+.row button,
+.meta button {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 7px;
+}
+.row button svg,
+.meta svg {
+  width: 16px;
+  height: 16px;
+}
+.row button:hover,
+.meta button:hover,
+.empty button:hover,
+.actions :is(button, a):hover {
+  background: #2b2b2f;
+  color: white;
+}
+.tabs {
+  background: #0e0e10;
+  padding: 3px;
+  border-radius: 10px;
+}
+.tabs button {
+  width: auto;
+  height: 27px;
+  padding: 0 12px;
+  font-size: 13px;
+}
+.tabs button[aria-pressed="true"] {
+  background: #303033;
+  color: #fff;
+  box-shadow: 0 1px 3px #0004;
+}
+.row select {
+  background: #151516;
+  color: #c2c2ca;
+  font-size: 12px;
+  padding: 5px;
+  color-scheme: dark;
+}
+.log {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: #414144 transparent;
+  padding: 22px;
+  overflow-wrap: anywhere;
+  line-height: 1.55;
+}
+.log article + article {
+  margin-top: 32px;
+}
+.empty {
+  padding: clamp(12px, 8vh, 76px) 2px 0;
+}
+.empty h3 {
+  font-size: 20px;
+  letter-spacing: -0.035em;
+  font-weight: 500;
+  margin-bottom: 18px;
+}
+.empty button {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  text-align: left;
+  align-items: center;
+  gap: 8px;
+  padding: 13px 10px;
+  border-bottom: 1px solid #2b2b2e;
+  color: #cccdd2;
+  font-size: 14px;
+}
+.user {
+  width: fit-content;
+  max-width: 85%;
+  margin: 0 0 20px auto;
+  background: #2a2a2d;
+  border-radius: 17px 17px 5px 17px;
+  padding: 10px 15px;
+  font-size: 14px;
+  white-space: pre-wrap;
+}
+.analysis,
+.progress,
+.meta,
+.sources {
+  font-size: 12px;
+  color: #aaaab4;
+}
+.analysis,
+.progress {
+  margin-bottom: 10px;
+}
+.panel summary {
+  list-style: none;
+  width: fit-content;
+}
+.panel summary::-webkit-details-marker {
+  display: none;
+}
+.panel summary:hover,
+.panel details[open] > summary {
+  color: white;
+}
+.analysis summary:after,
+.meta summary:after {
+  content: " ⌄";
+}
+.analysis p,
+.sources > div,
+.original {
+  padding: 7px 10px;
+  border-left: 1px solid #414145;
+  margin-top: 6px;
+}
+.original {
+  white-space: pre-wrap;
+}
+.progress:before {
+  content: "";
+  display: inline-block;
+  background: currentColor;
+  width: 6px;
+  height: 6px;
+  margin-right: 8px;
+  border-radius: 50%;
+  animation: pulse 1s infinite alternate;
+}
+@keyframes pulse {
+  to {
+    opacity: 0.3;
+  }
+}
+.answer {
+  font-size: 15px;
+  line-height: 1.6;
+  color: #e3e3e7;
+  font-weight: 400;
+  font-variant-numeric: tabular-nums;
+}
+.answer > * + * {
+  margin-top: 12px;
+}
+.answer :is(strong, h4),
+.sources strong {
+  font-weight: 600;
+  color: #fafafa;
+}
+.answer ul,
+.answer ol {
+  list-style: disc;
+  padding-left: 21px;
+}
+.answer ol {
+  list-style: decimal;
+}
+.answer li + li {
+  margin-top: 4px;
+}
+.answer > div {
+  overflow: auto;
+}
+.answer table {
+  width: 100%;
+  font-size: 13px;
+  text-align: left;
+}
+.answer :is(th, td) {
+  padding: 6px;
+  border-bottom: 1px solid #333;
+  white-space: nowrap;
+}
+.meta {
+  margin-top: 10px;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+.meta summary {
+  padding: 6px 0;
+}
+.meta button {
+  flex: none;
+}
+.sources summary {
+  color: #cdced6;
+  padding: 2px 0;
+}
+.sources a {
+  color: white;
+  text-decoration: underline;
+}
+.actions {
+  gap: 6px;
+  flex-wrap: wrap;
+  margin-top: 12px;
+}
+.actions :is(button, a) {
+  border: 1px solid #39393e;
+  border-radius: 20px;
+  padding: 6px 11px;
+  font-size: 12px;
+  color: #dedee4;
+}
+.form {
+  margin: 0 15px 15px;
+  padding: 9px 10px 9px 16px;
+  gap: 8px;
+  align-items: flex-end;
+  border: 1px solid #39393e;
+  border-radius: 21px;
+  background: #202023;
+  transition: border-color 0.15s;
+}
+.form:focus-within {
+  border-color: #686870;
+}
+.form textarea {
+  flex: 1;
+  min-width: 0;
+  field-sizing: content;
+  min-height: 36px;
+  max-height: min(140px, 25dvh);
+  font-size: 14px;
+  line-height: 22px;
+  padding: 7px 0;
+  resize: none;
+  outline: none;
+}
+.form textarea::placeholder {
+  color: #a7a7b0;
+}
+.form button {
+  width: 36px;
+  height: 36px;
+  display: grid;
+  place-items: center;
+  background: white;
+  color: #111;
+  border-radius: 50%;
+}
+.form button:disabled {
+  background: #404046;
+  color: #babac2;
+  cursor: default;
+}
+.log [role="alert"] {
+  color: #ffb1b1;
+}
+@media (max-width: 560px) {
+  .panel,
+  .panel[data-wide="true"] {
+    inset: 0;
+    width: 100%;
+    height: 100dvh;
+    border: 0;
+    border-radius: 0;
+    padding: env(safe-area-inset-top) 0 env(safe-area-inset-bottom);
+    z-index: 60;
+  }
+  .row .expand {
+    display: none;
+  }
+  .form textarea {
+    font-size: 16px;
+  }
+  .launch {
+    right: 14px;
+    bottom: 14px;
+  }
+  .log {
+    padding: 18px;
+  }
+  .tabs button {
+    padding: 0 9px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .panel,
+  .panel *,
+  .launch {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+.answer details {
+  font-size: 13px;
+  color: #b9bac6;
+}
+.answer details p {
+  padding: 9px 0;
+}
+.answer summary::after {
+  content: " ↗";
+}
+.answer p:has(> strong:only-child) {
+  margin-top: 20px;
+}
+
+/* Keep the reading and action columns clear while inspecting an account. */
+@media (min-width: 768px) and (min-height: 540px) {
+  [data-slot="sidebar-wrapper"]:has([data-slot="sidebar"][data-state="expanded"]):has(
+      [id="main-content"]
+        :is(
+          [data-testid="customer-profile"],
+          [data-testid="prospect-detail"] details[open],
+          details[open] > summary + section
+        )
+    )
+    .launch {
+    right: auto;
+    left: 26px;
+  }
+}
+@media (max-width: 767px), (max-height: 539px) {
+  [data-slot="sidebar-wrapper"]:has(.launch):has(
+    [id="main-content"]
+      :is(
+        [data-testid="customer-profile"],
+        [data-testid="prospect-detail"] details[open],
+        details[open] > summary + section
+      )
+  ) {
+    position: relative;
+  }
+  [data-slot="sidebar-wrapper"]:has(
+      [id="main-content"]
+        :is(
+          [data-testid="customer-profile"],
+          [data-testid="prospect-detail"] details[open],
+          details[open] > summary + section
+        )
+    )
+    .launch:not([hidden]) {
+    position: absolute;
+    inset: auto 14px 14px auto;
+  }
+}

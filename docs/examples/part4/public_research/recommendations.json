@@ -1,0 +1,17 @@
+{
+  "success": true,
+  "data": [],
+  "error": null,
+  "meta": {
+    "schema_version": "1.0.0",
+    "data_origins": [
+      "public_research"
+    ],
+    "source_ids": [],
+    "pagination": {
+      "page": 1,
+      "page_size": 20,
+      "total": 0
+    }
+  }
+}

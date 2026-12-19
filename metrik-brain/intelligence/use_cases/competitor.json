@@ -1,0 +1,37 @@
+{
+  "use_case_id": "competitor",
+  "title": "Competitor research",
+  "plain_language_description": "Summarise changes across a reviewed competitor list.",
+  "applicable_industries": [
+    "Retail",
+    "Agency",
+    "Ecommerce"
+  ],
+  "applicable_departments": [
+    "Marketing",
+    "Strategy"
+  ],
+  "business_problem": "Manual competitor checks take time.",
+  "suggested_workflow": "Summarise changes across a reviewed competitor list.",
+  "implementation_steps": [
+    "Select two competitors and a public information source.",
+    "Run one supervised example.",
+    "Review the result against the baseline."
+  ],
+  "required_integrations": [],
+  "expected_business_outcome": "Reduce manual effort while maintaining reviewed quality.",
+  "reported_business_outcome": "True Classic reports five teams using Viktor, competitor research in under an hour versus five days, and rights checks for 11,000 images.",
+  "success_measurement": "Research turnaround and verified findings",
+  "supporting_evidence_ids": [
+    "VKT-E034"
+  ],
+  "source_urls": [
+    "https://viktor.com/case-study/true-classic"
+  ],
+  "evidence_type": "vendor_selected_case",
+  "limitations": [
+    "Steps, prerequisites and applicability are suggested. The source describes its own experience only.",
+    "Selected case; reported timing not controlled evaluation."
+  ],
+  "evidence_origin": "public_research"
+}

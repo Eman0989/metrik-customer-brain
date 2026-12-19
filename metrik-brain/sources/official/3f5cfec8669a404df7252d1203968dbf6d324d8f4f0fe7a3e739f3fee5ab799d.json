@@ -1,0 +1,19 @@
+{
+  "source_id": "VKT-S007",
+  "source_type": "official_documentation",
+  "title": "Approvals",
+  "url": "https://viktor.com/docs/approvals",
+  "publication_date": null,
+  "retrieval_date": "2026-12-19",
+  "research_source": {
+    "source_type": "official",
+    "publication_date_precision": null,
+    "access_status": "public_content_retrieved"
+  },
+  "publisher": null,
+  "relevance": "Approval workflow and policies",
+  "limitations": [
+    "Per-tool settings affect actual behavior."
+  ],
+  "data_origin": "public_research"
+}

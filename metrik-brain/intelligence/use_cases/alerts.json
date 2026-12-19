@@ -1,0 +1,36 @@
+{
+  "use_case_id": "alerts",
+  "title": "Operational alert review",
+  "plain_language_description": "Summarise recurring alerts for operator review.",
+  "applicable_industries": [
+    "Software"
+  ],
+  "applicable_departments": [
+    "Operations"
+  ],
+  "business_problem": "Teams repeat the same alert checks.",
+  "suggested_workflow": "Summarise recurring alerts for operator review.",
+  "implementation_steps": [
+    "Choose one low-risk alert stream.",
+    "Run one supervised example.",
+    "Review the result against the baseline."
+  ],
+  "required_integrations": [
+    "Slack"
+  ],
+  "expected_business_outcome": "Reduce manual effort while maintaining reviewed quality.",
+  "reported_business_outcome": "helloBill reports Slack-based alert analysis and scheduled/event-driven operations across departments. Credits provided for case participation.",
+  "success_measurement": "Correctly escalated alerts and review time",
+  "supporting_evidence_ids": [
+    "VKT-E032"
+  ],
+  "source_urls": [
+    "https://viktor.com/case-study/hellobill"
+  ],
+  "evidence_type": "incentivized_case",
+  "limitations": [
+    "Steps, prerequisites and applicability are suggested. The source describes its own experience only.",
+    "Featured Builder received credits; hiring savings are customer estimates."
+  ],
+  "evidence_origin": "public_research"
+}
